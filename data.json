@@ -5,14 +5,14 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-15T22:48:53+09:00",
- "generated_label": "2026-12-15 22:48",
+ "generated_at": "2026-12-16T00:47:31+09:00",
+ "generated_label": "2026-12-16 00:47",
  "counts": {
-  "total": 121,
+  "total": 124,
   "benefit": 37,
-  "hotdeal_baby": 17,
-  "hotdeal_living": 55,
-  "hotdeal": 72,
+  "hotdeal_baby": 16,
+  "hotdeal_living": 59,
+  "hotdeal": 75,
   "hotdeal_coupang": 16,
   "hotdeal_image": 49,
   "hotdeal_preserved": 0,
@@ -40,7 +40,7 @@
    "ok": true,
    "items": 51,
    "note": "국내·이건어때·해외핫딜 16페이지(최근 14일)",
-   "ms": 88547
+   "ms": 181070
   },
   {
    "key": "clien",
@@ -48,15 +48,15 @@
    "ok": true,
    "items": 0,
    "note": "3페이지(최근 14일)",
-   "ms": 4130
+   "ms": 4143
   },
   {
    "key": "ppomppu",
    "label": "뽐뿌 RSS",
    "ok": true,
-   "items": 3,
+   "items": 6,
    "note": "RSS",
-   "ms": 987
+   "ms": 857
   },
   {
    "key": "childcare",
@@ -64,7 +64,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2246
+   "ms": 2000
   },
   {
    "key": "childcare_news",
@@ -72,7 +72,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 2491
+   "ms": 2250
   },
   {
    "key": "childcare_event",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 42243
+   "ms": 42859
   },
   {
    "key": "childcare_edu",
@@ -88,7 +88,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 4783
+   "ms": 5997
   },
   {
    "key": "ddalkak",
@@ -96,7 +96,7 @@
    "ok": true,
    "items": 2,
    "note": "agent.md",
-   "ms": 310
+   "ms": 952
   },
   {
    "key": "goldbox",
@@ -172,7 +172,7 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 72,
+  "hotdeals_total": 75,
   "hotdeals": 60,
   "with_image": 49,
   "new": 0,
@@ -187,7 +187,7 @@
   "triggered": false,
   "reason": "",
   "prev_hotdeal": 72,
-  "new_hotdeal": 72,
+  "new_hotdeal": 75,
   "preserved": 0,
   "dropped_old": 0
  },
@@ -663,8 +663,8 @@
    ],
    "image": "",
    "image_url": "",
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "coupang_partner_url": "https://link.coupang.com/a/juqN7kBaCq"
   },
   {
@@ -689,27 +689,6 @@
    ],
    "image": "img/hot-dealbada-573331.jpg",
    "image_url": "http://cdn.dealbada.com/data/editor/2612/09c1ad5c7719ee777f93b2485fe4e2f2_1797229112_2227.jpg"
-  },
-  {
-   "id": "hot-ppomppu-756777",
-   "category": "hotdeal_baby",
-   "tier": "baby",
-   "sub": "육아",
-   "title": "[롯데온] 낫소키즈 방한부츠 (24,840원/무배)",
-   "summary": "",
-   "price": "24,840원",
-   "source": "뽐뿌",
-   "source_key": "ppomppu",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756777",
-   "board": "뽐뿌게시판",
-   "posted": "",
-   "comments": 0,
-   "matched": [
-    "키즈"
-   ],
-   "tags": [],
-   "image": "",
-   "image_url": ""
   },
   {
    "id": "hot-dealbada-573368",
@@ -966,8 +945,8 @@
    ],
    "image": "",
    "image_url": "",
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "coupang_partner_url": "https://link.coupang.com/a/juqRY0rcxU"
   },
   {
@@ -999,8 +978,8 @@
    ],
    "image": "",
    "image_url": "",
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "coupang_partner_url": "https://link.coupang.com/a/juqP6NZSsC"
   },
   {
@@ -1033,8 +1012,8 @@
    ],
    "image": "",
    "image_url": "",
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "coupang_partner_url": "https://link.coupang.com/a/juqT8K5qA8"
   },
   {
@@ -1948,37 +1927,16 @@
    "image_url": ""
   },
   {
-   "id": "hot-ppomppu-756780",
+   "id": "hot-ppomppu-756815",
    "category": "hotdeal_living",
    "tier": "living",
    "sub": "생필품",
-   "title": "[롯데온] 미보부산어묵 연육 75% 사각어묵 800g x 3봉 (13,970원/무료)",
+   "title": "[11번가] 국내산 세척 부사 사과 가정용 4kg (10,970원/무료)",
    "summary": "",
-   "price": "13,970원",
+   "price": "10,970원",
    "source": "뽐뿌",
    "source_key": "ppomppu",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756780",
-   "board": "뽐뿌게시판",
-   "posted": "",
-   "comments": 0,
-   "matched": [
-    "어묵"
-   ],
-   "tags": [],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "hot-ppomppu-756776",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 경북 못난이 사과 2kg (2,810원/무료배송)",
-   "summary": "",
-   "price": "2,810원",
-   "source": "뽐뿌",
-   "source_key": "ppomppu",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756776",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756815",
    "board": "뽐뿌게시판",
    "posted": "",
    "comments": 0,
@@ -1988,6 +1946,119 @@
    "tags": [
     "과일"
    ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "hot-ppomppu-756814",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[롯데온] 아망떼 물티슈 아띠 70평량 70장 20팩 (14,980원/무료)",
+   "summary": "",
+   "price": "14,980원",
+   "source": "뽐뿌",
+   "source_key": "ppomppu",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756814",
+   "board": "뽐뿌게시판",
+   "posted": "",
+   "comments": 0,
+   "matched": [
+    "물티슈"
+   ],
+   "tags": [
+    "물티슈"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "hot-ppomppu-756807",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[CJ더마켓]햇반 210g 36개 2박스 72개(52,255원/무료)",
+   "summary": "",
+   "price": "52,255원",
+   "source": "뽐뿌",
+   "source_key": "ppomppu",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756807",
+   "board": "뽐뿌게시판",
+   "posted": "",
+   "comments": 0,
+   "matched": [
+    "햇반"
+   ],
+   "tags": [
+    "식품"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "hot-ppomppu-756804",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 도브 바디워시 1L 3개 + 샤워볼 증정 (15,990원/무료)",
+   "summary": "",
+   "price": "15,990원",
+   "source": "뽐뿌",
+   "source_key": "ppomppu",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756804",
+   "board": "뽐뿌게시판",
+   "posted": "",
+   "comments": 0,
+   "matched": [
+    "바디워시"
+   ],
+   "tags": [
+    "욕실"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "hot-ppomppu-756802",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[오늘의집] 조선호텔 특제육수 포기김치 4kg (29,796원/무료)",
+   "summary": "",
+   "price": "29,796원",
+   "source": "뽐뿌",
+   "source_key": "ppomppu",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756802",
+   "board": "뽐뿌게시판",
+   "posted": "",
+   "comments": 0,
+   "matched": [
+    "김치"
+   ],
+   "tags": [
+    "김치"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "hot-ppomppu-756801",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 모노케어 국내제조 고용량 멀티탭 4000W (12,970원/무료)",
+   "summary": "",
+   "price": "12,970원",
+   "source": "뽐뿌",
+   "source_key": "ppomppu",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756801",
+   "board": "뽐뿌게시판",
+   "posted": "",
+   "comments": 0,
+   "matched": [
+    "멀티탭"
+   ],
+   "tags": [],
    "image": "",
    "image_url": ""
   },
@@ -2008,8 +2079,8 @@
     "행사",
     "부모·가족"
    ],
-   "days_left": 45,
-   "dday": "D-45",
+   "days_left": 44,
+   "dday": "D-44",
    "image": "",
    "image_url": ""
   },
@@ -2200,8 +2271,8 @@
     "딸깍"
    ],
    "needs_login": false,
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -2221,8 +2292,8 @@
     "딸깍"
    ],
    "needs_login": false,
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "image": "",
    "image_url": ""
   },
@@ -5033,8 +5104,8 @@
    "period_start": "2026-12-11",
    "period_end": "2027-01-31",
    "period": "26.12.11~27.1.31",
-   "days_left": 47,
-   "dday": "D-47",
+   "days_left": 46,
+   "dday": "D-46",
    "note": "",
    "image": "img/places/festival-cheonggye.jpg",
    "image_credit": "사진: Striker9498 / Wikimedia Commons (CC0)",
@@ -5078,8 +5149,8 @@
    "period_start": "2026-12-11",
    "period_end": "2026-12-31",
    "period": "12.11~12.31",
-   "days_left": 16,
-   "dday": "D-16",
+   "days_left": 15,
+   "dday": "D-15",
    "note": "",
    "image": "",
    "image_credit": "",
@@ -5124,8 +5195,8 @@
    "period_start": "2026-12-11",
    "period_end": "2027-01-10",
    "period": "26.12.11~27.1.10",
-   "days_left": 26,
-   "dday": "D-26",
+   "days_left": 25,
+   "dday": "D-25",
    "note": "",
    "image": "img/places/festival-gwanghwamun.jpg",
    "image_credit": "사진: 서울관광재단 / Wikimedia Commons (KOGL 제1유형)",
@@ -5170,8 +5241,8 @@
    "period_start": "2026-12-04",
    "period_end": "2027-03-14",
    "period": "26.12.4~27.3.14",
-   "days_left": 89,
-   "dday": "D-89",
+   "days_left": 88,
+   "dday": "D-88",
    "note": "",
    "image": "",
    "image_credit": "",
@@ -5216,8 +5287,8 @@
    "period_start": "2026-11-21",
    "period_end": "2026-12-31",
    "period": "11.21~12.31",
-   "days_left": 16,
-   "dday": "D-16",
+   "days_left": 15,
+   "dday": "D-15",
    "note": "포토존 등 일부 시설은 2027-01-17까지 연장 운영",
    "image": "",
    "image_credit": "",
@@ -5262,8 +5333,8 @@
    "period_start": "2026-10-30",
    "period_end": "2026-12-27",
    "period": "10.30~12.27",
-   "days_left": 12,
-   "dday": "D-12",
+   "days_left": 11,
+   "dday": "D-11",
    "note": "12월 매주 토요일 15:00 일루미네이션 콘서트(무료, 선착순)도 함께 운영",
    "image": "",
    "image_credit": "",
@@ -5308,8 +5379,8 @@
    "period_start": "2026-11-28",
    "period_end": "2027-01-10",
    "period": "26.11.28~27.1.10",
-   "days_left": 26,
-   "dday": "D-26",
+   "days_left": 25,
+   "dday": "D-25",
    "note": "",
    "image": "img/places/festival-haeundae.jpg",
    "image_credit": "사진: 해운대구청 / Wikimedia Commons (CC BY 4.0)",
@@ -5354,8 +5425,8 @@
    "period_start": "2026-11-26",
    "period_end": "2026-12-25",
    "period": "11.26~12.25",
-   "days_left": 10,
-   "dday": "D-10",
+   "days_left": 9,
+   "dday": "D-9",
    "note": "",
    "image": "",
    "image_credit": "",
@@ -5400,8 +5471,8 @@
    "period_start": "2026-12-18",
    "period_end": "2026-12-31",
    "period": "12.18~12.31",
-   "days_left": 16,
-   "dday": "D-16",
+   "days_left": 15,
+   "dday": "D-15",
    "note": "",
    "image": "",
    "image_credit": "",
