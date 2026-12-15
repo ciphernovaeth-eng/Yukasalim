@@ -5,16 +5,16 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 방문 전에 공식 누리집에서 다시 확인하세요."
  },
- "generated_at": "2026-12-15T11:14:59+09:00",
- "generated_label": "2026-12-15 11:14",
+ "generated_at": "2026-12-15T16:31:28+09:00",
+ "generated_label": "2026-12-15 16:31",
  "counts": {
-  "total": 108,
+  "total": 118,
   "benefit": 37,
-  "hotdeal_baby": 2,
-  "hotdeal_living": 57,
-  "hotdeal": 59,
-  "hotdeal_coupang": 10,
-  "hotdeal_image": 55,
+  "hotdeal_baby": 16,
+  "hotdeal_living": 53,
+  "hotdeal": 69,
+  "hotdeal_coupang": 16,
+  "hotdeal_image": 48,
   "event": 12,
   "benefit_groups": {
    "현금·수당": 8,
@@ -30,9 +30,9 @@
    "key": "dealbada",
    "label": "딜바다 국내·이건어때·해외핫딜",
    "ok": true,
-   "items": 55,
+   "items": 51,
    "note": "국내·이건어때·해외핫딜 16페이지(최근 14일)",
-   "ms": 88707
+   "ms": 55855
   },
   {
    "key": "clien",
@@ -40,7 +40,7 @@
    "ok": true,
    "items": 0,
    "note": "3페이지(최근 14일)",
-   "ms": 2579
+   "ms": 2840
   },
   {
    "key": "ppomppu",
@@ -48,7 +48,7 @@
    "ok": false,
    "items": 0,
    "note": "ValueError: 빈 응답(서버가 RSS 본문을 주지 않음)",
-   "ms": 676
+   "ms": 683
   },
   {
    "key": "childcare",
@@ -56,7 +56,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2252
+   "ms": 1960
   },
   {
    "key": "childcare_news",
@@ -64,7 +64,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 2859
+   "ms": 2370
   },
   {
    "key": "childcare_event",
@@ -72,7 +72,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 39549
+   "ms": 39845
   },
   {
    "key": "childcare_edu",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 7882
+   "ms": 8154
   },
   {
    "key": "ddalkak",
@@ -88,7 +88,7 @@
    "ok": true,
    "items": 2,
    "note": "agent.md",
-   "ms": 91
+   "ms": 115
   },
   {
    "key": "goldbox",
@@ -97,10 +97,18 @@
    "items": 4,
    "note": "4건",
    "ms": 0
+  },
+  {
+   "key": "baby_picks",
+   "label": "육아 꿀템·할인 큐레이션(수기 확인)",
+   "ok": true,
+   "items": 14,
+   "note": "14건",
+   "ms": 0
   }
  ],
- "sources_ok": 8,
- "sources_total": 9,
+ "sources_ok": 9,
+ "sources_total": 10,
  "places_updated": "2026-12-15",
  "place_regions": [
   {
@@ -150,21 +158,462 @@
  "partner": {
   "name": "쿠팡 파트너스",
   "partner_id": "AF6033415",
-  "linked_items": 10,
+  "linked_items": 16,
   "dropped_links": 0,
-  "note": "10건",
+  "note": "17건",
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 59,
-  "hotdeals": 59,
-  "with_image": 55,
-  "new": 0,
-  "reused": 55,
-  "removed": 0,
-  "files": 55
+  "hotdeals_total": 69,
+  "hotdeals": 60,
+  "with_image": 48,
+  "new": 2,
+  "reused": 46,
+  "removed": 16,
+  "files": 48
  },
  "items": [
+  {
+   "id": "baby-wipes-bebeshop-origin",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "물티슈",
+   "title": "베베숲 오리진 유아물티슈 캡형, 50g, 100매, 10개",
+   "summary": "100매 10팩(총 1,000매) · 한 장당 약 13원 · 캡형이라 뽑아쓰기 편함",
+   "price": "13,260원",
+   "original_price": "17,900원",
+   "discount": "25%",
+   "price_note": "쿠팡 판매가",
+   "deal_until": "상시",
+   "kind": "할인",
+   "reviews": "",
+   "checked_at": "2026-12-15",
+   "source": "쿠팡",
+   "source_key": "baby_picks",
+   "url": "https://www.coupang.com/vp/products/7455919074?itemId=24108242235&vendorItemId=85984112985",
+   "posted": "2026-12-15",
+   "priority": 1,
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "물티슈",
+    "생필품",
+    "육아용품"
+   ],
+   "image": "img/baby-wipes-bebeshop-origin.jpg",
+   "image_url": "https://t3a.coupangcdn.com/thumbnails/remote/492x492ex/image/1025_amir_coupang_oct_80k/ca12/9b88a0325a006bc9b76a6d37ced4db41f68d8e9a785b938f18ec4e261202.jpg",
+   "coupang_partner_url": "https://link.coupang.com/a/juSPN3fFCu"
+  },
+  {
+   "id": "baby-wipes-comet-original",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "물티슈",
+   "title": "코멧 오리지널 유아용 아기물티슈 캡형, 50g, 100매, 10개",
+   "summary": "100매 10팩(총 1,000매) · 한 장당 약 11원 · 가성비 대용량",
+   "price": "10,890원",
+   "original_price": "18,000원",
+   "discount": "39%",
+   "price_note": "쿠팡 판매가",
+   "deal_until": "상시",
+   "kind": "할인",
+   "reviews": "",
+   "checked_at": "2026-12-15",
+   "source": "쿠팡",
+   "source_key": "baby_picks",
+   "url": "https://www.coupang.com/vp/products/188227098?itemId=537550763&vendorItemId=4403776090",
+   "posted": "2026-12-15",
+   "priority": 2,
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "물티슈",
+    "생필품",
+    "육아용품"
+   ],
+   "image": "img/baby-wipes-comet-original.jpg",
+   "image_url": "https://thumbnail2.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/44344613265746-312dd5ae-8844-4536-80c8-4110a24dd8c8.jpg",
+   "coupang_partner_url": "https://link.coupang.com/a/juSS0IoyVo"
+  },
+  {
+   "id": "baby-diaper-pampers-angelbreeze-5",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "기저귀",
+   "title": "팸퍼스 2027 엔젤브리즈 팬티형 기저귀 남여공용, 5단계, 144매",
+   "summary": "144매 · 개당 약 424원 · 5단계(13~18kg) 대용량",
+   "price": "61,120원",
+   "original_price": "103,800원",
+   "discount": "41%",
+   "price_note": "와우할인",
+   "deal_until": "상시",
+   "kind": "할인",
+   "reviews": "1,837",
+   "checked_at": "2026-12-15",
+   "source": "쿠팡",
+   "source_key": "baby_picks",
+   "url": "https://www.coupang.com/vp/products/9731959011?itemId=29122548471&vendorItemId=96046815422",
+   "posted": "2026-12-15",
+   "priority": 3,
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "기저귀",
+    "팬티형",
+    "육아용품"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "baby-diaper-huggies-maxdry-3",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "기저귀",
+   "title": "하기스 맥스드라이 밴드형 기저귀 중형 남여공용, 3단계, 60매",
+   "summary": "60매 · 개당 약 359원 · 밴드형 3단계(중형)",
+   "price": "21,560원",
+   "original_price": "47,100원",
+   "discount": "54%",
+   "price_note": "쿠팡 판매가",
+   "deal_until": "상시",
+   "kind": "할인",
+   "reviews": "",
+   "checked_at": "2026-12-15",
+   "source": "쿠팡",
+   "source_key": "baby_picks",
+   "url": "https://www.coupang.com/vp/products/8353195786?itemId=28983578774&vendorItemId=95912687329",
+   "posted": "2026-12-15",
+   "priority": 4,
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "기저귀",
+    "밴드형",
+    "육아용품"
+   ],
+   "image": "img/baby-diaper-huggies-maxdry-3.jpg",
+   "image_url": "https://t3a.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/5f4cced5-ba45-4e35-8bf8-7ac795164da410438323525195978287.png",
+   "coupang_partner_url": "https://link.coupang.com/a/juSZxRWKIK"
+  },
+  {
+   "id": "baby-diaper-huggies-crinbebe-3",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "기저귀",
+   "title": "하기스 뉴 크린베베 순면감촉 일자형 기저귀 유아용, 3단계, 210매",
+   "summary": "210매 · 개당 약 153원 · 낮에 자주 갈아주기 좋은 일자형",
+   "price": "32,220원",
+   "original_price": "37,800원",
+   "discount": "14%",
+   "price_note": "와우쿠폰할인",
+   "deal_until": "상시",
+   "kind": "할인",
+   "reviews": "41,814",
+   "checked_at": "2026-12-15",
+   "source": "쿠팡",
+   "source_key": "baby_picks",
+   "url": "https://www.coupang.com/vp/products/8359635936?itemId=19853511114&vendorItemId=96045424709",
+   "posted": "2026-12-15",
+   "priority": 5,
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "기저귀",
+    "일자형",
+    "육아용품"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "baby-diaper-goodnite-l",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "기저귀",
+   "title": "굿나이트 팬티형 키즈 기저귀 남아용, 대형(L), 68매",
+   "summary": "68매 · 개당 약 739원 · 4살 밤 기저귀(야뇨) 대비용",
+   "price": "50,240원",
+   "original_price": "71,900원",
+   "discount": "30%",
+   "price_note": "와우할인",
+   "deal_until": "상시",
+   "kind": "할인",
+   "reviews": "16,510",
+   "checked_at": "2026-12-15",
+   "source": "쿠팡",
+   "source_key": "baby_picks",
+   "url": "https://www.coupang.com/vp/products/7180897268?itemId=6370299183&vendorItemId=73665487196",
+   "posted": "2026-12-15",
+   "priority": 6,
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "기저귀",
+    "팬티형",
+    "밤기저귀"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "baby-diaper-pampers-tongjam-3",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "기저귀",
+   "title": "팸퍼스 2026 통잠 팬티형 기저귀 남여공용, 3단계, 136매",
+   "summary": "136매 · 개당 약 316원 · 밤 기저귀용 팬티형",
+   "price": "42,950원",
+   "original_price": "64,200원",
+   "discount": "33%",
+   "price_note": "와우쿠폰할인",
+   "deal_until": "상시",
+   "kind": "할인",
+   "reviews": "7,998",
+   "checked_at": "2026-12-15",
+   "source": "쿠팡",
+   "source_key": "baby_picks",
+   "url": "https://www.coupang.com/vp/products/9352178908?itemId=28528850687&vendorItemId=94705775005",
+   "posted": "2026-12-15",
+   "priority": 7,
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "기저귀",
+    "팬티형",
+    "밤기저귀"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "baby-diaper-cooing-l",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "기저귀",
+   "title": "Cooing 베러업 팬티형 기저귀 어린이용, 대형(L), 104매",
+   "summary": "104매 · 개당 약 262원 · 가격 부담 적은 팬티형",
+   "price": "27,250원",
+   "original_price": "32,900원",
+   "discount": "17%",
+   "price_note": "와우쿠폰할인",
+   "deal_until": "상시",
+   "kind": "할인",
+   "reviews": "15,559",
+   "checked_at": "2026-12-15",
+   "source": "쿠팡",
+   "source_key": "baby_picks",
+   "url": "https://www.coupang.com/vp/products/8678583378?itemId=17680690503&vendorItemId=84845930025",
+   "posted": "2026-12-15",
+   "priority": 8,
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "기저귀",
+    "팬티형",
+    "육아용품"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "baby-lotion-greenfinger-300",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "스킨케어",
+   "title": "그린핑거 힘센보습 에센셜 유아로션, 300ml, 1개",
+   "summary": "300ml · 겨울철 건조한 아이 피부 보습용 · 향 적은 유아로션",
+   "price": "10,000원",
+   "original_price": "19,500원",
+   "discount": "48%",
+   "price_note": "쿠팡 판매가",
+   "deal_until": "상시",
+   "kind": "할인",
+   "reviews": "",
+   "checked_at": "2026-12-15",
+   "source": "쿠팡",
+   "source_key": "baby_picks",
+   "url": "https://www.coupang.com/vp/products/6411096481?itemId=13749050409&vendorItemId=90319568934",
+   "posted": "2026-12-15",
+   "priority": 9,
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "보습",
+    "로션",
+    "스킨케어"
+   ],
+   "image": "img/baby-lotion-greenfinger-300.jpg",
+   "image_url": "https://thumbnail15.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2024/06/13/15/4/d1ded41e-ebb1-4e98-9d48-a9cd68b71314.png",
+   "coupang_partner_url": "https://link.coupang.com/a/juS2nzrDtk"
+  },
+  {
+   "id": "baby-detergent-bnb-1.5",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "세제",
+   "title": "비앤비 유아 섬유 세제 알러젠프리향 캡리필형, 1.5L, 1개",
+   "summary": "1.5L 캡리필 · 아기 빨래 전용 세제 · 향료 부담 적은 알러젠프리",
+   "price": "6,990원",
+   "original_price": "14,000원",
+   "discount": "50%",
+   "price_note": "쿠팡 판매가",
+   "deal_until": "상시",
+   "kind": "할인",
+   "reviews": "",
+   "checked_at": "2026-12-15",
+   "source": "쿠팡",
+   "source_key": "baby_picks",
+   "url": "https://www.coupang.com/vp/products/6079111522?itemId=24630675592&vendorItemId=91641706923",
+   "posted": "2026-12-15",
+   "priority": 10,
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "세제",
+    "아기세제",
+    "생활"
+   ],
+   "image": "img/baby-detergent-bnb-1.5.jpg",
+   "image_url": "https://thumbnail5.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2024/12/16/11/2/6e9e0c98-7124-4f53-84e9-973f16573c63.png",
+   "coupang_partner_url": "https://link.coupang.com/a/juS4iZFftA"
+  },
+  {
+   "id": "baby-snack-sangha-cheese",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "간식",
+   "title": "상하치즈 유기농 아기치즈 20매 2STEP, 360g, 1개",
+   "summary": "20매 · 1매 약 550원 · 2단계(12개월 이후) 유기농 아기치즈",
+   "price": "10,990원",
+   "original_price": "",
+   "discount": "",
+   "price_note": "쿠팡 판매가",
+   "deal_until": "상시",
+   "kind": "꿀템",
+   "reviews": "",
+   "checked_at": "2026-12-15",
+   "source": "쿠팡",
+   "source_key": "baby_picks",
+   "url": "https://www.coupang.com/vp/products/5080394723?itemId=6891306599&vendorItemId=74183841058",
+   "posted": "2026-12-15",
+   "priority": 11,
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "간식",
+    "유제품",
+    "아기치즈"
+   ],
+   "image": "img/baby-snack-sangha-cheese.jpg",
+   "image_url": "https://thumbnail15.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/306186044110417-ffe9dafe-2fe3-4980-b1ce-11cb6beaaa54.jpg",
+   "coupang_partner_url": "https://link.coupang.com/a/juS6azIy8y"
+  },
+  {
+   "id": "baby-toy-lego-duplo-10914",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "장난감",
+   "title": "레고 10914 듀플로 디럭스 브릭 박스, 1개, 혼합색상",
+   "summary": "듀플로 기본 브릭 대용량 박스 · 4살 첫 블록으로 무난",
+   "price": "56,680원",
+   "original_price": "74,900원",
+   "discount": "24%",
+   "price_note": "쿠팡 판매가",
+   "deal_until": "상시",
+   "kind": "할인",
+   "reviews": "",
+   "checked_at": "2026-12-15",
+   "source": "쿠팡",
+   "source_key": "baby_picks",
+   "url": "https://www.coupang.com/vp/products/4359479590?itemId=5125786477&vendorItemId=72435261445",
+   "posted": "2026-12-15",
+   "priority": 12,
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "장난감",
+    "완구",
+    "블록"
+   ],
+   "image": "img/baby-toy-lego-duplo-10914.jpg",
+   "image_url": "https://t1c.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/32375591485246-03a941ce-73b6-4a33-9941-329fb7849a83.jpg",
+   "coupang_partner_url": "https://link.coupang.com/a/juS8ifKfF6"
+  },
+  {
+   "id": "baby-diaper-huggies-bosong-panty-4",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "기저귀",
+   "title": "하기스 보송보송 팬티형 기저귀 공용, 4단계, 112매",
+   "summary": "112매 · 개당 약 375원 · 상품평 10만 건이 넘는 스테디셀러",
+   "price": "42,000원",
+   "original_price": "",
+   "discount": "",
+   "price_note": "쿠팡 판매가",
+   "deal_until": "상시",
+   "kind": "꿀템",
+   "reviews": "100,101",
+   "checked_at": "2026-12-15",
+   "source": "쿠팡",
+   "source_key": "baby_picks",
+   "url": "https://www.coupang.com/vp/products/8449829217?itemId=29335041621&vendorItemId=96248715251",
+   "posted": "2026-12-15",
+   "priority": 13,
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "기저귀",
+    "팬티형",
+    "육아용품"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "baby-diaper-huggies-bosong-band-3",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "기저귀",
+   "title": "하기스 보송보송 밴드형 기저귀 남여공용, 3단계, 112매",
+   "summary": "112매 · 개당 약 239원 · 밴드형 중 가장 저렴한 편",
+   "price": "26,770원",
+   "original_price": "",
+   "discount": "",
+   "price_note": "쿠팡 판매가",
+   "deal_until": "상시",
+   "kind": "꿀템",
+   "reviews": "49,861",
+   "checked_at": "2026-12-15",
+   "source": "쿠팡",
+   "source_key": "baby_picks",
+   "url": "https://www.coupang.com/vp/products/9335163808?itemId=25211577227&vendorItemId=88838254531",
+   "posted": "2026-12-15",
+   "priority": 14,
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "기저귀",
+    "밴드형",
+    "육아용품"
+   ],
+   "image": "",
+   "image_url": ""
+  },
   {
    "id": "goldbox-0930-1",
    "category": "hotdeal_baby",
@@ -176,6 +625,11 @@
    "price": "8,490원",
    "original_price": "24,780원",
    "discount": "65%",
+   "price_note": "",
+   "deal_until": "2026-12-16",
+   "kind": "할인",
+   "reviews": "",
+   "checked_at": "2026-12-15",
    "source": "쿠팡 골드박스",
    "source_key": "goldbox",
    "url": "",
@@ -216,6 +670,72 @@
    ],
    "image": "img/hot-dealbada-573331.jpg",
    "image_url": "http://cdn.dealbada.com/data/editor/2612/09c1ad5c7719ee777f93b2485fe4e2f2_1797229112_2227.jpg"
+  },
+  {
+   "id": "hot-dealbada-573360",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[11번가] SK브로드밴드 인터넷tv+모바일 결합할인 (월40,500원/무료)",
+   "summary": "",
+   "price": "40,500원",
+   "source": "딜바다",
+   "source_key": "dealbada",
+   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573360",
+   "board": "기타",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "밴드"
+   ],
+   "tags": [],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "hot-dealbada-573359",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[쿠팡] 제주 고당도 효돈감귤 10kg 로얄과 (13,800원/무배)",
+   "summary": "",
+   "price": "13,800원",
+   "source": "딜바다",
+   "source_key": "dealbada",
+   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573359",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "귤",
+    "감귤"
+   ],
+   "tags": [],
+   "image": "img/hot-dealbada-573359.jpg",
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/15268e3bb3a86ac475deb80ab6963d2c_1797314906_4906.png"
+  },
+  {
+   "id": "hot-dealbada-573358",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 품질보장 정품 부사 사과 3kg 14과내 10710원/무배",
+   "summary": "",
+   "price": "10710원",
+   "source": "딜바다",
+   "source_key": "dealbada",
+   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573358",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "사과"
+   ],
+   "tags": [
+    "과일"
+   ],
+   "image": "img/hot-dealbada-573358.jpg",
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/f0df0c8a79f4a5fe422e1dedd296b308_1797313371_1936.png"
   },
   {
    "id": "hot-dealbada-573347",
@@ -297,6 +817,11 @@
    "price": "9,700원",
    "original_price": "24,000원",
    "discount": "59%",
+   "price_note": "",
+   "deal_until": "2026-12-16",
+   "kind": "할인",
+   "reviews": "",
+   "checked_at": "2026-12-15",
    "source": "쿠팡 골드박스",
    "source_key": "goldbox",
    "url": "",
@@ -326,6 +851,11 @@
    "price": "10,340원",
    "original_price": "22,000원",
    "discount": "53%",
+   "price_note": "",
+   "deal_until": "2026-12-16",
+   "kind": "할인",
+   "reviews": "",
+   "checked_at": "2026-12-15",
    "source": "쿠팡 골드박스",
    "source_key": "goldbox",
    "url": "",
@@ -354,6 +884,11 @@
    "price": "6,980원",
    "original_price": "19,000원",
    "discount": "63%",
+   "price_note": "",
+   "deal_until": "2026-12-16",
+   "kind": "할인",
+   "reviews": "",
+   "checked_at": "2026-12-15",
    "source": "쿠팡 골드박스",
    "source_key": "goldbox",
    "url": "",
@@ -394,28 +929,6 @@
    ],
    "image": "img/hot-dealbada-573332.jpg",
    "image_url": "http://cdn.dealbada.com/data/editor/2612/d8bf44e9d57fa74817f65b2fe32c9377_1797231783_8624.jpg"
-  },
-  {
-   "id": "hot-dealbada-573329",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 제주 감귤 로얄과 10kg (13,740원/무배)",
-   "summary": "",
-   "price": "13,740원",
-   "source": "딜바다",
-   "source_key": "dealbada",
-   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573329",
-   "board": "식품/건강",
-   "posted": "2026-12-14",
-   "comments": 0,
-   "matched": [
-    "귤",
-    "감귤"
-   ],
-   "tags": [],
-   "image": "img/hot-dealbada-573329.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/b6c3867302f2362186baf66173b0883c_1797221880_4071.png"
   },
   {
    "id": "hot-dealbada-573325",
@@ -1208,8 +1721,8 @@
     "고구마"
    ],
    "tags": [],
-   "image": "img/hot-dealbada-573200.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/e4a9cf31503c05a86edc8ae3a45cad89_1796623090_0128.jpg"
+   "image": "",
+   "image_url": ""
   },
   {
    "id": "hot-dealbada-573191",
@@ -1231,8 +1744,8 @@
    "tags": [
     "욕실"
    ],
-   "image": "img/hot-dealbada-573191.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/a804621d1224ec729a02b634bab8fc4b_1796607814_8056.png"
+   "image": "",
+   "image_url": ""
   },
   {
    "id": "hot-dealbada-573189",
@@ -1254,8 +1767,8 @@
    "tags": [
     "생활"
    ],
-   "image": "img/hot-dealbada-573189.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/e9e479dd76adca42a4ba4f797b2997c6_1796603396_1549.png"
+   "image": "",
+   "image_url": ""
   },
   {
    "id": "hot-dealbada-573185",
@@ -1276,8 +1789,8 @@
     "티백"
    ],
    "tags": [],
-   "image": "img/hot-dealbada-573185.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/405b6ba4cc3a59e2724403cea135c2c7_1796553855_9322.jpg"
+   "image": "",
+   "image_url": ""
   },
   {
    "id": "hot-dealbada-573182",
@@ -1299,8 +1812,8 @@
    "tags": [
     "장류"
    ],
-   "image": "img/hot-dealbada-573182.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/603998214da7a669b7eab5b202038eab_1796546041_9499.jpg"
+   "image": "",
+   "image_url": ""
   },
   {
    "id": "hot-dealbada-573179",
@@ -1322,8 +1835,8 @@
    "tags": [
     "생수"
    ],
-   "image": "img/hot-dealbada-573179.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/5d531576c9602a1c40dc4a2ad2049d5a_1796539255_3992.jpg"
+   "image": "",
+   "image_url": ""
   },
   {
    "id": "hot-dealbada-573177",
@@ -1347,145 +1860,8 @@
     "주방",
     "생활"
    ],
-   "image": "img/hot-dealbada-573177.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/6659676b8ca125d502d5534be512ed6b_1796528998_5546.jpg"
-  },
-  {
-   "id": "hot-dealbada-573174",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 수제 찹쌀호떡 80g 6봉 (6,900원/3,500원)",
-   "summary": "",
-   "price": "6,900원",
-   "source": "딜바다",
-   "source_key": "dealbada",
-   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573174",
-   "board": "식품/건강",
-   "posted": "2026-12-06",
-   "comments": 0,
-   "matched": [
-    "쌀"
-   ],
-   "tags": [
-    "쌀"
-   ],
-   "image": "img/hot-dealbada-573174.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/abbf5acc1f2a026ba449fcfc18c4774b_1796519592_1174.jpg"
-  },
-  {
-   "id": "hot-dealbada-573172",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 부산 당면만두 20개입 2개 총40개 (5,500원/3,500원)",
-   "summary": "",
-   "price": "5,500원",
-   "source": "딜바다",
-   "source_key": "dealbada",
-   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573172",
-   "board": "식품/건강",
-   "posted": "2026-12-05",
-   "comments": 0,
-   "matched": [
-    "만두"
-   ],
-   "tags": [
-    "냉동식품"
-   ],
-   "image": "img/hot-dealbada-573172.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/637221f8f38ea4eef9eef7e359aa0edc_1796470185_9358.jpg"
-  },
-  {
-   "id": "hot-dealbada-573171",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[쿠팡] 필립스 소닉케어 3100 시리즈 전동칫솔 (45,900원/무료배송)",
-   "summary": "",
-   "price": "45,900원",
-   "source": "딜바다",
-   "source_key": "dealbada",
-   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573171",
-   "board": "기타",
-   "posted": "2026-12-05",
-   "comments": 0,
-   "matched": [
-    "칫솔"
-   ],
-   "tags": [],
-   "coupang_partner_url": "https://link.coupang.com/a/jutz3RFgUS",
-   "image": "img/hot-dealbada-573171.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/c68bfe7d78dc8d9e2191a2a71783096b_1796464502_0967.jpg"
-  },
-  {
-   "id": "hot-dealbada-573169",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버 스마트스토어] 시나노골드 황금사과 고당도 2kg 중대과 (12,900원 / 무료)",
-   "summary": "",
-   "price": "12,900원",
-   "source": "딜바다",
-   "source_key": "dealbada",
-   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573169",
-   "board": "식품/건강",
-   "posted": "2026-12-05",
-   "comments": 0,
-   "matched": [
-    "사과"
-   ],
-   "tags": [
-    "과일"
-   ],
-   "image": "img/hot-dealbada-573169.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/14c64f5b508de2014ccb503c9633c811_1796447970_6937.jpg"
-  },
-  {
-   "id": "hot-dealbada-573168",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 블랙모어스 칼슘+마그네슘+비타민D 4개월분 (39,900원/무료)",
-   "summary": "",
-   "price": "39,900원",
-   "source": "딜바다",
-   "source_key": "dealbada",
-   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573168",
-   "board": "식품/건강",
-   "posted": "2026-12-05",
-   "comments": 0,
-   "matched": [
-    "비타민"
-   ],
-   "tags": [
-    "영양제"
-   ],
-   "image": "img/hot-dealbada-573168.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/1ae181f5214171790c60e88a352d73c5_1796434629_6128.jpg"
-  },
-  {
-   "id": "hot-dealbada-573167",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[옥션] 시그니앙 블루라벨 66매 20팩 캡형 물티슈 85평량 (22,610원/무료)",
-   "summary": "",
-   "price": "22,610원",
-   "source": "딜바다",
-   "source_key": "dealbada",
-   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573167",
-   "board": "기타",
-   "posted": "2026-12-05",
-   "comments": 0,
-   "matched": [
-    "물티슈"
-   ],
-   "tags": [
-    "물티슈"
-   ],
-   "image": "img/hot-dealbada-573167.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/4617f1574a54b753d1f52d6b3beadff5_1796433140_0008.jpg"
+   "image": "",
+   "image_url": ""
   },
   {
    "id": "hot-dealbada-79326",
@@ -1508,8 +1884,8 @@
     "간식"
    ],
    "coupang_partner_url": "https://link.coupang.com/a/jutD2l0WUm",
-   "image": "img/hot-dealbada-79326.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2512/ce6dd6edc7fdf5b70af7825caefbab67_1764891477_3774.png"
+   "image": "",
+   "image_url": ""
   },
   {
    "id": "hot-dealbada-308165",
@@ -1531,8 +1907,8 @@
    "tags": [
     "계절가전"
    ],
-   "image": "img/hot-dealbada-308165.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/cb1f220e1ea07aea0f9892fd523b8de0_1796179508_24.png"
+   "image": "",
+   "image_url": ""
   },
   {
    "id": "event-childcare-edu-53384",
@@ -2095,6 +2471,26 @@
    "image_url": ""
   },
   {
+   "id": "benefit-news-20261215135718978",
+   "category": "benefit",
+   "sub": "정책·소식",
+   "benefit_group": "정책·소식",
+   "title": "국세청) 하숙집·놀이방도 10만 원 이상 현금 거래 때 현금영수증 의무 발급",
+   "summary": "기타 숙박업·보육시설 운영업 추가…의무발행업종 144개로 확대 계좌이체 대금도 발..",
+   "amount": "",
+   "source": "아이사랑 정책뉴스",
+   "source_key": "childcare_news",
+   "url": "https://www.childcare.go.kr/?menuno=327",
+   "apply_url": "",
+   "posted": "2026-12-15",
+   "tags": [
+    "정책",
+    "소식"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
    "id": "benefit-news-20261214093421104",
    "category": "benefit",
    "sub": "정책·소식",
@@ -2347,26 +2743,6 @@
    "url": "https://www.childcare.go.kr/?menuno=327",
    "apply_url": "",
    "posted": "2026-12-04",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261126105120092",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "행안부) 12월 3일부터 공무원 난임휴직 시행…최대 2년까지 가능",
-   "summary": "난임으로 보조생식술 또는 이에 준하는 치료 받는 경우 신청 임용권자 원칙적 휴직 허가…휴직 중..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-11-26",
    "tags": [
     "정책",
     "소식"
