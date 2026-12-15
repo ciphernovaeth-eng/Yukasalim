@@ -15,6 +15,9 @@
   8. 상대경로 <a href> 금지(미니앱 링크 유실 방지)
   9. 핫딜 썸네일: img/ 경로·확장자·매직바이트·5MB 이하·파일 수(80개 이하)
   10. 제휴/추천인 코드·외부 스크립트 삽입 여부 검사(보안 규칙)
+  11. 탭 구성 검사: '전체' 탭 없음 · 정해진 탭 순서 · 지원금 탭이 맨 마지막 · 기본 선택 탭
+  12. 지원금 하위 분류(benefit_group) 검사: 5개 분류가 빈 틈 없이 나뉨 + 화면에 분류 칩이 있음
+  13. 무료 체험·이벤트 수집 검사(육아·가족 이벤트 소스 살아 있음)
 """
 import json
 import re
@@ -32,6 +35,11 @@ REQUIRED_REGIONS = {"seoul", "gyeonggi_south", "gyeonggi_north", "incheon",
 MIN_HOTDEALS = 10      # 육아·생필품 핫딜 최소 수집 건수(총합)
 MIN_LIVING = 10        # 생필품 핫딜 최소 수집 건수
 MIN_PLACES = 20        # 아이와 갈만한 곳 최소 등록 곳수
+MIN_EVENTS = 3         # 무료 체험·이벤트 최소 수집 건수
+# 화면 탭 순서 — 육아 지원금·혜택은 반드시 맨 마지막
+TAB_ORDER = ("hotdeal_baby", "hotdeal_living", "place", "event", "benefit")
+# 지원금 하위 분류 (collect.py BENEFIT_GROUPS 와 같아야 함)
+BENEFIT_GROUPS = ("현금·수당", "보육·돌봄", "의료·생활", "지자체 출산지원금", "정책·소식")
 IMG_DIR = BASE / "img"
 IMG_EXTS = ("jpg", "png", "webp", "gif", "svg")
 IMG_MAX_FILES = 80     # img/ 파일 수 상한 (미니앱 폴더 업로드 제한)
@@ -253,6 +261,77 @@ def main() -> int:
             continue
         errors.append(f"상대경로 <a href> 발견(제거 필요): {h[:60]}")
 
+    # 11) 탭 구성 — '전체' 탭 없음 · 정해진 탭 순서 · 기본 선택 탭
+    if 'data-cat="all"' in html:
+        errors.append("상단 카테고리에 '전체' 탭(data-cat=all)이 남아 있음")
+    chip_cats = re.findall(r'<button class="chip" type="button" data-cat="([^"]+)"', html)
+    if tuple(chip_cats) != TAB_ORDER:
+        errors.append("탭 순서가 다름: " + " → ".join(chip_cats or ["(없음)"]) + " (기대: " + " → ".join(TAB_ORDER) + ")")
+    if chip_cats and chip_cats[-1] != "benefit":
+        errors.append("육아 지원금·혜택 탭이 맨 마지막이 아님: " + (chip_cats[-1] if chip_cats else ""))
+    chip_pressed = re.findall(r'<button class="chip" type="button" data-cat="[^"]+" aria-pressed="(true|false)"', html)
+    if chip_pressed.count("true") != 1:
+        errors.append(f"기본 선택 탭이 하나가 아님(aria-pressed=true {chip_pressed.count('true')}개)")
+    elif chip_pressed[0] != "true":
+        errors.append("첫 탭이 기본 선택으로 표시되지 않음")
+    js_tabs = re.search(r'var TABS = \[([^\]]+)\]', html)
+    if not js_tabs:
+        errors.append("index.html 에 탭 순서 정의(var TABS)가 없음")
+    else:
+        js_order = tuple(re.findall(r'"([a-z_]+)"', js_tabs.group(1)))
+        if js_order != TAB_ORDER:
+            errors.append("JS 탭 순서(TABS)가 HTML 탭과 다름: " + ", ".join(js_order))
+    default_m = re.search(r'var state = \{ cat: "([a-z_]+)"', html)
+    if not default_m:
+        warnings.append("JS 기본 선택 탭(state.cat 초깃값)을 찾지 못함")
+    elif default_m.group(1) != TAB_ORDER[0]:
+        errors.append(f"기본 선택 탭이 첫 탭({TAB_ORDER[0]})이 아님: {default_m.group(1)}")
+    for tag in re.findall(r'<button class="chip" type="button" data-cat="[^"]+"[^>]*>', html):
+        if "hidden" in tag:
+            errors.append("카테고리 탭이 숨김 처리되어 있음: " + tag[:80])
+
+    # 12) 지원금 하위 분류(benefit_group)
+    benefits = [i for i in items if i.get("category") == "benefit"]
+    bad_group = [i.get("id") for i in benefits if i.get("benefit_group") not in BENEFIT_GROUPS]
+    for iid in bad_group:
+        errors.append(f"지원금 분류(benefit_group)가 없거나 알 수 없음: {iid}")
+    group_counts = {g: sum(1 for i in benefits if i.get("benefit_group") == g) for g in BENEFIT_GROUPS}
+    for g, n in group_counts.items():
+        if n == 0:
+            errors.append(f"지원금 분류 '{g}' 항목이 0건 — 분류가 고르게 나뉘지 않음")
+    if counts.get("benefit_groups") != group_counts:
+        errors.append(f"counts.benefit_groups 가 실제 분류 건수와 다름: {counts.get('benefit_groups')} vs {group_counts}")
+    if 'id="benefitChips"' not in html:
+        errors.append("지원금 분류 칩 영역(#benefitChips)이 없음")
+    if "renderBenefitChips" not in html:
+        errors.append("index.html 에 지원금 분류 칩 렌더링(renderBenefitChips)이 없음")
+    js_groups = re.search(r'var BENEFIT_GROUPS = \[([^\]]+)\]', html)
+    if not js_groups:
+        errors.append("index.html 에 지원금 분류 목록(var BENEFIT_GROUPS)이 없음")
+    else:
+        labels = tuple(re.findall(r'"([^"]+)"', js_groups.group(1)))
+        if labels != BENEFIT_GROUPS:
+            errors.append("JS 지원금 분류가 데이터와 다름: " + ", ".join(labels))
+
+    # 13) 무료 체험·이벤트 수집
+    events = [i for i in items if i.get("category") == "event"]
+    if len(events) < MIN_EVENTS:
+        errors.append(f"무료 체험·이벤트가 기준({MIN_EVENTS}건) 미만: {len(events)}건")
+    if counts.get("event") != len(events):
+        errors.append(f"counts.event({counts.get('event')}) 와 실제 이벤트 수({len(events)}) 불일치")
+    event_sources = [s for s in (payload.get("sources") or []) if s.get("key") in ("childcare_event", "childcare_edu", "ddalkak")]
+    live_sources = [s for s in event_sources if s.get("ok") and s.get("items", 0) > 0]
+    if not live_sources:
+        warnings.append("이벤트 소스에서 수집된 항목이 없음(사이트 구조 변경 의심)")
+    for it in events:
+        u = it.get("url") or ""
+        if not u.startswith(("http://", "https://")):
+            errors.append(f"이벤트 링크 오류: {it.get('id')} -> {u[:60]}")
+        if it.get("deadline"):
+            dl = it.get("days_left")
+            if isinstance(dl, int) and dl < 0:
+                errors.append(f"마감 지난 이벤트가 남아 있음: {it.get('id')} ({it.get('deadline')})")
+
     # 9-1) 핫딜 썸네일: 경로·확장자·실제 형식·용량·파일 수
     with_image = [it for it in items if it.get("image")]
     for it in with_image:
@@ -328,6 +407,10 @@ def main() -> int:
     print(f"검사 항목: html {len(html):,}b · items {len(items)}건 · places {len(places)}곳 · ids {len(parser.ids)}개")
     print("카테고리: " + ", ".join(f"{k} {v}" for k, v in (counts or {}).items()))
     print("핫딜: 총 {}건 (육아 {} · 생필품 {})".format(len(hotdeals), len(baby), len(living)))
+    print("탭: " + " → ".join(chip_cats or ["(없음)"]))
+    print("지원금 분류: " + ", ".join(f"{g} {n}" for g, n in group_counts.items()))
+    print("이벤트: {}건 · 출처 {}".format(
+        len(events), ", ".join(f"{s['label']}{'✓' if s['ok'] else '✗'}({s['items']})" for s in event_sources) or "-"))
     print("이미지: 핫딜 {}건 중 {}건 썸네일 · img/ {}개 파일".format(
         len(hotdeals), len([i for i in hotdeals if i.get("image")]), len(img_files)))
     print("지역: " + ", ".join(

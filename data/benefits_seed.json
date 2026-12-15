@@ -3,7 +3,15 @@
     "title": "2026년 육아 지원금·혜택 (공식 자료 확인본)",
     "verified_at": "2026-12-14",
     "policy": "금액·대상은 아래 출처 페이지에서 확인된 내용만 기록합니다. 확인되지 않은 항목은 넣지 않습니다.",
-    "note": "제도는 연 1회 이상 바뀝니다. 카드의 '기준' 표시와 신청 전 공식 사이트 재확인 안내를 함께 노출합니다."
+    "note": "제도는 연 1회 이상 바뀝니다. 카드의 '기준' 표시와 신청 전 공식 사이트 재확인 안내를 함께 노출합니다.",
+    "grouped_at": "2026-12-15",
+    "groups": [
+      "현금·수당",
+      "보육·돌봄",
+      "의료·생활",
+      "지자체 출산지원금",
+      "정책·소식"
+    ]
   },
   "items": [
     {
@@ -19,7 +27,11 @@
       "basis": "2026년 기준",
       "verified_at": "2026-12-14",
       "priority": 1,
-      "tags": ["출산", "바우처"]
+      "group": "현금·수당",
+      "tags": [
+        "출산",
+        "바우처"
+      ]
     },
     {
       "id": "benefit-parent-pay",
@@ -34,7 +46,11 @@
       "basis": "2026년 기준",
       "verified_at": "2026-12-14",
       "priority": 2,
-      "tags": ["영아", "현금"]
+      "group": "현금·수당",
+      "tags": [
+        "영아",
+        "현금"
+      ]
     },
     {
       "id": "benefit-child-allowance",
@@ -49,7 +65,11 @@
       "basis": "2026년 기준 (최종수정 2026-03-31)",
       "verified_at": "2026-12-14",
       "priority": 3,
-      "tags": ["아동", "현금"]
+      "group": "현금·수당",
+      "tags": [
+        "아동",
+        "현금"
+      ]
     },
     {
       "id": "benefit-childcare-fee",
@@ -64,7 +84,11 @@
       "basis": "2026년 단가",
       "verified_at": "2026-12-14",
       "priority": 4,
-      "tags": ["보육", "바우처"]
+      "group": "보육·돌봄",
+      "tags": [
+        "보육",
+        "바우처"
+      ]
     },
     {
       "id": "benefit-home-care-allowance",
@@ -79,7 +103,11 @@
       "basis": "2026년 기준",
       "verified_at": "2026-12-14",
       "priority": 5,
-      "tags": ["보육", "현금"]
+      "group": "현금·수당",
+      "tags": [
+        "보육",
+        "현금"
+      ]
     },
     {
       "id": "benefit-parental-leave",
@@ -94,7 +122,11 @@
       "basis": "2026년 기준",
       "verified_at": "2026-12-14",
       "priority": 6,
-      "tags": ["일·가정", "현금"]
+      "group": "현금·수당",
+      "tags": [
+        "일·가정",
+        "현금"
+      ]
     },
     {
       "id": "benefit-maternity-leave",
@@ -109,7 +141,11 @@
       "basis": "2026.1.1 시행 고시",
       "verified_at": "2026-12-14",
       "priority": 7,
-      "tags": ["출산", "현금"]
+      "group": "현금·수당",
+      "tags": [
+        "출산",
+        "현금"
+      ]
     },
     {
       "id": "benefit-spouse-leave",
@@ -124,7 +160,11 @@
       "basis": "2026년 기준",
       "verified_at": "2026-12-14",
       "priority": 8,
-      "tags": ["출산", "휴가"]
+      "group": "현금·수당",
+      "tags": [
+        "출산",
+        "휴가"
+      ]
     },
     {
       "id": "benefit-infertility",
@@ -139,7 +179,11 @@
       "basis": "2026년 기준",
       "verified_at": "2026-12-14",
       "priority": 9,
-      "tags": ["임신", "의료비"]
+      "group": "의료·생활",
+      "tags": [
+        "임신",
+        "의료비"
+      ]
     },
     {
       "id": "benefit-idolbom",
@@ -154,7 +198,11 @@
       "basis": "2026년 기준",
       "verified_at": "2026-12-14",
       "priority": 10,
-      "tags": ["돌봄", "서비스"]
+      "group": "보육·돌봄",
+      "tags": [
+        "돌봄",
+        "서비스"
+      ]
     },
     {
       "id": "benefit-checkup",
@@ -169,7 +217,11 @@
       "basis": "2026년 기준",
       "verified_at": "2026-12-14",
       "priority": 11,
-      "tags": ["건강", "검진"]
+      "group": "의료·생활",
+      "tags": [
+        "건강",
+        "검진"
+      ]
     },
     {
       "id": "benefit-vaccine",
@@ -184,7 +236,11 @@
       "basis": "2026년 기준",
       "verified_at": "2026-12-14",
       "priority": 12,
-      "tags": ["건강", "예방접종"]
+      "group": "의료·생활",
+      "tags": [
+        "건강",
+        "예방접종"
+      ]
     },
     {
       "id": "benefit-teen-parent",
@@ -199,7 +255,11 @@
       "basis": "2026년 기준",
       "verified_at": "2026-12-14",
       "priority": 13,
-      "tags": ["청소년부모", "현금"]
+      "group": "현금·수당",
+      "tags": [
+        "청소년부모",
+        "현금"
+      ]
     }
   ]
 }

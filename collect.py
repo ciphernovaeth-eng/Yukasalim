@@ -11,7 +11,9 @@
   1) 육아·생필품 핫딜  딜바다 국내핫딜·이건어때·해외핫딜 · 클리앙 알뜰구매 · 뽐뿌 RSS
      (카테고리: hotdeal_baby 육아 핫딜 / hotdeal_living 생필품 핫딜)
   2) 지원금·뉴스     아이사랑(보건복지부) 지자체 출산지원금 게시판 · 정책뉴스
-  3) 무료 이벤트     딸깍(ddalkak.work/agent.md, 자동응모 금지 구역 제외)
+     (지원금은 benefit_group 으로 현금·수당 / 보육·돌봄 / 의료·생활 / 지자체 출산지원금 / 정책·소식 분류)
+  3) 무료 이벤트     아이사랑 이벤트 게시판 · 아이사랑 행사 및 교육(부모·가족 대상만)
+                     · 딸깍(ddalkak.work/agent.md, 자동응모 금지 구역 제외)
   4) 아이와 갈만한 곳 data/places_seed.json (공식 안내로 확인한 장소만 수기 등록)
   5) 핫딜 썸네일      딜바다·클리앙 상세 페이지의 본문 이미지 → img/{id}.jpg (미니앱은 외부 이미지를 못 읽음)
 
@@ -76,8 +78,14 @@ CAT_LABEL = {
     "event": "무료 체험·이벤트",
     "place": "아이와 갈만한 곳",
 }
-# 목록 정렬 순서: 지원금 → 육아 핫딜 → 생필품 핫딜 → 이벤트 (장소는 별도 탭)
-CAT_ORDER = {"benefit": 0, "hotdeal_baby": 1, "hotdeal_living": 2, "event": 3, "place": 4}
+# 목록 정렬 순서 = 화면 탭 순서: 육아 핫딜 → 생필품 핫딜 → 아이와 갈만한 곳 → 무료 체험·이벤트 → 육아 지원금·혜택
+# (지원금·혜택은 맨 마지막 후순위 탭입니다. '전체' 탭은 두지 않습니다.)
+CAT_ORDER = {"hotdeal_baby": 0, "hotdeal_living": 1, "place": 2, "event": 3, "benefit": 4}
+
+# 지원금 하위 분류 — 화면의 지원금 분류 칩과 같은 순서
+BENEFIT_GROUPS = ("현금·수당", "보육·돌봄", "의료·생활", "지자체 출산지원금", "정책·소식")
+BENEFIT_GROUP_LOCAL = "지자체 출산지원금"
+BENEFIT_GROUP_NEWS = "정책·소식"
 
 # ------------------------------------------------------------------ 필터 사전
 # 육아용품 고유 키워드 — 이것만 있어도 육아 딜로 판단 (tier=baby)
@@ -159,15 +167,17 @@ DEAL_BLOCK = (
 DEAL_NOISE = ("아이스크림", "아이스", "아이디어", "아이콘", "가족부", "가족센터", "맘스터치",
               "김포", "김해", "김천", "김제")
 
-# 무료 이벤트(경품) 판단
+# 무료 이벤트(경품·행사) 판단
 EVENT_CORE = (
     "아기", "유아", "육아", "키즈", "어린이", "아동", "영아", "신생아", "출산",
-    "임신", "산모", "태교", "기저귀", "분유", "이유식", "젖병", "유모차", "카시트",
+    "임신", "임산부", "산모", "태교", "기저귀", "분유", "이유식", "젖병", "유모차", "카시트",
     "장난감", "그림책", "동화책", "키즈카페", "어린이집", "유치원", "보육", "양육",
     "아기띠", "베베", "프뢰벨", "킨도", "푸디버디", "놀이학교", "유아용",
+    # 부모·가족 대상 행사 (공공기관 부모교육·가족프로그램까지 잡기 위해)
+    "가족", "부모", "자녀", "보호자",
 )
 EVENT_WEAK = ("가족",)
-EVENT_WEAK_CONTEXT = ("아이", "자녀", "부모", "육아", "양육", "키즈", "아기", "패밀리")
+EVENT_WEAK_CONTEXT = ("아이", "자녀", "부모", "육아", "양육", "키즈", "아기", "패밀리", "놀이", "체험")
 EVENT_NOISE = (
     "아이스", "아이디어", "아이패드", "아이폰", "아이돌", "아이콘", "가족부",
     "가족플라자", "가족센터", "맘스터치", "아이스크림",
@@ -798,6 +808,7 @@ def collect_local_benefits() -> tuple[list[dict], str]:
                 "id": f"benefit-local-{row['seq']}",
                 "category": "benefit",
                 "sub": "지자체",
+                "benefit_group": BENEFIT_GROUP_LOCAL,
                 "title": title,
                 "region": region,
                 "summary": row["summary"],
@@ -828,6 +839,7 @@ def collect_policy_news() -> tuple[list[dict], str]:
                 "id": f"benefit-news-{row['seq']}",
                 "category": "benefit",
                 "sub": "정책·소식",
+                "benefit_group": BENEFIT_GROUP_NEWS,
                 "title": title,
                 "summary": row["summary"],
                 "amount": "",
@@ -842,7 +854,132 @@ def collect_policy_news() -> tuple[list[dict], str]:
     return items, "정책뉴스"
 
 
-# ------------------------------------------------------------------ 소스 6: 딸깍
+# ------------------------------------------------------------------ 소스 6·7: 아이사랑 이벤트·행사
+CHILDCARE_EVENT_BOARD = "https://www.childcare.go.kr/?menuno=299"
+CHILDCARE_EDU_BOARD = "https://www.childcare.go.kr/?menuno=328"
+
+# 행사·교육 게시판에는 어린이집 보육교직원 대상 연수·컨설팅이 많이 섞여 있어 걸러냅니다
+EDU_DROP = (
+    "보육교직원", "교사", "원장", "컨설팅", "평가제", "회계", "채용", "보수교육",
+    "조리", "안전교육", "아동학대", "급식", "어린이집", "유치원", "보육료", "정산",
+)
+
+
+def childcare_event_url(title: str) -> str:
+    """아이사랑 이벤트 상세는 자바스크립트로만 열려서, 제목의 핵심 단어로 만든 검색 주소를 씨고
+    검색 결과가 0건이면 게시판 주소로 돌려줍니다 (항상 열리는 링크)."""
+    clean = re.sub(r"[^0-9A-Za-z가-힣 ]", " ", title)
+    tokens = [t for t in clean.split() if len(t) >= 2]
+    if not tokens:
+        return CHILDCARE_EVENT_BOARD
+    keyword = max(tokens, key=len)[:12]
+    url = (
+        "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal="
+        + urllib.parse.quote(keyword)
+    )
+    try:
+        body = http_get(url, timeout=10)
+        total = re.search(r'class="fraction"><b>총</b>\s*<span>\s*(\d+)\s*</span>', body)
+        if total and int(total.group(1)) > 0:
+            return url
+    except Exception:
+        pass
+    return CHILDCARE_EVENT_BOARD
+
+
+def collect_childcare_events() -> tuple[list[dict], str]:
+    """아이사랑 '이벤트' 게시판(menuno=299) — 육아·임신 관련 참여 이벤트.
+
+    목록은 갤러리 형태(<ul class="gallaylist">)이고, 상세는 자바스크립트로 열립니다.
+    상세 주소 대신 제목 검색 주소를 쓰고, 검색이 비면 게시판 주소를 씨웁니다.
+    """
+    raw = http_get(CHILDCARE_EVENT_BOARD)
+    if 'class="gallaylist"' not in raw:
+        raise ValueError("이벤트 게시판 구조가 바뀌었거나 접속이 제한됨")
+    parts = raw.split('class="gallaylist"')[1]
+    entries = re.split(r'<li>\s*<a href="javascript:void\(0\);" onclick="jsView', parts)[1:]
+    today = now_kst()
+    items: list[dict] = []
+    for e in entries:
+        seq_m = re.search(r"'(\d+)',\s*'(\d{8,20})'", e)
+        h3 = re.search(r"<h3>(.*?)</h3>", e, re.S)
+        if not seq_m or not h3:
+            continue
+        title = norm(re.sub(r"\s*\[\d+\]\s*$", "", strip_tags(h3.group(1))))
+        if len(title) < 4:
+            continue
+        date_m = re.search(r"(\d{4}-\d{2}-\d{2})", e)
+        by_m = re.search(r"<li>\s*by\s*([^<]+)</li>", e)
+        seq = seq_m.group(2)
+        items.append(
+            {
+                "id": f"event-childcare-{seq}",
+                "category": "event",
+                "title": title,
+                "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
+                "prize": "",
+                "host": norm(by_m.group(1)) if by_m else "아이사랑",
+                "source": "아이사랑 이벤트",
+                "source_key": "childcare_event",
+                "url": childcare_event_url(title),
+                "deadline": "",
+                "posted": parse_day(date_m.group(1), today) if date_m else "",
+                "tags": ["이벤트", "아이사랑"],
+            }
+        )
+    return items, "이벤트 게시판"
+
+
+def collect_childcare_programs() -> tuple[list[dict], str]:
+    """아이사랑 '행사 및 교육'(menuno=328) — 전국 육아종합지원센터의 부모·가족 행사만.
+
+    보육교직원 대상 연수·컨설팅은 빼고, 부모·가족·아이가 참여하는 행사만 수집합니다.
+    기간은 목록에 적힌 그대로(시작~종료)를 쓰고, 종료일을 마감으로 돌립니다.
+    """
+    raw = http_get(CHILDCARE_EDU_BOARD)
+    if "fnGoDetail(" not in raw:
+        raise ValueError("행사·교육 게시판 구조가 바뀌었거나 접속이 제한됨")
+    rows = re.findall(
+        r'<td class="divide">([^<]{0,20})</td>\s*'
+        r'<td class="t_left t_con">\s*<a href="#none" onclick="fnGoDetail\((\d+)\);return false"\s*>(.*?)</a>\s*</td>.*?'
+        r'<td class="divide line">\s*(\d{4}-\d{2}-\d{2})\s*~\s*(\d{4}-\d{2}-\d{2})\s*</td>',
+        raw,
+        re.S,
+    )
+    if not rows:
+        raise ValueError("행사 목록을 찾지 못함")
+    today = now_kst()
+    items: list[dict] = []
+    for region, seq, title_html, start, end in rows:
+        title = norm(strip_tags(title_html))
+        if not title or any(k in title for k in EDU_DROP):
+            continue
+        if not event_match(title):
+            continue
+        dl = days_left(end, today)
+        if dl is not None and dl < 0:
+            continue
+        items.append(
+            {
+                "id": f"event-childcare-edu-{seq}",
+                "category": "event",
+                "title": title,
+                "summary": f"{norm(region)} 육아종합지원센터 행사 · {start} ~ {end}",
+                "prize": "",
+                "host": f"{norm(region)} 육아종합지원센터" if norm(region) else "육아종합지원센터",
+                "region": norm(region),
+                "source": "아이사랑 행사·교육",
+                "source_key": "childcare_edu",
+                "url": f"https://www.childcare.go.kr/?menuno=328&flag=Sl&EDCEVENTSEQ={seq}",
+                "deadline": end,
+                "posted": start,
+                "tags": ["행사", "부모·가족"],
+            }
+        )
+    return items, "행사 및 교육(부모·가족)"
+
+
+# ------------------------------------------------------------------ 소스 8: 딸깍
 def collect_ddalkak() -> tuple[list[dict], str]:
     raw = http_get("https://ddalkak.work/agent.md")
     if "###" not in raw:
@@ -896,6 +1033,16 @@ def collect_ddalkak() -> tuple[list[dict], str]:
 
 
 # ------------------------------------------------------------------ 조립
+def guess_benefit_group(title: str, tags: list[str] | None = None) -> str:
+    """분류(group) 값이 없는 지원금 항목을 제목·태그로 분류합니다 (확인본에 group 이 있으면 그 값을 씁니다)."""
+    t = f"{title} {' '.join(tags or [])}"
+    if any(k in t for k in ("보육료", "아이돌봄", "돌봄", "시간제보육")):
+        return "보육·돌봄"
+    if any(k in t for k in ("건강검진", "예방접종", "난임", "시술비", "의료", "검진")):
+        return "의료·생활"
+    return "현금·수당"
+
+
 def load_seed_benefits() -> list[dict]:
     if not BENEFITS_SEED.exists():
         return []
@@ -907,6 +1054,7 @@ def load_seed_benefits() -> list[dict]:
                 "id": e["id"],
                 "category": "benefit",
                 "sub": "전국",
+                "benefit_group": e.get("group") or guess_benefit_group(e["title"], e.get("tags")),
                 "title": e["title"],
                 "summary": e.get("note", ""),
                 "amount": e.get("amount", ""),
@@ -985,6 +1133,8 @@ def run(args) -> int:
         ("ppomppu", "뽐뿌 RSS", collect_ppomppu),
         ("childcare", "아이사랑 지자체 출산지원금", collect_local_benefits),
         ("childcare_news", "아이사랑 정책뉴스", collect_policy_news),
+        ("childcare_event", "아이사랑 이벤트", collect_childcare_events),
+        ("childcare_edu", "아이사랑 행사·교육", collect_childcare_programs),
         ("ddalkak", "딸깍", collect_ddalkak),
     ]
 
@@ -1049,6 +1199,10 @@ def run(args) -> int:
     hotdeals = [i for i in all_items if is_hotdeal(i)]
     baby_deals = [i for i in hotdeals if i["category"] == "hotdeal_baby"]
     living_deals = [i for i in hotdeals if i["category"] == "hotdeal_living"]
+    benefit_items = [i for i in all_items if i["category"] == "benefit"]
+    benefit_group_counts = {
+        g: sum(1 for i in benefit_items if i.get("benefit_group") == g) for g in BENEFIT_GROUPS
+    }
     counts = {
         "total": len(all_items),
         "benefit": sum(1 for i in all_items if i["category"] == "benefit"),
@@ -1057,6 +1211,7 @@ def run(args) -> int:
         "hotdeal": len(hotdeals),
         "hotdeal_image": sum(1 for i in hotdeals if i.get("image")),
         "event": sum(1 for i in all_items if i["category"] == "event"),
+        "benefit_groups": benefit_group_counts,
         "place": len(places),
     }
 
@@ -1076,6 +1231,7 @@ def run(args) -> int:
         "sources_total": len(sources),
         "places_updated": places_updated,
         "place_regions": place_regions,
+        "benefit_groups": list(BENEFIT_GROUPS),
         "images": image_stats,
         "items": all_items,
         "places": places,
@@ -1107,7 +1263,8 @@ def run(args) -> int:
     ok = ok_count > 0
     if not args.quiet:
         print(
-            f"소스 성공 {ok_count}/{len(sources)} · 지원금 {counts['benefit']} · "
+            f"소스 성공 {ok_count}/{len(sources)} · 지원금 {counts['benefit']} "
+            f"({', '.join(f'{g} {n}' for g, n in benefit_group_counts.items())}) · "
             f"핫딜 {counts['hotdeal']}(육아 {counts['hotdeal_baby']} · 생필품 {counts['hotdeal_living']} · "
             f"썸네일 {counts['hotdeal_image']}) · 이벤트 {counts['event']} · 장소 {counts['place']}"
         )
