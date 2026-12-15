@@ -657,7 +657,7 @@
 
   function card(it) {
     var c = CAT[it.category] || CAT.benefit;
-    var url = safeUrl(it.url);
+    var url = it.url ? safeUrl(it.url) : "";
     var inner = [];
     var parts = [];
     parts.push('<article class="card ' + c.cls + '">');
@@ -715,7 +715,8 @@
     if (meta.length) parts.push('<p class="meta">' + meta.join(" · ") + "</p>");
 
     /* 하단 링크 — 쿠팡 파트너스 링크가 있으면 구매 버튼을 맨 앞에 둡니다 */
-    var partner = isHotdeal(it.category) ? safeUrl(it.coupang_partner_url) : "";
+    var partnerUrl = it.coupang_partner_url ? String(it.coupang_partner_url) : "";
+    var partner = isHotdeal(it.category) && partnerUrl ? safeUrl(partnerUrl) : "";
     var goLabel = isHotdeal(it.category) ? "딜 보기" : (it.category === "event" ? "참여하기" : "자세히");
     parts.push('<div class="card-foot">');
     if (partner) {
@@ -726,7 +727,7 @@
       parts.push('<a class="go" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">'
         + (partner ? "원문 글" : goLabel) + ' <span aria-hidden="true">↗</span></a>');
     }
-    var apply = safeUrl(it.apply_url);
+    var apply = it.apply_url ? safeUrl(it.apply_url) : "";
     if (apply && apply !== url) {
       parts.push('<a class="go ghost" href="' + esc(apply) + '" target="_blank" rel="noopener noreferrer">신청 사이트</a>');
     }
