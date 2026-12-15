@@ -5,18 +5,18 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-15T18:57:38+09:00",
- "generated_label": "2026-12-15 18:57",
+ "generated_at": "2026-12-15T19:07:28+09:00",
+ "generated_label": "2026-12-15 19:07",
  "counts": {
-  "total": 118,
+  "total": 120,
   "benefit": 37,
   "hotdeal_baby": 16,
-  "hotdeal_living": 53,
-  "hotdeal": 69,
+  "hotdeal_living": 56,
+  "hotdeal": 72,
   "hotdeal_coupang": 16,
   "hotdeal_image": 49,
   "hotdeal_preserved": 0,
-  "event": 12,
+  "event": 11,
   "benefit_groups": {
    "현금·수당": 8,
    "보육·돌봄": 2,
@@ -40,7 +40,7 @@
    "ok": true,
    "items": 51,
    "note": "국내·이건어때·해외핫딜 16페이지(최근 14일)",
-   "ms": 154987
+   "ms": 121469
   },
   {
    "key": "clien",
@@ -48,15 +48,15 @@
    "ok": true,
    "items": 0,
    "note": "3페이지(최근 14일)",
-   "ms": 2732
+   "ms": 3743
   },
   {
    "key": "ppomppu",
    "label": "뽐뿌 RSS",
-   "ok": false,
-   "items": 0,
-   "note": "ValueError: 빈 응답(서버가 RSS 본문을 주지 않음)",
-   "ms": 663
+   "ok": true,
+   "items": 4,
+   "note": "RSS",
+   "ms": 778
   },
   {
    "key": "childcare",
@@ -64,7 +64,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 1729
+   "ms": 1819
   },
   {
    "key": "childcare_news",
@@ -72,7 +72,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 1985
+   "ms": 2298
   },
   {
    "key": "childcare_event",
@@ -80,15 +80,15 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 33492
+   "ms": 43421
   },
   {
    "key": "childcare_edu",
    "label": "아이사랑 행사·교육",
-   "ok": true,
-   "items": 1,
-   "note": "행사 및 교육(부모·가족)",
-   "ms": 3800
+   "ok": false,
+   "items": 0,
+   "note": "URLError: <urlopen error timed out>",
+   "ms": 12456
   },
   {
    "key": "ddalkak",
@@ -96,7 +96,7 @@
    "ok": true,
    "items": 2,
    "note": "agent.md",
-   "ms": 106
+   "ms": 529
   },
   {
    "key": "goldbox",
@@ -172,11 +172,11 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 69,
+  "hotdeals_total": 72,
   "hotdeals": 60,
   "with_image": 49,
-  "new": 2,
-  "reused": 47,
+  "new": 0,
+  "reused": 49,
   "removed": 2,
   "files": 50,
   "place_files": 10,
@@ -186,8 +186,8 @@
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 68,
-  "new_hotdeal": 69,
+  "prev_hotdeal": 69,
+  "new_hotdeal": 72,
   "preserved": 0,
   "dropped_old": 0
  },
@@ -1926,24 +1926,69 @@
    "image_url": ""
   },
   {
-   "id": "event-childcare-edu-53384",
-   "category": "event",
-   "title": "[기관부모] 12~1월 초등준비 부모집단신청",
-   "summary": "경기북부 육아종합지원센터 행사 · 2026-12-01 ~ 2027-01-29",
-   "prize": "상세 페이지 확인",
-   "host": "경기북부 육아종합지원센터",
-   "region": "경기북부",
-   "source": "아이사랑 행사·교육",
-   "source_key": "childcare_edu",
-   "url": "https://www.childcare.go.kr/?menuno=328&flag=Sl&EDCEVENTSEQ=53384",
-   "deadline": "2027-01-29",
-   "posted": "2026-12-01",
-   "tags": [
-    "행사",
-    "부모·가족"
+   "id": "hot-ppomppu-756735",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[11번가] 사계절 진드기차단 안심방수 베개커버 2장세트 (7,800원/무료)",
+   "summary": "",
+   "price": "7,800원",
+   "source": "뽐뿌",
+   "source_key": "ppomppu",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756735",
+   "board": "뽐뿌게시판",
+   "posted": "",
+   "comments": 0,
+   "matched": [
+    "베개"
    ],
-   "days_left": 45,
-   "dday": "D-45",
+   "tags": [],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "hot-ppomppu-756733",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 굿스터치 웜업 핫 크림 100ml(5,900원/유배)",
+   "summary": "",
+   "price": "5,900원",
+   "source": "뽐뿌",
+   "source_key": "ppomppu",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756733",
+   "board": "뽐뿌게시판",
+   "posted": "",
+   "comments": 0,
+   "matched": [
+    "크림"
+   ],
+   "tags": [
+    "보습"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "hot-ppomppu-756732",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 한솔닭갈비 닭다리 매운닭갈비 3팩 + 간장닭갈비 2팩 (18,300원/무배)",
+   "summary": "",
+   "price": "18,300원",
+   "source": "뽐뿌",
+   "source_key": "ppomppu",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756732",
+   "board": "뽐뿌게시판",
+   "posted": "",
+   "comments": 0,
+   "matched": [
+    "간장"
+   ],
+   "tags": [
+    "장류"
+   ],
    "image": "",
    "image_url": ""
   },
