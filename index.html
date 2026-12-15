@@ -721,7 +721,7 @@
     parts.push('<div class="card-foot">');
     if (partner) {
       parts.push('<a class="go coupang" href="' + esc(partner) + '" target="_blank" rel="noopener noreferrer sponsored">'
-        + '쿠팡에서 보기 <span aria-hidden="true">↗</span></a>');
+        + '구매하러 가기 <span aria-hidden="true">↗</span></a>');
     }
     if (url) {
       parts.push('<a class="go" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">'
@@ -733,7 +733,6 @@
     }
     if (it.basis) parts.push('<span class="basis">' + esc(it.basis) + "</span>");
     else if (!url && !partner) parts.push('<span class="basis">출처 확인 중</span>');
-    if (partner) parts.push('<span class="basis">쿠팡 파트너스</span>');
     parts.push("</div></article>");
     return parts.join("");
   }
