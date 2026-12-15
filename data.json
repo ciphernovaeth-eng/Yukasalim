@@ -5,16 +5,16 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 방문 전에 공식 누리집에서 다시 확인하세요."
  },
- "generated_at": "2026-12-15T10:30:35+09:00",
- "generated_label": "2026-12-15 10:30",
+ "generated_at": "2026-12-15T10:37:19+09:00",
+ "generated_label": "2026-12-15 10:37",
  "counts": {
-  "total": 111,
+  "total": 104,
   "benefit": 37,
   "hotdeal_baby": 2,
   "hotdeal_living": 53,
   "hotdeal": 55,
   "hotdeal_image": 55,
-  "event": 19,
+  "event": 12,
   "benefit_groups": {
    "현금·수당": 8,
    "보육·돌봄": 2,
@@ -31,7 +31,7 @@
    "ok": true,
    "items": 55,
    "note": "국내·이건어때·해외핫딜 16페이지(최근 14일)",
-   "ms": 91781
+   "ms": 48136
   },
   {
    "key": "clien",
@@ -39,7 +39,7 @@
    "ok": true,
    "items": 0,
    "note": "3페이지(최근 14일)",
-   "ms": 2994
+   "ms": 3052
   },
   {
    "key": "ppomppu",
@@ -47,7 +47,7 @@
    "ok": false,
    "items": 0,
    "note": "ValueError: 빈 응답(서버가 RSS 본문을 주지 않음)",
-   "ms": 636
+   "ms": 642
   },
   {
    "key": "childcare",
@@ -55,7 +55,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 1965
+   "ms": 1835
   },
   {
    "key": "childcare_news",
@@ -63,15 +63,15 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 2526
+   "ms": 2214
   },
   {
    "key": "childcare_event",
    "label": "아이사랑 이벤트",
    "ok": true,
-   "items": 16,
+   "items": 9,
    "note": "이벤트 게시판",
-   "ms": 41908
+   "ms": 24077
   },
   {
    "key": "childcare_edu",
@@ -79,7 +79,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 5514
+   "ms": 5736
   },
   {
    "key": "ddalkak",
@@ -87,7 +87,7 @@
    "ok": true,
    "items": 2,
    "note": "agent.md",
-   "ms": 151
+   "ms": 98
   }
  ],
  "sources_ok": 7,
@@ -1582,139 +1582,6 @@
    "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%80%EC%83%89%EB%B3%B4%EB%8B%A4",
    "deadline": "",
    "posted": "2026-06-24",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260611104644403",
-   "category": "event",
-   "title": "찾아가는 파더링 참여자 모집",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%B0%BE%EC%95%84%EA%B0%80%EB%8A%94",
-   "deadline": "",
-   "posted": "2026-06-11",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260611104343996",
-   "category": "event",
-   "title": "쌍둥이 부모교육 참여자 모집",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EB%B6%80%EB%AA%A8%EA%B5%90%EC%9C%A1",
-   "deadline": "",
-   "posted": "2026-06-11",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260527094125731",
-   "category": "event",
-   "title": "당첨자 발표) 아이사랑 콘텐츠 탐색 퀴즈 이벤트",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%95%84%EC%9D%B4%EC%82%AC%EB%9E%91",
-   "deadline": "",
-   "posted": "2026-05-27",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260518105142373",
-   "category": "event",
-   "title": "★양육자·부부 대상 심리검사 이벤트★",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%8B%AC%EB%A6%AC%EA%B2%80%EC%82%AC",
-   "deadline": "",
-   "posted": "2026-05-18",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260508131932087",
-   "category": "event",
-   "title": "임신 수유 중 약물 복용 교육",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%9E%84%EC%8B%A0",
-   "deadline": "",
-   "posted": "2026-05-08",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260408144448257",
-   "category": "event",
-   "title": "2026 아이마중 신규 다운로드 이벤트",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=2026",
-   "deadline": "",
-   "posted": "2026-04-08",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260402144456785",
-   "category": "event",
-   "title": "대한민국 인구 페스티벌 사진 숏폼영상 공모전",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD",
-   "deadline": "",
-   "posted": "2026-04-02",
    "tags": [
     "이벤트",
     "아이사랑"

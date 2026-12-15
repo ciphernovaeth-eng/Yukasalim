@@ -857,6 +857,7 @@ def collect_policy_news() -> tuple[list[dict], str]:
 # ------------------------------------------------------------------ 소스 6·7: 아이사랑 이벤트·행사
 CHILDCARE_EVENT_BOARD = "https://www.childcare.go.kr/?menuno=299"
 CHILDCARE_EDU_BOARD = "https://www.childcare.go.kr/?menuno=328"
+CHILDCARE_EVENT_MAX_AGE_DAYS = 180  # 아이사랑 이벤트 보드는 참여기간을 주지 않아 등록일로 오래된 글을 내림
 
 # 행사·교육 게시판에는 어린이집 보육교직원 대상 연수·컨설팅이 많이 섞여 있어 걸러냅니다
 EDU_DROP = (
@@ -899,6 +900,7 @@ def collect_childcare_events() -> tuple[list[dict], str]:
     parts = raw.split('class="gallaylist"')[1]
     entries = re.split(r'<li>\s*<a href="javascript:void\(0\);" onclick="jsView', parts)[1:]
     today = now_kst()
+    cutoff = (today - timedelta(days=CHILDCARE_EVENT_MAX_AGE_DAYS)).strftime("%Y-%m-%d")
     items: list[dict] = []
     for e in entries:
         seq_m = re.search(r"'(\d+)',\s*'(\d{8,20})'", e)
@@ -908,7 +910,12 @@ def collect_childcare_events() -> tuple[list[dict], str]:
         title = norm(re.sub(r"\s*\[\d+\]\s*$", "", strip_tags(h3.group(1))))
         if len(title) < 4:
             continue
+        if any(k in title for k in ("당첨자", "당첨 발표", "명단 발표")):
+            continue  # 결과 발표글은 참여할 수 있는 이벤트가 아님
         date_m = re.search(r"(\d{4}-\d{2}-\d{2})", e)
+        posted = parse_day(date_m.group(1), today) if date_m else ""
+        if posted and posted < cutoff:
+            continue  # 오래된 글은 내림 (보드가 참여기간을 주지 않아 등록일로 판단)
         by_m = re.search(r"<li>\s*by\s*([^<]+)</li>", e)
         seq = seq_m.group(2)
         items.append(
@@ -923,7 +930,7 @@ def collect_childcare_events() -> tuple[list[dict], str]:
                 "source_key": "childcare_event",
                 "url": childcare_event_url(title),
                 "deadline": "",
-                "posted": parse_day(date_m.group(1), today) if date_m else "",
+                "posted": posted,
                 "tags": ["이벤트", "아이사랑"],
             }
         )
