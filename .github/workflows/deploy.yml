@@ -1,0 +1,140 @@
+name: deploy
+
+# 매시 10분(KST·UTC 동일) 자동 수집 → data.json/index.html/img 갱신 → GitHub Pages 배포.
+# AI 호출은 없습니다. 표준 라이브러리 수집기(collect.py)만 돌아갑니다.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '10 * * * *'
+
+permissions:
+  contents: write # 수집 결과(data.json·index.html·img)를 자동 커밋
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  collect-and-deploy:
+    # 봇이 남긴 커밋([skip ci])으로 다시 돌지 않도록 push 트리거만 걸러냅니다.
+    if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 저장소 체크아웃
+        uses: actions/checkout@v4
+
+      - name: 파이썬 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Pillow 설치 (썸네일 경량화용 · 실패해도 계속)
+        run: pip install --quiet pillow || true
+
+      - name: 이전 데이터 백업
+        run: cp data.json /tmp/prev-data.json
+
+      - name: 수집 (collect.py)
+        run: python3 collect.py --quiet
+        continue-on-error: true
+
+      - name: 수집 안전장치 (핫딜이 통째로 사라지면 이전 데이터 유지)
+        run: |
+          set +e
+          python3 - <<'PY'
+          import json
+
+          try:
+              prev = json.load(open("/tmp/prev-data.json", encoding="utf-8"))
+          except Exception:
+              prev = None
+          try:
+              cur = json.load(open("data.json", encoding="utf-8"))
+          except Exception:
+              cur = None
+
+          prev_deals = (prev or {}).get("counts", {}).get("hotdeal", 0)
+          cur_deals = (cur or {}).get("counts", {}).get("hotdeal", 0)
+          if prev and cur and prev_deals >= 10 and cur_deals == 0:
+              print(f"핫딜 {prev_deals}건 → 0건: 수집원 차단으로 보고 이전 데이터를 유지합니다.")
+              raise SystemExit(3)
+          print(f"핫딜 이전 {prev_deals}건 → 이번 {cur_deals}건")
+          PY
+          status=$?
+          set -e
+          if [ "$status" = "3" ]; then
+            cp /tmp/prev-data.json data.json
+            python3 -c "import json, collect; collect.inject_into_html(json.load(open('data.json', encoding='utf-8')))"
+          fi
+
+      - name: 정합성 검사 (verify.py)
+        run: python3 verify.py
+        continue-on-error: true
+
+      - name: 배포본 준비 (_site)
+        run: |
+          rm -rf _site
+          mkdir -p _site
+          cp index.html data.json _site/
+          cp -r img _site/img
+
+      - name: 변경 커밋 (내용이 실제로 바뀐 경우만)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          # 생성 시각·소요시간만 달라진 경우는 커밋하지 않음 (매시간 커밋이 쌓이는 것 방지)
+          same=0
+          if git cat-file -e HEAD:data.json 2>/dev/null; then
+            git show HEAD:data.json > /tmp/head-data.json
+            if python3 - <<'PY'
+          import json, sys
+
+          def norm(obj):
+              obj = json.loads(json.dumps(obj))
+              for key in ("generated_at", "generated_label", "images"):
+                  obj.pop(key, None)
+              for src in obj.get("sources", []):
+                  src.pop("ms", None)
+              return json.dumps(obj, sort_keys=True, ensure_ascii=False)
+
+          a = norm(json.load(open("/tmp/head-data.json", encoding="utf-8")))
+          b = norm(json.load(open("data.json", encoding="utf-8")))
+          sys.exit(0 if a == b else 1)
+          PY
+            then
+              same=1
+            fi
+          fi
+
+          if [ "$same" = "1" ]; then
+            echo "수집 내용 변화 없음 — 커밋 생략 (배포는 그대로 진행)"
+            git checkout -- data.json index.html || true
+          fi
+
+          git add -A data.json index.html img
+          if git diff --staged --quiet; then
+            echo "스테이징된 변경 없음"
+          else
+            git commit -m "chore: update parenting-hub data [skip ci]"
+            git push
+          fi
+
+      - name: Pages 설정
+        uses: actions/configure-pages@v5
+
+      - name: 아티팩트 업로드
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Pages 배포
+        id: deployment
+        uses: actions/deploy-pages@v4

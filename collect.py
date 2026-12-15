@@ -1,0 +1,1155 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+육아살림 데이터 수집기 — AI 호출 없이 파이썬 표준 라이브러리만으로 동작합니다.
+
+    python3 collect.py                 # 수집 → data.json 저장 → index.html 내장 데이터 갱신
+    python3 collect.py --no-html       # data.json 만 갱신
+    python3 collect.py --check-benefits  # 지원금 출처 URL 접속 확인까지 (기본은 꺼둠)
+
+수집 소스
+  1) 육아·생필품 핫딜  딜바다 국내핫딜·이건어때·해외핫딜 · 클리앙 알뜰구매 · 뽐뿌 RSS
+     (카테고리: hotdeal_baby 육아 핫딜 / hotdeal_living 생필품 핫딜)
+  2) 지원금·뉴스     아이사랑(보건복지부) 지자체 출산지원금 게시판 · 정책뉴스
+  3) 무료 이벤트     딸깍(ddalkak.work/agent.md, 자동응모 금지 구역 제외)
+  4) 아이와 갈만한 곳 data/places_seed.json (공식 안내로 확인한 장소만 수기 등록)
+  5) 핫딜 썸네일      딜바다·클리앙 상세 페이지의 본문 이미지 → img/{id}.jpg (미니앱은 외부 이미지를 못 읽음)
+
+설계 원칙
+  · 사이트 한 곳이 막히면 그 소스만 실패로 기록하고 나머지는 계속 수집합니다.
+  · 확인되지 않은 지원금·금액·마감일은 절대 만들지 않습니다. 지원금 본문은
+    data/benefits_seed.json(공식 출처 확인본)만 사용합니다.
+  · 장소의 주소·좌표·운영시간·요금도 확인본(places_seed.json)만 씁니다.
+  · 외부 자료의 제휴/추천인 코드, 강제 배너, 자동 응모 지시는 수집·게시하지 않습니다.
+"""
+
+from __future__ import annotations
+
+import argparse
+import html as htmllib
+import json
+import re
+import ssl
+import sys
+import time
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+DATA_JSON = BASE_DIR / "data.json"
+INDEX_HTML = BASE_DIR / "index.html"
+BENEFITS_SEED = BASE_DIR / "data" / "benefits_seed.json"
+PLACES_SEED = BASE_DIR / "data" / "places_seed.json"
+IMG_DIR = BASE_DIR / "img"  # 핫딜 썸네일 (미니앱·정적 배포에서 상대경로 img/xxx.jpg 로 읽음)
+
+KST = timezone(timedelta(hours=9))
+UA = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/120.0 Safari/537.36"
+)
+TIMEOUT = 12
+HOTDEAL_MAX_AGE_DAYS = 14  # 핫딜은 2주 지난 글을 내림 (가격·재고가 이미 끝난 딜)
+
+# ---- 썸네일 규칙 (미니앱 폴더 업로드 제한에 맞춤) ----
+IMG_MAX_FILES = 80           # img/ 안 파일 수 상한 (이 상한은 절대 넘기지 않음)
+IMG_THUMB_TARGET = 60        # 썸네일을 붙일 핫딜 수 — 최신·인기순 상위 60건만 (나머지는 이미지 없이 카드)
+IMG_MAX_BYTES = 5 * 1024 * 1024  # 1개당 5MB 상한
+IMG_THUMB_PX = 420           # 썸네일 긴 변(px)
+IMG_MIN_BYTES = 2500         # 이보다 작으면 아이콘·스페이서로 보고 버림
+ALLOWED_IMG_EXT = ("jpg", "png", "webp", "gif", "svg")  # jpeg 는 jpg 로 통일
+# 사이트 로고·아이콘·배너·아바타·트래킹 픽셀 — 본문 상품 이미지가 아니므로 제외
+IMG_SKIP_PARTS = (
+    "logo", "sprite", "banner", "avatar", "profile", "icon", "/share/", "btn_", "button",
+    "blank", "spacer", "pixel", "noimage", "no_image", "dummy", "spinner", "loading",
+    "1x1", "transparent", "doubleclick", "googlesyndication", "google-analytics",
+    "/ads/", "adserver", "facebook.com/tr", "top.png", "prev.png", "next.png",
+)
+
+HOTDEAL_CATS = ("hotdeal_baby", "hotdeal_living")
+CAT_LABEL = {
+    "hotdeal_baby": "육아 핫딜",
+    "hotdeal_living": "생필품 핫딜",
+    "benefit": "육아 지원금·혜택",
+    "event": "무료 체험·이벤트",
+    "place": "아이와 갈만한 곳",
+}
+# 목록 정렬 순서: 지원금 → 육아 핫딜 → 생필품 핫딜 → 이벤트 (장소는 별도 탭)
+CAT_ORDER = {"benefit": 0, "hotdeal_baby": 1, "hotdeal_living": 2, "event": 3, "place": 4}
+
+# ------------------------------------------------------------------ 필터 사전
+# 육아용품 고유 키워드 — 이것만 있어도 육아 딜로 판단 (tier=baby)
+DEAL_CORE = (
+    # 위생·수유·이유식
+    "기저귀", "분유", "이유식", "젖병", "젖꼭지", "쪽쪽이", "치발기", "빨대컵", "유축기",
+    "떡뻥", "퓨레", "이유식기", "유아식기", "아기수저", "아기과자", "아기치즈",
+    # 외출·이동
+    "유모차", "카시트", "아기띠", "하이체어", "범보", "식탁의자", "기저귀가방", "유아의자",
+    "아기욕조", "수면조끼", "배냇", "유아변기", "미끄럼틀", "아기침대", "범퍼침대",
+    # 의류·패션
+    "유아복", "아동복", "유아동", "키즈복", "아동화", "유아화", "아기옷", "아기신발",
+    "키즈신발", "아기양말", "키즈양말", "아동양말", "아기내복", "내복", "상하복",
+    # 케어
+    "보습제", "아기로션", "아기크림", "유아크림", "수딩젤", "아기샴푸", "유아샴푸",
+    "아기치약", "유아치약", "아기세제", "유아세제", "아기보습", "유아보습", "아기목욕",
+    # 놀이·학습
+    "장난감", "완구", "레고", "블록", "그림책", "동화책", "전집", "스티커북", "사운드북",
+    "원목교구", "학습지", "학습완구", "유아놀이", "아기장난감", "아기책", "유아책",
+    "아동도서", "놀이매트", "아기매트",
+    # 나들이·기타
+    "키즈카페", "유아풀", "워터파크",
+    # 사람·상황
+    "아기", "유아", "영아", "신생아", "키즈", "어린이", "아동", "베베", "육아",
+    "출산", "임산부", "산모", "돌잔치", "출산선물", "아기선물",
+)
+# 유아 브랜드 — 브랜드명만으로 아이용품임이 분명한 경우 (tier=baby)
+DEAL_BRAND = (
+    "하기스", "팸퍼스", "리베로", "베베스킨", "몽디에스", "궁중비책", "그린핑거",
+    "아토팜", "맘앤맘", "베베쿡", "압타밀", "아이배냇", "일동후디스", "푸디버디",
+    "프뢰벨", "킨도", "마더케이", "리틀클라우드", "노발락", "매일유업", "상하목장",
+    "파스퇴르", "하이비", "앙블랑", "브라운", "스토케", "부가부", "잉글레시나",
+    "쁘띠엘린", "세이피안", "꼬망", "베베스킨", "베이비뵨",
+)
+# 생필품·살림 키워드 — 맘·주부가 집에서 사는 생활용품·식료품·위생용품 (tier=living)
+#   육아용품이 아닌 살림·장보기·청소·욕실 용품을 폭넓게 넓혔습니다.
+#   1자 키워드(김·차)는 ‘김포/김해’ ‘차량/주차’ 같은 오탐을 만들어서
+#   조미김·구운김 / 녹차·홍차·보리차·티백처럼 구체어로만 매칭합니다.
+DEAL_LIVING = (
+    # 위생·세탁·청소
+    "화장지", "롤휴지", "키친타올", "키친타월", "미용티슈", "물티슈", "세제", "세탁세제", "캡슐세제",
+    "섬유유연제", "주방세제", "식기세척기", "락스", "곰팡이", "청소포", "막대걸레", "걸레",
+    "수세미", "행주", "위생백", "지퍼백", "비닐봉투", "종량제", "쓰레기봉투", "음식물쓰레기",
+    "탈취제", "제습제", "방향제", "건전지", "멀티탭", "전구", "빨래집게",
+    # 식료품·장보기
+    "생수", "탄산수", "우유", "멸균우유", "두유", "요거트", "요구르트", "주스", "치즈", "계란", "유정란",
+    "쌀", "잡곡", "현미", "라면", "햇반", "즉석밥", "참치", "스팸", "햄", "만두", "냉동식품",
+    "돈까스", "볶음밥", "치킨너겟", "어묵", "조미김", "구운김", "김치", "사과", "귤", "감귤",
+    "바나나", "토마토", "고구마", "양파", "마늘", "올리브유", "식용유", "참기름",
+    "간장", "고추장", "된장", "커피", "캡슐커피", "원두", "녹차", "홍차", "보리차", "티백",
+    "음료", "과자", "간식", "견과류", "비타민", "유산균", "홍삼",
+    # 욕실·위생
+    "샴푸", "린스", "트리트먼트", "바디워시", "비누", "핸드워시", "치약", "칫솔", "가글", "크림", "로션",
+    "생리대", "팬티라이너", "마스크", "손소독", "손소독제",
+    # 주방·살림
+    "프라이팬", "냄비", "도마", "밀폐용기", "텀블러", "수건", "타올", "이불", "침대패드", "베개",
+    "매트", "가습기", "체온계", "상비약", "밴드",
+)
+# 성인 전용·투자·전자기기 등 육아살림과 무관한 소음 — 하나라도 있으면 그 글은 버림
+DEAL_BLOCK = (
+    "탈모", "코골이", "수면밴드", "다이어트", "세럼", "마스크팩", "화장품", "색소침착",
+    # 성인 물티슈·마스크·생리대 같은 살림용은 살리기 위해 '성인용품'만 막습니다
+    "성인용품", "콘돔", "주류", "맥주", "소주", "와인", "위스키", "담배", "전자담배", "대출",
+    "보험", "주식", "코인", "그래픽카드", "rtx", "ddr", "ssd", "nvme", "모니터", "키보드",
+    "마우스", "스팀", "ps5", "닌텐도", "아이패드", "아이폰", "아이돌", "노트북",
+    "태블릿", "이북", "도어락", "김치냉장고", "로봇청소기", "공기청정기", "세탁기",
+    "건조기", "정수기", "에어컨", "테슬라", "차량", "타이어", "캠핑", "낚시",
+    "골프", "등산",
+    # 살림과 무관한 IT·게임·남초 딜 (생필품 키워드 확대에 맞춰 보강)
+    "스마트폰", "게임", "컴퓨터", "메인보드", "공유기", "이어폰", "헤드셋", "헤드폰",
+    "스피커", "스마트워치", "보조배터리", "충전기", "usb", "드론", "액션캠", "카메라",
+    "렌즈", "파워서플라이", "쿨러",
+    # 가전·화장품 대형·전문 품목 (생필품 키워드에 걸려 들어오는 소음)
+    "커피머신", "에스프레소 머신", "마스크시트", "앰플", "선크림", "썬크림", "파운데이션",
+    "립스틱", "섀도", "네일", "향수",
+)
+# 문맥 없이 걸리면 오탐을 만드는 말 — 지운 뒤 키워드를 판단
+#   ('김' 1글자 키워드가 김포·김해 같은 지명에 걸리는 것을 여기서 지웁니다)
+DEAL_NOISE = ("아이스크림", "아이스", "아이디어", "아이콘", "가족부", "가족센터", "맘스터치",
+              "김포", "김해", "김천", "김제")
+
+# 무료 이벤트(경품) 판단
+EVENT_CORE = (
+    "아기", "유아", "육아", "키즈", "어린이", "아동", "영아", "신생아", "출산",
+    "임신", "산모", "태교", "기저귀", "분유", "이유식", "젖병", "유모차", "카시트",
+    "장난감", "그림책", "동화책", "키즈카페", "어린이집", "유치원", "보육", "양육",
+    "아기띠", "베베", "프뢰벨", "킨도", "푸디버디", "놀이학교", "유아용",
+)
+EVENT_WEAK = ("가족",)
+EVENT_WEAK_CONTEXT = ("아이", "자녀", "부모", "육아", "양육", "키즈", "아기", "패밀리")
+EVENT_NOISE = (
+    "아이스", "아이디어", "아이패드", "아이폰", "아이돌", "아이콘", "가족부",
+    "가족플라자", "가족센터", "맘스터치", "아이스크림",
+)
+
+# 뉴스(정책) 판단
+NEWS_KEYWORDS = (
+    "출산", "육아", "보육", "아동", "양육", "임신", "난임", "영유아", "신생아",
+    "어린이집", "유치원", "부모급여", "아동수당", "첫만남", "돌봄", "가족",
+    "키즈", "아이", "학부모",
+)
+NEWS_NOISE = ("가족부", "가족센터", "가족플라자")
+
+TAG_RULES = (
+    ("기저귀", "기저귀"), ("분유", "분유"), ("이유식", "이유식"), ("젖병", "젖병"),
+    ("유모차", "유모차"), ("카시트", "카시트"), ("장난감", "장난감"), ("레고", "완구"),
+    ("그림책", "도서"), ("동화", "도서"), ("스티커북", "도서"), ("물티슈", "물티슈"),
+    ("유산균", "영양제"), ("비타민", "영양제"), ("홍삼", "영양제"), ("세제", "생활"),
+    ("간식", "간식"), ("과자", "간식"), ("우유", "유제품"), ("치즈", "유제품"),
+    ("요거트", "유제품"), ("가습기", "계절가전"), ("체온계", "건강"), ("아기띠", "외출"),
+    ("하이체어", "외출"), ("크림", "보습"), ("로션", "보습"), ("샴푸", "목욕"),
+    ("치약", "구강"), ("매트", "놀이"),
+    # 생필품 핫딜용 태그
+    ("화장지", "생활"), ("휴지", "생활"), ("키친타올", "주방"), ("세탁세제", "세탁"),
+    ("섬유유연제", "세탁"), ("주방세제", "주방"), ("락스", "청소"), ("청소포", "청소"),
+    ("생수", "생수"), ("라면", "식품"), ("햇반", "식품"), ("즉석밥", "식품"),
+    ("참치", "통조림"), ("스팸", "통조림"), ("만두", "냉동식품"), ("냉동", "냉동식품"),
+    ("쌀", "쌀"), ("잡곡", "잡곡"), ("계란", "계란"), ("김치", "김치"), ("과일", "과일"),
+    ("굴", "과일"), ("감굴", "과일"), ("바나나", "과일"), ("사과", "과일"),
+    ("커피", "커피"), ("원두", "커피"), ("간장", "장류"), ("된장", "장류"), ("고추장", "장류"),
+    ("참기름", "오일"), ("식용유", "오일"), ("올리브유", "오일"),
+    ("핸드워시", "욕실"), ("바디워시", "욕실"), ("가글", "구강"), ("생리대", "위생"),
+    ("팬티라이너", "위생"), ("기저귀", "기저귀"), ("마스크", "위생"), ("손소독", "위생"),
+    ("견과류", "견과"), ("수건", "생활"), ("타올", "생활"),
+)
+
+
+# ------------------------------------------------------------------ 유틸
+def now_kst() -> datetime:
+    return datetime.now(KST)
+
+
+def norm(text: str) -> str:
+    return re.sub(r"\s+", " ", htmllib.unescape(text or "")).strip()
+
+
+def strip_tags(text: str) -> str:
+    return re.sub(r"\s+", " ", htmllib.unescape(re.sub(r"<[^>]+>", " ", text or ""))).strip()
+
+
+def parse_day(value: str, today: datetime | None = None) -> str:
+    """'21:55' / '12-13' / '2026-12-14' / '2026.12.14 18:00' → 'YYYY-MM-DD' (실패 시 '')."""
+    today = today or now_kst()
+    v = (value or "").strip()
+    if not v:
+        return ""
+    m = re.match(r"^(\d{1,2}):(\d{2})$", v)
+    if m:
+        return today.strftime("%Y-%m-%d")
+    m = re.match(r"^(\d{1,2})[-./](\d{1,2})$", v)
+    if m:
+        return f"{today.year:04d}-{int(m.group(1)):02d}-{int(m.group(2)):02d}"
+    m = re.match(r"^(\d{4})[-./](\d{1,2})[-./](\d{1,2})", v)
+    if m:
+        return f"{int(m.group(1)):04d}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
+    return ""
+
+
+def days_left(deadline: str, today: datetime | None = None) -> int | None:
+    if not deadline:
+        return None
+    today = today or now_kst()
+    try:
+        d = datetime.strptime(deadline[:10], "%Y-%m-%d").date()
+    except ValueError:
+        return None
+    return (d - today.date()).days
+
+
+def dday_label(days: int | None) -> str:
+    if days is None:
+        return ""
+    if days < 0:
+        return "마감"
+    if days == 0:
+        return "오늘 마감"
+    return f"D-{days}"
+
+
+def extract_price(title: str) -> str:
+    m = re.search(r"(\d{1,3}(?:,\d{3})+|\d{3,})\s*원", title)
+    return f"{m.group(1)}원" if m else ""
+
+
+def extract_tags(text: str) -> list[str]:
+    out: list[str] = []
+    for key, tag in TAG_RULES:
+        if key in text and tag not in out:
+            out.append(tag)
+    return out[:3]
+
+
+def clean_noise(text: str, noise) -> str:
+    out = text
+    for token in noise:
+        out = out.replace(token, " ")
+    return out
+
+
+def deal_match(title: str) -> tuple[list[str], str]:
+    """육아·생필품 딜이면 (근거 키워드, tier) — tier 는 'baby' | 'living'. 아니면 ([], '').
+
+    판정 순서: DEAL_BLOCK(살림 무관 소음) → 육아(tier=baby) → 생필품(tier=living).
+    육아 판정이 먼저라 '아기 물티슈'는 육아 핫딜로 갑니다.
+    """
+    raw = title.lower()
+    if any(b in raw for b in DEAL_BLOCK):
+        return [], ""
+    t = clean_noise(raw, DEAL_NOISE)
+    hits = [k for k in DEAL_CORE if k in t]
+    if hits:
+        return hits, "baby"
+    brand = [k for k in DEAL_BRAND if k in t]
+    if brand:
+        return brand, "baby"
+    living = [k for k in DEAL_LIVING if k in t]
+    if living:
+        return living, "living"
+    return [], ""
+
+
+def deal_category(tier: str) -> str:
+    """tier → 카테고리 키 ('hotdeal_baby' | 'hotdeal_living')."""
+    return "hotdeal_baby" if tier == "baby" else "hotdeal_living"
+
+
+def is_hotdeal(it: dict) -> bool:
+    """핫딜(육아·생필품) 항목인지."""
+    return it.get("category") in HOTDEAL_CATS
+
+
+def event_match(text: str) -> list[str]:
+    t = clean_noise(text, EVENT_NOISE)
+    hits = [k for k in EVENT_CORE if k in t]
+    if hits:
+        return hits
+    if any(k in t for k in EVENT_WEAK) and any(k in t for k in EVENT_WEAK_CONTEXT):
+        return ["가족"]
+    return []
+
+
+def news_match(text: str) -> bool:
+    t = clean_noise(text, NEWS_NOISE)
+    return any(k in t for k in NEWS_KEYWORDS)
+
+
+# ------------------------------------------------------------------ HTTP
+def http_get_bytes(url: str, referer: str = "", timeout: int = TIMEOUT, limit: int = IMG_MAX_BYTES) -> tuple[bytes, str]:
+    """이미지 같은 바이너리를 받아 (바이트, Content-Type) 으로 돌려줍니다."""
+    headers = {
+        "User-Agent": UA,
+        "Accept": "image/avif,image/webp,image/png,image/jpeg,image/*,*/*;q=0.8",
+        "Accept-Language": "ko-KR,ko;q=0.9,en;q=0.5",
+        "Accept-Encoding": "identity",
+    }
+    if referer:
+        headers["Referer"] = referer
+    req = urllib.request.Request(url, headers=headers)
+    ctx = ssl.create_default_context()
+    with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
+        ctype = resp.headers.get("Content-Type", "") or ""
+        data = resp.read(limit + 1)
+    if len(data) > limit:
+        raise ValueError("이미지 용량 상한 초과")
+    if not data:
+        raise ValueError("빈 응답")
+    return data, ctype
+
+
+# ------------------------------------------------------------------ 썸네일
+#   미니앱은 외부 URL 이미지를 못 읽으므로 본문 이미지를 img/ 아래 로컬 파일로 내려받습니다.
+#   외부 자료의 광고·배너·트래킹 픽셀은 쓰지 않고, 게시글 본문 이미지(og:image)만 씁니다.
+def sniff_image(data: bytes) -> str:
+    """매직바이트로 실제 이미지 형식을 판별해 확장자를 돌려줍니다 (아니면 '')."""
+    if data[:3] == b"\xff\xd8\xff":
+        return "jpg"
+    if data[:8] == b"\x89PNG\r\n\x1a\n":
+        return "png"
+    if data[:6] in (b"GIF87a", b"GIF89a"):
+        return "gif"
+    if data[:4] == b"RIFF" and data[8:12] == b"WEBP":
+        return "webp"
+    head = data[:600].lstrip().lower()
+    if head.startswith(b"<svg") or (head.startswith(b"<?xml") and b"<svg" in data[:2000].lower()):
+        return "svg"
+    return ""
+
+
+def is_content_image_url(url: str) -> bool:
+    """게시글 본문 상품 이미지로 볼 수 있는 URL 인지 (로고·아이콘·배너·트래킹 제외)."""
+    u = (url or "").strip()
+    if not u.lower().startswith(("http://", "https://")):
+        return False
+    low = u.lower().split("?")[0].split("#")[0]
+    return not any(part in low for part in IMG_SKIP_PARTS)
+
+
+def abs_image_url(src: str, base_url: str) -> str:
+    s = htmllib.unescape((src or "").strip())
+    if not s or s.startswith("data:"):
+        return ""
+    if s.startswith("//"):
+        return "https:" + s
+    if s.startswith(("http://", "https://")):
+        return s
+    if s.startswith("/"):
+        return urllib.parse.urljoin(base_url, s)
+    return ""
+
+
+def image_candidates(raw: str, base_url: str, source_key: str) -> list[str]:
+    """상세 페이지 HTML → 본문 이미지 후보 URL (og:image 우선, 그다음 본문 첫 이미지들)."""
+    cands: list[str] = []
+    og = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)["\']', raw, re.I) or re.search(
+        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']', raw, re.I
+    )
+    if og:
+        cands.append(abs_image_url(og.group(1), base_url))
+
+    body = ""
+    if source_key == "dealbada":
+        m = re.search(r'<div id="bo_v_con">(.*?)<!-- 본문 내용 끝', raw, re.S)
+        body = m.group(1) if m else ""
+    elif source_key == "clien":
+        i = raw.find('class="post_article')
+        if i > 0:
+            j = raw.find('class="post_comment', i)
+            body = raw[i : j if j > 0 else i + 200_000]
+    if body:
+        for m in re.finditer(r'<img[^>]+src=["\']([^"\']+)["\']', body, re.I):
+            u = abs_image_url(m.group(1), base_url)
+            if u:
+                cands.append(u)
+
+    out: list[str] = []
+    for u in cands:
+        if u and u not in out and is_content_image_url(u):
+            out.append(u)
+    return out
+
+
+def save_thumbnail(data: bytes, ext: str, item_id: str) -> str:
+    """이미지를 420px 이하 썸네일로 img/{id}.jpg 로 저장하고 상대경로를 돌려줍니다.
+
+    Pillow 가 있으면 가볍게 줄여 저장하고, 없으면(표준 라이브러리만 있는 환경)
+    원본이 500KB 이하일 때만 그대로 저장합니다. 확장자는 실제 저장 형식과 맞춥니다.
+    """
+    IMG_DIR.mkdir(parents=True, exist_ok=True)
+    try:
+        from PIL import Image  # 선택 의존성 — 없어도 동작해야 함
+    except ImportError:
+        if len(data) > 500_000:
+            raise ValueError("Pillow 없음 · 원본 500KB 초과")
+        dest = IMG_DIR / f"{item_id}.{ext}"
+        dest.write_bytes(data)
+        return f"img/{dest.name}"
+
+    import io
+
+    dest = IMG_DIR / f"{item_id}.jpg"
+    with Image.open(io.BytesIO(data)) as src:
+        src.load()
+        if src.width < 140 or src.height < 100:
+            raise ValueError(f"너무 작은 이미지 {src.width}x{src.height}")
+        if src.mode in ("RGBA", "LA", "P"):
+            rgba = src.convert("RGBA")
+            im = Image.new("RGB", rgba.size, (255, 255, 255))
+            im.paste(rgba, mask=rgba.split()[-1])
+        else:
+            im = src.convert("RGB")
+    im.thumbnail((IMG_THUMB_PX, IMG_THUMB_PX), Image.LANCZOS)
+    im.save(dest, "JPEG", quality=82, optimize=True, progressive=True)
+    if dest.stat().st_size > IMG_MAX_BYTES:
+        dest.unlink()
+        raise ValueError("썸네일이 5MB 초과")
+    return f"img/{dest.name}"
+
+
+def previous_images() -> dict[str, tuple[str, str]]:
+    """직전 data.json 에서 이미 받아둔 썸네일 (id → (image, image_url)). 재다운로드를 줄입니다."""
+    if not DATA_JSON.exists():
+        return {}
+    try:
+        prev = json.loads(DATA_JSON.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    out: dict[str, tuple[str, str]] = {}
+    for it in prev.get("items", []):
+        img = it.get("image") or ""
+        if img and (BASE_DIR / img).exists():
+            out[it.get("id", "")] = (img, it.get("image_url", ""))
+    return out
+
+
+def fetch_hotdeal_image(it: dict) -> tuple[str, str]:
+    """핫딜 상세 페이지에서 본문 이미지를 찾아 썸네일로 저장 → (상대경로, 원본 URL)."""
+    url = it.get("url", "")
+    if not url:
+        return "", ""
+    try:
+        raw = http_get(url)
+    except Exception:
+        return "", ""
+    for cand in image_candidates(raw, url, it.get("source_key", ""))[:3]:
+        try:
+            data, ctype = http_get_bytes(cand, referer=url)
+        except Exception:
+            continue
+        ext = sniff_image(data)
+        if ext not in ALLOWED_IMG_EXT or len(data) < IMG_MIN_BYTES:
+            continue
+        try:
+            return save_thumbnail(data, ext, it["id"]), cand
+        except Exception:
+            continue
+    return "", ""
+
+
+def collect_images(items: list[dict], quiet: bool = False, limit: int = IMG_THUMB_TARGET) -> dict:
+    """핫딜 항목에 썸네일을 붙이고, 목록에서 빠진 옛 이미지 파일을 정리합니다.
+
+    img/ 파일 수 상한(IMG_MAX_FILES=80)을 절대 넘기지 않도록 썸네일은 최신·인기(댓글)순
+    상위 limit(기본 60)건에만 붙입니다. 나머지 핫딜은 이미지 없이 카드로만 표시됩니다.
+    """
+    prev = previous_images()
+    hot = [it for it in items if is_hotdeal(it)]
+    ranked = sorted(
+        hot,
+        key=lambda it: (
+            it.get("posted") or "",
+            int(it.get("comments") or 0),
+            1 if it.get("category") == "hotdeal_baby" else 0,
+        ),
+        reverse=True,
+    )
+    targets = ranked[: max(0, min(limit, IMG_MAX_FILES))]
+    reused = new = 0
+    for it in targets:
+        cached = prev.get(it.get("id"))
+        if cached:
+            it["image"], it["image_url"] = cached[0], cached[1]
+            reused += 1
+            continue
+        rel, src = fetch_hotdeal_image(it)
+        if rel:
+            it["image"], it["image_url"] = rel, src
+            new += 1
+        time.sleep(0.4)  # 연속 요청으로 사이트에 부담 주지 않음
+
+    keep = {Path(it["image"]).name for it in items if it.get("image")}
+    removed = 0
+    if IMG_DIR.exists():
+        for f in IMG_DIR.iterdir():
+            if f.is_file() and f.name not in keep:
+                try:
+                    f.unlink()
+                    removed += 1
+                except OSError:
+                    pass
+    stats = {
+        "hotdeals_total": len(hot),
+        "hotdeals": len(targets),
+        "with_image": sum(1 for it in targets if it.get("image")),
+        "new": new,
+        "reused": reused,
+        "removed": removed,
+        "files": len(list(IMG_DIR.glob("*"))) if IMG_DIR.exists() else 0,
+    }
+    if not quiet and stats["hotdeals"]:
+        cap_note = (
+            f" (썸네일은 최신·인기순 상위 {IMG_THUMB_TARGET}건까지만)"
+            if len(hot) > len(targets)
+            else ""
+        )
+        print(
+            f"[이미지] 핫딜 {len(hot)}건 중 {stats['with_image']}건 썸네일 "
+            f"(신규 {new} · 재사용 {reused}) · 옛 파일 정리 {removed}개 · img/ {stats['files']}개{cap_note}"
+        )
+    return stats
+
+
+def http_get(url: str, timeout: int = TIMEOUT) -> str:
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": UA,
+            "Accept": "text/html,application/xhtml+xml,application/xml,text/xml;q=0.9,*/*;q=0.8",
+            "Accept-Language": "ko-KR,ko;q=0.9,en;q=0.5",
+            "Accept-Encoding": "identity",
+        },
+    )
+    ctx = ssl.create_default_context()
+    with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
+        if resp.headers.get("Content-Encoding", "identity") not in ("identity", ""):
+            raise ValueError(f"unsupported encoding: {resp.headers.get('Content-Encoding')}")
+        return resp.read(3_000_000).decode("utf-8", "replace")
+
+
+# ------------------------------------------------------------------ 소스 1: 딜바다
+def collect_dealbada(pages: int = 8, max_age_days: int = HOTDEAL_MAX_AGE_DAYS) -> tuple[list[dict], str]:
+    """딜바다 국내핫딜·이건어때·해외핫딜을 pages 페이지까지 훑고, 2주 지난 글은 버립니다.
+
+    게시판이 한산한 날에는 목록이 오래된 글로 이어지므로, 한 페이지가 통째로
+    기간 밖이면 그 게시판은 거기서 멈춥니다(불필요한 요청을 줄입니다).
+    """
+    items: list[dict] = []
+    today = now_kst()
+    cutoff = (today - timedelta(days=max_age_days)).strftime("%Y-%m-%d")
+    boards = (
+        ("deal_domestic", "국내핫딜"),
+        ("deal_domestic_minor", "이건어때"),
+        ("deal_oversea", "해외핫딜"),
+    )
+    scanned = 0
+    for bo_table, board_label in boards:
+        for page in range(1, pages + 1):
+            url = f"https://www.dealbada.com/bbs/board.php?bo_table={bo_table}&page={page}"
+            try:
+                raw = http_get(url)
+            except Exception:
+                if page == 1 and bo_table == "deal_domestic":
+                    raise
+                break
+            if "bo_table=" + bo_table not in raw:
+                break
+            scanned += 1
+            page_newest = ""
+            page_kept = 0
+            for row in re.split(r"<tr class=", raw)[1:]:
+                m = re.search(
+                    r"bo_table=" + bo_table + r"&amp;wr_id=(\d+)&page=\d+\"[^>]*>\s*"
+                    r"(?:<[^>]+>\s*)*([^<]{2,200}?)\s*</a>",
+                    row,
+                    re.S,
+                )
+                if not m:
+                    continue
+                wr_id, title = m.group(1), norm(m.group(2))
+                if not title or title.startswith("딜바다 핫딜 게시판"):
+                    continue
+                date_cell = re.search(r'<td class="td_date">([^<]+)</td>', row)
+                posted = parse_day(date_cell.group(1) if date_cell else "", today)
+                if posted and posted > page_newest:
+                    page_newest = posted
+                if posted and posted < cutoff:
+                    continue
+                keywords, tier = deal_match(title)
+                if not keywords:
+                    continue
+                page_kept += 1
+                cate = re.search(r'class="bo_cate_link">([^<]+)<', row)
+                cmt = re.search(r'class="cnt_cmt">(\d+)</span>', row)
+                items.append(
+                    {
+                        "id": f"hot-dealbada-{wr_id}",
+                        "category": deal_category(tier),
+                        "tier": tier,
+                        "sub": "육아" if tier == "baby" else "생필품",
+                        "title": title,
+                        "summary": "",
+                        "price": extract_price(title),
+                        "source": "딜바다",
+                        "source_key": "dealbada",
+                        "url": f"https://www.dealbada.com/bbs/board.php?bo_table={bo_table}&wr_id={wr_id}",
+                        "board": norm(cate.group(1)) if cate else board_label,
+                        "posted": posted,
+                        "comments": int(cmt.group(1)) if cmt else 0,
+                        "matched": keywords[:3],
+                        "tags": extract_tags(title),
+                    }
+                )
+            if page_newest and page_newest < cutoff:
+                break  # 이 페이지가 전부 기간 밖 → 다음 게시판으로
+            time.sleep(0.4)  # 과도한 연속 요청 방지
+    return items, f"국내·이건어때·해외핫딜 {scanned}페이지(최근 {max_age_days}일)"
+
+
+# ------------------------------------------------------------------ 소스 2: 클리앙
+def collect_clien(pages: int = 10, max_age_days: int = HOTDEAL_MAX_AGE_DAYS) -> tuple[list[dict], str]:
+    items: list[dict] = []
+    today = now_kst()
+    cutoff = (today - timedelta(days=max_age_days)).strftime("%Y-%m-%d")
+    scanned = 0
+    for page in range(0, pages):
+        url = "https://www.clien.net/service/board/jirum" + (f"?&po={page}" if page else "")
+        raw = http_get(url)
+        if 'class="list_item' not in raw:
+            raise ValueError("차단되었거나 목록 구조가 바뀜")
+        scanned += 1
+        page_newest = ""
+        for block in re.split(r'<div class="list_item', raw)[1:]:
+            # 제목은 <span class="list_subject" title="...">, 링크는 그 안의 <a href="/service/board/jirum/{id}">
+            subj = re.search(r'<span class="list_subject"[^>]*title="([^"]*)"', block)
+            link = re.search(r'<a href="(/service/board/jirum/(\d+)[^"]*)"', block)
+            if not subj or not link:
+                continue
+            title = norm(subj.group(1))
+            ts = re.search(r'<span class="timestamp">([^<]+)</span>', block)
+            posted = parse_day(ts.group(1) if ts else "", today)
+            if posted and posted > page_newest:
+                page_newest = posted
+            if posted and posted < cutoff:
+                continue
+            keywords, tier = deal_match(title)
+            if not keywords:
+                continue
+            hit = re.search(r'<span class="hit">([^<]+)</span>', block)
+            items.append(
+                {
+                    "id": f"hot-clien-{link.group(2)}",
+                    "category": deal_category(tier),
+                    "tier": tier,
+                    "sub": "육아" if tier == "baby" else "생필품",
+                    "title": title,
+                    "summary": "",
+                    "price": extract_price(title),
+                    "source": "클리앙",
+                    "source_key": "clien",
+                    "url": "https://www.clien.net" + htmllib.unescape(link.group(1)).split("?")[0],
+                    "board": "알뜰구매",
+                    "posted": posted,
+                    "comments": 0,
+                    "matched": keywords[:3],
+                    "tags": extract_tags(title),
+                    "views": norm(hit.group(1)) if hit else "",
+                }
+            )
+        if page_newest and page_newest < cutoff:
+            break
+        time.sleep(0.4)
+    return items, f"{scanned}페이지(최근 {max_age_days}일)"
+
+
+# ------------------------------------------------------------------ 소스 3: 뽐뿌 RSS
+def collect_ppomppu() -> tuple[list[dict], str]:
+    raw = http_get("https://www.ppomppu.co.kr/rss.php?id=ppomppu")
+    if not raw.strip():
+        raise ValueError("빈 응답(서버가 RSS 본문을 주지 않음)")
+    root = ET.fromstring(raw)
+    items: list[dict] = []
+    today = now_kst()
+    cutoff = (today - timedelta(days=HOTDEAL_MAX_AGE_DAYS)).strftime("%Y-%m-%d")
+    for node in root.findall(".//item"):
+        title = norm(node.findtext("title") or "")
+        link = (node.findtext("link") or "").strip()
+        posted = parse_day((node.findtext("pubDate") or "").strip(), today)
+        if not title or not link:
+            continue
+        if posted and posted < cutoff:
+            continue
+        keywords, tier = deal_match(title)
+        if not keywords:
+            continue
+        no = re.search(r"no=(\d+)", link)
+        items.append(
+            {
+                "id": f"hot-ppomppu-{no.group(1) if no else abs(hash(link))}",
+                "category": deal_category(tier),
+                "tier": tier,
+                "sub": "육아" if tier == "baby" else "생필품",
+                "title": title,
+                "summary": "",
+                "price": extract_price(title),
+                "source": "뽐뿌",
+                "source_key": "ppomppu",
+                "url": link.replace("http://", "https://", 1),
+                "board": "뽐뿌게시판",
+                "posted": posted,
+                "comments": 0,
+                "matched": keywords[:3],
+                "tags": extract_tags(title),
+            }
+        )
+    return items, "RSS"
+
+
+# ------------------------------------------------------------------ 소스 4·5: 아이사랑 게시판
+def parse_childcare_board(raw: str, today: datetime | None = None) -> list[dict]:
+    today = today or now_kst()
+    out: list[dict] = []
+    for chunk in raw.split('onclick="jsView(')[1:]:
+        seq_m = re.search(r"'(\d{4,5})',\s*'(\d{8,20})'", chunk)
+        if not seq_m:
+            continue
+        title_m = re.search(r'return false;">\s*(?:<[^>]+>\s*)*([^<]{2,200}?)\s*</a>', chunk, re.S)
+        if not title_m:
+            continue
+        title = norm(title_m.group(1))
+        date_m = re.search(r"(\d{4}-\d{2}-\d{2})", chunk)
+        summary_m = re.search(r'<div id="titleSummary\d+" class="tx_blue_s">(.*?)</div>', chunk, re.S)
+        out.append(
+            {
+                "seq": seq_m.group(2),
+                "bbs": seq_m.group(1),
+                "title": title,
+                "summary": norm(strip_tags(summary_m.group(1))) if summary_m else "",
+                "posted": parse_day(date_m.group(1) if date_m else "", today),
+            }
+        )
+    return out
+
+
+def collect_local_benefits() -> tuple[list[dict], str]:
+    raw = http_get("https://www.childcare.go.kr/?menuno=279")
+    if 'jsView(' not in raw:
+        raise ValueError("게시판 구조가 바뀌었거나 접속이 제한됨")
+    items: list[dict] = []
+    for row in parse_childcare_board(raw):
+        title = row["title"]
+        if "공지" in title or "업데이트 완료" in title:
+            continue
+        m = re.match(r"^(.*?)\s*(출산지원금|출산장려금)$", title)
+        if not m:
+            continue
+        region = m.group(1).strip()
+        items.append(
+            {
+                "id": f"benefit-local-{row['seq']}",
+                "category": "benefit",
+                "sub": "지자체",
+                "title": title,
+                "region": region,
+                "summary": row["summary"],
+                "amount": "",
+                "source": "아이사랑(보건복지부)",
+                "source_key": "childcare",
+                "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal="
+                + urllib.parse.quote(region),
+                "apply_url": "",
+                "posted": row["posted"],
+                "tags": ["지자체", "출산지원금"],
+            }
+        )
+    return items, "지자체 출산지원금 게시판"
+
+
+def collect_policy_news() -> tuple[list[dict], str]:
+    raw = http_get("https://www.childcare.go.kr/?menuno=327")
+    if 'jsView(' not in raw:
+        raise ValueError("게시판 구조가 바뀌었거나 접속이 제한됨")
+    items: list[dict] = []
+    for row in parse_childcare_board(raw):
+        title = row["title"]
+        if not news_match(title + " " + row["summary"]):
+            continue
+        items.append(
+            {
+                "id": f"benefit-news-{row['seq']}",
+                "category": "benefit",
+                "sub": "정책·소식",
+                "title": title,
+                "summary": row["summary"],
+                "amount": "",
+                "source": "아이사랑 정책뉴스",
+                "source_key": "childcare_news",
+                "url": "https://www.childcare.go.kr/?menuno=327",
+                "apply_url": "",
+                "posted": row["posted"],
+                "tags": ["정책", "소식"],
+            }
+        )
+    return items, "정책뉴스"
+
+
+# ------------------------------------------------------------------ 소스 6: 딸깍
+def collect_ddalkak() -> tuple[list[dict], str]:
+    raw = http_get("https://ddalkak.work/agent.md")
+    if "###" not in raw:
+        raise ValueError("문서 형식이 바뀜")
+    section_marks = [(m.start(), m.group(1).strip()) for m in re.finditer(r"^##\s+(.+?)\s*$", raw, re.M)]
+    today = now_kst()
+    items: list[dict] = []
+    for idx, (pos, name) in enumerate(section_marks):
+        if name.startswith("자동 응모 금지"):  # 사이트가 금지한 구역은 수집하지 않음
+            continue
+        end = section_marks[idx + 1][0] if idx + 1 < len(section_marks) else len(raw)
+        body = raw[pos:end]
+        hits = list(re.finditer(r"^###\s+(?:\d+\.\s*)?(.+?)\s*$", body, re.M))
+        for j, m in enumerate(hits):
+            start = m.end()
+            stop = hits[j + 1].start() if j + 1 < len(hits) else len(body)
+            chunk = body[start:stop]
+            fields: dict[str, str] = {}
+            for line in chunk.splitlines():
+                fm = re.match(r"^-\s*([^:]+):\s*(.*)$", line.strip())
+                if fm:
+                    fields[fm.group(1).strip()] = fm.group(2).strip()
+            head = m.group(1).strip()
+            hm = re.match(r"^(.*?)\s*\(([^()]*)\)\s*$", head)
+            title = hm.group(1).strip() if hm else head
+            host = hm.group(2).strip() if hm else ""
+            prize = fields.get("경품", "")
+            if not event_match(f"{title} {prize} {host}"):
+                continue
+            deadline_raw = re.sub(r"\s*\(.*?\)\s*$", "", fields.get("마감", ""))
+            deadline = parse_day(deadline_raw, today)
+            url = fields.get("이벤트 페이지", "")
+            items.append(
+                {
+                    "id": "event-ddalkak-" + (url.rstrip("/").split("/")[-1] if url else f"{idx}-{j}"),
+                    "category": "event",
+                    "title": title,
+                    "summary": fields.get("조건", ""),
+                    "prize": prize,
+                    "host": host,
+                    "source": "딸깍",
+                    "source_key": "ddalkak",
+                    "url": url,
+                    "deadline": deadline,
+                    "posted": "",
+                    "tags": ["딸깍"],
+                    "needs_login": "로그인 불필요" not in fields.get("조건", ""),
+                }
+            )
+    return items, "agent.md"
+
+
+# ------------------------------------------------------------------ 조립
+def load_seed_benefits() -> list[dict]:
+    if not BENEFITS_SEED.exists():
+        return []
+    seed = json.loads(BENEFITS_SEED.read_text(encoding="utf-8"))
+    items = []
+    for e in seed.get("items", []):
+        items.append(
+            {
+                "id": e["id"],
+                "category": "benefit",
+                "sub": "전국",
+                "title": e["title"],
+                "summary": e.get("note", ""),
+                "amount": e.get("amount", ""),
+                "target": e.get("target", ""),
+                "how": e.get("how", ""),
+                "source": e.get("source_name", ""),
+                "source_key": "seed",
+                "url": e.get("url", ""),
+                "apply_url": e.get("apply_url", ""),
+                "posted": "",
+                "basis": e.get("basis", ""),
+                "verified_at": e.get("verified_at", ""),
+                "priority": e.get("priority", 99),
+                "tags": e.get("tags", []),
+            }
+        )
+    return items
+
+
+def load_places() -> tuple[list[dict], list[dict], str]:
+    """places_seed.json → 페이지용 장소 목록. 좌표·주소가 없는 항목은 버립니다."""
+    if not PLACES_SEED.exists():
+        return [], [], ""
+    seed = json.loads(PLACES_SEED.read_text(encoding="utf-8"))
+    regions = seed.get("regions", [])
+    label_of = {r["code"]: r["label"] for r in regions}
+    items: list[dict] = []
+    for p in seed.get("items", []):
+        if not p.get("lat") or not p.get("lng") or not p.get("address") or not p.get("name"):
+            continue
+        items.append(
+            {
+                "id": p["id"],
+                "category": "place",
+                "name": p["name"],
+                "title": p["name"],
+                "region": p.get("region", ""),
+                "region_label": label_of.get(p.get("region", ""), p.get("region", "")),
+                "city": p.get("city", ""),
+                "address": p.get("address", ""),
+                "lat": float(p["lat"]),
+                "lng": float(p["lng"]),
+                "hours": p.get("hours", ""),
+                "closed": p.get("closed", ""),
+                "fee": p.get("fee", ""),
+                "age": p.get("age", ""),
+                "indoor": bool(p.get("indoor")),
+                "tags": p.get("tags", []),
+                "url": p.get("url", ""),
+                "verified_at": p.get("verified_at", ""),
+            }
+        )
+    return items, regions, seed.get("updated_at", "")
+
+
+def dedupe(items: list[dict]) -> list[dict]:
+    seen: set[str] = set()
+    out: list[dict] = []
+    for it in items:
+        key = re.sub(r"[\s\[\](){}·,\-~/]+", "", it["title"]).lower()[:40]
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append(it)
+    return out
+
+
+def run(args) -> int:
+    started = now_kst()
+    sources: list[dict] = []
+    all_items: list[dict] = []
+
+    jobs = [
+        ("dealbada", "딜바다 국내·이건어때·해외핫딜", lambda: collect_dealbada(args.dealbada_pages)),
+        ("clien", "클리앙 알뜰구매", lambda: collect_clien(args.clien_pages)),
+        ("ppomppu", "뽐뿌 RSS", collect_ppomppu),
+        ("childcare", "아이사랑 지자체 출산지원금", collect_local_benefits),
+        ("childcare_news", "아이사랑 정책뉴스", collect_policy_news),
+        ("ddalkak", "딸깍", collect_ddalkak),
+    ]
+
+    for idx, (key, label, fn) in enumerate(jobs, start=1):
+        t0 = time.time()
+        try:
+            items, note = fn()
+            ms = int((time.time() - t0) * 1000)
+            all_items.extend(items)
+            sources.append(
+                {"key": key, "label": label, "ok": True, "items": len(items), "note": note, "ms": ms}
+            )
+            if not args.quiet:
+                print(f"[{idx}/{len(jobs)}] {label:<26} ok   매칭 {len(items):>2}건  ({ms}ms)")
+        except Exception as err:  # 소스 하나가 죽어도 나머지는 계속
+            ms = int((time.time() - t0) * 1000)
+            sources.append(
+                {"key": key, "label": label, "ok": False, "items": 0, "note": f"{type(err).__name__}: {err}", "ms": ms}
+            )
+            if not args.quiet:
+                print(f"[{idx}/{len(jobs)}] {label:<26} FAIL {type(err).__name__}: {err}")
+
+    seed_items = load_seed_benefits()
+    all_items.extend(seed_items)
+
+    # 마감 지난 이벤트는 내림
+    today = now_kst()
+    for it in all_items:
+        if it.get("deadline"):
+            it["days_left"] = days_left(it["deadline"], today)
+            it["dday"] = dday_label(it["days_left"])
+    all_items = [it for it in all_items if it.get("days_left") is None or it["days_left"] >= 0]
+
+    # 오래된 핫딜 정리 (딜이 끝났을 가능성이 높은 글)
+    cutoff = (today - timedelta(days=HOTDEAL_MAX_AGE_DAYS)).strftime("%Y-%m-%d")
+    all_items = [
+        it
+        for it in all_items
+        if not (is_hotdeal(it) and it.get("posted") and it["posted"] < cutoff)
+    ]
+    all_items = dedupe(all_items)
+
+    # 정렬: 최신순으로 한 번 정렬한 뒤, 지원금 → 육아 핫딜 → 생필품 핫딜 → 이벤트 순서로 안정 정렬
+    all_items.sort(key=lambda it: it.get("posted") or "", reverse=True)
+    all_items.sort(
+        key=lambda it: (
+            CAT_ORDER.get(it["category"], 9),
+            it.get("priority", 99) if it["category"] == "benefit" else 0,
+        )
+    )
+
+    # 썸네일 수집 — 정렬이 끝난 뒤라 목록에 남은 핫딜만 받고, 빠진 딜의 옛 파일은 지웁니다
+    for it in all_items:
+        it.setdefault("image", "")
+        it.setdefault("image_url", "")
+    image_stats = {"hotdeals": 0, "with_image": 0, "new": 0, "reused": 0, "removed": 0, "files": 0}
+    if not args.no_images:
+        image_stats = collect_images(all_items, args.quiet)
+
+    places, place_regions, places_updated = load_places()
+
+    hotdeals = [i for i in all_items if is_hotdeal(i)]
+    baby_deals = [i for i in hotdeals if i["category"] == "hotdeal_baby"]
+    living_deals = [i for i in hotdeals if i["category"] == "hotdeal_living"]
+    counts = {
+        "total": len(all_items),
+        "benefit": sum(1 for i in all_items if i["category"] == "benefit"),
+        "hotdeal_baby": len(baby_deals),
+        "hotdeal_living": len(living_deals),
+        "hotdeal": len(hotdeals),
+        "hotdeal_image": sum(1 for i in hotdeals if i.get("image")),
+        "event": sum(1 for i in all_items if i["category"] == "event"),
+        "place": len(places),
+    }
+
+    ok_count = sum(1 for s in sources if s["ok"])
+    payload = {
+        "service": {
+            "name": "육아살림",
+            "tagline": "육아 지원금 · 육아 핫딜 · 생필품 핫딜 · 아이와 갈만한 곳을 한 곳에",
+            "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
+            "place_disclaimer": "장소의 운영시간·요금은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 방문 전에 공식 누리집에서 다시 확인하세요.",
+        },
+        "generated_at": started.isoformat(timespec="seconds"),
+        "generated_label": started.strftime("%Y-%m-%d %H:%M"),
+        "counts": counts,
+        "sources": sources,
+        "sources_ok": ok_count,
+        "sources_total": len(sources),
+        "places_updated": places_updated,
+        "place_regions": place_regions,
+        "images": image_stats,
+        "items": all_items,
+        "places": places,
+    }
+
+    if args.check_benefits:
+        checked = []
+        urls = sorted({i["url"] for i in seed_items if i.get("url")})
+        for u in urls:
+            t0 = time.time()
+            try:
+                http_get(u, timeout=15)
+                checked.append({"url": u, "ok": True, "ms": int((time.time() - t0) * 1000)})
+            except Exception as err:
+                checked.append({"url": u, "ok": False, "error": str(err)})
+            time.sleep(0.5)
+        payload["benefit_source_check"] = checked
+        if not args.quiet:
+            for c in checked:
+                print(("  출처 ok   " if c["ok"] else "  출처 FAIL ") + c["url"][:90])
+
+    DATA_JSON.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+    if not args.quiet:
+        print(f"\n저장: {DATA_JSON.relative_to(BASE_DIR.parent.parent)}  ({counts['total']}건 + 장소 {counts['place']}곳)")
+
+    if not args.no_html:
+        inject_into_html(payload, args.quiet)
+
+    ok = ok_count > 0
+    if not args.quiet:
+        print(
+            f"소스 성공 {ok_count}/{len(sources)} · 지원금 {counts['benefit']} · "
+            f"핫딜 {counts['hotdeal']}(육아 {counts['hotdeal_baby']} · 생필품 {counts['hotdeal_living']} · "
+            f"썸네일 {counts['hotdeal_image']}) · 이벤트 {counts['event']} · 장소 {counts['place']}"
+        )
+    return 0 if ok else 2
+
+
+def inject_into_html(payload: dict, quiet: bool = False) -> None:
+    if not INDEX_HTML.exists():
+        if not quiet:
+            print("index.html 이 없어 내장 데이터 갱신은 건너뜁니다.")
+        return
+    html_text = INDEX_HTML.read_text(encoding="utf-8")
+    blob = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    pattern = re.compile(r"(/\*__DATA_BEGIN__\*/)(.*?)(/\*__DATA_END__\*/)", re.S)
+    if not pattern.search(html_text):
+        if not quiet:
+            print("index.html 에 데이터 마커가 없어 건너뜁니다.")
+        return
+    new_text = pattern.sub(lambda m: m.group(1) + blob + m.group(3), html_text, count=1)
+    INDEX_HTML.write_text(new_text, encoding="utf-8")
+    if not quiet:
+        print(f"index.html 내장 데이터 갱신 완료 ({len(blob):,} bytes)")
+
+
+def main() -> int:
+    p = argparse.ArgumentParser(description="육아살림 데이터 수집기 (표준 라이브러리만 사용)")
+    p.add_argument("--out", default=None, help="data.json 경로 변경")
+    p.add_argument("--no-html", action="store_true", help="index.html 내장 데이터는 건드리지 않음")
+    p.add_argument("--check-benefits", action="store_true", help="지원금 출처 URL 접속 확인")
+    p.add_argument("--dealbada-pages", type=int, default=12)
+    p.add_argument("--clien-pages", type=int, default=10)
+    p.add_argument("--no-images", action="store_true", help="핫딜 썸네일 수집을 건너뜀")
+    p.add_argument("--quiet", action="store_true")
+    args = p.parse_args()
+    if args.out:
+        global DATA_JSON
+        DATA_JSON = Path(args.out)
+    try:
+        return run(args)
+    except KeyboardInterrupt:
+        return 130
+
+
+if __name__ == "__main__":
+    sys.exit(main())
