@@ -1367,6 +1367,10 @@ def load_places() -> tuple[list[dict], list[dict], str]:
         image = str(p.get("image") or "").strip()
         if image and ("://" in image or ".." in image or not (BASE_DIR / image).exists()):
             image = ""  # 파일이 없거나 외부 주소면 쓰지 않음
+        # 공식 대표 이미지(외부 URL) — 웹페이지가 <img src>로 직접 불러옵니다.
+        #   미니앱은 외부 이미지를 막으므로, 로컬 사진(image)이 있으면 그쪽이 우선 표시됩니다.
+        image_url = sanitize_url(str(p.get("image_url") or "").strip())
+        image_source = norm(str(p.get("image_source") or ""))[:90] if image_url else ""
         items.append(
             {
                 "id": p["id"],
@@ -1400,6 +1404,8 @@ def load_places() -> tuple[list[dict], list[dict], str]:
                 "note": p.get("note", ""),
                 "image": image,
                 "image_credit": p.get("image_credit", "") if image else "",
+                "image_url": image_url,
+                "image_source": image_source,
                 "verified_at": p.get("verified_at", ""),
             }
         )
@@ -1809,6 +1815,8 @@ def run(args) -> int:
         "place_festival": sum(1 for p in places if p.get("kind") == "축제"),
         "place_ticket": sum(1 for p in places if p.get("ticket_url")),
         "place_image": sum(1 for p in places if p.get("image")),
+        "place_image_url": sum(1 for p in places if p.get("image_url")),
+        "place_image_any": sum(1 for p in places if p.get("image_url") or p.get("image")),
         "place_image_files": place_img_count,
     }
 

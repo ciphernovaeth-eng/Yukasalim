@@ -5,14 +5,14 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-15T17:33:30+09:00",
- "generated_label": "2026-12-15 17:33",
+ "generated_at": "2026-12-15T18:57:38+09:00",
+ "generated_label": "2026-12-15 18:57",
  "counts": {
-  "total": 117,
+  "total": 118,
   "benefit": 37,
   "hotdeal_baby": 16,
-  "hotdeal_living": 52,
-  "hotdeal": 68,
+  "hotdeal_living": 53,
+  "hotdeal": 69,
   "hotdeal_coupang": 16,
   "hotdeal_image": 49,
   "hotdeal_preserved": 0,
@@ -29,6 +29,8 @@
   "place_festival": 9,
   "place_ticket": 10,
   "place_image": 10,
+  "place_image_url": 53,
+  "place_image_any": 53,
   "place_image_files": 10
  },
  "sources": [
@@ -36,9 +38,9 @@
    "key": "dealbada",
    "label": "딜바다 국내·이건어때·해외핫딜",
    "ok": true,
-   "items": 50,
+   "items": 51,
    "note": "국내·이건어때·해외핫딜 16페이지(최근 14일)",
-   "ms": 64327
+   "ms": 154987
   },
   {
    "key": "clien",
@@ -46,7 +48,7 @@
    "ok": true,
    "items": 0,
    "note": "3페이지(최근 14일)",
-   "ms": 2524
+   "ms": 2732
   },
   {
    "key": "ppomppu",
@@ -54,7 +56,7 @@
    "ok": false,
    "items": 0,
    "note": "ValueError: 빈 응답(서버가 RSS 본문을 주지 않음)",
-   "ms": 647
+   "ms": 663
   },
   {
    "key": "childcare",
@@ -62,7 +64,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 1633
+   "ms": 1729
   },
   {
    "key": "childcare_news",
@@ -70,7 +72,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 2281
+   "ms": 1985
   },
   {
    "key": "childcare_event",
@@ -78,7 +80,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 34129
+   "ms": 33492
   },
   {
    "key": "childcare_edu",
@@ -86,7 +88,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 3786
+   "ms": 3800
   },
   {
    "key": "ddalkak",
@@ -94,7 +96,7 @@
    "ok": true,
    "items": 2,
    "note": "agent.md",
-   "ms": 111
+   "ms": 106
   },
   {
    "key": "goldbox",
@@ -170,7 +172,7 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 68,
+  "hotdeals_total": 69,
   "hotdeals": 60,
   "with_image": 49,
   "new": 2,
@@ -184,8 +186,8 @@
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 69,
-  "new_hotdeal": 68,
+  "prev_hotdeal": 68,
+  "new_hotdeal": 69,
   "preserved": 0,
   "dropped_old": 0
  },
@@ -687,6 +689,49 @@
    ],
    "image": "img/hot-dealbada-573331.jpg",
    "image_url": "http://cdn.dealbada.com/data/editor/2612/09c1ad5c7719ee777f93b2485fe4e2f2_1797229112_2227.jpg"
+  },
+  {
+   "id": "hot-dealbada-573367",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[쿠팡] 제주 감귤 10kg (9,900원/무료)",
+   "summary": "",
+   "price": "9,900원",
+   "source": "딜바다",
+   "source_key": "dealbada",
+   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573367",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "귤",
+    "감귤"
+   ],
+   "tags": [],
+   "image": "img/hot-dealbada-573367.jpg",
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/ad7747d923a75ce1cd12955bbeebbad5_1797327629_8327.jpg"
+  },
+  {
+   "id": "hot-dealbada-573365",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 필립스 소닉케어 다이아몬드클린 9000 전동칫솔 HX9914/77 (239,000원/무료)",
+   "summary": "",
+   "price": "239,000원",
+   "source": "딜바다",
+   "source_key": "dealbada",
+   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573365",
+   "board": "기타",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "칫솔"
+   ],
+   "tags": [],
+   "image": "img/hot-dealbada-573365.jpg",
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/7586967eab68820b8c075324132b8906_1797323748_7008.jpg"
   },
   {
    "id": "hot-dealbada-573364",
@@ -1695,8 +1740,8 @@
     "영양제",
     "구강"
    ],
-   "image": "img/hot-dealbada-573209.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/cfa5822fe368dbabf1f67b253400e696_1796634053_7434.jpg"
+   "image": "",
+   "image_url": ""
   },
   {
    "id": "hot-dealbada-573207",
@@ -1718,8 +1763,8 @@
    ],
    "tags": [],
    "coupang_partner_url": "https://link.coupang.com/a/jutyeVpzm8",
-   "image": "img/hot-dealbada-573207.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/00af491e2a7731ae26108a8aa5ed0b17_1796633586_852.png"
+   "image": "",
+   "image_url": ""
   },
   {
    "id": "hot-dealbada-573201",
@@ -1830,29 +1875,6 @@
     "티백"
    ],
    "tags": [],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "hot-dealbada-573182",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[톡딜] 초량 기사식당 고추장 제육볶음 1kg X2팩 (19,900원/무료)",
-   "summary": "",
-   "price": "19,900원",
-   "source": "딜바다",
-   "source_key": "dealbada",
-   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573182",
-   "board": "식품/건강",
-   "posted": "2026-12-06",
-   "comments": 0,
-   "matched": [
-    "고추장"
-   ],
-   "tags": [
-    "장류"
-   ],
    "image": "",
    "image_url": ""
   },
@@ -2995,6 +3017,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Children_Museum_06_%2818438886580%29.jpg/1280px-Children_Museum_06_%2818438886580%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image_source": "사진: Republic of Korea from Seoul, Republic o / Wikimedia Commons (CC BY-SA 2.0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -3036,6 +3060,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/%EC%84%9C%EC%9A%B8%EC%83%81%EC%83%81%EB%82%98%EB%9D%BC.jpg/1280px-%EC%84%9C%EC%9A%B8%EC%83%81%EC%83%81%EB%82%98%EB%9D%BC.jpg",
+   "image_source": "사진: KSH1015 / Wikimedia Commons (CC0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -3077,6 +3103,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://www.visitsealife.com/coex-seoul/media/ylodxwnr/2415x990-hp-pc.jpg",
+   "image_source": "씨라이프 코엑스 아쿠아리움 공식 홈페이지",
    "verified_at": "2026-12-15"
   },
   {
@@ -3118,6 +3146,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://access.visitkorea.or.kr/bfvk_img/call?cmd=VIEW&id=d9cdb97c-798f-4230-87c6-3b9d9565eb2b",
+   "image_source": "한국관광공사 열린관광 모두의 여행(KOGL 제1유형)",
    "verified_at": "2026-12-15"
   },
   {
@@ -3159,6 +3189,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Seoul_National_Science_Museum_Oct_2014.JPG/1280px-Seoul_National_Science_Museum_Oct_2014.JPG",
+   "image_source": "사진: User:Piotrus / Wikimedia Commons (CC BY-SA 3.0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -3201,6 +3233,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://access.visitkorea.or.kr/bfvk_img/call?cmd=VIEW&id=6dcc3754-d87c-414f-ade7-261a7fbaa5bc",
+   "image_source": "한국관광공사 열린관광 모두의 여행(KOGL 제1유형)",
    "verified_at": "2026-12-15"
   },
   {
@@ -3243,6 +3277,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=fa24edb1-e210-4bed-998a-fe292c08072a",
+   "image_source": "한국관광공사 대한민국 구석구석(KOGL 제1유형)",
    "verified_at": "2026-12-15"
   },
   {
@@ -3285,6 +3321,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://pub.koreanfolk.co.kr/uploads/poi/20250829_q0zobi___________1_.jpg",
+   "image_source": "한국민속촌 공식 홈페이지",
    "verified_at": "2026-12-15"
   },
   {
@@ -3326,6 +3364,8 @@
    "note": "",
    "image": "img/places/everland.jpg",
    "image_credit": "사진: by Nagyman / Wikimedia Commons (CC BY-SA 2.0)",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/T_Express_Everland_Resort.jpg/1280px-T_Express_Everland_Resort.jpg",
+   "image_source": "사진: Roller Coaster Philosophy, Jeremy Thomps / Wikimedia Commons (Public domain)",
    "verified_at": "2026-12-15"
   },
   {
@@ -3367,6 +3407,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=5a103936-c3dc-4c2e-9954-3c4e93a816c8",
+   "image_source": "한국관광공사 대한민국 구석구석(KOGL 제1유형)",
    "verified_at": "2026-12-15"
   },
   {
@@ -3408,6 +3450,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/20150203%EC%84%9C%EC%9A%B8%EB%8C%80%EA%B3%B5%EC%9B%90183.jpg/1280px-20150203%EC%84%9C%EC%9A%B8%EB%8C%80%EA%B3%B5%EC%9B%90183.jpg",
+   "image_source": "사진: 최광모 / Wikimedia Commons (CC BY-SA 4.0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -3450,6 +3494,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Gwanggyo_Lake_Park%2C_Yeongtong_District.jpg/1280px-Gwanggyo_Lake_Park%2C_Yeongtong_District.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image_source": "사진: Park Areum / Wikimedia Commons (KOGL Type 1)",
    "verified_at": "2026-12-15"
   },
   {
@@ -3492,6 +3538,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=a209f73b-1388-4f04-9fbc-639c2ff0239f",
+   "image_source": "한국관광공사 대한민국 구석구석(KOGL 제1유형)",
    "verified_at": "2026-12-15"
   },
   {
@@ -3533,6 +3581,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://botanic.hscity.go.kr/botanic/common/images/main/main_02.jpg",
+   "image_source": "화성시우리꽃식물원 공식 홈페이지",
    "verified_at": "2026-12-15"
   },
   {
@@ -3575,6 +3625,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://access.visitkorea.or.kr/bfvk_img/call?cmd=VIEW&id=0b42d89b-46a4-47d8-953a-29f0a488523a",
+   "image_source": "한국관광공사 열린관광 모두의 여행(KOGL 제1유형)",
    "verified_at": "2026-12-15"
   },
   {
@@ -3616,6 +3668,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Bifyu_8.jpg/1280px-Bifyu_8.jpg",
+   "image_source": "사진: 문화재청 (공공누리 제1유형) bifyu (a flickr user) / Wikimedia Commons (CC BY-SA 3.0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -3657,6 +3711,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://access.visitkorea.or.kr/bfvk_img/call?cmd=VIEW&id=7f0ac3a6-4926-48dd-8eca-bdc0f313a705",
+   "image_source": "한국관광공사 열린관광 모두의 여행(KOGL 제1유형)",
    "verified_at": "2026-12-15"
   },
   {
@@ -3698,6 +3754,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://access.visitkorea.or.kr/bfvk_img/call?cmd=VIEW&id=8f05904b-3935-4adc-9010-93ce100e1132",
+   "image_source": "한국관광공사 열린관광 모두의 여행(KOGL 제1유형)",
    "verified_at": "2026-12-15"
   },
   {
@@ -3739,6 +3797,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%EA%B5%AD%EB%A6%BD%EC%88%98%EB%AA%A9%EC%9B%90_%EC%88%B2%EC%83%9D%ED%83%9C_%EA%B4%80%EC%B0%B0%EB%A1%9C_%28The_forest_eco-trail_in_the_Korea_National_Arboretum%29.jpg/1280px-%EA%B5%AD%EB%A6%BD%EC%88%98%EB%AA%A9%EC%9B%90_%EC%88%B2%EC%83%9D%ED%83%9C_%EA%B4%80%EC%B0%B0%EB%A1%9C_%28The_forest_eco-trail_in_the_Korea_National_Arboretum%29.jpg",
+   "image_source": "사진: Pulpitara / Wikimedia Commons (CC BY-SA 3.0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -3780,6 +3840,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://www.insiseol.or.kr/culture/icsmuseum/img/contents/greeting3.jpg",
+   "image_source": "인천어린이과학관 공식 홈페이지",
    "verified_at": "2026-12-15"
   },
   {
@@ -3822,6 +3884,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/%EC%9D%B8%EC%B2%9C%EB%8C%80%EA%B3%B5%EC%9B%90%EB%82%A8%EB%AC%B8_2023.jpg/1280px-%EC%9D%B8%EC%B2%9C%EB%8C%80%EA%B3%B5%EC%9B%90%EB%82%A8%EB%AC%B8_2023.jpg",
+   "image_source": "사진: Narubaru7 / Wikimedia Commons (CC BY 4.0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -3863,6 +3927,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Songdo_Central_Park_in_2021.jpg/1280px-Songdo_Central_Park_in_2021.jpg",
+   "image_source": "사진: José Carioca / Wikimedia Commons (CC BY-SA 4.0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -3904,6 +3970,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Animation_Museum_of_South_Korea_02.jpg/1280px-Animation_Museum_of_South_Korea_02.jpg",
+   "image_source": "사진: Twotwo2019 / Wikimedia Commons (CC BY 4.0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -3946,6 +4014,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://gwpa.kr/upload/2026/0122/EMDI1T1RTFA02T1V83H53JIR5Q.jpg",
+   "image_source": "강원특별자치도립화목원 공식 홈페이지",
    "verified_at": "2026-12-15"
   },
   {
@@ -3987,6 +4057,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/National_Science_Museum_2021.jpg/1280px-National_Science_Museum_2021.jpg",
+   "image_source": "사진: Myeongho / Wikimedia Commons (CC BY-SA 3.0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -4028,6 +4100,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Daejeon_Zooland.JPG/1280px-Daejeon_Zooland.JPG",
+   "image_source": "사진: Ryuch / Wikimedia Commons (CC BY-SA 3.0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -4071,6 +4145,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Independence_Hall_of_Korea%28main_hall%29.jpg/1280px-Independence_Hall_of_Korea%28main_hall%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image_source": "사진: NYPD9990 / Wikimedia Commons (CC BY-SA 4.0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -4112,6 +4188,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=283e17d5-abbc-432e-be4e-12ab5f6f718a",
+   "image_source": "한국관광공사 대한민국 구석구석(KOGL 제1유형)",
    "verified_at": "2026-12-15"
   },
   {
@@ -4153,6 +4231,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://access.visitkorea.or.kr/bfvk_img/call?cmd=VIEW&id=a49c9961-0f55-40fe-97ce-3aca78320e0c",
+   "image_source": "한국관광공사 열린관광 모두의 여행(KOGL 제1유형)",
    "verified_at": "2026-12-15"
   },
   {
@@ -4193,6 +4273,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/%EA%B5%AD%EB%A6%BD%EA%B4%91%EC%A3%BC%EA%B3%BC%ED%95%99%EA%B4%80_%EB%B3%B8%EA%B4%80.jpg/1280px-%EA%B5%AD%EB%A6%BD%EA%B4%91%EC%A3%BC%EA%B3%BC%ED%95%99%EA%B4%80_%EB%B3%B8%EA%B4%80.jpg",
+   "image_source": "사진: 이강철 / Wikimedia Commons (CC BY-SA 4.0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -4234,6 +4316,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://access.visitkorea.or.kr/bfvk_img/call?cmd=VIEW&id=c19798ba-395f-4261-8f71-caf082dbb45f",
+   "image_source": "한국관광공사 열린관광 모두의 여행(KOGL 제1유형)",
    "verified_at": "2026-12-15"
   },
   {
@@ -4275,6 +4359,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Hanwha_Aquaplanet_Jeju_Island_Entrance.JPG/1280px-Hanwha_Aquaplanet_Jeju_Island_Entrance.JPG",
+   "image_source": "사진: Camodr25 / Wikimedia Commons (CC BY-SA 4.0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -4316,6 +4402,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Jeju_Aerospace_Museum_Aviation_Hall_20140606-01.JPG/1280px-Jeju_Aerospace_Museum_Aviation_Hall_20140606-01.JPG",
+   "image_source": "사진: Hunini / Wikimedia Commons (CC BY-SA 3.0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -4357,6 +4445,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Jeju_Stone_Park_02.jpg/1280px-Jeju_Stone_Park_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image_source": "사진: Bernard Gagnon / Wikimedia Commons (CC0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -4400,6 +4490,8 @@
    "note": "",
    "image": "img/places/lotteworld-adventure.jpg",
    "image_credit": "사진: kallerna / Wikimedia Commons (CC BY-SA 4.0)",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Khitai7.jpg/1280px-Khitai7.jpg",
+   "image_source": "사진: Khitai (a flickr user) / Wikimedia Commons (CC BY-SA 2.0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -4442,6 +4534,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://access.visitkorea.or.kr/bfvk_img/call?cmd=VIEW&id=49851c3f-9a5c-4b1f-9a8f-a66ebb13c8fe",
+   "image_source": "한국관광공사 열린관광 모두의 여행(KOGL 제1유형)",
    "verified_at": "2026-12-15"
   },
   {
@@ -4484,6 +4578,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "",
+   "image_source": "",
    "verified_at": "2026-12-15"
   },
   {
@@ -4526,6 +4622,8 @@
    "note": "",
    "image": "img/places/seoulland.jpg",
    "image_credit": "사진: Striker9498 / Wikimedia Commons (CC0)",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/2015%EB%85%84_5%EC%9B%94_5%EC%9D%BC_%EC%84%9C%EC%9A%B8%EB%9E%9C%EB%93%9C_%EC%A0%84%EA%B2%BD_DSC09925.jpg/1280px-2015%EB%85%84_5%EC%9B%94_5%EC%9D%BC_%EC%84%9C%EC%9A%B8%EB%9E%9C%EB%93%9C_%EC%A0%84%EA%B2%BD_DSC09925.jpg",
+   "image_source": "사진: 최광모 / Wikimedia Commons (CC0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -4567,6 +4665,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Hanwha_Aqua_Planet_Ilsan_02_%2816312736056%29.jpg/1280px-Hanwha_Aqua_Planet_Ilsan_02_%2816312736056%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image_source": "사진: Republic of Korea from Seoul, Republic o / Wikimedia Commons (CC BY-SA 2.0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -4608,6 +4708,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/20231226_%EB%A0%88%EA%B3%A0%EB%9E%9C%EB%93%9C%EC%BD%94%EB%A6%AC%EC%95%84_%EC%A0%95%EB%AC%B8_%EC%A0%84%EA%B2%BD.jpg/1280px-20231226_%EB%A0%88%EA%B3%A0%EB%9E%9C%EB%93%9C%EC%BD%94%EB%A6%AC%EC%95%84_%EC%A0%95%EB%AC%B8_%EC%A0%84%EA%B2%BD.jpg",
+   "image_source": "사진: YellowTurtle9 / Wikimedia Commons (CC BY 4.0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -4649,6 +4751,8 @@
    "note": "",
    "image": "img/places/aquaplanet-yeosu.jpg",
    "image_credit": "사진: Altostratus / Wikimedia Commons (CC BY-SA 4.0)",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Yeosu_aqua_planet.jpg/1280px-Yeosu_aqua_planet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image_source": "사진: User:Altostratus / Wikimedia Commons (CC BY-SA 4.0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -4690,6 +4794,8 @@
    "note": "",
    "image": "img/places/sealife-busan.jpg",
    "image_credit": "사진: Ryan Bodenstein / Wikimedia Commons (CC BY 2.0)",
+   "image_url": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=855ab5e2-58f4-4bd9-9740-9f32d9f3ceed",
+   "image_source": "한국관광공사 대한민국 구석구석(KOGL 제1유형)",
    "verified_at": "2026-12-15"
   },
   {
@@ -4731,6 +4837,8 @@
    "note": "",
    "image": "img/places/eworld.jpg",
    "image_credit": "사진: Choi2451 / Wikimedia Commons (CC BY-SA 3.0)",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/E_WORLD_in_Daegu_on_April_5th_2013.jpg/1280px-E_WORLD_in_Daegu_on_April_5th_2013.jpg",
+   "image_source": "사진: Choi2451 / Wikimedia Commons (CC BY-SA 3.0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -4773,6 +4881,8 @@
    "note": "",
    "image": "img/places/gyeongjuworld.jpg",
    "image_credit": "사진: Christophe95 / Wikimedia Commons (CC BY-SA 4.0)",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Gyeongju_World.jpg/1280px-Gyeongju_World.jpg",
+   "image_source": "사진: Christophe95 / Wikimedia Commons (CC BY-SA 4.0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -4816,6 +4926,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Seoul_botanic_park_03.jpg/1280px-Seoul_botanic_park_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image_source": "사진: korea.net / Wikimedia Commons (CC BY-SA 2.0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -4860,6 +4972,8 @@
    "note": "",
    "image": "img/places/festival-cheonggye.jpg",
    "image_credit": "사진: Striker9498 / Wikimedia Commons (CC0)",
+   "image_url": "https://mediahub.seoul.go.kr/uploads/mediahub/2025/12/hcNKmJDvGfhMwEPVOFmoFvgANxIuGkUl.png",
+   "image_source": "서울특별시 미디어허브(서울빛초롱축제)",
    "verified_at": "2026-12-15"
   },
   {
@@ -4903,6 +5017,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/8e3215e7-02ad-488a-997d-979b2b8b682f_28.jpg",
+   "image_source": "한국관광공사 대한민국 구석구석(KOGL 제1유형)",
    "verified_at": "2026-12-15"
   },
   {
@@ -4947,6 +5063,8 @@
    "note": "",
    "image": "img/places/festival-gwanghwamun.jpg",
    "image_credit": "사진: 서울관광재단 / Wikimedia Commons (KOGL 제1유형)",
+   "image_url": "https://winterfestival.co.kr/og_image.jpg",
+   "image_source": "서울윈터페스티벌 공식 홈페이지",
    "verified_at": "2026-12-15"
   },
   {
@@ -4991,6 +5109,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=cee32cac-0811-406a-b313-e4e4f9b6aad5",
+   "image_source": "한국관광공사 대한민국 구석구석(KOGL 제1유형)",
    "verified_at": "2026-12-15"
   },
   {
@@ -5035,6 +5155,8 @@
    "note": "포토존 등 일부 시설은 2027-01-17까지 연장 운영",
    "image": "",
    "image_credit": "",
+   "image_url": "https://www.ansan.go.kr/cmsdata/web_upload/bbs/B0214/20261110/1794269531929WU2CG46U4RLMCFLJ2ZB0VQ9SG.jpg",
+   "image_source": "안산시청 공식 안내(보도자료)",
    "verified_at": "2026-12-15"
   },
   {
@@ -5079,6 +5201,8 @@
    "note": "12월 매주 토요일 15:00 일루미네이션 콘서트(무료, 선착순)도 함께 운영",
    "image": "",
    "image_credit": "",
+   "image_url": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=5856be02-0e48-4e81-b085-f53e01eddced",
+   "image_source": "한국관광공사 대한민국 구석구석(KOGL 제1유형)",
    "verified_at": "2026-12-15"
   },
   {
@@ -5123,6 +5247,8 @@
    "note": "",
    "image": "img/places/festival-haeundae.jpg",
    "image_credit": "사진: 해운대구청 / Wikimedia Commons (CC BY 4.0)",
+   "image_url": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/b3b7a23c-c7f6-45db-930a-b139e4d8cd9f_75.jpg",
+   "image_source": "한국관광공사 대한민국 구석구석(KOGL 제1유형)",
    "verified_at": "2026-12-15"
   },
   {
@@ -5167,6 +5293,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Centum_City%2C_Busan%2C_2014-12-28.jpg/1280px-Centum_City%2C_Busan%2C_2014-12-28.jpg",
+   "image_source": "사진: Prime number / Wikimedia Commons (CC BY 4.0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -5211,6 +5339,8 @@
    "note": "",
    "image": "",
    "image_credit": "",
+   "image_url": "https://www.hpftf.or.kr/home/www/images/sub/intro_img251208_02_1.jpg",
+   "image_source": "함평군문화관광재단 공식 홈페이지",
    "verified_at": "2026-12-15"
   }
  ]

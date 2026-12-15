@@ -39,6 +39,8 @@ MIN_BABY = 10          # 육아 핫딜 최소 건수 (2026-12-15 육아 큐레�
 MIN_PLACES = 40        # 아이와 갈만한 곳 최소 등록 곳수 (겨울축제가 기간 종료로 빠지면 45곳 안팎)
 MIN_PLACE_PAID = 8     # 유료 명소(입장료 있는 곳) 최소 수
 MIN_PLACE_FESTIVAL = 2 # 지역축제·행사 최소 수
+# 공식·공공 대표 이미지가 없어 유형 아이콘으로 두는 예외 (2026-12-15 확인: 공식 홈페이지에 사진 자료 없음)
+PLACE_IMAGE_EXCEPTIONS = ("place-pororo-park-geumcheon",)
 MIN_EVENTS = 3         # 무료 체험·이벤트 최소 수집 건수
 PLACE_KINDS = ("테마파크", "아쿠아리움", "체험관", "실내놀이", "박물관", "과학관",
                "식물원", "동물원", "공원", "숲", "축제", "유적", "기타")
@@ -410,6 +412,36 @@ def main() -> int:
         errors.append("장소 종류 필터 영역(#placeKindChips)이 없음")
     if "renderPlaceKindChips" not in html:
         errors.append("index.html 에 장소 종류 필터 렌더링(renderPlaceKindChips)이 없음")
+
+    # 7-2) 장소 대표 이미지(공식 외부 URL) — 예외 목록을 뺀 모든 곳에 공식·공공 이미지가 있어야 합니다
+    no_image = []
+    with_url = [p for p in places if p.get("image_url")]
+    for p in places:
+        pid = p.get("id", "")
+        u = p.get("image_url") or ""
+        if not u:
+            if pid in PLACE_IMAGE_EXCEPTIONS:
+                warnings.append(f"공식 대표 이미지 없음(예외 목록): {pid}")
+            else:
+                no_image.append(pid)
+            continue
+        if not u.startswith(("http://", "https://")):
+            errors.append(f"장소 대표 이미지(image_url) 스킴 오류: {pid} -> {u[:60]}")
+        low = u.lower()
+        for sign in AFFILIATE_BLOCK_SIGNS:
+            if sign in low:
+                errors.append(f"장소 대표 이미지에 제휴·추천인 흔석: {pid} -> {sign}")
+        if not p.get("image_source"):
+            errors.append(f"장소 대표 이미지에 출처(image_source) 미표기: {pid}")
+    if no_image:
+        errors.append("공식 대표 이미지가 없는 장소: " + ", ".join(no_image))
+    if places and "image_url" not in html:
+        errors.append("index.html 장소 카드가 공식 대표 이미지(image_url)를 쓰지 않음")
+    if places and "image_source" not in html:
+        errors.append("index.html 장소 카드가 이미지 출처(image_source)를 표시하지 않음")
+    if "place_image_url" in counts and counts.get("place_image_url") != len(with_url):
+        errors.append(f"counts.place_image_url({counts.get('place_image_url')}) 와 실제 공식 이미지 수({len(with_url)}) 불일치")
+
 
     # 8) 상대경로 링크 금지 (미니앱에서 링크가 사라지는 문제 방지)
     #    스크립트가 만드는 href('...' + 변수)는 정적으로 판단할 수 없으므로 제외하고,
