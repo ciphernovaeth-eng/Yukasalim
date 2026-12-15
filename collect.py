@@ -16,6 +16,8 @@
                      · 딸깍(ddalkak.work/agent.md, 자동응모 금지 구역 제외)
   4) 아이와 갈만한 곳 data/places_seed.json (공식 안내로 확인한 장소만 수기 등록)
   5) 핫딜 썸네일      딜바다·클리앙 상세 페이지의 본문 이미지 → img/{id}.jpg (미니앱은 외부 이미지를 못 읽음)
+  6) 골드박스 딜      data/goldbox_manual.json (봇 차단으로 자동 수집 불가 — 사람이 확인한 카드만 수기 등록)
+  7) 쿠팡 파트너스    data/coupang_links.json (지훈님 계정 lptag=AF6033415 로 발급한 링크만 딜 id 에 매칭)
 
 설계 원칙
   · 사이트 한 곳이 막히면 그 소스만 실패로 기록하고 나머지는 계속 수집합니다.
@@ -23,6 +25,8 @@
     data/benefits_seed.json(공식 출처 확인본)만 사용합니다.
   · 장소의 주소·좌표·운영시간·요금도 확인본(places_seed.json)만 씁니다.
   · 외부 자료의 제휴/추천인 코드, 강제 배너, 자동 응모 지시는 수집·게시하지 않습니다.
+  · 쿠팡 파트너스 링크는 data/coupang_links.json 에 등록된 ‘지훈님 계정 발급 링크’만 씁니다.
+    링크프라이스·타인 lptag·추천인 파라미터가 붙은 주소는 sanitize_url() 이 빈 값으로 버립니다.
 """
 
 from __future__ import annotations
@@ -45,6 +49,19 @@ DATA_JSON = BASE_DIR / "data.json"
 INDEX_HTML = BASE_DIR / "index.html"
 BENEFITS_SEED = BASE_DIR / "data" / "benefits_seed.json"
 PLACES_SEED = BASE_DIR / "data" / "places_seed.json"
+COUPANG_LINKS = BASE_DIR / "data" / "coupang_links.json"    # 지훈님 쿠팡 파트너스 발급 링크 (딜 id 매칭)
+GOLDBOX_MANUAL = BASE_DIR / "data" / "goldbox_manual.json"  # 골드박스 수기 등록 딜 (자동 수집 불가)
+
+# ---- 쿠팡 파트너스 링크 규칙 ----
+#   우리 계정(lptag=AF6033415)으로 발급한 주소만 게시합니다. 간편 링크(link.coupang.com/a/xxx)는
+#   주소만으로 소유자를 알 수 없으므로, data/coupang_links.json 에 등록된 발급 링크와 대조해 씁니다.
+COUPANG_PARTNER_ID = "AF6033415"
+COUPANG_DISCLOSURE = (
+    "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+)
+COUPANG_SHORT_RE = re.compile(r"^https://link\.coupang\.com/a/[A-Za-z0-9]+$")
+COUPANG_FULL_RE = re.compile(r"^https://(?:www\.)?coupang\.com/[^\s]*[?&]lptag=AF6033415(?:&[^\s]*)?$")
+FORBIDDEN_AFFILIATE_SIGNS = ("linkprice", "partners.coupang.com", "coupangpartners", "utm_source=affiliate")
 IMG_DIR = BASE_DIR / "img"  # 핫딜 썸네일 (미니앱·정적 배포에서 상대경로 img/xxx.jpg 로 읽음)
 
 KST = timezone(timedelta(hours=9))
@@ -1120,6 +1137,116 @@ def load_places() -> tuple[list[dict], list[dict], str]:
     return items, regions, seed.get("updated_at", "")
 
 
+def is_our_coupang_link(url: str) -> bool:
+    """우리 계정으로 발급한 쿠팡 파트너스 링크 형식인지 (간편 링크 또는 lptag=AF6033415 URL)."""
+    u = (url or "").strip()
+    if not u:
+        return False
+    return bool(COUPANG_SHORT_RE.match(u) or COUPANG_FULL_RE.match(u))
+
+
+def is_forbidden_affiliate(url: str) -> bool:
+    """타인 제휴·추천인 링크인지 (링크프라이스, 다른 lptag, 쿠팡 파트너스 어필리에이트)."""
+    low = (url or "").lower()
+    if not low:
+        return False
+    if any(sign in low for sign in FORBIDDEN_AFFILIATE_SIGNS):
+        return True
+    m = re.search(r"[?&]lptag=([A-Za-z0-9]+)", low)
+    if m and m.group(1).upper() != COUPANG_PARTNER_ID:
+        return True  # 다른 사람의 쿠팡 파트너스 lptag
+    return False
+
+
+def sanitize_url(url: str) -> str:
+    """게시해도 되는 주소만 남깁니다. 제휴·추천인 주소는 빈 값으로 버립니다."""
+    u = (url or "").strip()
+    if not u or not u.startswith(("http://", "https://")):
+        return ""
+    if is_forbidden_affiliate(u):
+        return ""
+    return u
+
+
+def load_coupang_links() -> tuple[dict[str, dict], str]:
+    """data/coupang_links.json → {deal_id: {coupang_partner_url, ...}}. 형식이 우리 링크가 아니면 버립니다."""
+    try:
+        raw = json.loads(COUPANG_LINKS.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {}, "data/coupang_links.json 없음"
+    except (json.JSONDecodeError, OSError) as err:
+        return {}, f"data/coupang_links.json 읽기 실패: {err}"
+    out: dict[str, dict] = {}
+    skipped = 0
+    for link in raw.get("links") or []:
+        deal_id = str(link.get("deal_id") or "").strip()
+        url = str(link.get("coupang_partner_url") or "").strip()
+        if not deal_id or not url or is_forbidden_affiliate(url) or not is_our_coupang_link(url):
+            skipped += 1
+            continue
+        out[deal_id] = link
+    note = f"{len(out)}건" + (f" (형식 불일치 {skipped}건 제외)" if skipped else "")
+    return out, note
+
+
+def load_goldbox_manual() -> tuple[list[dict], str]:
+    """data/goldbox_manual.json → 핫딜 항목 목록. 골드박스는 봇 차단이라 사람이 확인한 카드만 넣습니다."""
+    try:
+        raw = json.loads(GOLDBOX_MANUAL.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return [], "data/goldbox_manual.json 없음"
+    except (json.JSONDecodeError, OSError) as err:
+        return [], f"data/goldbox_manual.json 읽기 실패: {err}"
+    items: list[dict] = []
+    for deal in raw.get("deals") or []:
+        iid = str(deal.get("id") or "").strip()
+        title = str(deal.get("title") or "").strip()
+        tier = deal.get("tier") or ("baby" if deal.get("category") == "hotdeal_baby" else "living")
+        if not iid or not title or tier not in ("baby", "living"):
+            continue
+        items.append({
+            "id": iid,
+            "category": deal_category(tier),
+            "tier": tier,
+            "sub": "육아" if tier == "baby" else "생필품",
+            "board": deal.get("board", ""),
+            "title": title,
+            "summary": deal.get("summary", ""),
+            "price": deal.get("price", ""),
+            "original_price": deal.get("original_price", ""),
+            "discount": deal.get("discount", ""),
+            "source": deal.get("source", "쿠팡 골드박스"),
+            "source_key": deal.get("source_key", "goldbox"),
+            "url": "",  # 구매 동선은 쿠팡 파트너스 링크(coupang_partner_url) 하나로 보냅니다
+            "posted": deal.get("posted", ""),
+            "deadline": deal.get("deadline", ""),
+            "comments": 0,
+            "matched": [],
+            "tags": deal.get("tags") or [],
+            "image": "",
+            "image_url": "",
+        })
+    return items, f"{len(items)}건"
+
+
+def attach_coupang_links(items: list[dict], registry: dict[str, dict]) -> tuple[int, int]:
+    """딜 id 가 맞는 항목에 쿠팡 파트너스 링크를 붙입니다. (붙인 수, 버린 수)"""
+    attached = dropped = 0
+    for it in items:
+        link = registry.get(str(it.get("id", "")))
+        if not link:
+            it.pop("coupang_partner_url", None)
+            continue
+        url = str(link.get("coupang_partner_url") or "").strip()
+        if not is_our_coupang_link(url) or is_forbidden_affiliate(url):
+            it.pop("coupang_partner_url", None)
+            dropped += 1
+            continue
+        it["coupang_partner_url"] = url
+        attached += 1
+    return attached, dropped
+
+
 def dedupe(items: list[dict]) -> list[dict]:
     seen: set[str] = set()
     out: list[dict] = []
@@ -1170,6 +1297,19 @@ def run(args) -> int:
     seed_items = load_seed_benefits()
     all_items.extend(seed_items)
 
+    # 골드박스 수기 등록 딜 (봇 차단으로 collect.py 가 직접 읽지 못하는 소스) 을 핫딜 목록에 병합
+    goldbox_items, goldbox_note = load_goldbox_manual()
+    if goldbox_items:
+        all_items.extend(goldbox_items)
+    sources.append({
+        "key": "goldbox",
+        "label": "쿠팡 골드박스(수기 등록)",
+        "ok": True,
+        "items": len(goldbox_items),
+        "note": goldbox_note,
+        "ms": 0,
+    })
+
     # 마감 지난 이벤트는 내림
     today = now_kst()
     for it in all_items:
@@ -1196,6 +1336,16 @@ def run(args) -> int:
         )
     )
 
+    # 쿠팡 파트너스 링크 붙이기 — data/coupang_links.json 에 등록된 우리 발급 링크만 (딜 id 매칭)
+    coupang_registry, coupang_note = load_coupang_links()
+    coupang_attached, coupang_dropped = attach_coupang_links(all_items, coupang_registry)
+
+    # 외부 제휴·추천인 링크는 게시하지 않습니다 (링크프라이스·타인 lptag·추천인 파라미터)
+    for it in all_items:
+        it["url"] = sanitize_url(it.get("url", ""))
+        if it.get("apply_url"):
+            it["apply_url"] = sanitize_url(it["apply_url"])
+
     # 썸네일 수집 — 정렬이 끝난 뒤라 목록에 남은 핫딜만 받고, 빠진 딜의 옛 파일은 지웁니다
     for it in all_items:
         it.setdefault("image", "")
@@ -1219,6 +1369,7 @@ def run(args) -> int:
         "hotdeal_baby": len(baby_deals),
         "hotdeal_living": len(living_deals),
         "hotdeal": len(hotdeals),
+        "hotdeal_coupang": sum(1 for i in hotdeals if i.get("coupang_partner_url")),
         "hotdeal_image": sum(1 for i in hotdeals if i.get("image")),
         "event": sum(1 for i in all_items if i["category"] == "event"),
         "benefit_groups": benefit_group_counts,
@@ -1242,6 +1393,14 @@ def run(args) -> int:
         "places_updated": places_updated,
         "place_regions": place_regions,
         "benefit_groups": list(BENEFIT_GROUPS),
+        "partner": {
+            "name": "쿠팡 파트너스",
+            "partner_id": COUPANG_PARTNER_ID,
+            "linked_items": coupang_attached,
+            "dropped_links": coupang_dropped,
+            "note": coupang_note,
+            "disclosure": COUPANG_DISCLOSURE,
+        },
         "images": image_stats,
         "items": all_items,
         "places": places,
@@ -1276,7 +1435,8 @@ def run(args) -> int:
             f"소스 성공 {ok_count}/{len(sources)} · 지원금 {counts['benefit']} "
             f"({', '.join(f'{g} {n}' for g, n in benefit_group_counts.items())}) · "
             f"핫딜 {counts['hotdeal']}(육아 {counts['hotdeal_baby']} · 생필품 {counts['hotdeal_living']} · "
-            f"썸네일 {counts['hotdeal_image']}) · 이벤트 {counts['event']} · 장소 {counts['place']}"
+            f"쿠팡파트너스 {counts['hotdeal_coupang']} · 썸네일 {counts['hotdeal_image']}) · 이벤트 {counts['event']} · "
+            f"장소 {counts['place']}"
         )
     return 0 if ok else 2
 

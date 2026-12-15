@@ -1,0 +1,99 @@
+{
+ "partner_id": "AF6033415",
+ "verified_at": "2026-12-15T10:29:00+09:00",
+ "verified_by": "curl -sI <short link> → HTTP 302, Location 에 lptag=AF6033415 확인",
+ "source_file": "outputs/2026-12-15-yukasalim-coupang-links.json",
+ "note": "정지훈님(룩무드) 쿠팡 파트너스 계정 lptag=AF6033415 로 발급한 링크만 등록합니다. 타인 제휴(링크프라이스 A100527415)·다른 lptag 링크는 collect.py 가 걸러내고 게시하지 않습니다. data.json 의 항목 id(deal_id)와 매칭해 coupang_partner_url 로 붙입니다. issued_orphan(링크는 있으나 수집 목록에서 빠진 딜)은 사이트에 쓰지 않으므로 여기에도 넣지 않았습니다.",
+ "links": [
+  {
+   "deal_id": "hot-dealbada-573273",
+   "title": "[쿠팡] 초고농축 국산 캡슐세제 100개입 (5,900원/무배)",
+   "coupang_partner_url": "https://link.coupang.com/a/jutqBMGnAa",
+   "coupang_url": "https://www.coupang.com/vp/products/9816873710",
+   "deal_price": "5,900원",
+   "source": "dealbada",
+   "status": "issued"
+  },
+  {
+   "deal_id": "hot-dealbada-573229",
+   "title": "[쿠팡] 얼라이브 원스데일리 포 맨 멀티비타민, 80정, 1개 (22,130원/무료)",
+   "coupang_partner_url": "https://link.coupang.com/a/jutuuOoBoG",
+   "coupang_url": "https://www.coupang.com/vp/products/9405085004?itemId=27136780037&vendorItemId=81352051865",
+   "deal_price": "22,130원",
+   "source": "dealbada",
+   "status": "issued"
+  },
+  {
+   "deal_id": "hot-dealbada-573220",
+   "title": "[쿠팡] 수제 두부과자 80g 10팩 (9890원/무배배송)",
+   "coupang_partner_url": "https://link.coupang.com/a/jutwqznEfQ",
+   "coupang_url": "https://www.coupang.com/vp/products/8847417860?itemId=25748750306&vendorItemId=92737063712",
+   "deal_price": "9,890원",
+   "source": "dealbada",
+   "status": "issued"
+  },
+  {
+   "deal_id": "hot-dealbada-573207",
+   "title": "[쿠팡] 한정특가 최대 14brix 초고당도 제주 감귤 5kg (8,800원/무배)",
+   "coupang_partner_url": "https://link.coupang.com/a/jutyeVpzm8",
+   "coupang_url": "https://www.coupang.com/vp/products/9858980458?vendorItemId=96435027247",
+   "deal_price": "8,800원",
+   "source": "dealbada",
+   "status": "issued"
+  },
+  {
+   "deal_id": "hot-dealbada-573171",
+   "title": "[쿠팡] 필립스 소닉케어 3100 시리즈 전동칫솔 (45,900원/무료배송)",
+   "coupang_partner_url": "https://link.coupang.com/a/jutz3RFgUS",
+   "coupang_url": "https://www.coupang.com/vp/products/6239624318?itemId=27622386096",
+   "deal_price": "45,900원",
+   "source": "dealbada",
+   "status": "issued"
+  },
+  {
+   "deal_id": "hot-dealbada-79326",
+   "title": "[쿠팡] 와우 파격가 ! 두부과자 6팩 9500원 ! 무료배송!",
+   "coupang_partner_url": "https://link.coupang.com/a/jutD2l0WUm",
+   "coupang_url": "https://www.coupang.com/vp/products/8847417860?itemId=25748746625&vendorItemId=92737059867",
+   "deal_price": "9,500원",
+   "source": "dealbada",
+   "status": "issued"
+  },
+  {
+   "deal_id": "goldbox-0930-1",
+   "title": "에디슨 아동용 입체 스텐 교정젓가락 2종 세트 (뽀로로 + 포비)",
+   "coupang_partner_url": "https://link.coupang.com/a/juqN7kBaCq",
+   "coupang_url": "https://www.coupang.com/vp/products/7723463241",
+   "deal_price": "8,490원",
+   "source": "goldbox_2026-12-15_0930",
+   "status": "already_issued"
+  },
+  {
+   "deal_id": "goldbox-0930-2",
+   "title": "매일유업 매일바이오 ZERO 요구르트 190ml × 24개",
+   "coupang_partner_url": "https://link.coupang.com/a/juqRY0rcxU",
+   "coupang_url": "https://www.coupang.com/vp/products/8106558400",
+   "deal_price": "9,700원",
+   "source": "goldbox_2026-12-15_0930",
+   "status": "already_issued"
+  },
+  {
+   "deal_id": "goldbox-0930-3",
+   "title": "벡셀 아이프라임 알카라인 AA건전지 40개입",
+   "coupang_partner_url": "https://link.coupang.com/a/juqP6NZSsC",
+   "coupang_url": "https://www.coupang.com/vp/products/7370852457",
+   "deal_price": "10,340원",
+   "source": "goldbox_2026-12-15_0930",
+   "status": "already_issued"
+  },
+  {
+   "deal_id": "goldbox-0930-4",
+   "title": "코멧 천연펄프 키친타올 2겹 200매 × 4롤 × 2개 (총 8롤)",
+   "coupang_partner_url": "https://link.coupang.com/a/juqT8K5qA8",
+   "coupang_url": "https://www.coupang.com/vp/products/8274844249",
+   "deal_price": "6,980원",
+   "source": "goldbox_2026-12-15_0930",
+   "status": "already_issued"
+  }
+ ]
+}

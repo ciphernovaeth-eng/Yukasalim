@@ -14,7 +14,7 @@
   7. 「아이와 갈만한 곳」 데이터 정합성(좌표·주소·공식 URL·지역 커버리지)
   8. 상대경로 <a href> 금지(미니앱 링크 유실 방지)
   9. 핫딜 썸네일: img/ 경로·확장자·매직바이트·5MB 이하·파일 수(80개 이하)
-  10. 제휴/추천인 코드·외부 스크립트 삽입 여부 검사(보안 규칙)
+  10. 쿠팡 파트너스: 등록된 우리 발급 링크만 통과 · 타인 제휴/추천인 링크 차단 · 대가성 고지 표시
   11. 탭 구성 검사: '전체' 탭 없음 · 정해진 탭 순서 · 지원금 탭이 맨 마지막 · 기본 선택 탭
   12. 지원금 하위 분류(benefit_group) 검사: 5개 분류가 빈 틈 없이 나뉨 + 화면에 분류 칩이 있음
   13. 무료 체험·이벤트 수집 검사(육아·가족 이벤트 소스 살아 있음)
@@ -46,6 +46,14 @@ IMG_MAX_FILES = 80     # img/ 파일 수 상한 (미니앱 폴더 업로드 제�
 IMG_MAX_THUMBS = 60    # 썸네일을 붙이는 핫딜 최대 건수 (이 위는 이미지 없이 카드만)
 IMG_MAX_BYTES = 5 * 1024 * 1024  # 1개당 5MB
 errors, warnings = [], []
+
+# ---- 쿠팡 파트너스 규칙 (collect.py 와 같아야 함) ----
+#   허용: data/coupang_links.json 에 등록된 ‘지훈님 계정(lptag=AF6033415)’ 발급 링크만.
+#   차단: 링크프라이스·타인 lptag·쿠팡 파트너스 어필리에이트·추천인 파라미터.
+COUPANG_SHORT_RE = re.compile(r"^https://link\.coupang\.com/a/[A-Za-z0-9]+$")
+COUPANG_FULL_RE = re.compile(r"^https://(?:www\.)?coupang\.com/[^\s]*[?&]lptag=AF6033415(?:&[^\s]*)?$")
+COUPANG_DISCLOSURE = "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+AFFILIATE_BLOCK_SIGNS = ("linkprice", "partners.coupang.com", "coupangpartners", "utm_source=affiliate", "referral")
 
 
 def sniff_ext(path: Path) -> str:
@@ -91,6 +99,32 @@ class Checker(HTMLParser):
         open_tag, pos = self.stack.pop()
         if open_tag != tag:
             errors.append(f"태그 불일치: <{open_tag}> (line {pos[0]}) vs </{tag}> (line {self.getpos()[0]})")
+
+
+def check_coupang(url: str) -> str:
+    """우리 계정 발급 링크면 빈 문자열, 아니면 사유를 돌려줍니다."""
+    u = (url or "").strip()
+    if not u:
+        return "빈 링크"
+    if COUPANG_SHORT_RE.match(u) or COUPANG_FULL_RE.match(u):
+        return ""
+    return "우리 계정(lptag=AF6033415) 링크 형식이 아님"
+
+
+def load_coupang_registry() -> tuple[set[str], set[str]]:
+    """data/coupang_links.json → (등록된 발급 링크 집합, 딜 id 집합)"""
+    p = BASE / "data" / "coupang_links.json"
+    try:
+        raw = json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return set(), set()
+    urls, ids = set(), set()
+    for link in raw.get("links") or []:
+        u = str(link.get("coupang_partner_url") or "").strip()
+        if u:
+            urls.add(u)
+            ids.add(str(link.get("deal_id") or ""))
+    return urls, ids
 
 
 def check_place(p: dict) -> None:
@@ -387,16 +421,49 @@ def main() -> int:
     if with_image and data_images.get("with_image") != len([i for i in with_image if i.get("category") in HOTDEAL_CATS]):
         warnings.append("images 통계와 실제 썸네일 건수가 다름(수집 후 재실행 필요)")
 
-    # 9) 보안 검사 — 제휴·추천인·외부 스크립트
-    forbidden = [
-        ("partners.coupang.com", "쿠팡 파트너스 링크(승인 전 금지)"),
-        ("link.coupang.com", "쿠팡 링크(승인 전 금지)"),
-        ("referral", "추천인 코드"),
-        ("utm_source=affiliate", "제휴 트래킹 파라미터"),
-    ]
-    for needle, why in forbidden:
-        if needle in html.lower():
-            errors.append(f"금지 패턴 발견: {why} ({needle})")
+    # 9) 보안 검사 — 제휴·추천인 차단 + 우리 쿠팡 파트너스 링크만 통과
+    registry_urls, registry_ids = load_coupang_registry()
+    html_low = html.lower()
+    data_blob = json.dumps(payload, ensure_ascii=False)
+    for needle in AFFILIATE_BLOCK_SIGNS:
+        if needle in html_low or needle.lower() in data_blob.lower():
+            errors.append(f"금지 패턴 발견(제휴·추천인): {needle}")
+    for m in re.finditer(r"[?&]lptag=([A-Za-z0-9]+)", data_blob):
+        if m.group(1) != "AF6033415":
+            errors.append(f"다른 사람의 쿠팡 파트너스 lptag 발견: {m.group(1)}")
+    # html(index.html 내장 데이터 포함)에 있는 쿠팡 링크는 모두 등록된 발급 링크여야 합니다
+    html_coupang = set(re.findall(r"https://link\.coupang\.com/a/[A-Za-z0-9]+", html))
+    for u in sorted(html_coupang - registry_urls):
+        errors.append(f"data/coupang_links.json 에 없는 쿠팡 링크가 페이지에 있음: {u}")
+    for u in sorted(registry_urls):
+        if check_coupang(u):
+            errors.append(f"등록된 쿠팡 링크 형식 오류: {u} — {check_coupang(u)}")
+    partner_items = [i for i in items if i.get("coupang_partner_url")]
+    for it in partner_items:
+        u = it["coupang_partner_url"]
+        reason = check_coupang(u)
+        if reason:
+            errors.append(f"쿠팡 파트너스 링크 이상: {it.get('id')} -> {u} ({reason})")
+        if u not in registry_urls:
+            errors.append(f"등록되지 않은 쿠팡 링크가 데이터에 있음: {it.get('id')} -> {u}")
+        if it.get("category") not in HOTDEAL_CATS:
+            errors.append(f"핫딜이 아닌 항목에 쿠팡 링크: {it.get('id')} ({it.get('category')})")
+    if not partner_items:
+        errors.append("쿠팡 파트너스 링크가 붙은 항목이 0건 — data/coupang_links.json 병합 실패")
+    if counts.get("hotdeal_coupang") != len(partner_items):
+        errors.append(f"counts.hotdeal_coupang({counts.get('hotdeal_coupang')}) 와 실제 링크 항목 수({len(partner_items)}) 불일치")
+    # 대가성 고지 — 쿠팡 링크가 있으면 정해진 문구가 화면(푸터·핫딜 하단)에 보여야 합니다
+    if partner_items:
+        if COUPANG_DISCLOSURE not in html:
+            errors.append("쿠팡 파트너스 대가성 고지 문구가 index.html 에 없음")
+        if not re.search(r"coupang:\s*true", html):
+            errors.append("CONFIG.coupang 이 true 가 아님 — 고지·구매 버튼이 표시되지 않음")
+        if 'id="partnersNotice"' not in html:
+            errors.append("핫딜 하단 대가성 고지 영역(#partnersNotice)이 없음")
+        if "partnersNotice\"" not in html.replace("'", '"'):
+            warnings.append("partnersNotice 토글 코드 확인 필요")
+        if 'id="monetizeNotice"' not in html:
+            errors.append("푸터 대가성 고지(#monetizeNotice)가 없음")
     ext_scripts = re.findall(r'<script[^>]+src="([^"]+)"', html)
     if ext_scripts:
         warnings.append("외부 스크립트: " + ", ".join(ext_scripts))
@@ -407,6 +474,9 @@ def main() -> int:
     print(f"검사 항목: html {len(html):,}b · items {len(items)}건 · places {len(places)}곳 · ids {len(parser.ids)}개")
     print("카테고리: " + ", ".join(f"{k} {v}" for k, v in (counts or {}).items()))
     print("핫딜: 총 {}건 (육아 {} · 생필품 {})".format(len(hotdeals), len(baby), len(living)))
+    print("쿠팡 파트너스: 링크 {}건 · 등록 링크 {}개 · 대가성 고지 {}".format(
+        len(partner_items), len(registry_urls),
+        "✓" if COUPANG_DISCLOSURE in html else "✗"))
     print("탭: " + " → ".join(chip_cats or ["(없음)"]))
     print("지원금 분류: " + ", ".join(f"{g} {n}" for g, n in group_counts.items()))
     print("이벤트: {}건 · 출처 {}".format(
