@@ -848,7 +848,9 @@
     var loc = p && p.image ? String(p.image) : "";
     var hasLoc = /^img\/(places\/)?[A-Za-z0-9_-]+\.(jpg|png|webp|gif|svg)$/.test(loc);
     var ext = p && p.image_url ? String(p.image_url) : "";
-    var hasExt = /^https?:\/\//i.test(ext);
+    /* 외부 공식 이미지는 data.json 을 불러온 웹페이지에서만 씁니다.
+       미니앱은 외부 주소를 막고(data.json fetch 실패 → inline 모드) 저장된 로컬 사진만 보입니다. */
+    var hasExt = state.mode === "live" && /^https?:\/\//i.test(ext);
     if (hasExt || hasLoc) {
       var src = hasExt ? ext : loc;
       var fb = (hasExt && hasLoc)
