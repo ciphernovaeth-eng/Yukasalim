@@ -28,10 +28,10 @@
   "place_paid": 13,
   "place_festival": 9,
   "place_ticket": 10,
-  "place_image": 10,
-  "place_image_url": 53,
-  "place_image_any": 53,
-  "place_image_files": 10
+  "place_image": 11,
+  "place_image_url": 54,
+  "place_image_any": 54,
+  "place_image_files": 11
  },
  "sources": [
   {
@@ -179,7 +179,7 @@
   "reused": 49,
   "removed": 2,
   "files": 50,
-  "place_files": 10,
+  "place_files": 11,
   "thumb_limit": 60,
   "all_files": 59
  },
@@ -4621,10 +4621,10 @@
    "days_left": null,
    "dday": "",
    "note": "",
-   "image": "",
-   "image_credit": "",
-   "image_url": "",
-   "image_source": "",
+   "image": "img/places/pororo-geumcheon.jpg",
+   "image_credit": "사진: 네이버 플레이스 '뽀로로파크 롯데마트맥스 금천점' 업체 등록 대표 이미지",
+   "image_url": "https://ldb-phinf.pstatic.net/20261127_91/1795760247888oBJat_JPEG/2026.10.12_12%BF%F9_%B3%D7%C0%CC%B9%F6_%B4%EB%B9%AE_%BD%E6%B3%D7%C0%CF_%B1%DD%C3%B5.jpg",
+   "image_source": "사진: 네이버 플레이스 '뽀로로파크 롯데마트맥스 금천점' 업체 등록 대표 이미지",
    "verified_at": "2026-12-15"
   },
   {
