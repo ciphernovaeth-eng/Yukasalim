@@ -5,14 +5,15 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 방문 전에 공식 누리집에서 다시 확인하세요."
  },
- "generated_at": "2026-12-15T10:40:35+09:00",
- "generated_label": "2026-12-15 10:40",
+ "generated_at": "2026-12-15T10:50:56+09:00",
+ "generated_label": "2026-12-15 10:50",
  "counts": {
-  "total": 104,
+  "total": 108,
   "benefit": 37,
-  "hotdeal_baby": 1,
-  "hotdeal_living": 54,
-  "hotdeal": 55,
+  "hotdeal_baby": 2,
+  "hotdeal_living": 57,
+  "hotdeal": 59,
+  "hotdeal_coupang": 10,
   "hotdeal_image": 55,
   "event": 12,
   "benefit_groups": {
@@ -31,7 +32,7 @@
    "ok": true,
    "items": 55,
    "note": "국내·이건어때·해외핫딜 16페이지(최근 14일)",
-   "ms": 102721
+   "ms": 94035
   },
   {
    "key": "clien",
@@ -39,7 +40,7 @@
    "ok": true,
    "items": 0,
    "note": "3페이지(최근 14일)",
-   "ms": 2907
+   "ms": 3286
   },
   {
    "key": "ppomppu",
@@ -47,7 +48,7 @@
    "ok": false,
    "items": 0,
    "note": "ValueError: 빈 응답(서버가 RSS 본문을 주지 않음)",
-   "ms": 633
+   "ms": 675
   },
   {
    "key": "childcare",
@@ -55,7 +56,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2028
+   "ms": 2177
   },
   {
    "key": "childcare_news",
@@ -63,7 +64,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 2671
+   "ms": 2454
   },
   {
    "key": "childcare_event",
@@ -71,7 +72,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 25366
+   "ms": 24665
   },
   {
    "key": "childcare_edu",
@@ -79,7 +80,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 5485
+   "ms": 5050
   },
   {
    "key": "ddalkak",
@@ -87,11 +88,19 @@
    "ok": true,
    "items": 2,
    "note": "agent.md",
-   "ms": 94
+   "ms": 89
+  },
+  {
+   "key": "goldbox",
+   "label": "쿠팡 골드박스(수기 등록)",
+   "ok": true,
+   "items": 4,
+   "note": "4건",
+   "ms": 0
   }
  ],
- "sources_ok": 7,
- "sources_total": 8,
+ "sources_ok": 8,
+ "sources_total": 9,
  "places_updated": "2026-12-15",
  "place_regions": [
   {
@@ -138,9 +147,17 @@
   "지자체 출산지원금",
   "정책·소식"
  ],
+ "partner": {
+  "name": "쿠팡 파트너스",
+  "partner_id": "AF6033415",
+  "linked_items": 10,
+  "dropped_links": 0,
+  "note": "10건",
+  "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+ },
  "images": {
-  "hotdeals_total": 55,
-  "hotdeals": 55,
+  "hotdeals_total": 59,
+  "hotdeals": 59,
   "with_image": 55,
   "new": 0,
   "reused": 55,
@@ -148,6 +165,35 @@
   "files": 55
  },
  "items": [
+  {
+   "id": "goldbox-0930-1",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "육아용품",
+   "title": "에디슨 아동용 입체 스텐 교정젓가락 2종 세트 (뽀로로 + 포비)",
+   "summary": "정가 24,780원 → 8,490원(65% 할인) · 상품평 1만+ · 벌써 78% 판매 · 오늘(화) 도착",
+   "price": "8,490원",
+   "original_price": "24,780원",
+   "discount": "65%",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "url": "",
+   "posted": "2026-12-15",
+   "deadline": "2026-12-16",
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "육아용품",
+    "젓가락",
+    "이유식"
+   ],
+   "image": "",
+   "image_url": "",
+   "days_left": 1,
+   "dday": "D-1",
+   "coupang_partner_url": "https://link.coupang.com/a/juqN7kBaCq"
+  },
   {
    "id": "hot-dealbada-573331",
    "category": "hotdeal_baby",
@@ -239,6 +285,92 @@
    ],
    "image": "img/hot-dealbada-573343.jpg",
    "image_url": "http://cdn.dealbada.com/data/editor/2612/58be86070f380ac23d2870bf137451e1_1797260570_5997.png"
+  },
+  {
+   "id": "goldbox-0930-2",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "식품",
+   "title": "매일유업 매일바이오 ZERO 요구르트 190ml × 24개",
+   "summary": "정가 24,000원 → 9,700원(59% 할인) · 개당 404원 · 상품평 1만+ · 내일(수) 도착",
+   "price": "9,700원",
+   "original_price": "24,000원",
+   "discount": "59%",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "url": "",
+   "posted": "2026-12-15",
+   "deadline": "2026-12-16",
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "요구르트",
+    "유제품",
+    "간식"
+   ],
+   "image": "",
+   "image_url": "",
+   "days_left": 1,
+   "dday": "D-1",
+   "coupang_partner_url": "https://link.coupang.com/a/juqRY0rcxU"
+  },
+  {
+   "id": "goldbox-0930-3",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "생활용품",
+   "title": "벡셀 아이프라임 알카라인 AA건전지 40개입",
+   "summary": "정가 22,000원 → 10,340원(53% 할인) · 개당 259원 · 판매 40% · 상품평 1만+ · 내일(수) 도착",
+   "price": "10,340원",
+   "original_price": "22,000원",
+   "discount": "53%",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "url": "",
+   "posted": "2026-12-15",
+   "deadline": "2026-12-16",
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "건전지",
+    "생활용품"
+   ],
+   "image": "",
+   "image_url": "",
+   "days_left": 1,
+   "dday": "D-1",
+   "coupang_partner_url": "https://link.coupang.com/a/juqP6NZSsC"
+  },
+  {
+   "id": "goldbox-0930-4",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "주방",
+   "title": "코멧 천연펄프 키친타올 2겹 200매 × 4롤 × 2개 (총 8롤)",
+   "summary": "정가 19,000원 → 6,980원(63% 할인) · 1m당 20원 · 상품평 1만+ · 오늘(화) 도착",
+   "price": "6,980원",
+   "original_price": "19,000원",
+   "discount": "63%",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "url": "",
+   "posted": "2026-12-15",
+   "deadline": "2026-12-16",
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "키친타올",
+    "주방",
+    "생활"
+   ],
+   "image": "",
+   "image_url": "",
+   "days_left": 1,
+   "dday": "D-1",
+   "coupang_partner_url": "https://link.coupang.com/a/juqT8K5qA8"
   },
   {
    "id": "hot-dealbada-573332",
@@ -528,6 +660,7 @@
    "tags": [
     "생활"
    ],
+   "coupang_partner_url": "https://link.coupang.com/a/jutqBMGnAa",
    "image": "img/hot-dealbada-573273.jpg",
    "image_url": "http://cdn.dealbada.com/data/editor/2612/2e733e7c1545834d95713c490a52583c_1796880546_3262.png"
   },
@@ -799,6 +932,7 @@
    "tags": [
     "영양제"
    ],
+   "coupang_partner_url": "https://link.coupang.com/a/jutuuOoBoG",
    "image": "img/hot-dealbada-573229.jpg",
    "image_url": "http://cdn.dealbada.com/data/editor/2612/e4acdf4b680d25cdbc9d68f391707864_1796709790_8009.jpg"
   },
@@ -889,6 +1023,7 @@
    "tags": [
     "간식"
    ],
+   "coupang_partner_url": "https://link.coupang.com/a/jutwqznEfQ",
    "image": "img/hot-dealbada-573220.jpg",
    "image_url": "http://cdn.dealbada.com/data/editor/2612/f23248b1de9358df0619cc8694271761_1796646164_4887.jpg"
   },
@@ -1028,6 +1163,7 @@
     "감귤"
    ],
    "tags": [],
+   "coupang_partner_url": "https://link.coupang.com/a/jutyeVpzm8",
    "image": "img/hot-dealbada-573207.jpg",
    "image_url": "http://cdn.dealbada.com/data/editor/2612/00af491e2a7731ae26108a8aa5ed0b17_1796633586_852.png"
   },
@@ -1278,6 +1414,7 @@
     "칫솔"
    ],
    "tags": [],
+   "coupang_partner_url": "https://link.coupang.com/a/jutz3RFgUS",
    "image": "img/hot-dealbada-573171.jpg",
    "image_url": "http://cdn.dealbada.com/data/editor/2612/c68bfe7d78dc8d9e2191a2a71783096b_1796464502_0967.jpg"
   },
@@ -1370,6 +1507,7 @@
    "tags": [
     "간식"
    ],
+   "coupang_partner_url": "https://link.coupang.com/a/jutD2l0WUm",
    "image": "img/hot-dealbada-79326.jpg",
    "image_url": "http://cdn.dealbada.com/data/editor/2512/ce6dd6edc7fdf5b70af7825caefbab67_1764891477_3774.png"
   },
