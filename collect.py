@@ -908,6 +908,164 @@ def childcare_event_url(title: str) -> str:
     return CHILDCARE_EVENT_BOARD
 
 
+# ---- 아이사랑 이벤트 상세 → 경품 문구 ----
+#   이벤트 게시판은 상세를 자바스크립트(POST)로만 열어 줍니다. jsView 와 같은 폼 값을 POST 로 보내
+#   본문(<div class="content">)을 받은 뒤 '경품·상품' 줄에서 경품 이름만 뽑아 카드에 표시합니다.
+#   알아볼 수 없으면 지어내지 않고 빈 값으로 두고, 화면에서는 '상세 페이지 확인'으로 표시합니다.
+CHILDCARE_DETAIL_URL = "https://www.childcare.go.kr/?menuno=299"
+CHILDCARE_DETAIL_FIELDS = {
+    "q_currPage": "1",
+    "showSummaryYn": "N",
+    "listShowType": "",
+    "regPwd": "",
+    "iconKey": "",
+    "contents": "",
+    "ctgCd": "-1",
+    "pageType": "VIEW",
+    "toBbsCd": "",
+    "newCtg": "-1",
+    "delDesc": "",
+    "isMove": "",
+}
+PRIZE_NOUN_RE = re.compile(r"(쿠폰|상품권|금액권|기프티콘|교환권|포인트|상품|선물)")
+PRIZE_LABEL_RE = re.compile(
+    r"(?:이벤트\s*경품|당첨\s*상품|당첨\s*선물|이벤트\s*상품|당첨상품|경품|상품)\s*[:：]?\s*(.+)$"
+)
+PRIZE_SKIP = (
+    "확률", "당첨률", "유의", "문의", "참여 방법", "참여방법", "당첨자 발표", "당첨자발표",
+    "경품은 운영", "발송",
+)
+EMOJI_RE = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F\u2B00-\u2BFF]")
+
+
+def http_post_form(url: str, fields: dict, timeout: int = TIMEOUT) -> str:
+    """폼(POST)으로 상세 페이지를 받아 문자열로 돌려줍니다."""
+    body = urllib.parse.urlencode(fields).encode("utf-8")
+    req = urllib.request.Request(
+        url,
+        data=body,
+        headers={
+            "User-Agent": UA,
+            "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+            "Accept-Language": "ko-KR,ko;q=0.9,en;q=0.5",
+            "Accept-Encoding": "identity",
+        },
+    )
+    ctx = ssl.create_default_context()
+    with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
+        return resp.read().decode("utf-8", "replace")
+
+
+def html_to_text(raw: str) -> str:
+    """HTML 조각을 줄 단위 텍스트로 바꿉니다."""
+    text = re.sub(r"<(?:br|/p|/div|/li|/tr)\s*/?>", "\n", raw, flags=re.I)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = htmllib.unescape(text).replace("\xa0", " ")
+    text = re.sub(r"[ \t]+", " ", text)
+    return "\n".join(line.strip() for line in text.split("\n") if line.strip())
+
+
+def tidy_prize(text: str) -> str:
+    """불릿·이모지·단위 띄어쓰기를 정리합니다."""
+    text = EMOJI_RE.sub(" ", text)
+    text = re.sub(r"^[\s\-–—•·■□✔☑▶▷※]+(?=[가-힣A-Za-z0-9(])", "", text)
+    text = re.sub(r"\s+", " ", text).strip(" ,.·-")
+    text = re.sub(r"(\d[\d,]*(?:만|천|백)?)\s+(원권|원|명|분|매|개|세트)", r"\1\2", text)
+    text = re.sub(r"\(\s+", "(", text)
+    text = re.sub(r"\s+\)", ")", text)
+    text = re.sub(r"\s*[xX×]\s*(?=\d)", " · ", text)
+    return text.strip(" ,.·-")
+
+
+def prize_noun_tail(line: str) -> str:
+    """'추첨을 통해 총 200분께 시원한 ○○ 쿠폰을 드립니다' → '○○ 쿠폰'처럼 꾸밈말을 걷어냅니다."""
+    words = line.split()
+    cut = None
+    for idx, word in enumerate(words):
+        if re.search(r"(께|에게|중|및|와|과|,)$", word) or word.endswith(","):
+            cut = idx
+    tail = words[cut + 1:] if cut is not None else words
+    while tail and re.search(r"(하고|하며|해서|한|운|은|는|던|된|인)$", tail[0]):
+        tail = tail[1:]
+    out = " ".join(tail)
+    out = re.sub(r"\s*(?:을|를)?\s*(?:드립니다|증정합니다|증정|지급합니다|지급|받아가세요|받아 가세요).*$", "", out)
+    out = re.sub(r"\s*(?:추첨|선정)\s*$", "", out)
+    return out.strip(" ,.·-")
+
+
+def finalize_prize(text: str) -> str:
+    """추첨 인원 표기를 '(N명)' 하나로 맞춥니다."""
+    text = re.sub(r"\((?:추첨\s*)?(\d[\d,]*)\s*(명|분)(?:\s*추첨)?\)", r"(\1\2)", text)
+    text = re.sub(r"\s*(?:·|/|x|X|×)\s*(\d[\d,]*)\s*(명|분)\s*$", r" (\1\2)", text)
+    text = re.sub(r"\)\s+(\d[\d,]*)\s*(명|분)\s*$", r") (\1\2)", text)
+    return text.strip(" ,.·-")
+
+
+def extract_prize(text: str) -> str:
+    """상세 본문에서 경품 이름을 뽑습니다. 못 찾으면 빈 문자열."""
+    lines = [tidy_prize(line) for line in text.split("\n")]
+    lines = [line for line in lines if line and not any(skip in line for skip in PRIZE_SKIP)]
+    for idx, line in enumerate(lines):
+        m = PRIZE_LABEL_RE.search(line)
+        if not m:
+            continue
+        rest = m.group(1).strip()
+        if not rest and idx + 1 < len(lines):
+            rest = lines[idx + 1]  # 라벨과 값이 다른 줄에 있는 경우
+        if rest.startswith(("권", "을", "를", "들")):
+            continue  # '상품권'의 '상품'처럼 낱말 중간에서 잘린 경우
+        if PRIZE_NOUN_RE.search(rest) and re.search(r"\d", rest):
+            return finalize_prize(rest)
+    for line in lines:
+        if PRIZE_NOUN_RE.search(line) and re.search(r"(원|명|분|매|개|세트)", line):
+            return finalize_prize(prize_noun_tail(line))
+    return ""
+
+
+def prize_with_count(prize: str, text: str) -> str:
+    """경품 문구에 인원이 빠져 있으면 본문의 '총 N명/분'을 붙입니다."""
+    if not prize or re.search(r"\d[\d,]*\s*(?:명|분|매|개|세트)", prize):
+        return prize
+    m = re.search(r"([\d,]+)\s*(?:명|분)", text)
+    if m and m.group(1) not in ("0",):
+        return f"{prize} ({m.group(1)}명)"
+    return prize
+
+
+def childcare_event_prize(bbs: str, seq: str) -> str:
+    """아이사랑 이벤트 상세에서 경품 문구를 가져옵니다(실패하면 빈 값)."""
+    try:
+        fields = dict(CHILDCARE_DETAIL_FIELDS, bbsCd=bbs, seq=seq, refSeq=seq)
+        body = http_post_form(CHILDCARE_DETAIL_URL, fields)
+        m = re.search(r'<div class="content">(.*?)</div>', body, re.S)
+        if not m:
+            return ""
+        text = html_to_text(m.group(1))
+        return prize_with_count(extract_prize(text), text)
+    except Exception:
+        return ""
+
+
+def childcare_program_benefit(seq: str) -> str:
+    """행사·교육 상세에서 혜택(경품·무료 참여)을 확인하고, 모르면 '상세 페이지 확인'."""
+    try:
+        body = http_get(
+            f"https://www.childcare.go.kr/?menuno=328&flag=Sl&EDCEVENTSEQ={seq}", timeout=15
+        )
+        seg = body.split("board_detail", 1)[1] if "board_detail" in body else ""
+        seg = seg.split("btn_gr", 1)[0]
+        text = html_to_text(seg)
+        prize = prize_with_count(extract_prize(text), text)
+        if prize:
+            return prize
+        if re.search(r"참가비\s*[:：]?\s*무료|참가비\s*없|무료로?\s*(?:진행|참여|제공)", text):
+            return "무료 참여"
+    except Exception:
+        pass
+    return "상세 페이지 확인"
+
+
 def collect_childcare_events() -> tuple[list[dict], str]:
     """아이사랑 '이벤트' 게시판(menuno=299) — 육아·임신 관련 참여 이벤트.
 
@@ -944,7 +1102,7 @@ def collect_childcare_events() -> tuple[list[dict], str]:
                 "category": "event",
                 "title": title,
                 "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-                "prize": "",
+                "prize": childcare_event_prize(seq_m.group(1), seq),
                 "host": norm(by_m.group(1)) if by_m else "아이사랑",
                 "source": "아이사랑 이벤트",
                 "source_key": "childcare_event",
@@ -992,7 +1150,7 @@ def collect_childcare_programs() -> tuple[list[dict], str]:
                 "category": "event",
                 "title": title,
                 "summary": f"{norm(region)} 육아종합지원센터 행사 · {start} ~ {end}",
-                "prize": "",
+                "prize": childcare_program_benefit(seq),
                 "host": f"{norm(region)} 육아종합지원센터" if norm(region) else "육아종합지원센터",
                 "region": norm(region),
                 "source": "아이사랑 행사·교육",
