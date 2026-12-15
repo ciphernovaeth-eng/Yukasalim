@@ -5,24 +5,24 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-16T06:20:52+09:00",
- "generated_label": "2026-12-16 06:20",
+ "generated_at": "2026-12-16T08:26:58+09:00",
+ "generated_label": "2026-12-16 08:26",
  "counts": {
-  "total": 100,
-  "benefit": 37,
+  "total": 67,
+  "benefit": 13,
   "hotdeal_baby": 16,
-  "hotdeal_living": 35,
-  "hotdeal": 51,
+  "hotdeal_living": 36,
+  "hotdeal": 52,
   "hotdeal_coupang": 13,
   "hotdeal_image": 34,
-  "hotdeal_preserved": 0,
-  "event": 12,
+  "hotdeal_preserved": 28,
+  "event": 2,
   "benefit_groups": {
    "현금·수당": 8,
    "보육·돌봄": 2,
    "의료·생활": 3,
-   "지자체 출산지원금": 10,
-   "정책·소식": 14
+   "지자체 출산지원금": 0,
+   "정책·소식": 0
   },
   "place": 54,
   "place_paid": 13,
@@ -37,10 +37,10 @@
   {
    "key": "dealbada",
    "label": "딜바다 국내·이건어때·해외핫딜",
-   "ok": true,
-   "items": 27,
-   "note": "국내·이건어때·해외핫딜 10페이지(최근 14일)",
-   "ms": 310604
+   "ok": false,
+   "items": 0,
+   "note": "TimeoutError: The read operation timed out",
+   "ms": 13472
   },
   {
    "key": "clien",
@@ -48,7 +48,7 @@
    "ok": true,
    "items": 0,
    "note": "3페이지(최근 14일)",
-   "ms": 4139
+   "ms": 3906
   },
   {
    "key": "ppomppu",
@@ -56,39 +56,39 @@
    "ok": true,
    "items": 6,
    "note": "RSS",
-   "ms": 858
+   "ms": 794
   },
   {
    "key": "childcare",
    "label": "아이사랑 지자체 출산지원금",
-   "ok": true,
-   "items": 10,
-   "note": "지자체 출산지원금 게시판",
-   "ms": 2175
+   "ok": false,
+   "items": 0,
+   "note": "URLError: <urlopen error timed out>",
+   "ms": 12481
   },
   {
    "key": "childcare_news",
    "label": "아이사랑 정책뉴스",
-   "ok": true,
-   "items": 14,
-   "note": "정책뉴스",
-   "ms": 2353
+   "ok": false,
+   "items": 0,
+   "note": "URLError: <urlopen error timed out>",
+   "ms": 12465
   },
   {
    "key": "childcare_event",
    "label": "아이사랑 이벤트",
-   "ok": true,
-   "items": 9,
-   "note": "이벤트 게시판",
-   "ms": 41401
+   "ok": false,
+   "items": 0,
+   "note": "URLError: <urlopen error timed out>",
+   "ms": 12467
   },
   {
    "key": "childcare_edu",
    "label": "아이사랑 행사·교육",
-   "ok": true,
-   "items": 1,
-   "note": "행사 및 교육(부모·가족)",
-   "ms": 5913
+   "ok": false,
+   "items": 0,
+   "note": "URLError: <urlopen error timed out>",
+   "ms": 12463
   },
   {
    "key": "ddalkak",
@@ -96,7 +96,7 @@
    "ok": true,
    "items": 2,
    "note": "agent.md",
-   "ms": 1034
+   "ms": 377
   },
   {
    "key": "goldbox",
@@ -113,10 +113,18 @@
    "items": 14,
    "note": "14건",
    "ms": 0
+  },
+  {
+   "key": "hotdeal_guard",
+   "label": "핫딜 보존 안전장치",
+   "ok": true,
+   "items": 28,
+   "note": "딜바다 수집 실패 · 새 핫딜 24건 < 기준(25건) → 직전 51건 중 28건 보존",
+   "ms": 0
   }
  ],
- "sources_ok": 10,
- "sources_total": 10,
+ "sources_ok": 6,
+ "sources_total": 11,
  "places_updated": "2026-12-15",
  "place_regions": [
   {
@@ -166,29 +174,29 @@
  "partner": {
   "name": "쿠팡 파트너스",
   "partner_id": "AF6033415",
-  "linked_items": 13,
+  "linked_items": 11,
   "dropped_links": 0,
   "note": "17건",
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 51,
-  "hotdeals": 51,
+  "hotdeals_total": 52,
+  "hotdeals": 52,
   "with_image": 34,
-  "new": 2,
-  "reused": 32,
-  "removed": 17,
+  "new": 0,
+  "reused": 34,
+  "removed": 0,
   "files": 35,
   "place_files": 11,
   "thumb_limit": 60,
   "all_files": 45
  },
  "hotdeal_guard": {
-  "triggered": false,
-  "reason": "",
-  "prev_hotdeal": 75,
-  "new_hotdeal": 51,
-  "preserved": 0,
+  "triggered": true,
+  "reason": "딜바다 수집 실패 · 새 핫딜 24건 < 기준(25건)",
+  "prev_hotdeal": 51,
+  "new_hotdeal": 24,
+  "preserved": 28,
   "dropped_old": 0
  },
  "items": [
@@ -688,232 +696,8 @@
     "보습"
    ],
    "image": "img/hot-dealbada-573331.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/09c1ad5c7719ee777f93b2485fe4e2f2_1797229112_2227.jpg"
-  },
-  {
-   "id": "hot-dealbada-573368",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 얼라이브 원스데일리 포맨 멀티비타민 60정, 3개+멀티비타구미 30개 2개 증정 (59,900원/무료)",
-   "summary": "",
-   "price": "59,900원",
-   "source": "딜바다",
-   "source_key": "dealbada",
-   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573368",
-   "board": "식품/건강",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "비타민"
-   ],
-   "tags": [
-    "영양제"
-   ],
-   "image": "img/hot-dealbada-573368.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/dba6c5ac2d818b1b3f5700b747b03b5d_1797329453_9202.jpg"
-  },
-  {
-   "id": "hot-dealbada-573367",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[쿠팡] 제주 감귤 10kg (9,900원/무료)",
-   "summary": "",
-   "price": "9,900원",
-   "source": "딜바다",
-   "source_key": "dealbada",
-   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573367",
-   "board": "식품/건강",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "귤",
-    "감귤"
-   ],
-   "tags": [],
-   "image": "img/hot-dealbada-573367.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/ad7747d923a75ce1cd12955bbeebbad5_1797327629_8327.jpg"
-  },
-  {
-   "id": "hot-dealbada-573365",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 필립스 소닉케어 다이아몬드클린 9000 전동칫솔 HX9914/77 (239,000원/무료)",
-   "summary": "",
-   "price": "239,000원",
-   "source": "딜바다",
-   "source_key": "dealbada",
-   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573365",
-   "board": "기타",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "칫솔"
-   ],
-   "tags": [],
-   "image": "img/hot-dealbada-573365.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/7586967eab68820b8c075324132b8906_1797323748_7008.jpg"
-  },
-  {
-   "id": "hot-dealbada-573364",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓]댄클 치과칫솔 16개입+치약(30,360원/무배)",
-   "summary": "",
-   "price": "30,360원",
-   "source": "딜바다",
-   "source_key": "dealbada",
-   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573364",
-   "board": "기타",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "치약",
-    "칫솔"
-   ],
-   "tags": [
-    "구강"
-   ],
-   "image": "img/hot-dealbada-573364.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/08489ef4b35e380db0ac4bc569a910af_1797322219_4078.jpg"
-  },
-  {
-   "id": "hot-dealbada-573360",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[11번가] SK브로드밴드 인터넷tv+모바일 결합할인 (월40,500원/무료)",
-   "summary": "",
-   "price": "40,500원",
-   "source": "딜바다",
-   "source_key": "dealbada",
-   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573360",
-   "board": "기타",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "밴드"
-   ],
-   "tags": [],
-   "image": "img/hot-dealbada-573360.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/df42c8ce66549e254860466190933b43_1797317132_2239.jpg"
-  },
-  {
-   "id": "hot-dealbada-573359",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[쿠팡] 제주 고당도 효돈감귤 10kg 로얄과 (13,800원/무배)",
-   "summary": "",
-   "price": "13,800원",
-   "source": "딜바다",
-   "source_key": "dealbada",
-   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573359",
-   "board": "식품/건강",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "귤",
-    "감귤"
-   ],
-   "tags": [],
-   "image": "img/hot-dealbada-573359.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/15268e3bb3a86ac475deb80ab6963d2c_1797314906_4906.png"
-  },
-  {
-   "id": "hot-dealbada-573358",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 품질보장 정품 부사 사과 3kg 14과내 10710원/무배",
-   "summary": "",
-   "price": "10710원",
-   "source": "딜바다",
-   "source_key": "dealbada",
-   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573358",
-   "board": "식품/건강",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "사과"
-   ],
-   "tags": [
-    "과일"
-   ],
-   "image": "img/hot-dealbada-573358.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/f0df0c8a79f4a5fe422e1dedd296b308_1797313371_1936.png"
-  },
-  {
-   "id": "hot-dealbada-573347",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 롯데샌드 롯샌 파스퇴르 순우유맛 315g 4개 (10,660원/무료)",
-   "summary": "",
-   "price": "10,660원",
-   "source": "딜바다",
-   "source_key": "dealbada",
-   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573347",
-   "board": "식품/건강",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "우유"
-   ],
-   "tags": [
-    "유제품"
-   ],
-   "image": "img/hot-dealbada-573347.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/ca27ee38edb960de64ab8e2de713eabb_1797294274_8518.jpeg"
-  },
-  {
-   "id": "hot-dealbada-573344",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[옥션] 락토바이오틱스맥스 프로바이오틱스 유산균 4개월분 (23,900원/무료)",
-   "summary": "",
-   "price": "23,900원",
-   "source": "딜바다",
-   "source_key": "dealbada",
-   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573344",
-   "board": "식품/건강",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "유산균"
-   ],
-   "tags": [
-    "영양제"
-   ],
-   "image": "img/hot-dealbada-573344.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/a023fc5583c1ca0bcc0d404c14cc536c_1797260683_516.jpg"
-  },
-  {
-   "id": "hot-dealbada-573343",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓]크라운제과 한정수량 13종구성 종합과자세트 10620원/무료배",
-   "summary": "",
-   "price": "10620원",
-   "source": "딜바다",
-   "source_key": "dealbada",
-   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573343",
-   "board": "식품/건강",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "과자"
-   ],
-   "tags": [
-    "간식"
-   ],
-   "image": "img/hot-dealbada-573343.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/58be86070f380ac23d2870bf137451e1_1797260570_5997.png"
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/09c1ad5c7719ee777f93b2485fe4e2f2_1797229112_2227.jpg",
+   "preserved": true
   },
   {
    "id": "goldbox-0930-2",
@@ -1017,6 +801,241 @@
    "coupang_partner_url": "https://link.coupang.com/a/juqT8K5qA8"
   },
   {
+   "id": "hot-dealbada-573368",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 얼라이브 원스데일리 포맨 멀티비타민 60정, 3개+멀티비타구미 30개 2개 증정 (59,900원/무료)",
+   "summary": "",
+   "price": "59,900원",
+   "source": "딜바다",
+   "source_key": "dealbada",
+   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573368",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "비타민"
+   ],
+   "tags": [
+    "영양제"
+   ],
+   "image": "img/hot-dealbada-573368.jpg",
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/dba6c5ac2d818b1b3f5700b747b03b5d_1797329453_9202.jpg",
+   "preserved": true
+  },
+  {
+   "id": "hot-dealbada-573367",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[쿠팡] 제주 감귤 10kg (9,900원/무료)",
+   "summary": "",
+   "price": "9,900원",
+   "source": "딜바다",
+   "source_key": "dealbada",
+   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573367",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "귤",
+    "감귤"
+   ],
+   "tags": [],
+   "image": "img/hot-dealbada-573367.jpg",
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/ad7747d923a75ce1cd12955bbeebbad5_1797327629_8327.jpg",
+   "preserved": true
+  },
+  {
+   "id": "hot-dealbada-573365",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 필립스 소닉케어 다이아몬드클린 9000 전동칫솔 HX9914/77 (239,000원/무료)",
+   "summary": "",
+   "price": "239,000원",
+   "source": "딜바다",
+   "source_key": "dealbada",
+   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573365",
+   "board": "기타",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "칫솔"
+   ],
+   "tags": [],
+   "image": "img/hot-dealbada-573365.jpg",
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/7586967eab68820b8c075324132b8906_1797323748_7008.jpg",
+   "preserved": true
+  },
+  {
+   "id": "hot-dealbada-573364",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓]댄클 치과칫솔 16개입+치약(30,360원/무배)",
+   "summary": "",
+   "price": "30,360원",
+   "source": "딜바다",
+   "source_key": "dealbada",
+   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573364",
+   "board": "기타",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "치약",
+    "칫솔"
+   ],
+   "tags": [
+    "구강"
+   ],
+   "image": "img/hot-dealbada-573364.jpg",
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/08489ef4b35e380db0ac4bc569a910af_1797322219_4078.jpg",
+   "preserved": true
+  },
+  {
+   "id": "hot-dealbada-573360",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[11번가] SK브로드밴드 인터넷tv+모바일 결합할인 (월40,500원/무료)",
+   "summary": "",
+   "price": "40,500원",
+   "source": "딜바다",
+   "source_key": "dealbada",
+   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573360",
+   "board": "기타",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "밴드"
+   ],
+   "tags": [],
+   "image": "img/hot-dealbada-573360.jpg",
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/df42c8ce66549e254860466190933b43_1797317132_2239.jpg",
+   "preserved": true
+  },
+  {
+   "id": "hot-dealbada-573359",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[쿠팡] 제주 고당도 효돈감귤 10kg 로얄과 (13,800원/무배)",
+   "summary": "",
+   "price": "13,800원",
+   "source": "딜바다",
+   "source_key": "dealbada",
+   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573359",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "귤",
+    "감귤"
+   ],
+   "tags": [],
+   "image": "img/hot-dealbada-573359.jpg",
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/15268e3bb3a86ac475deb80ab6963d2c_1797314906_4906.png",
+   "preserved": true
+  },
+  {
+   "id": "hot-dealbada-573358",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 품질보장 정품 부사 사과 3kg 14과내 10710원/무배",
+   "summary": "",
+   "price": "10710원",
+   "source": "딜바다",
+   "source_key": "dealbada",
+   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573358",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "사과"
+   ],
+   "tags": [
+    "과일"
+   ],
+   "image": "img/hot-dealbada-573358.jpg",
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/f0df0c8a79f4a5fe422e1dedd296b308_1797313371_1936.png",
+   "preserved": true
+  },
+  {
+   "id": "hot-dealbada-573347",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 롯데샌드 롯샌 파스퇴르 순우유맛 315g 4개 (10,660원/무료)",
+   "summary": "",
+   "price": "10,660원",
+   "source": "딜바다",
+   "source_key": "dealbada",
+   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573347",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "우유"
+   ],
+   "tags": [
+    "유제품"
+   ],
+   "image": "img/hot-dealbada-573347.jpg",
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/ca27ee38edb960de64ab8e2de713eabb_1797294274_8518.jpeg",
+   "preserved": true
+  },
+  {
+   "id": "hot-dealbada-573344",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[옥션] 락토바이오틱스맥스 프로바이오틱스 유산균 4개월분 (23,900원/무료)",
+   "summary": "",
+   "price": "23,900원",
+   "source": "딜바다",
+   "source_key": "dealbada",
+   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573344",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "유산균"
+   ],
+   "tags": [
+    "영양제"
+   ],
+   "image": "img/hot-dealbada-573344.jpg",
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/a023fc5583c1ca0bcc0d404c14cc536c_1797260683_516.jpg",
+   "preserved": true
+  },
+  {
+   "id": "hot-dealbada-573343",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓]크라운제과 한정수량 13종구성 종합과자세트 10620원/무료배",
+   "summary": "",
+   "price": "10620원",
+   "source": "딜바다",
+   "source_key": "dealbada",
+   "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573343",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "과자"
+   ],
+   "tags": [
+    "간식"
+   ],
+   "image": "img/hot-dealbada-573343.jpg",
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/58be86070f380ac23d2870bf137451e1_1797260570_5997.png",
+   "preserved": true
+  },
+  {
    "id": "hot-dealbada-573332",
    "category": "hotdeal_living",
    "tier": "living",
@@ -1037,7 +1056,8 @@
     "영양제"
    ],
    "image": "img/hot-dealbada-573332.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/d8bf44e9d57fa74817f65b2fe32c9377_1797231783_8624.jpg"
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/d8bf44e9d57fa74817f65b2fe32c9377_1797231783_8624.jpg",
+   "preserved": true
   },
   {
    "id": "hot-dealbada-573325",
@@ -1058,7 +1078,8 @@
    ],
    "tags": [],
    "image": "img/hot-dealbada-573325.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/4278277a9f978d3c4e4c9a3c4ba3dd42_1797214382_0352.jpg"
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/4278277a9f978d3c4e4c9a3c4ba3dd42_1797214382_0352.jpg",
+   "preserved": true
   },
   {
    "id": "hot-dealbada-573324",
@@ -1081,7 +1102,8 @@
     "간식"
    ],
    "image": "img/hot-dealbada-573324.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/01d5a621b07e055cfa4429fb697b70c4_1797213798_5509.png"
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/01d5a621b07e055cfa4429fb697b70c4_1797213798_5509.png",
+   "preserved": true
   },
   {
    "id": "hot-dealbada-573323",
@@ -1104,7 +1126,8 @@
     "위생"
    ],
    "image": "img/hot-dealbada-573323.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/e3578c959702b2dfbed9d785ed4de7e4_1797211183_9194.jpg"
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/e3578c959702b2dfbed9d785ed4de7e4_1797211183_9194.jpg",
+   "preserved": true
   },
   {
    "id": "hot-dealbada-573322",
@@ -1127,7 +1150,8 @@
     "김치"
    ],
    "image": "img/hot-dealbada-573322.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/04b00f7505632855efea659268ebb660_1797212610_075.jpg"
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/04b00f7505632855efea659268ebb660_1797212610_075.jpg",
+   "preserved": true
   },
   {
    "id": "hot-dealbada-573316",
@@ -1150,7 +1174,8 @@
     "보습"
    ],
    "image": "img/hot-dealbada-573316.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/6c79a5a05a51425dc4e142357a0cf68b_1797155597_2008.jpg"
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/6c79a5a05a51425dc4e142357a0cf68b_1797155597_2008.jpg",
+   "preserved": true
   },
   {
    "id": "hot-dealbada-573315",
@@ -1171,7 +1196,8 @@
    ],
    "tags": [],
    "image": "img/hot-dealbada-573315.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/c1c2a08782e04019093592fbe7c1cbfe_1797154513_6708.png"
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/c1c2a08782e04019093592fbe7c1cbfe_1797154513_6708.png",
+   "preserved": true
   },
   {
    "id": "hot-dealbada-573295",
@@ -1194,7 +1220,8 @@
     "생활"
    ],
    "image": "img/hot-dealbada-573295.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/3a326071a8479466e0f6a2202102332e_1796984696_4867.jpg"
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/3a326071a8479466e0f6a2202102332e_1796984696_4867.jpg",
+   "preserved": true
   },
   {
    "id": "hot-dealbada-573288",
@@ -1215,7 +1242,8 @@
    ],
    "tags": [],
    "image": "img/hot-dealbada-573288.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/bae50652e504c396c87fb924e68f9806_1796955701_9853.jpg"
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/bae50652e504c396c87fb924e68f9806_1796955701_9853.jpg",
+   "preserved": true
   },
   {
    "id": "hot-dealbada-573279",
@@ -1236,7 +1264,8 @@
    ],
    "tags": [],
    "image": "img/hot-dealbada-573279.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/83d4459dc59c5c0507aded6f9ba6ba7c_1796911502_4391.png"
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/83d4459dc59c5c0507aded6f9ba6ba7c_1796911502_4391.png",
+   "preserved": true
   },
   {
    "id": "hot-dealbada-573278",
@@ -1259,7 +1288,8 @@
     "위생"
    ],
    "image": "img/hot-dealbada-573278.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/2983e766b44999f0de984bb95e353533_1796892888_7708.jpg"
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/2983e766b44999f0de984bb95e353533_1796892888_7708.jpg",
+   "preserved": true
   },
   {
    "id": "hot-dealbada-573273",
@@ -1284,7 +1314,8 @@
    ],
    "coupang_partner_url": "https://link.coupang.com/a/jutqBMGnAa",
    "image": "img/hot-dealbada-573273.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/2e733e7c1545834d95713c490a52583c_1796880546_3262.png"
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/2e733e7c1545834d95713c490a52583c_1796880546_3262.png",
+   "preserved": true
   },
   {
    "id": "hot-dealbada-573268",
@@ -1307,7 +1338,8 @@
     "구강"
    ],
    "image": "img/hot-dealbada-573268.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/7ce009b65b90f45097cebfb1374f2848_1796868532_5372.png"
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/7ce009b65b90f45097cebfb1374f2848_1796868532_5372.png",
+   "preserved": true
   },
   {
    "id": "hot-dealbada-573267",
@@ -1330,7 +1362,8 @@
     "욕실"
    ],
    "image": "img/hot-dealbada-573267.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/210b4ea710d59435eaeec661b30b2fec_1796868208_4347.jpg"
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/210b4ea710d59435eaeec661b30b2fec_1796868208_4347.jpg",
+   "preserved": true
   },
   {
    "id": "hot-dealbada-79326",
@@ -1354,7 +1387,8 @@
    ],
    "coupang_partner_url": "https://link.coupang.com/a/jutD2l0WUm",
    "image": "img/hot-dealbada-79326.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2512/ce6dd6edc7fdf5b70af7825caefbab67_1764891477_3774.png"
+   "image_url": "http://cdn.dealbada.com/data/editor/2512/ce6dd6edc7fdf5b70af7825caefbab67_1764891477_3774.png",
+   "preserved": true
   },
   {
    "id": "hot-dealbada-308165",
@@ -1377,7 +1411,31 @@
     "계절가전"
    ],
    "image": "img/hot-dealbada-308165.jpg",
-   "image_url": "http://cdn.dealbada.com/data/editor/2612/cb1f220e1ea07aea0f9892fd523b8de0_1796179508_24.png"
+   "image_url": "http://cdn.dealbada.com/data/editor/2612/cb1f220e1ea07aea0f9892fd523b8de0_1796179508_24.png",
+   "preserved": true
+  },
+  {
+   "id": "hot-ppomppu-756825",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[G마켓]팔도 김치도시락 12입 + 도시락 12입 (총 24입). 18650원 무배",
+   "summary": "",
+   "price": "18650원",
+   "source": "뽐뿌",
+   "source_key": "ppomppu",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756825",
+   "board": "뽐뿌게시판",
+   "posted": "",
+   "comments": 0,
+   "matched": [
+    "김치"
+   ],
+   "tags": [
+    "김치"
+   ],
+   "image": "",
+   "image_url": ""
   },
   {
    "id": "hot-ppomppu-756821",
@@ -1519,200 +1577,8 @@
     "식품"
    ],
    "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-edu-53384",
-   "category": "event",
-   "title": "[기관부모] 12~1월 초등준비 부모집단신청",
-   "summary": "경기북부 육아종합지원센터 행사 · 2026-12-01 ~ 2027-01-29",
-   "prize": "상세 페이지 확인",
-   "host": "경기북부 육아종합지원센터",
-   "region": "경기북부",
-   "source": "아이사랑 행사·교육",
-   "source_key": "childcare_edu",
-   "url": "https://www.childcare.go.kr/?menuno=328&flag=Sl&EDCEVENTSEQ=53384",
-   "deadline": "2027-01-29",
-   "posted": "2026-12-01",
-   "tags": [
-    "행사",
-    "부모·가족"
-   ],
-   "days_left": 44,
-   "dday": "D-44",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20261102131635635",
-   "category": "event",
-   "title": "'아이마중' 앱 만족도조사 이벤트 📱✨",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "스타벅스 디카페인 아메리카노 쿠폰 (200명)",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EB%A7%8C%EC%A1%B1%EB%8F%84%EC%A1%B0%EC%82%AC",
-   "deadline": "",
-   "posted": "2026-11-02",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20261102101535972",
-   "category": "event",
-   "title": "아이사랑, 상담실 만족도 조사 이벤트",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "네이버페이 포인트 쿠폰 1만원권 (80명)",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%95%84%EC%9D%B4%EC%82%AC%EB%9E%91",
-   "deadline": "",
-   "posted": "2026-11-02",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20261022140917369",
-   "category": "event",
-   "title": "🎁임신·출산 모바일 앱 퀴즈 이벤트🎁",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "해피콘 모바일금액권 5,000원권 (55명)",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EB%AA%A8%EB%B0%94%EC%9D%BC",
-   "deadline": "",
-   "posted": "2026-10-22",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260922094330195",
-   "category": "event",
-   "title": "함께 만드는 육아, 아빠의 이야기를 들려주세요.",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "배달의민족 상품권 1만원 (20명)",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EB%93%A4%EB%A0%A4%EC%A3%BC%EC%84%B8%EC%9A%94",
-   "deadline": "",
-   "posted": "2026-09-22",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260917134002027",
-   "category": "event",
-   "title": "아빠들의 육아모임, 100인의 아빠단 같이 알려요! 이벤트(~9.20.)",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "메가커피 상품권 1만원 모바일 쿠폰 (100명)",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=100%EC%9D%B8%EC%9D%98",
-   "deadline": "",
-   "posted": "2026-09-17",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260917092207061",
-   "category": "event",
-   "title": "💬 궁금할 땐, 아이사랑에 톡!",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "배달의민족 상품권 1만원권 (50명)",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%95%84%EC%9D%B4%EC%82%AC%EB%9E%91%EC%97%90",
-   "deadline": "",
-   "posted": "2026-09-17",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260810093332669",
-   "category": "event",
-   "title": "쌍둥이 육아공감 캠페인",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "배달 모바일상품권 (10,000원권) (60명)",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%9C%A1%EC%95%84%EA%B3%B5%EA%B0%90",
-   "deadline": "",
-   "posted": "2026-08-10",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260805164930212",
-   "category": "event",
-   "title": "임신·출산 모바일 앱 '아이마중' 기능 소문내기 이벤트",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "네이버페이 포인트 쿠폰 5,000원권 (50명)",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%95%84%EC%9D%B4%EB%A7%88%EC%A4%91",
-   "deadline": "",
-   "posted": "2026-08-05",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260624095045123",
-   "category": "event",
-   "title": "[검색보다 아이사랑] 지금 가장 궁금한 육아 고민을 선택하라!",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "배달의민족 모바일 상품권(1만원권) (50명)",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%80%EC%83%89%EB%B3%B4%EB%8B%A4",
-   "deadline": "",
-   "posted": "2026-06-24",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "event-ddalkak-kmrb-media-pledge-survey-2612",
@@ -2077,496 +1943,6 @@
    "tags": [
     "청소년부모",
     "현금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261215135718978",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "국세청) 하숙집·놀이방도 10만 원 이상 현금 거래 때 현금영수증 의무 발급",
-   "summary": "기타 숙박업·보육시설 운영업 추가…의무발행업종 144개로 확대 계좌이체 대금도 발..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-15",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261214093421104",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "국무조정실) 둘째 출산 가구, 비수도권 특공 기회 확대…청년적금·학자금도 개선",
-   "summary": "한 총리, 제4차 청년정책 관계장관회의 겸 제20차 청년정책조정위원회 주재 비수도권 비규제지역 특공 기회 ..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-14",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261207151835083",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "의왕시 출산장려금 최대 1000만원으로 확대",
-   "summary": "의왕시의회 김은영 의원이 발의한 '의왕시 출산장려 지원에 관한 조례' 전부개정조례안이 7일 열..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-07",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261207151711883",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "프리랜서·배달기사라면 챙기세요…고용보험료·출산급여 지원",
-   "summary": "프리랜서 예술인과 배달기사 등도 일정 요건을 충족하면 고용보험료를 지원받고 구직급여와 출산급여 등을 받을 수..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-07",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261207151028303",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "수원시, 내년 1월부터 임신부 가사지원금 최대 20만원 지원",
-   "summary": "경기 수원시는 시민들이 체감하는 생활비 절감을 위해 임신부 가사지원금 지급과 인터넷 강의 수강권 제공, 무상..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-07",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261204180004721",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "오산시, 출산장려금 첫째 5배, 둘째 4배 확대",
-   "summary": "경기 오산시가 출산장려금을 대폭 인상하고 맞춤형 보육과 가족복지 서비스를 확대하는 등 출산·양육..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-04",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261204175913212",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "정부24 ‘혜택알리미’ 자동 신청 시작…출산·전입 등 지자체 지원 19개",
-   "summary": "정부24에서 미리 동의한 이용자는 조건을 충족하는 일부 지방자치단체 지원사업을 별도 신청서 없이 접수할 수 ..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-04",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261204175813085",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "철원군, 내년부터 출산장려금 확대… 넷째 아이 이상 최대 1000만원",
-   "summary": "강원 철원군은 저출생에 대응하고 출산·양육 가정의 경제적 부담을 덜기 위해 2027년부터 출산장..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-04",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261204175722163",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "서울 출산가구 전월세 지원에…'주거비 과부담' 줄었다",
-   "summary": "서울시의 무주택 출산가구 주거비 지원금을 반영한 결과 월소득의 30% 넘게 주거비를 지출하는 가구가 40.6..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-04",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261204175605247",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "인제대 해운대백병원에 난임·임산부심리상담센터",
-   "summary": "부산시는 지난달 30일 인제대학교 해운대백병원에서 난임·임신·출산 과정에 정서적 어..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-04",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261204175451659",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "과천시, 출산가정 330곳 찾아 신생아 건강·산모 심리 돌봐",
-   "summary": "경기 과천시가 출산 가정을 직접 찾아 신생아의 성장 상태를 살피고 산모의 신체적 회복과 심리적 안정까지 지원..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-04",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261204175359692",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "화성시 내년 6월부터 ‘출산·신생아 든든 토탈케어’ 추진 할 것",
-   "summary": "정명근 화성특례시장은 “임신 준비부터 출산과 양육에 이르기까지 시민 한 사람 한 사람에게 필요한 ..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-04",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261204175159870",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "복지부 내년 예산 153.3조원 확정…출산하면 최대 2000만원",
-   "summary": "내년부터 아이를 낳으면 출생 순서와 거주 지역에 따라 1000만~2000만원의 출산 지원금을 받는다. 내년 ..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-04",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261204175108102",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "성주군, 내년 출생아부터 출산양육지원금 5240만 원 지원",
-   "summary": "경북 성주군은 4일 내년 출생아부터 5240만 원의 출산 양육지원금을 지원한다고 밝혔다. 군..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-04",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260812173535307",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "충북 괴산 출산장려금",
-   "region": "충북 괴산",
-   "summary": "첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(202..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EC%B6%A9%EB%B6%81%20%EA%B4%B4%EC%82%B0",
-   "apply_url": "",
-   "posted": "2026-08-12",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260812173027535",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경기 광주시 출산장려금",
-   "region": "경기 광주시",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(주민등록..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EA%B8%B0%20%EA%B4%91%EC%A3%BC%EC%8B%9C",
-   "apply_url": "",
-   "posted": "2026-08-12",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260812170757025",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경기 안양시 출산지원금",
-   "region": "경기 안양시",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(주민등록..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EA%B8%B0%20%EC%95%88%EC%96%91%EC%8B%9C",
-   "apply_url": "",
-   "posted": "2026-08-12",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260317163331629",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "제주도 출산지원금",
-   "region": "제주도",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(20..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EC%A0%9C%EC%A3%BC%EB%8F%84",
-   "apply_url": "",
-   "posted": "2026-03-17",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260317162917002",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경남 합천군 출산지원금",
-   "region": "경남 합천군",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(20..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EB%82%A8%20%ED%95%A9%EC%B2%9C%EA%B5%B0",
-   "apply_url": "",
-   "posted": "2026-03-17",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260317161621625",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경남 함안군 출산지원금",
-   "region": "경남 함안군",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(20..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EB%82%A8%20%ED%95%A8%EC%95%88%EA%B5%B0",
-   "apply_url": "",
-   "posted": "2026-03-17",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260317161408328",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경남 하동군 출산지원금",
-   "region": "경남 하동군",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(20..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EB%82%A8%20%ED%95%98%EB%8F%99%EA%B5%B0",
-   "apply_url": "",
-   "posted": "2026-03-17",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260317160954369",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경남 통영시 출산지원금",
-   "region": "경남 통영시",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(20..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EB%82%A8%20%ED%86%B5%EC%98%81%EC%8B%9C",
-   "apply_url": "",
-   "posted": "2026-03-17",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260317160740064",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경남 창원시 출산지원금",
-   "region": "경남 창원시",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(20..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EB%82%A8%20%EC%B0%BD%EC%9B%90%EC%8B%9C",
-   "apply_url": "",
-   "posted": "2026-03-17",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260317160454853",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경남 창녕군 출산지원금",
-   "region": "경남 창녕군",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(20..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EB%82%A8%20%EC%B0%BD%EB%85%95%EA%B5%B0",
-   "apply_url": "",
-   "posted": "2026-03-17",
-   "tags": [
-    "지자체",
-    "출산지원금"
    ],
    "image": "",
    "image_url": ""
