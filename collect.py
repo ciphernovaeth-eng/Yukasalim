@@ -74,8 +74,15 @@ TIMEOUT = 12
 HOTDEAL_MAX_AGE_DAYS = 14  # 핫딜은 2주 지난 글을 내림 (가격·재고가 이미 끝난 딜)
 
 # ---- 썸네일 규칙 (미니앱 폴더 업로드 제한에 맞춤) ----
-IMG_MAX_FILES = 80           # img/ 안 파일 수 상한 (이 상한은 절대 넘기지 않음)
+IMG_MAX_FILES = 80           # img/ 안 파일 수 상한 (이 상한은 절대 넘기지 않음 · 하위 img/places/ 포함)
 IMG_THUMB_TARGET = 60        # 썸네일을 붙일 핫딜 수 — 최신·인기순 상위 60건만 (나머지는 이미지 없이 카드)
+IMG_PLACE_DIR = "img/places"  # 장소 대표 사진 (자유이용 사진만 · 핫딜 썸네일 정리 대상 아님)
+
+# 핫딜 데이터 축소 방지 안전장치 (GitHub Actions 러너에서 딜바다가 차단되는 경우 대비)
+#   새로 모은 핫딜이 이전 data.json 핫딜의 절반 미만이거나, 딜바다 수집이 실패하면
+#   기존 data.json 의 핫딜·썸네일을 지우지 않고 그대로 보존합니다.
+HOTDEAL_GUARD_MIN = 15        # 이보다 적게 모이면 '수집 실패'로 보고 이전 데이터 유지
+HOTDEAL_GUARD_KEEP_DAYS = 21  # 보존한 이전 핫딜도 이 기간이 지나면 내림
 IMG_MAX_BYTES = 5 * 1024 * 1024  # 1개당 5MB 상한
 IMG_THUMB_PX = 420           # 썸네일 긴 변(px)
 IMG_MIN_BYTES = 2500         # 이보다 작으면 아이콘·스페이서로 보고 버림
@@ -485,6 +492,76 @@ def save_thumbnail(data: bytes, ext: str, item_id: str) -> str:
         dest.unlink()
         raise ValueError("썸네일이 5MB 초과")
     return f"img/{dest.name}"
+
+
+def load_prev_payload() -> dict:
+    """직전 data.json (핫딜 축소 방지 안전장치 대조용). 없으면 빈 dict."""
+    if not DATA_JSON.exists():
+        return {}
+    try:
+        return json.loads(DATA_JSON.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def apply_hotdeal_guard(items: list[dict], sources: list[dict], prev: dict) -> dict:
+    """핫딜 수집이 무너졌을 때(소스 차단 등) 직전 data.json 의 핫딜을 지우지 않고 보존합니다.
+
+    발동 조건 (하나라도 해당):
+      · 딜바다 수집 실패 (Actions 러너에서 차단되는 경우가 있음)
+      · 이번에 모은 핫딜이 0건
+      · 이번 핫딜이 직전 핫딜의 절반 미만이거나 HOTDEAL_GUARD_MIN(15)건 미만
+    보존한 항목도 HOTDEAL_GUARD_KEEP_DAYS(21일)가 지난 것은 내립니다.
+    """
+    new_hot = [it for it in items if is_hotdeal(it)]
+    prev_items = [it for it in (prev.get("items") or []) if is_hotdeal(it)]
+    prev_count = len(prev_items)
+    dealbada_ok = any(s.get("key") == "dealbada" and s.get("ok") for s in sources)
+    info = {
+        "triggered": False,
+        "reason": "",
+        "prev_hotdeal": prev_count,
+        "new_hotdeal": len(new_hot),
+        "preserved": 0,
+        "dropped_old": 0,
+    }
+    if not prev_items:
+        return info
+    reasons = []
+    if not dealbada_ok:
+        reasons.append("딜바다 수집 실패")
+    if len(new_hot) == 0:
+        reasons.append("새 핫딜 0건")
+    elif len(new_hot) < max(HOTDEAL_GUARD_MIN, prev_count * 0.5):
+        reasons.append(f"새 핫딜 {len(new_hot)}건 < 기준({max(HOTDEAL_GUARD_MIN, int(prev_count * 0.5))}건)")
+    if not reasons:
+        return info
+
+    have = {it.get("id") for it in items}
+    today = now_kst()
+    cutoff = (today - timedelta(days=HOTDEAL_GUARD_KEEP_DAYS)).strftime("%Y-%m-%d")
+    added = dropped = 0
+    for it in prev_items:
+        if it.get("id") in have:
+            continue
+        posted = it.get("posted") or ""
+        if posted and posted < cutoff:
+            dropped += 1
+            continue
+        keep = dict(it)
+        keep["preserved"] = True  # 화면에서 '이전 수집본' 표시
+        items.append(keep)
+        have.add(keep.get("id"))
+        added += 1
+    info.update({"triggered": True, "reason": " · ".join(reasons), "preserved": added, "dropped_old": dropped})
+    return info
+
+
+def count_img_files() -> int:
+    """img/ 아래 전체 파일 수 (하위 img/places/ 포함) — 미니앱 폴더 80개 상한 검사용."""
+    if not IMG_DIR.exists():
+        return 0
+    return sum(1 for p in IMG_DIR.rglob("*") if p.is_file())
 
 
 def previous_images() -> dict[str, tuple[str, str]]:
@@ -1265,16 +1342,31 @@ def load_seed_benefits() -> list[dict]:
 
 
 def load_places() -> tuple[list[dict], list[dict], str]:
-    """places_seed.json → 페이지용 장소 목록. 좌표·주소가 없는 항목은 버립니다."""
+    """places_seed.json → 페이지용 장소 목록. 좌표·주소가 없는 항목은 버립니다.
+
+    유료 명소·지역축제를 위해 kind(유형)·paid·price_info·ticket_url·period(축제 기간)·
+    대표 이미지(image, image_credit)를 함께 읽습니다. 기간이 지난 축제는 내립니다.
+    확인되지 않은 값은 비워 두고, 비어 있으면 화면에서도 감춥니다.
+    """
     if not PLACES_SEED.exists():
         return [], [], ""
     seed = json.loads(PLACES_SEED.read_text(encoding="utf-8"))
     regions = seed.get("regions", [])
     label_of = {r["code"]: r["label"] for r in regions}
+    today = now_kst()
     items: list[dict] = []
     for p in seed.get("items", []):
         if not p.get("lat") or not p.get("lng") or not p.get("address") or not p.get("name"):
             continue
+        kind = p.get("kind") or guess_place_kind(p["name"], p.get("tags") or [])
+        period_start = p.get("period_start") or ""
+        period_end = p.get("period_end") or ""
+        left = days_left(period_end, today) if period_end else None
+        if left is not None and left < 0:
+            continue  # 기간이 끝난 축제·행사는 목록에서 내림
+        image = str(p.get("image") or "").strip()
+        if image and ("://" in image or ".." in image or not (BASE_DIR / image).exists()):
+            image = ""  # 파일이 없거나 외부 주소면 쓰지 않음
         items.append(
             {
                 "id": p["id"],
@@ -1292,12 +1384,84 @@ def load_places() -> tuple[list[dict], list[dict], str]:
                 "fee": p.get("fee", ""),
                 "age": p.get("age", ""),
                 "indoor": bool(p.get("indoor")),
+                "kind": kind,
+                "paid": bool(p.get("paid")),
+                "types": place_types(kind, bool(p.get("paid")), bool(p.get("indoor")), p.get("tags") or []),
                 "tags": p.get("tags", []),
                 "url": p.get("url", ""),
+                "ticket_url": p.get("ticket_url", ""),
+                "ticket_provider": p.get("ticket_provider", ""),
+                "price_info": p.get("price_info", ""),
+                "period_start": period_start,
+                "period_end": period_end,
+                "period": period_label(period_start, period_end),
+                "days_left": left,
+                "dday": dday_label(left) if left is not None else "",
+                "note": p.get("note", ""),
+                "image": image,
+                "image_credit": p.get("image_credit", "") if image else "",
                 "verified_at": p.get("verified_at", ""),
             }
         )
     return items, regions, seed.get("updated_at", "")
+
+
+# ---- 장소 유형 (아이콘 틀·필터에 사용) ----
+PLACE_KIND_HINTS = (
+    ("아쿠아리움", ("아쿠아리움",)),
+    ("축제", ("축제", "빛축제", "마켓")),
+    ("테마파크", ("테마파크", "놀이공원", "놀이기구")),
+    ("동물원", ("동물원",)),
+    ("과학관", ("과학관",)),
+    ("박물관", ("박물관",)),
+    ("식물원", ("식물원", "수목원", "화목원", "꽃")),
+    ("숲", ("숲", "휴양림")),
+    ("공원", ("공원", "산책", "수변")),
+    ("체험관", ("체험", "키즈카페", "직업")),
+)
+PLACE_KINDS = (
+    "테마파크", "아쿠아리움", "체험관", "실내놀이", "박물관", "과학관",
+    "식물원", "동물원", "공원", "숲", "축제", "유적", "기타",
+)
+
+
+def guess_place_kind(name: str, tags: list) -> str:
+    """seed 에 kind 가 없을 때 이름·태그로 유형을 정합니다 (표시용 아이콘에만 사용)."""
+    text = f"{name} {' '.join(str(t) for t in tags)}"
+    for label, keys in PLACE_KIND_HINTS:
+        if any(k in text for k in keys):
+            return label
+    return "기타"
+
+
+def place_types(kind: str, paid: bool, indoor: bool, tags: list) -> list[str]:
+    """화면 '종류' 필터용 키 — festival / paid / indoor / free (여러 개 가능)."""
+    out = []
+    if kind == "축제":
+        out.append("festival")
+    if paid:
+        out.append("paid")
+    else:
+        out.append("free")
+    if indoor or "실내" in tags:
+        out.append("indoor")
+    if "야외" in tags:
+        out.append("outdoor")
+    return out
+
+
+def period_label(start: str, end: str) -> str:
+    """'2026-12-11', '2027-01-31' → '12.11~1.31' (연도가 다르면 '26.12.11~27.1.31')."""
+    if not start and not end:
+        return ""
+    try:
+        s = datetime.strptime(start[:10], "%Y-%m-%d")
+        e = datetime.strptime(end[:10], "%Y-%m-%d")
+    except ValueError:
+        return ""
+    if s.year == e.year:
+        return f"{s.month}.{s.day}~{e.month}.{e.day}"
+    return f"{s.year % 100}.{s.month}.{s.day}~{e.year % 100}.{e.month}.{e.day}"
 
 
 def is_our_coupang_link(url: str) -> bool:
@@ -1582,15 +1746,44 @@ def run(args) -> int:
         if it.get("apply_url"):
             it["apply_url"] = sanitize_url(it["apply_url"])
 
+    # ---- 핫딜 축소 방지 안전장치 ----
+    #   GitHub Actions 러너에서 딜바다가 차단되면 핫딜이 4건으로 줄고 썸네일까지 지워지는 일이 있었습니다.
+    #   collect.py 자체가 이 경우 직전 data.json 의 핫딜·이미지를 그대로 보존합니다.
+    prev_payload = load_prev_payload()
+    guard = apply_hotdeal_guard(all_items, sources, prev_payload)
+    if guard["triggered"]:
+        # 보존한 항목이 섞였으므로 정렬을 다시 맞춥니다
+        all_items.sort(key=lambda it: it.get("posted") or "", reverse=True)
+        all_items.sort(key=lambda it: CAT_ORDER.get(it["category"], 9))
+        sources.append(
+            {
+                "key": "hotdeal_guard",
+                "label": "핫딜 보존 안전장치",
+                "ok": True,
+                "items": guard["preserved"],
+                "note": f"{guard['reason']} → 직전 {guard['prev_hotdeal']}건 중 {guard['preserved']}건 보존"
+                + (f" · 21일 지난 {guard['dropped_old']}건 제외" if guard["dropped_old"] else ""),
+                "ms": 0,
+            }
+        )
+        if not args.quiet:
+            print(f"[안전장치] {guard['reason']} → 직전 핫딜 {guard['preserved']}건 보존(썸네일 유지)")
+
+    # 장소 대표 사진은 핫딜 썸네일과 같은 img/ 예산을 함께 씁니다 → 장소 사진 수를 빼고 한도를 정합니다
+    places, place_regions, places_updated = load_places()
+    place_img_count = len({p["image"] for p in places if p.get("image")})
+
     # 썸네일 수집 — 정렬이 끝난 뒤라 목록에 남은 핫딜만 받고, 빠진 딜의 옛 파일은 지웁니다
     for it in all_items:
         it.setdefault("image", "")
         it.setdefault("image_url", "")
     image_stats = {"hotdeals": 0, "with_image": 0, "new": 0, "reused": 0, "removed": 0, "files": 0}
     if not args.no_images:
-        image_stats = collect_images(all_items, args.quiet)
-
-    places, place_regions, places_updated = load_places()
+        thumb_limit = max(10, min(IMG_THUMB_TARGET, IMG_MAX_FILES - place_img_count - 2))
+        image_stats = collect_images(all_items, args.quiet, limit=thumb_limit)
+        image_stats["place_files"] = place_img_count
+        image_stats["thumb_limit"] = thumb_limit
+        image_stats["all_files"] = count_img_files()
 
     hotdeals = [i for i in all_items if is_hotdeal(i)]
     baby_deals = [i for i in hotdeals if i["category"] == "hotdeal_baby"]
@@ -1607,9 +1800,15 @@ def run(args) -> int:
         "hotdeal": len(hotdeals),
         "hotdeal_coupang": sum(1 for i in hotdeals if i.get("coupang_partner_url")),
         "hotdeal_image": sum(1 for i in hotdeals if i.get("image")),
+        "hotdeal_preserved": sum(1 for i in hotdeals if i.get("preserved")),
         "event": sum(1 for i in all_items if i["category"] == "event"),
         "benefit_groups": benefit_group_counts,
         "place": len(places),
+        "place_paid": sum(1 for p in places if p.get("paid")),
+        "place_festival": sum(1 for p in places if p.get("kind") == "축제"),
+        "place_ticket": sum(1 for p in places if p.get("ticket_url")),
+        "place_image": sum(1 for p in places if p.get("image")),
+        "place_image_files": place_img_count,
     }
 
     ok_count = sum(1 for s in sources if s["ok"])
@@ -1618,7 +1817,7 @@ def run(args) -> int:
             "name": "육아살림",
             "tagline": "육아 지원금 · 육아 핫딜 · 생필품 핫딜 · 아이와 갈만한 곳을 한 곳에",
             "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
-            "place_disclaimer": "장소의 운영시간·요금은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 방문 전에 공식 누리집에서 다시 확인하세요.",
+            "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요.",
         },
         "generated_at": started.isoformat(timespec="seconds"),
         "generated_label": started.strftime("%Y-%m-%d %H:%M"),
@@ -1638,6 +1837,7 @@ def run(args) -> int:
             "disclosure": COUPANG_DISCLOSURE,
         },
         "images": image_stats,
+        "hotdeal_guard": guard,
         "items": all_items,
         "places": places,
     }
@@ -1672,7 +1872,7 @@ def run(args) -> int:
             f"({', '.join(f'{g} {n}' for g, n in benefit_group_counts.items())}) · "
             f"핫딜 {counts['hotdeal']}(육아 {counts['hotdeal_baby']} · 생필품 {counts['hotdeal_living']} · "
             f"쿠팡파트너스 {counts['hotdeal_coupang']} · 썸네일 {counts['hotdeal_image']}) · 이벤트 {counts['event']} · "
-            f"장소 {counts['place']}"
+            f"장소 {counts['place']}(유료 {counts['place_paid']} · 축제 {counts['place_festival']} · 예매링크 {counts['place_ticket']} · 사진 {counts['place_image']})"
         )
     return 0 if ok else 2
 

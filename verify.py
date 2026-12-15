@@ -36,8 +36,13 @@ REQUIRED_REGIONS = {"seoul", "gyeonggi_south", "gyeonggi_north", "incheon",
 MIN_HOTDEALS = 10      # 육아·생필품 핫딜 최소 수집 건수(총합)
 MIN_LIVING = 10        # 생필품 핫딜 최소 수집 건수
 MIN_BABY = 10          # 육아 핫딜 최소 건수 (2026-12-15 육아 큐레이션 확대 이후)
-MIN_PLACES = 20        # 아이와 갈만한 곳 최소 등록 곳수
+MIN_PLACES = 40        # 아이와 갈만한 곳 최소 등록 곳수 (겨울축제가 기간 종료로 빠지면 45곳 안팎)
+MIN_PLACE_PAID = 8     # 유료 명소(입장료 있는 곳) 최소 수
+MIN_PLACE_FESTIVAL = 2 # 지역축제·행사 최소 수
 MIN_EVENTS = 3         # 무료 체험·이벤트 최소 수집 건수
+PLACE_KINDS = ("테마파크", "아쿠아리움", "체험관", "실내놀이", "박물관", "과학관",
+               "식물원", "동물원", "공원", "숲", "축제", "유적", "기타")
+PLACE_TYPES = ("festival", "paid", "free", "indoor", "outdoor")
 # 화면 탭 순서 — 육아 지원금·혜택은 반드시 맨 마지막
 TAB_ORDER = ("hotdeal_baby", "hotdeal_living", "place", "event", "benefit")
 # 지원금 하위 분류 (collect.py BENEFIT_GROUPS 와 같아야 함)
@@ -154,6 +159,63 @@ def check_place(p: dict) -> None:
         errors.append(f"장소 공식 URL 스킴 오류: {pid} -> {u[:60]}")
     if not p.get("verified_at"):
         warnings.append(f"장소 확인일 누락: {pid}")
+
+    # ---- 유료·축제·예매 링크· 대표 이미지 (2026-12-15 확대) ----
+    if p.get("kind") not in PLACE_KINDS:
+        errors.append(f"장소 유형(kind)이 알 수 없음: {pid} -> {p.get('kind')}")
+    for t in (p.get("types") or []):
+        if t not in PLACE_TYPES:
+            errors.append(f"장소 필터 키(types) 오류: {pid} -> {t}")
+    if not isinstance(p.get("paid"), bool):
+        errors.append(f"장소 유료 여부(paid) 누락: {pid}")
+    ticket = p.get("ticket_url") or ""
+    if ticket:
+        if not ticket.startswith(("http://", "https://")):
+            errors.append(f"예매 링크 스킴 오류: {pid} -> {ticket[:60]}")
+        low = ticket.lower()
+        for sign in AFFILIATE_BLOCK_SIGNS:
+            if sign in low:
+                errors.append(f"예매 링크에 제휴·추천인 희석: {pid} -> {sign}")
+        if not p.get("ticket_provider"):
+            warnings.append(f"예매 링크에 예매처 표기 누락: {pid}")
+    if p.get("paid") and ticket and not p.get("price_info"):
+        warnings.append(f"유료·예매 링크가 있는데 가격 안내(price_info) 없음: {pid}")
+    if p.get("kind") == "축제":
+        if not p.get("period_start") or not p.get("period_end"):
+            errors.append(f"축제에 공식 기간이 없음: {pid}")
+        else:
+            for key in ("period_start", "period_end"):
+                if not re.match(r"^\d{4}-\d{2}-\d{2}$", p.get(key) or ""):
+                    errors.append(f"축제 {key} 형식 오류: {pid} -> {p.get(key)}")
+            if (p.get("period_end") or "") < (p.get("period_start") or ""):
+                errors.append(f"축제 기간이 뒤집힘: {pid} ({p.get('period_start')} ~ {p.get('period_end')})")
+            dl = p.get("days_left")
+            if isinstance(dl, int) and dl < 0:
+                errors.append(f"기간이 끝난 축제가 남아 있음: {pid} ({p.get('period_end')})")
+    elif p.get("period_start") or p.get("period_end"):
+        warnings.append(f"축제가 아닌데 기간 필드가 있음: {pid}")
+
+    img = p.get("image") or ""
+    if img:
+        if not img.startswith("img/"):
+            errors.append(f"장소 사진 경로가 img/ 로 시작하지 않음: {pid} -> {img[:60]}")
+        elif "://" in img or ".." in img:
+            errors.append(f"장소 사진 경로에 외부 URL·상위경로: {pid} -> {img[:60]}")
+        else:
+            path = BASE / img
+            if not path.exists():
+                errors.append(f"장소 사진 파일 없음: {pid} -> {img}")
+            else:
+                real = sniff_ext(path)
+                ext = img.rsplit(".", 1)[-1].lower() if "." in img else ""
+                if not real:
+                    errors.append(f"장소 사진이 실제 이미지가 아님: {pid} -> {img}")
+                elif real != ext and not (real == "jpg" and ext == "jpeg"):
+                    errors.append(f"장소 사진 확장자·실제 형식 불일치: {pid} -> {img} (실제 {real})")
+                if path.stat().st_size > IMG_MAX_BYTES:
+                    errors.append(f"장소 사진 5MB 초과: {pid} -> {img}")
+        if not p.get("image_credit"):
+            errors.append(f"장소 사진에 출처·라이선스 표기 누락: {pid}")
 
 
 def main() -> int:
@@ -325,6 +387,30 @@ def main() -> int:
     if (payload.get("place_regions") or []) and {r.get("code") for r in payload["place_regions"]} != REQUIRED_REGIONS:
         warnings.append("place_regions 목록이 표준 지역 코드와 다름")
 
+    # 7-1) 유료 명소·지역축제·예매 링크·대표 사진 (2026-12-15 나들이 확대)
+    paid_places = [p for p in places if p.get("paid")]
+    if len(paid_places) < MIN_PLACE_PAID:
+        errors.append(f"유료 명소가 기준({MIN_PLACE_PAID}곳) 미만: {len(paid_places)}곳")
+    festivals = [p for p in places if p.get("kind") == "축제"]
+    if len(festivals) < MIN_PLACE_FESTIVAL:
+        warnings.append(f"지역축제·행사가 {len(festivals)}곳(기준 {MIN_PLACE_FESTIVAL}곳) — 축제 시즌이 아닐 수 있음")
+    for key, real, label in (
+        ("place_paid", len(paid_places), "유료 명소"),
+        ("place_festival", len(festivals), "축제"),
+        ("place_ticket", sum(1 for p in places if p.get("ticket_url")), "예매 링크"),
+        ("place_image", sum(1 for p in places if p.get("image")), "대표 사진"),
+    ):
+        if key in counts and counts.get(key) != real:
+            errors.append(f"counts.{key}({counts.get(key)}) 와 실제 {label} 수({real}) 불일치")
+    if places and "예매·최저가 보기" not in html:
+        errors.append("index.html 에 예매·최저가 보기 버튼 렌더링이 없음")
+    if places and "card-media tile" not in html:
+        errors.append("index.html 에 사진 없는 장소용 아이콘 타일(.card-media.tile) 렌더링이 없음")
+    if 'id="placeKindChips"' not in html:
+        errors.append("장소 종류 필터 영역(#placeKindChips)이 없음")
+    if "renderPlaceKindChips" not in html:
+        errors.append("index.html 에 장소 종류 필터 렌더링(renderPlaceKindChips)이 없음")
+
     # 8) 상대경로 링크 금지 (미니앱에서 링크가 사라지는 문제 방지)
     #    스크립트가 만드는 href('...' + 변수)는 정적으로 판단할 수 없으므로 제외하고,
     #    HTML에 그대로 적힌 href만 검사합니다.
@@ -446,13 +532,14 @@ def main() -> int:
     if len(hot_thumbs) > IMG_MAX_THUMBS:
         warnings.append(f"썸네일 붙은 핫딜이 {IMG_MAX_THUMBS}건을 넘음: {len(hot_thumbs)}건 (collect.py 가 상위 60건만 받도록 줄입니다)")
 
-    img_files = sorted(p for p in IMG_DIR.glob("*") if p.is_file()) if IMG_DIR.exists() else []
+    img_files = sorted(p for p in IMG_DIR.rglob("*") if p.is_file()) if IMG_DIR.exists() else []
     if len(img_files) > IMG_MAX_FILES:
-        errors.append(f"img/ 파일이 상한({IMG_MAX_FILES}개) 초과: {len(img_files)}개")
+        errors.append(f"img/ 파일이 상한({IMG_MAX_FILES}개) 초과: {len(img_files)}개 (핫딜 썸네일 + 장소 사진 합계)")
     referenced = {p.name for p in (BASE / i["image"] for i in with_image if str(i["image"]).startswith("img/"))}
+    referenced |= {Path(p["image"]).name for p in places if p.get("image")}
     for f in img_files:
         if f.name not in referenced:
-            warnings.append(f"목록에 없는 옛 이미지 파일: img/{f.name} (collect.py 가 정리)")
+            warnings.append(f"목록에 없는 옛 이미지 파일: img/{f.relative_to(IMG_DIR)} (collect.py 가 정리)")
     for f in img_files:
         if f.suffix.lower().lstrip(".") not in IMG_EXTS:
             errors.append(f"img/ 에 허용 외 확장자 파일: img/{f.name}")

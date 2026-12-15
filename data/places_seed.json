@@ -7,15 +7,42 @@
   "Google Maps 장소 정보(주소·좌표·운영시간)"
  ],
  "regions": [
-  {"code": "seoul", "label": "서울"},
-  {"code": "gyeonggi_south", "label": "경기 남부"},
-  {"code": "gyeonggi_north", "label": "경기 북부"},
-  {"code": "incheon", "label": "인천"},
-  {"code": "gangwon", "label": "강원"},
-  {"code": "chungcheong", "label": "충청"},
-  {"code": "gyeongsang", "label": "경상"},
-  {"code": "jeolla", "label": "전라"},
-  {"code": "jeju", "label": "제주"}
+  {
+   "code": "seoul",
+   "label": "서울"
+  },
+  {
+   "code": "gyeonggi_south",
+   "label": "경기 남부"
+  },
+  {
+   "code": "gyeonggi_north",
+   "label": "경기 북부"
+  },
+  {
+   "code": "incheon",
+   "label": "인천"
+  },
+  {
+   "code": "gangwon",
+   "label": "강원"
+  },
+  {
+   "code": "chungcheong",
+   "label": "충청"
+  },
+  {
+   "code": "gyeongsang",
+   "label": "경상"
+  },
+  {
+   "code": "jeolla",
+   "label": "전라"
+  },
+  {
+   "code": "jeju",
+   "label": "제주"
+  }
  ],
  "items": [
   {
@@ -31,7 +58,12 @@
    "fee": "무료 (온라인 사전예약)",
    "age": "5~9세 주 대상 · 36개월 이하 '데굴데굴놀이터' 별도",
    "indoor": true,
-   "tags": ["실내", "박물관", "무료", "예약제"],
+   "tags": [
+    "실내",
+    "박물관",
+    "무료",
+    "예약제"
+   ],
    "url": "https://www.museum.go.kr/CHILD/main/index.do",
    "verified_at": "2026-12-15"
   },
@@ -48,7 +80,11 @@
    "fee": "36개월 이상 어린이·성인 4,000원 · 36개월 미만 무료",
    "age": "36개월~10세 (보호자 동반 필수, 36개월 미만 2명당 보호자 1인)",
    "indoor": true,
-   "tags": ["실내", "체험", "어린이박물관"],
+   "tags": [
+    "실내",
+    "체험",
+    "어린이박물관"
+   ],
    "url": "https://www.seoulchildrensmuseum.org",
    "verified_at": "2026-12-15"
   },
@@ -65,7 +101,11 @@
    "fee": "성인 35,000원 · 어린이(36개월~12세) 31,000원 · 36개월 미만 무료 (온라인 25,000원~)",
    "age": "전 연령 (36개월 미만은 보호자 동반 시 무료)",
    "indoor": true,
-   "tags": ["실내", "아쿠아리움", "비 올 때"],
+   "tags": [
+    "실내",
+    "아쿠아리움",
+    "비 올 때"
+   ],
    "url": "https://www.visitsealife.com/coex-seoul/",
    "verified_at": "2026-12-15"
   },
@@ -82,7 +122,11 @@
    "fee": "성인 37,000원 · 어린이(36개월~12세) 33,000원 · 36개월 미만 무료",
    "age": "전 연령",
    "indoor": true,
-   "tags": ["실내", "아쿠아리움", "비 올 때"],
+   "tags": [
+    "실내",
+    "아쿠아리움",
+    "비 올 때"
+   ],
    "url": "https://aquarium.lotteworld.com/price/ticket/price",
    "verified_at": "2026-12-15"
   },
@@ -99,7 +143,11 @@
    "fee": "상설전시 성인 2,000원·청소년·초등 1,000원·6세 이하 무료 / 천체투영관 성인 1,500원·4~6세 1,000원",
    "age": "상설전시 나이 제한 없음 · 천체투영관은 4세부터(4세 미만 입장 불가)",
    "indoor": true,
-   "tags": ["실내", "과학관", "체험"],
+   "tags": [
+    "실내",
+    "과학관",
+    "체험"
+   ],
    "url": "https://www.sciencecenter.go.kr/csc/",
    "verified_at": "2026-12-15"
   },
@@ -116,7 +164,12 @@
    "fee": "1인 4,000원 · 12개월 미만 무료 (매월 첫째·셋째 주 토·일 무료 운영)",
    "age": "1층 영아·유아 / 2층 유아·초등 / 3층 초등",
    "indoor": true,
-   "tags": ["실내", "박물관", "용인", "예약제"],
+   "tags": [
+    "실내",
+    "박물관",
+    "용인",
+    "예약제"
+   ],
    "url": "http://gcm.ggcf.kr",
    "verified_at": "2026-12-15"
   },
@@ -133,7 +186,12 @@
    "fee": "어른 3,000원·청소년·군인 2,000원·어린이 1,000원 · 만 3세 이하·용인시민 무료",
    "age": "전 연령 (야외 산책·농촌체험)",
    "indoor": false,
-   "tags": ["야외", "용인", "산책", "체험"],
+   "tags": [
+    "야외",
+    "용인",
+    "산책",
+    "체험"
+   ],
    "url": "https://www.yongin.go.kr/home/yitour/ytour01/yttour05_02.jsp",
    "verified_at": "2026-12-15"
   },
@@ -150,7 +208,12 @@
    "fee": "종일권 주말 성인 39,000원·아동 32,000원 / 평일 37,000원·30,000원 · 36개월 미만 무료",
    "age": "전 연령 (야외, 유모차 이동 가능)",
    "indoor": false,
-   "tags": ["야외", "용인", "체험", "전통"],
+   "tags": [
+    "야외",
+    "용인",
+    "체험",
+    "전통"
+   ],
    "url": "https://koreanfolk.co.kr/ticket/admission-fees",
    "verified_at": "2026-12-15"
   },
@@ -167,9 +230,15 @@
    "fee": "12월 종일권 대인·청소년 55,000원·소인 45,000원 · 36개월 미만 무료(유아 시설은 유아이용권 6,000원)",
    "age": "전 연령 (소인 36개월~만 12세)",
    "indoor": false,
-   "tags": ["야외", "용인", "테마파크"],
+   "tags": [
+    "야외",
+    "용인",
+    "테마파크"
+   ],
    "url": "https://www.everland.com",
-   "verified_at": "2026-12-15"
+   "verified_at": "2026-12-15",
+   "image": "img/places/everland.jpg",
+   "image_credit": "사진: by Nagyman / Wikimedia Commons (CC BY-SA 2.0)"
   },
   {
    "id": "place-gwacheon-science",
@@ -184,7 +253,11 @@
    "fee": "성인 4,000원·청소년 2,000원·7세 미만 무료",
    "age": "36개월 미만은 입장 불가 · 7세 미만은 보호자 동반",
    "indoor": true,
-   "tags": ["실내", "과학관", "주의"],
+   "tags": [
+    "실내",
+    "과학관",
+    "주의"
+   ],
    "url": "https://www.sciencecenter.go.kr/scipia/",
    "verified_at": "2026-12-15"
   },
@@ -201,7 +274,11 @@
    "fee": "동물원 어른 5,000원·청소년 3,000원·어린이 2,000원 · 만 5세 이하 무료",
    "age": "전 연령 (유모차 대여, 코끼리열차 별도)",
    "indoor": false,
-   "tags": ["야외", "동물원", "산책"],
+   "tags": [
+    "야외",
+    "동물원",
+    "산책"
+   ],
    "url": "https://grandpark.seoul.go.kr",
    "verified_at": "2026-12-15"
   },
@@ -218,7 +295,12 @@
    "fee": "무료",
    "age": "전 연령 (유모차 산책로, 놀이터)",
    "indoor": false,
-   "tags": ["야외", "수원", "산책", "무료"],
+   "tags": [
+    "야외",
+    "수원",
+    "산책",
+    "무료"
+   ],
    "url": "http://www.gglakepark.or.kr",
    "verified_at": "2026-12-15"
   },
@@ -235,7 +317,12 @@
    "fee": "무료 (일부 전시·교육은 유료)",
    "age": "전 연령 (어린이박물관 별도 운영, 유모차 대여)",
    "indoor": true,
-   "tags": ["실내", "수원", "박물관", "무료"],
+   "tags": [
+    "실내",
+    "수원",
+    "박물관",
+    "무료"
+   ],
    "url": "https://www.namuk.or.kr",
    "verified_at": "2026-12-15"
   },
@@ -252,7 +339,11 @@
    "fee": "어른 3,000원·청소년 2,000원·어린이 1,500원 · 6세 이하 무료",
    "age": "전 연령 (실내 온실 + 야외 정원)",
    "indoor": true,
-   "tags": ["실내", "식물원", "화성"],
+   "tags": [
+    "실내",
+    "식물원",
+    "화성"
+   ],
    "url": "https://botanic.hscity.go.kr",
    "verified_at": "2026-12-15"
   },
@@ -269,7 +360,12 @@
    "fee": "성인 2,000원·청소년 1,000원·어린이 500원 (주차료 별도)",
    "age": "전 연령 (숲길·계곡, 유모차는 일부 구간만)",
    "indoor": false,
-   "tags": ["야외", "용인", "숲", "산책"],
+   "tags": [
+    "야외",
+    "용인",
+    "숲",
+    "산책"
+   ],
    "url": "https://www.foresttrip.go.kr/pot/rm/ug/selectFcltUseGdncView.do?hmpgId=ID02030031&menuId=004002005&ruleId=205",
    "verified_at": "2026-12-15"
   },
@@ -286,7 +382,11 @@
    "fee": "성곽 무료 · 화성행궁 어른 2,000원·청소년·군인 1,500원·어린이 1,000원 · 6세 이하 무료 (한복 착용 시 면제)",
    "age": "전 연령 (평지 산책 위주, 유모차 가능)",
    "indoor": false,
-   "tags": ["야외", "수원", "산책"],
+   "tags": [
+    "야외",
+    "수원",
+    "산책"
+   ],
    "url": "https://www.swcf.or.kr/",
    "verified_at": "2026-12-15"
   },
@@ -303,7 +403,11 @@
    "fee": "1인 5,000원 · 36개월 미만 무료 (고양시민 30% 할인)",
    "age": "36개월~초등 (미성년자는 보호자 동반)",
    "indoor": true,
-   "tags": ["실내", "박물관", "예약제"],
+   "tags": [
+    "실내",
+    "박물관",
+    "예약제"
+   ],
    "url": "https://goyangcm.or.kr",
    "verified_at": "2026-12-15"
   },
@@ -320,7 +424,11 @@
    "fee": "종일권 60,000원 · 오후권(15시 이후) 45,000원 · 36개월 미만 무료",
    "age": "36개월 이상~초등 6학년 (소인 기준)",
    "indoor": true,
-   "tags": ["실내", "눈썰매", "겨울"],
+   "tags": [
+    "실내",
+    "눈썰매",
+    "겨울"
+   ],
    "url": "http://www.onemount.co.kr",
    "verified_at": "2026-12-15"
   },
@@ -337,7 +445,11 @@
    "fee": "어른 1,000원·청소년 700원·어린이 500원 · 유아 무료 (차량은 사전 예약제, 주차료 별도)",
    "age": "전 연령 (숲길 산책)",
    "indoor": false,
-   "tags": ["야외", "숲", "예약제"],
+   "tags": [
+    "야외",
+    "숲",
+    "예약제"
+   ],
    "url": "https://reservenew.kna.go.kr/intro",
    "verified_at": "2026-12-15"
   },
@@ -354,7 +466,11 @@
    "fee": "성인 4,000원·어린이·청소년 2,000원 · 만 6세 이하 무료 (인천시민 50% 감면)",
    "age": "영유아~초등 (영유아 전용 '무지개마을' 있음)",
    "indoor": true,
-   "tags": ["실내", "과학관", "예약제"],
+   "tags": [
+    "실내",
+    "과학관",
+    "예약제"
+   ],
    "url": "https://www.insiseol.or.kr/culture/icsmuseum/",
    "verified_at": "2026-12-15"
   },
@@ -371,7 +487,12 @@
    "fee": "무료 (공원·동물원·식물원 무료)",
    "age": "전 연령 (놀이터·산책로·동물원)",
    "indoor": false,
-   "tags": ["야외", "무료", "동물원", "산책"],
+   "tags": [
+    "야외",
+    "무료",
+    "동물원",
+    "산책"
+   ],
    "url": "https://www.insiseol.or.kr/park/incheongrand/",
    "verified_at": "2026-12-15"
   },
@@ -388,7 +509,11 @@
    "fee": "무료 (수상보트 등 일부 시설 유료)",
    "age": "전 연령 (산책로·잔디마당)",
    "indoor": false,
-   "tags": ["야외", "무료", "산책"],
+   "tags": [
+    "야외",
+    "무료",
+    "산책"
+   ],
    "url": "https://www.insiseol.or.kr/park/songdo/facility/central.jsp",
    "verified_at": "2026-12-15"
   },
@@ -405,7 +530,11 @@
    "fee": "통합관람권 7,000원 (춘천시민 5,000원·단체 5,600원) · 24개월 미만 무료",
    "age": "24개월 이상 전 연령",
    "indoor": true,
-   "tags": ["실내", "박물관", "체험"],
+   "tags": [
+    "실내",
+    "박물관",
+    "체험"
+   ],
    "url": "https://www.gica.or.kr/Ani/index",
    "verified_at": "2026-12-15"
   },
@@ -422,7 +551,12 @@
    "fee": "화목원 어른 1,000원·중·고 700원·초등 500원 · 만 6세 이하 무료 (산림박물관 무료, 3D영상관 별도)",
    "age": "전 연령 (실내 산림박물관 + 야외 정원)",
    "indoor": true,
-   "tags": ["실내", "식물원", "무료", "춘천"],
+   "tags": [
+    "실내",
+    "식물원",
+    "무료",
+    "춘천"
+   ],
    "url": "https://gwpa.kr/Home/index",
    "verified_at": "2026-12-15"
   },
@@ -439,7 +573,11 @@
    "fee": "무료관(과학기술관·자연사관·어린이과학관 등) 무료 · 유료관 성인 2,000원·어린이 1,000원 (영아는 무료 티켓)",
    "age": "전 연령 · 꿈아띠체험관은 6세 이하 미취학 아동 전용",
    "indoor": true,
-   "tags": ["실내", "과학관", "무료"],
+   "tags": [
+    "실내",
+    "과학관",
+    "무료"
+   ],
    "url": "http://www.science.go.kr",
    "verified_at": "2026-12-15"
   },
@@ -456,7 +594,11 @@
    "fee": "입장권 성인 12,000원(온라인)·17,000원(현장)·어린이 5,000원 · 만 3세 미만 무료 (사파리·놀이기구 별도)",
    "age": "전 연령 (동물원·식물원·놀이공원)",
    "indoor": false,
-   "tags": ["야외", "동물원", "테마파크"],
+   "tags": [
+    "야외",
+    "동물원",
+    "테마파크"
+   ],
    "url": "https://www.oworld.kr",
    "verified_at": "2026-12-15"
   },
@@ -473,7 +615,12 @@
    "fee": "무료",
    "age": "전 연령 (야외 전시장 넓음, 유모차 가능)",
    "indoor": true,
-   "tags": ["실내", "야외", "무료", "박물관"],
+   "tags": [
+    "실내",
+    "야외",
+    "무료",
+    "박물관"
+   ],
    "url": "https://i815.or.kr",
    "verified_at": "2026-12-15"
   },
@@ -490,7 +637,11 @@
    "fee": "무료 (4D영상관 5,000원)",
    "age": "전 연령 (어린이박물관 별도 운영)",
    "indoor": true,
-   "tags": ["실내", "무료", "박물관"],
+   "tags": [
+    "실내",
+    "무료",
+    "박물관"
+   ],
    "url": "https://www.mmk.or.kr",
    "verified_at": "2026-12-15"
   },
@@ -507,7 +658,11 @@
    "fee": "꿈누리관 1인 4,000원 (대구시 거주 12개월 미만 영유아 무료)",
    "age": "영유아~초등 (아동·보호자 동반 입장 필수)",
    "indoor": true,
-   "tags": ["실내", "체험", "예약제"],
+   "tags": [
+    "실내",
+    "체험",
+    "예약제"
+   ],
    "url": "https://dcw.daegu.go.kr",
    "verified_at": "2026-12-15"
   },
@@ -524,7 +679,10 @@
    "fee": "본관 성인 3,000원·청소년·어린이 2,000원·유아(24개월~6세) 면제 / 유아놀이터 1,000원",
    "age": "24개월 이상 (유아놀이터는 영유아 전용)",
    "indoor": true,
-   "tags": ["실내", "과학관"],
+   "tags": [
+    "실내",
+    "과학관"
+   ],
    "url": "https://www.sciencecenter.or.kr",
    "verified_at": "2026-12-15"
   },
@@ -541,7 +699,11 @@
    "fee": "일반 3,000원·청소년·군인 2,000원·어린이 1,000원 · 5세 미만 무료",
    "age": "전 연령 (동물원·건지산 숲길)",
    "indoor": false,
-   "tags": ["야외", "동물원", "산책"],
+   "tags": [
+    "야외",
+    "동물원",
+    "산책"
+   ],
    "url": "https://zoo.jeonju.go.kr",
    "verified_at": "2026-12-15"
   },
@@ -558,7 +720,11 @@
    "fee": "풀패키지 대인 45,500원·청소년 43,600원·어린이 41,400원 · 36개월 미만 무료 (제주도민 30% 할인)",
    "age": "전 연령",
    "indoor": true,
-   "tags": ["실내", "아쿠아리움", "제주"],
+   "tags": [
+    "실내",
+    "아쿠아리움",
+    "제주"
+   ],
    "url": "https://www.aquaplanet.co.kr/jeju/information/use_price.do",
    "verified_at": "2026-12-15"
   },
@@ -575,7 +741,11 @@
    "fee": "어른 10,000원·청소년 9,000원·어린이 8,000원 · 18개월 미만 면제 (도민 할인)",
    "age": "전 연령 (야외 항공기 전시장 무료)",
    "indoor": true,
-   "tags": ["실내", "박물관", "제주"],
+   "tags": [
+    "실내",
+    "박물관",
+    "제주"
+   ],
    "url": "https://www.jdc-jam.com",
    "verified_at": "2026-12-15"
   },
@@ -592,9 +762,595 @@
    "fee": "어른 5,000원·청소년·군경 3,500원 · 만 12세 이하 무료 (힐링전기차 별도)",
    "age": "전 연령 (야외 산책로, 유모차는 일부 구간)",
    "indoor": false,
-   "tags": ["야외", "제주", "산책"],
+   "tags": [
+    "야외",
+    "제주",
+    "산책"
+   ],
    "url": "https://www.jeju.go.kr/jejustonepark/intro/guide.htm",
    "verified_at": "2026-12-15"
+  },
+  {
+   "id": "place-lotteworld-adventure",
+   "name": "롯데월드 어드벤처",
+   "region": "seoul",
+   "city": "서울 송파구",
+   "address": "서울특별시 송파구 올림픽로 240",
+   "lat": 37.5112862,
+   "lng": 127.0979392,
+   "hours": "일~목 10:00~21:00 · 금·토 10:00~22:00 (매표·입장은 마감 1시간 전)",
+   "closed": "연중무휴",
+   "fee": "종합이용권 1Day 어른 67,000원 · 청소년 58,000원 · 어린이(36개월~만 12세) 50,000원 / After4(16시~) 55,000·47,000·39,000원 · 12개월 미만 무료, 12~36개월 베이비 17,000원",
+   "age": "전 연령 (어린이 36개월~만 12세 · 유모차 대여 유료 3,000원)",
+   "indoor": false,
+   "kind": "테마파크",
+   "paid": true,
+   "tags": [
+    "실내",
+    "야외",
+    "테마파크",
+    "비 올 때"
+   ],
+   "url": "https://adventure.lotteworld.com/",
+   "ticket_url": "https://adventure.lotteworld.com/",
+   "ticket_provider": "공식 홈페이지 예매",
+   "price_info": "공식 정가 67,000원(어른 1Day) · 제휴카드·예매처 할인으로 더 낮게 살 수 있어 결제 전 가격 비교 권장",
+   "verified_at": "2026-12-15",
+   "image": "img/places/lotteworld-adventure.jpg",
+   "image_credit": "사진: kallerna / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "id": "place-kidzania-seoul",
+   "name": "키자니아 서울",
+   "region": "seoul",
+   "city": "서울 송파구",
+   "address": "서울특별시 송파구 올림픽로 240 (4층)",
+   "lat": 37.5112862,
+   "lng": 127.0979392,
+   "hours": "평일 10:00~18:00 · 주말·공휴일·성수기 10:00~19:30 (티켓 발권 마감 이후 입장 불가)",
+   "closed": "연중무휴",
+   "fee": "어린이(36개월~중3) 평일 5시간권 57,000원·종일권 62,000원 / 주말·성수기 종일 72,000원·1부 57,000원·2부 46,000원 · 보호자 20,000원 · 3시간제 27,000원 · 36개월 미만 무료(직업체험 불가)",
+   "age": "36개월~중학교 3학년 (초등 3학년 미만은 보호자 동반 필수)",
+   "indoor": true,
+   "kind": "체험관",
+   "paid": true,
+   "tags": [
+    "실내",
+    "직업체험",
+    "비 올 때",
+    "예약제"
+   ],
+   "url": "https://www.kidzania.co.kr/",
+   "ticket_url": "https://www.kidzania.co.kr/experience_guide/charge_guide.do",
+   "ticket_provider": "공식 홈페이지 예매",
+   "price_info": "평일 5시간권이 종일권보다 5,000원 저렴 · 주말 2부(15시~) 반일권이 가장 저렴한 조합",
+   "verified_at": "2026-12-15"
+  },
+  {
+   "id": "place-pororo-park-geumcheon",
+   "name": "뽀로로파크 롯데빅마켓 금천점",
+   "region": "seoul",
+   "city": "서울 금천구",
+   "address": "서울특별시 금천구 두산로 71 롯데빅마켓 금천점 3층",
+   "lat": 37.470681,
+   "lng": 126.8956481,
+   "hours": "11:00~19:00 (2시간 기준 이용 · 초과 10분당 어린이 1,000원)",
+   "closed": "매월 둘째·넷째 일요일 휴무",
+   "fee": "어린이(13세 이하) 25,000원(2시간)·29,000원(3시간) · 어른 10,000원 · 12개월 미만 현장 50% 할인(증빙 지참)",
+   "age": "13세 이하 유아·초등 (실내 키즈카페형 놀이터)",
+   "indoor": true,
+   "kind": "실내놀이",
+   "paid": true,
+   "tags": [
+    "실내",
+    "키즈카페",
+    "비 올 때",
+    "주차 무료"
+   ],
+   "url": "http://www.pororopark.com/branch/park_info.php?SEPNum=0&park_uid=lnb33&uid=33",
+   "ticket_url": "",
+   "ticket_provider": "",
+   "price_info": "온라인 예매 할인은 없고 현장 결제만 (공식 지점 안내 기준) · 주차 무료",
+   "verified_at": "2026-12-15"
+  },
+  {
+   "id": "place-seoulland",
+   "name": "서울랜드",
+   "region": "gyeonggi_south",
+   "city": "과천",
+   "address": "경기도 과천시 광명로 181",
+   "lat": 37.4365474,
+   "lng": 127.0240449,
+   "hours": "날짜별 운영시간 공지(공식 '운영시간' 페이지) · 12월 스노우펀랜드(눈썰매) 별도 운영",
+   "closed": "날짜별 운영 (공식 공지 확인)",
+   "fee": "파크이용권 종일 어른 52,000원·청소년 46,000원·어린이(36개월~만 12세) 43,000원 / 야간(16시~) 45,000·39,000·36,000원 · 36개월 미만 무료(증빙)",
+   "age": "전 연령 (어린이 36개월~만 12세)",
+   "indoor": false,
+   "kind": "테마파크",
+   "paid": true,
+   "tags": [
+    "야외",
+    "테마파크",
+    "눈썰매",
+    "겨울"
+   ],
+   "url": "https://seoulland.co.kr/",
+   "ticket_url": "https://seoulland.co.kr/?p=15",
+   "ticket_provider": "공식 홈페이지 예매·프로모션",
+   "price_info": "제휴카드·통신사 현장 할인으로 21,900~26,000원대 구매 안내가 올라와 있음(카드·기간 조건 확인)",
+   "verified_at": "2026-12-15",
+   "image": "img/places/seoulland.jpg",
+   "image_credit": "사진: Striker9498 / Wikimedia Commons (CC0)"
+  },
+  {
+   "id": "place-aquaplanet-ilsan",
+   "name": "아쿠아플라넷 일산",
+   "region": "gyeonggi_north",
+   "city": "고양 일산서구",
+   "address": "경기도 고양시 일산서구 한류월드로 282",
+   "lat": 37.663837,
+   "lng": 126.7556101,
+   "hours": "10:00~18:00 (매표·입장 마감 17:00)",
+   "closed": "연중무휴",
+   "fee": "정상가 35,000원 (더 아쿠아+더 정글+더 스카이팜 통합) · 36개월 미만 무료 · 소인(13세 이하)·경로 10% 할인",
+   "age": "전 연령 (36개월 미만 무료 · 웨건·자전거형 유모차 반입 제한)",
+   "indoor": true,
+   "kind": "아쿠아리움",
+   "paid": true,
+   "tags": [
+    "실내",
+    "아쿠아리움",
+    "비 올 때"
+   ],
+   "url": "https://www.aquaplanet.co.kr/ilsan/information/use_price.do",
+   "ticket_url": "https://www.aquaplanet.co.kr/ilsan/index.do",
+   "ticket_provider": "공식 홈페이지",
+   "price_info": "정상가 단일 요금 35,000원 · 제휴 할인은 공식 '제휴할인' 안내에서 확인",
+   "verified_at": "2026-12-15"
+  },
+  {
+   "id": "place-legoland-korea",
+   "name": "레고랜드 코리아 리조트",
+   "region": "gangwon",
+   "city": "춘천 중도",
+   "address": "강원특별자치도 춘천시 하중도길 128",
+   "lat": 37.8822425,
+   "lng": 127.6963924,
+   "hours": "동절기 운영 · 날짜별 운영시간 공지 (기온 0℃ 이하 날은 6개 어트랙션만 운행)",
+   "closed": "날짜별 운영 캘린더 확인 (동절기 일부 평일 휴장)",
+   "fee": "1일 이용권 정상가 40,000원(대인) · 공식 홈페이지 사전구매 32,000원(20% 할인) · 36개월 미만 무료",
+   "age": "전 연령 (12세 이하 보호자 동반 필수 · 36개월 미만 무료)",
+   "indoor": false,
+   "kind": "테마파크",
+   "paid": true,
+   "tags": [
+    "야외",
+    "테마파크",
+    "겨울"
+   ],
+   "url": "https://www.legoland.kr/",
+   "ticket_url": "https://www.legoland.kr/%ED%8B%B0%EC%BC%93%EC%9A%94%EA%B8%88%ED%95%A0%EC%9D%B8/%EC%9D%B4%EC%9A%A9%EC%9A%94%EA%B8%88/1%EC%9D%BC-%EC%9D%B4%EC%9A%A9%EA%B6%8C/",
+   "ticket_provider": "공식 홈페이지 사전구매",
+   "price_info": "공식 홈페이지 사전구매가 정상가보다 20% 저렴(32,000원) · 당일·현장 구매는 정상가",
+   "verified_at": "2026-12-15"
+  },
+  {
+   "id": "place-aquaplanet-yeosu",
+   "name": "아쿠아플라넷 여수",
+   "region": "jeolla",
+   "city": "여수",
+   "address": "전라남도 여수시 오동도로 61-11",
+   "lat": 34.746281,
+   "lng": 127.7486896,
+   "hours": "09:30~19:00 (매표 마감 18:00)",
+   "closed": "연중무휴",
+   "fee": "대인 37,900원 · 청소년·65세 이상 34,900원 · 소인(36개월~초등) 32,900원 · 36개월 미만 무료(보호자 1인 동반 기준)",
+   "age": "전 연령",
+   "indoor": true,
+   "kind": "아쿠아리움",
+   "paid": true,
+   "tags": [
+    "실내",
+    "아쿠아리움",
+    "여수"
+   ],
+   "url": "https://www.aquaplanet.co.kr/yeosu/information/use_price.do",
+   "ticket_url": "https://www.aquaplanet.co.kr/yeosu/index.do",
+   "ticket_provider": "공식 홈페이지",
+   "price_info": "여수·순천·광양 시민 25% 할인(거주 증빙 본인) · 단체는 36개월 미만 무료 미적용",
+   "verified_at": "2026-12-15",
+   "image": "img/places/aquaplanet-yeosu.jpg",
+   "image_credit": "사진: Altostratus / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "id": "place-sealife-busan",
+   "name": "씨라이프 부산 아쿠아리움",
+   "region": "gyeongsang",
+   "city": "부산 해운대구",
+   "address": "부산광역시 해운대구 해운대해변로 266",
+   "lat": 35.1591996,
+   "lng": 129.1610154,
+   "hours": "10:00~19:00 (마지막 입장 18:00 · 시즌별 변동)",
+   "closed": "연중무휴",
+   "fee": "현장가 소인 27,500원 · 온라인 사전예매 19,000원~(최대 31% 할인) · 36개월 미만 무료 (대인 14세 이상 · 소인 36개월~13세)",
+   "age": "전 연령",
+   "indoor": true,
+   "kind": "아쿠아리움",
+   "paid": true,
+   "tags": [
+    "실내",
+    "아쿠아리움",
+    "비 올 때"
+   ],
+   "url": "https://www.visitsealife.com/busan/",
+   "ticket_url": "https://www.visitsealife.com/busan/tickets-passes/",
+   "ticket_provider": "공식 온라인 예매",
+   "price_info": "온라인 사전예매가 현장가보다 최대 31% 저렴 · 방문 전날까지 일정변경 5회 가능",
+   "verified_at": "2026-12-15",
+   "image": "img/places/sealife-busan.jpg",
+   "image_credit": "사진: Ryan Bodenstein / Wikimedia Commons (CC BY 2.0)"
+  },
+  {
+   "id": "place-eworld",
+   "name": "이월드",
+   "region": "gyeongsang",
+   "city": "대구 달서구",
+   "address": "대구광역시 달서구 두류공원로 200",
+   "lat": 35.8532611,
+   "lng": 128.5650064,
+   "hours": "평일 10:00~21:00 · 토·일·12/25~27 10:00~22:00 (야간권 17시~)",
+   "closed": "연중무휴",
+   "fee": "자유이용권 종일 어른 49,000원·청소년(14~19세) 44,000원·어린이(36개월~13세) 39,000원 / 야간(17시~) 35,000·33,000·33,000원 · 35개월 이하 입장 무료(기구는 별도)",
+   "age": "전 연령 (35개월 이하 무료 · 83케이블카·회전목마 무료)",
+   "indoor": false,
+   "kind": "테마파크",
+   "paid": true,
+   "tags": [
+    "야외",
+    "테마파크",
+    "야간개장"
+   ],
+   "url": "https://eworld.kr/",
+   "ticket_url": "https://eworld.kr/ticketing",
+   "ticket_provider": "공식 홈페이지 예매",
+   "price_info": "12월 홈페이지 예매 종일 28,900원·야간 19,900원(핫팩 포함, 12/31까지) — 정가 대비 약 41% 저렴",
+   "verified_at": "2026-12-15",
+   "image": "img/places/eworld.jpg",
+   "image_credit": "사진: Choi2451 / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "id": "place-gyeongjuworld",
+   "name": "경주월드",
+   "region": "gyeongsang",
+   "city": "경주 보문",
+   "address": "경상북도 경주시 보문로 544",
+   "lat": 35.8361001,
+   "lng": 129.279149,
+   "hours": "10:00~18:00 (12월 동계시즌 · 오후권 15:00~18:00)",
+   "closed": "연중무휴",
+   "fee": "파크이용권 종일 어른 54,000원·청소년 47,000원·어린이(36개월~초등) 39,000원 / 오후3시권 39,000·35,000·29,000원 · 36개월 미만 무료 · 파크이용권 소지자는 눈썰매장 무료",
+   "age": "전 연령 (36개월 미만 무료 · 일부 기종 탑승 제한)",
+   "indoor": false,
+   "kind": "테마파크",
+   "paid": true,
+   "tags": [
+    "야외",
+    "테마파크",
+    "눈썰매",
+    "겨울"
+   ],
+   "url": "https://www.gjw.co.kr/Contents/contents.php?cmsNo=DA0300",
+   "ticket_url": "https://m.booking.naver.com/booking/5/bizes/209520/",
+   "ticket_provider": "네이버 예약",
+   "price_info": "홈페이지 회원 스마트예약 34,400원 · 제휴카드 27,000원 · 미취학 아동 현장 우대 23,000원(12/19~31) — 정가 54,000원",
+   "verified_at": "2026-12-15",
+   "image": "img/places/gyeongjuworld.jpg",
+   "image_credit": "사진: Christophe95 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "id": "place-seoul-botanic-park",
+   "name": "서울식물원 (온실·주제정원)",
+   "region": "seoul",
+   "city": "서울 강서구",
+   "address": "서울특별시 강서구 마곡동로 161",
+   "lat": 37.5722444,
+   "lng": 126.8328428,
+   "hours": "동절기(11~2월) 09:30~17:00 (입장 마감 16:00) · 열린숲·호수원·습지원은 상시 무료 개방",
+   "closed": "월요일(공휴일이면 다음날) · 1월 1일",
+   "fee": "온실·주제정원 성인 5,000원·청소년 3,000원·어린이(6~12세) 2,000원 · 6세 미만 무료",
+   "age": "전 연령 (6세 미만 무료 · 유모차 이동 가능)",
+   "indoor": true,
+   "kind": "식물원",
+   "paid": true,
+   "tags": [
+    "실내",
+    "식물원",
+    "비 올 때",
+    "야외"
+   ],
+   "url": "https://botanicpark.seoul.go.kr/front/introduce/useInfo.do",
+   "ticket_url": "",
+   "ticket_provider": "현장 매표",
+   "price_info": "12월 전시온실 야간개장은 사전예약제로 운영(공식 공지) · 다둥이 행복카드 소지자 무료",
+   "verified_at": "2026-12-15"
+  },
+  {
+   "id": "place-festival-seoul-lantern",
+   "name": "서울빛초롱축제",
+   "region": "seoul",
+   "city": "서울 중구",
+   "address": "서울특별시 중구 청계천로 (청계광장~삼일교)",
+   "lat": 37.5690744,
+   "lng": 126.9775921,
+   "hours": "매일 18:00~23:00 점등 (서울윈터페스티벌 행사)",
+   "closed": "축제 기간 중 매일",
+   "fee": "무료 (예약 없음)",
+   "age": "전 연령 (한지등·미디어아트 산책로)",
+   "indoor": false,
+   "kind": "축제",
+   "paid": false,
+   "tags": [
+    "축제",
+    "빛축제",
+    "무료",
+    "야외",
+    "서울윈터페스티벌"
+   ],
+   "url": "https://winterfestival.co.kr/",
+   "ticket_url": "",
+   "ticket_provider": "",
+   "price_info": "",
+   "period_start": "2026-12-11",
+   "period_end": "2027-01-31",
+   "verified_at": "2026-12-15",
+   "image": "img/places/festival-cheonggye.jpg",
+   "image_credit": "사진: Striker9498 / Wikimedia Commons (CC0)"
+  },
+  {
+   "id": "place-festival-cheonggye-light",
+   "name": "청계천의 빛",
+   "region": "seoul",
+   "city": "서울 중구",
+   "address": "서울특별시 중구 태평로1가 1 청계광장 일대",
+   "lat": 37.5690744,
+   "lng": 126.9775921,
+   "hours": "매일 18:00~22:00 점등 (점등식 12/12)",
+   "closed": "축제 기간 중 매일",
+   "fee": "무료",
+   "age": "전 연령 (꿈빛기차 탑승 체험 운영)",
+   "indoor": false,
+   "kind": "축제",
+   "paid": false,
+   "tags": [
+    "축제",
+    "빛축제",
+    "무료",
+    "야외"
+   ],
+   "url": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=8e3215e7-02ad-488a-997d-979b2b8b682f",
+   "ticket_url": "",
+   "ticket_provider": "",
+   "price_info": "",
+   "period_start": "2026-12-11",
+   "period_end": "2026-12-31",
+   "verified_at": "2026-12-15"
+  },
+  {
+   "id": "place-festival-gwanghwamun-market",
+   "name": "광화문 마켓 「시간이 멈춘 산타마을」",
+   "region": "seoul",
+   "city": "서울 종로구",
+   "address": "서울특별시 종로구 세종대로 172 광화문광장·세종로공원",
+   "lat": 37.5716228,
+   "lng": 126.976788,
+   "hours": "일~목 17:30~22:00 · 금·토 22:30까지",
+   "closed": "축제 기간 중 매일",
+   "fee": "입장 무료 (먹거리·소품 구매 별도)",
+   "age": "전 연령 (대형 트리·포토존)",
+   "indoor": false,
+   "kind": "축제",
+   "paid": false,
+   "tags": [
+    "축제",
+    "크리스마스",
+    "마켓",
+    "무료",
+    "야외"
+   ],
+   "url": "https://winterfestival.co.kr/",
+   "ticket_url": "",
+   "ticket_provider": "",
+   "price_info": "",
+   "period_start": "2026-12-11",
+   "period_end": "2027-01-10",
+   "verified_at": "2026-12-15",
+   "image": "img/places/festival-gwanghwamun.jpg",
+   "image_credit": "사진: 서울관광재단 / Wikimedia Commons (KOGL 제1유형)"
+  },
+  {
+   "id": "place-festival-achimgoyo",
+   "name": "아침고요수목원 오색별빛정원전",
+   "region": "gyeonggi_north",
+   "city": "가평 상면",
+   "address": "경기도 가평군 상면 수목원로 432",
+   "lat": 37.7439941,
+   "lng": 127.3525049,
+   "hours": "10:00~21:00 (토 23:00까지) · 점등 17:00~21:00 · 입장 마감 폐장 1시간 전",
+   "closed": "연중무휴",
+   "fee": "어른 11,000원 · 청소년 8,500원 · 어린이(36개월~초등) 7,500원 · 경로·유공자·장애인 9,000원, 가평군민 어른 8,000원",
+   "age": "전 연령 (유모차 대여 2,000원)",
+   "indoor": false,
+   "kind": "축제",
+   "paid": true,
+   "tags": [
+    "축제",
+    "빛축제",
+    "야외",
+    "주차 무료",
+    "가평"
+   ],
+   "url": "https://www.morningcalm.co.kr/",
+   "ticket_url": "",
+   "ticket_provider": "현장 매표",
+   "price_info": "예약 없이 현장 매표 · 한 장으로 낮·야간 관람, 재입장 불가 · 주차 무료",
+   "period_start": "2026-12-04",
+   "period_end": "2027-03-14",
+   "verified_at": "2026-12-15"
+  },
+  {
+   "id": "place-festival-ansan-light",
+   "name": "안산 겨울 빛의 나라",
+   "region": "gyeonggi_south",
+   "city": "안산 단원구",
+   "address": "경기도 안산시 단원구 광덕대로 157 (안산문화광장 일원)",
+   "lat": 37.3120738,
+   "lng": 126.8300484,
+   "hours": "해 진 뒤 점등 · 회전목마 금 15:00~20:00, 토·일 14:00~20:00",
+   "closed": "축제 기간 중 상시 (회전목마는 금~일만)",
+   "fee": "무료 (회전목마 2,000원 · 안산시 관내 영수증 제시 시 1,000원)",
+   "age": "전 연령 (별빛쉼터에 어린이 블록 놀이 공간)",
+   "indoor": false,
+   "kind": "축제",
+   "paid": false,
+   "tags": [
+    "축제",
+    "빛축제",
+    "무료",
+    "야외",
+    "회전목마"
+   ],
+   "url": "https://www.ansan.go.kr/www/common/bbs/selectBbsDetail.do?bbs_code=B0214&bbs_seq=1687774",
+   "ticket_url": "",
+   "ticket_provider": "",
+   "price_info": "",
+   "period_start": "2026-11-21",
+   "period_end": "2026-12-31",
+   "note": "포토존 등 일부 시설은 2027-01-17까지 연장 운영",
+   "verified_at": "2026-12-15"
+  },
+  {
+   "id": "place-festival-simmons-terrace",
+   "name": "시몬스 테라스 별빛 테라스",
+   "region": "gyeonggi_south",
+   "city": "이천 모가면",
+   "address": "경기도 이천시 모가면 사실로 988",
+   "lat": 37.1977277,
+   "lng": 127.4462659,
+   "hours": "매일 11:00~20:00",
+   "closed": "축제 기간 중 매일",
+   "fee": "무료 (입장료·예약 없음)",
+   "age": "전 연령 (실내 매트리스 랩·카페에서 쉴 수 있음)",
+   "indoor": false,
+   "kind": "축제",
+   "paid": false,
+   "tags": [
+    "축제",
+    "크리스마스",
+    "무료",
+    "실내",
+    "이천"
+   ],
+   "url": "https://www.simmons.co.kr/",
+   "ticket_url": "",
+   "ticket_provider": "",
+   "price_info": "",
+   "period_start": "2026-10-30",
+   "period_end": "2026-12-27",
+   "note": "12월 매주 토요일 15:00 일루미네이션 콘서트(무료, 선착순)도 함께 운영",
+   "verified_at": "2026-12-15"
+  },
+  {
+   "id": "place-festival-haeundae-light",
+   "name": "해운대 빛축제 (제13회)",
+   "region": "gyeongsang",
+   "city": "부산 해운대구",
+   "address": "부산광역시 해운대구 구남로 일원 (해운대스퀘어·해운대해수욕장)",
+   "lat": 35.1616873,
+   "lng": 129.1606971,
+   "hours": "매일 18:00~23:00 점등",
+   "closed": "축제 기간 중 매일",
+   "fee": "무료",
+   "age": "전 연령 (30m 빛 터널·백사장 조형물)",
+   "indoor": false,
+   "kind": "축제",
+   "paid": false,
+   "tags": [
+    "축제",
+    "빛축제",
+    "무료",
+    "야외",
+    "부산"
+   ],
+   "url": "https://www.haeundae.go.kr/index.do?menuCd=DOM_000000309006001000",
+   "ticket_url": "",
+   "ticket_provider": "",
+   "price_info": "",
+   "period_start": "2026-11-28",
+   "period_end": "2027-01-10",
+   "verified_at": "2026-12-15",
+   "image": "img/places/festival-haeundae.jpg",
+   "image_credit": "사진: 해운대구청 / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "id": "place-festival-christmas-village-busan",
+   "name": "크리스마스 빌리지 부산 2026",
+   "region": "gyeongsang",
+   "city": "부산 해운대구",
+   "address": "부산광역시 해운대구 수영강변대로 120 (영화의전당 야외광장)",
+   "lat": 35.1710365,
+   "lng": 129.1270845,
+   "hours": "목·금 16:00~22:00 · 토·일 11:00~22:00 · 12/21~25 매일 11:00~22:00",
+   "closed": "월~수 휴장 (12/21~25는 매일 운영)",
+   "fee": "온라인 입장권 평일·주말 주간 5,900원 · 야간 7,900원 · 12/24~25 14,900원 · 36개월 미만 무료",
+   "age": "전 연령 (산타 퍼레이드·스노잉타임·마켓)",
+   "indoor": false,
+   "kind": "축제",
+   "paid": true,
+   "tags": [
+    "축제",
+    "크리스마스",
+    "마켓",
+    "야외",
+    "부산"
+   ],
+   "url": "https://www.marketchango.com",
+   "ticket_url": "https://www.marketchango.com",
+   "ticket_provider": "예스24 단독 판매",
+   "price_info": "국내는 예스24에서만 판매(해외는 투어스토리) · 평일 입장권이 가장 저렴",
+   "period_start": "2026-11-26",
+   "period_end": "2026-12-25",
+   "verified_at": "2026-12-15"
+  },
+  {
+   "id": "place-festival-hampyeong-light",
+   "name": "함평 겨울빛축제",
+   "region": "jeolla",
+   "city": "함평",
+   "address": "전라남도 함평군 함평읍 곤재로 27 (함평엑스포공원 및 읍 시가지)",
+   "lat": 35.056127,
+   "lng": 126.5199063,
+   "hours": "16:00~21:00 (야간경관은 2027-01-17까지 유지)",
+   "closed": "축제 기간 중 매일",
+   "fee": "무료 (체험 프로그램 3,000~9,000원)",
+   "age": "전 연령 (소원배 띄우기·산타복 체험·불멍존)",
+   "indoor": false,
+   "kind": "축제",
+   "paid": false,
+   "tags": [
+    "축제",
+    "빛축제",
+    "무료",
+    "야외",
+    "함평"
+   ],
+   "url": "https://www.hpftf.or.kr/contentsView.do?pageId=www260",
+   "ticket_url": "",
+   "ticket_provider": "",
+   "price_info": "",
+   "period_start": "2026-12-18",
+   "period_end": "2026-12-31",
+   "verified_at": "2026-12-15"
   }
- ]
+ ],
+ "image_note": "대표 사진은 위키미디어 공용의 자유이용(CC0·CC BY·CC BY-SA·KOGL) 사진만 사용했고, 각 카드 하단에 사진 출처와 라이선스를 표시합니다. 사진이 없는 곳은 화면에서 유형 아이콘으로 표시됩니다."
 }
