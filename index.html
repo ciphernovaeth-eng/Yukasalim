@@ -777,7 +777,8 @@
     }
     if (url) {
       parts.push('<a class="go" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">'
-        + (partner ? "원문 글" : goLabel) + ' <span aria-hidden="true">↗</span></a>');
+        + (partner ? (it.source_key === "baby_picks" ? "상품 페이지" : "원문 글") : goLabel)
+        + ' <span aria-hidden="true">↗</span></a>');
     }
     var apply = it.apply_url ? safeUrl(it.apply_url) : "";
     if (apply && apply !== url) {
