@@ -51,6 +51,7 @@ BENEFITS_SEED = BASE_DIR / "data" / "benefits_seed.json"
 PLACES_SEED = BASE_DIR / "data" / "places_seed.json"
 COUPANG_LINKS = BASE_DIR / "data" / "coupang_links.json"    # 지훈님 쿠팡 파트너스 발급 링크 (딜 id 매칭)
 GOLDBOX_MANUAL = BASE_DIR / "data" / "goldbox_manual.json"  # 골드박스 수기 등록 딜 (자동 수집 불가)
+BABY_PICKS = BASE_DIR / "data" / "baby_picks.json"          # 육아 꿀템·할인 큐레이션 (쿠팡 화면에서 확인한 값만)
 
 # ---- 쿠팡 파트너스 링크 규칙 ----
 #   우리 계정(lptag=AF6033415)으로 발급한 주소만 게시합니다. 간편 링크(link.coupang.com/a/xxx)는
@@ -549,6 +550,10 @@ def collect_images(items: list[dict], quiet: bool = False, limit: int = IMG_THUM
         cached = prev.get(it.get("id"))
         if cached:
             it["image"], it["image_url"] = cached[0], cached[1]
+            reused += 1
+            continue
+        # 큐레이션 시드처럼 이미 img/ 파일을 지정해 둔 항목은 다시 받지 않습니다
+        if it.get("image") and (BASE_DIR / it["image"]).exists():
             reused += 1
             continue
         rel, src = fetch_hotdeal_image(it)
@@ -1373,6 +1378,11 @@ def load_goldbox_manual() -> tuple[list[dict], str]:
             "price": deal.get("price", ""),
             "original_price": deal.get("original_price", ""),
             "discount": deal.get("discount", ""),
+            "price_note": deal.get("price_note", ""),
+            "deal_until": deal.get("deal_until") or deal.get("deadline", ""),
+            "kind": deal.get("kind", "할인" if deal.get("discount") else "꿀템"),
+            "reviews": deal.get("reviews", ""),
+            "checked_at": deal.get("posted", ""),
             "source": deal.get("source", "쿠팡 골드박스"),
             "source_key": deal.get("source_key", "goldbox"),
             "url": "",  # 구매 동선은 쿠팡 파트너스 링크(coupang_partner_url) 하나로 보냅니다
@@ -1384,6 +1394,60 @@ def load_goldbox_manual() -> tuple[list[dict], str]:
             "image": "",
             "image_url": "",
         })
+    return items, f"{len(items)}건"
+
+
+def load_baby_picks() -> tuple[list[dict], str]:
+    """data/baby_picks.json → 육아 꿀템·할인 큐레이션 카드.
+
+    원가·할인가·할인율은 사람이 쿠팡 상품 화면에서 확인한 값만 적습니다.
+    확인되지 않은 값은 비워 두고, 기한 없이 계속 파는 상품은 deal_until='상시' 로 정직하게 표기합니다.
+    썸네일은 img/ 아래에 직접 넣어 둔 파일만 씁니다(없으면 텍스트 카드).
+    """
+    try:
+        raw = json.loads(BABY_PICKS.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return [], "data/baby_picks.json 없음"
+    except (json.JSONDecodeError, OSError) as err:
+        return [], f"data/baby_picks.json 읽기 실패: {err}"
+    items: list[dict] = []
+    for p in raw.get("items") or []:
+        iid = str(p.get("id") or "").strip()
+        title = str(p.get("title") or "").strip()
+        if not iid or not title:
+            continue
+        img = str(p.get("image") or "").strip()
+        if img and ("://" in img or ".." in img or not (BASE_DIR / img).exists()):
+            img = ""
+        items.append(
+            {
+                "id": iid,
+                "category": "hotdeal_baby",
+                "tier": "baby",
+                "sub": "육아",
+                "board": p.get("board", ""),
+                "title": title,
+                "summary": p.get("summary", ""),
+                "price": p.get("price", ""),
+                "original_price": p.get("original_price", ""),
+                "discount": p.get("discount", ""),
+                "price_note": p.get("price_note", ""),
+                "deal_until": p.get("deal_until", ""),
+                "kind": p.get("kind") or ("할인" if p.get("discount") else "꿀템"),
+                "reviews": p.get("reviews", ""),
+                "checked_at": p.get("checked_at", ""),
+                "source": p.get("source", "쿠팡"),
+                "source_key": "baby_picks",
+                "url": p.get("url", ""),
+                "posted": p.get("checked_at", ""),
+                "priority": int(p.get("priority", 50)),
+                "comments": 0,
+                "matched": [],
+                "tags": p.get("tags") or [],
+                "image": img,
+                "image_url": p.get("image_url", ""),
+            }
+        )
     return items, f"{len(items)}건"
 
 
@@ -1468,6 +1532,19 @@ def run(args) -> int:
         "ms": 0,
     })
 
+    # 육아 꿀템·할인 큐레이션 (공개 게시판에 유아용품 딜이 극히 적어, 확인한 상품을 직접 등록)
+    baby_picks, baby_note = load_baby_picks()
+    if baby_picks:
+        all_items.extend(baby_picks)
+    sources.append({
+        "key": "baby_picks",
+        "label": "육아 꿀템·할인 큐레이션(수기 확인)",
+        "ok": True,
+        "items": len(baby_picks),
+        "note": baby_note,
+        "ms": 0,
+    })
+
     # 마감 지난 이벤트는 내림
     today = now_kst()
     for it in all_items:
@@ -1490,7 +1567,8 @@ def run(args) -> int:
     all_items.sort(
         key=lambda it: (
             CAT_ORDER.get(it["category"], 9),
-            it.get("priority", 99) if it["category"] == "benefit" else 0,
+            # 지원금은 중요도(priority), 핫딜은 육아 큐레이션 우선순위(기본 99)
+            it.get("priority", 99) if it["category"] in ("benefit",) + HOTDEAL_CATS else 0,
         )
     )
 

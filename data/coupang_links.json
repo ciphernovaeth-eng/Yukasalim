@@ -1,6 +1,6 @@
 {
  "partner_id": "AF6033415",
- "verified_at": "2026-12-15T10:29:00+09:00",
+ "verified_at": "2026-12-15T16:25:00+09:00",
  "verified_by": "curl -sI <short link> → HTTP 302, Location 에 lptag=AF6033415 확인",
  "source_file": "outputs/2026-12-15-yukasalim-coupang-links.json",
  "note": "정지훈님(룩무드) 쿠팡 파트너스 계정 lptag=AF6033415 로 발급한 링크만 등록합니다. 타인 제휴(링크프라이스 A100527415)·다른 lptag 링크는 collect.py 가 걸러내고 게시하지 않습니다. data.json 의 항목 id(deal_id)와 매칭해 coupang_partner_url 로 붙입니다. issued_orphan(링크는 있으나 수집 목록에서 빠진 딜)은 사이트에 쓰지 않으므로 여기에도 넣지 않았습니다.",
@@ -94,6 +94,69 @@
    "deal_price": "6,980원",
    "source": "goldbox_2026-12-15_0930",
    "status": "already_issued"
+  },
+  {
+   "deal_id": "baby-wipes-bebeshop-origin",
+   "title": "베베숲 오리진 유아물티슈 캡형, 50g, 100매, 10개",
+   "coupang_partner_url": "https://link.coupang.com/a/juSPN3fFCu",
+   "coupang_url": "https://www.coupang.com/vp/products/7455919074",
+   "deal_price": "13,260원",
+   "source": "baby_picks_2026-12-15",
+   "status": "issued"
+  },
+  {
+   "deal_id": "baby-wipes-comet-original",
+   "title": "코멧 오리지널 유아용 아기물티슈 캡형, 50g, 100매, 10개",
+   "coupang_partner_url": "https://link.coupang.com/a/juSS0IoyVo",
+   "coupang_url": "https://www.coupang.com/vp/products/188227098",
+   "deal_price": "10,890원",
+   "source": "baby_picks_2026-12-15",
+   "status": "issued"
+  },
+  {
+   "deal_id": "baby-diaper-huggies-maxdry-3",
+   "title": "하기스 맥스드라이 밴드형 기저귀 중형 남여공용, 3단계, 60매",
+   "coupang_partner_url": "https://link.coupang.com/a/juSZxRWKIK",
+   "coupang_url": "https://www.coupang.com/vp/products/8353195786",
+   "deal_price": "21,560원",
+   "source": "baby_picks_2026-12-15",
+   "status": "issued"
+  },
+  {
+   "deal_id": "baby-lotion-greenfinger-300",
+   "title": "그린핑거 힘센보습 에센셜 유아로션, 300ml, 1개",
+   "coupang_partner_url": "https://link.coupang.com/a/juS2nzrDtk",
+   "coupang_url": "https://www.coupang.com/vp/products/6411096481",
+   "deal_price": "10,000원",
+   "source": "baby_picks_2026-12-15",
+   "status": "issued"
+  },
+  {
+   "deal_id": "baby-detergent-bnb-1.5",
+   "title": "비앤비 유아 섬유 세제 알러젠프리향 캡리필형, 1.5L, 1개",
+   "coupang_partner_url": "https://link.coupang.com/a/juS4iZFftA",
+   "coupang_url": "https://www.coupang.com/vp/products/6079111522",
+   "deal_price": "6,990원",
+   "source": "baby_picks_2026-12-15",
+   "status": "issued"
+  },
+  {
+   "deal_id": "baby-snack-sangha-cheese",
+   "title": "상하치즈 유기농 아기치즈 20매 2STEP, 360g, 1개",
+   "coupang_partner_url": "https://link.coupang.com/a/juS6azIy8y",
+   "coupang_url": "https://www.coupang.com/vp/products/5080394723",
+   "deal_price": "10,990원",
+   "source": "baby_picks_2026-12-15",
+   "status": "issued"
+  },
+  {
+   "deal_id": "baby-toy-lego-duplo-10914",
+   "title": "레고 10914 듀플로 디럭스 브릭 박스, 1개, 혼합색상",
+   "coupang_partner_url": "https://link.coupang.com/a/juS8ifKfF6",
+   "coupang_url": "https://www.coupang.com/vp/products/4359479590",
+   "deal_price": "56,680원",
+   "source": "baby_picks_2026-12-15",
+   "status": "issued"
   }
  ]
 }

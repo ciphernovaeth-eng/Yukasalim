@@ -10,7 +10,8 @@
   3. JS 가 참조하는 모든 element id 가 HTML 에 존재
   4. 항목 필수 필드·URL 스킴 검사, 중복 id 검사, 카테고리 검사
   5. 한푼줍줍(hanpun.xyz) 잔여 0건 검사
-  6. 육아·생필품 핫딜 확대 기준(건수) 검사 (hotdeal_baby / hotdeal_living 분리)
+  6. 육아·생필품 핫딜 확대 기준(건수) 검사 (hotdeal_baby / hotdeal_living 분리, 육아 10건 이상)
+  6-1. 핫딜 가격 표기(원가·할인가·할인율·할인기한) 검사: 할인율↔가격 일치·할인기한 형식·확인일
   7. 「아이와 갈만한 곳」 데이터 정합성(좌표·주소·공식 URL·지역 커버리지)
   8. 상대경로 <a href> 금지(미니앱 링크 유실 방지)
   9. 핫딜 썸네일: img/ 경로·확장자·매직바이트·5MB 이하·파일 수(80개 이하)
@@ -34,6 +35,7 @@ REQUIRED_REGIONS = {"seoul", "gyeonggi_south", "gyeonggi_north", "incheon",
                     "gangwon", "chungcheong", "gyeongsang", "jeolla", "jeju"}
 MIN_HOTDEALS = 10      # 육아·생필품 핫딜 최소 수집 건수(총합)
 MIN_LIVING = 10        # 생필품 핫딜 최소 수집 건수
+MIN_BABY = 10          # 육아 핫딜 최소 건수 (2026-12-15 육아 큐레이션 확대 이후)
 MIN_PLACES = 20        # 아이와 갈만한 곳 최소 등록 곳수
 MIN_EVENTS = 3         # 무료 체험·이벤트 최소 수집 건수
 # 화면 탭 순서 — 육아 지원금·혜택은 반드시 맨 마지막
@@ -255,6 +257,45 @@ def main() -> int:
         errors.append(f"생필품 핫딜이 기준({MIN_LIVING}건) 미만: {len(living)}건")
     if not baby:
         warnings.append("육아 핫딜(hotdeal_baby)이 0건 — 공개 게시판에 유아용품 딜이 드문 날")
+    if len(baby) < MIN_BABY:
+        errors.append(f"육아 핫딜이 기준({MIN_BABY}건) 미만: {len(baby)}건")
+
+    # 6-1) 핫딜 가격 표기 — 원가·할인가·할인율·할인기한은 지어내지 않고, 있는 값끼리 맞아야 합니다
+    for it in hotdeals:
+        iid = it.get("id", "")
+        price, orig, disc = it.get("price", ""), it.get("original_price", ""), it.get("discount", "")
+
+        def to_int(v):
+            digits = re.sub(r"[^0-9]", "", str(v or ""))
+            return int(digits) if digits else 0
+
+        if disc:
+            if not orig:
+                errors.append(f"할인율만 있고 원가가 없음: {iid}")
+            ps, os_ = to_int(price), to_int(orig)
+            if ps and os_:
+                if os_ <= ps:
+                    errors.append(f"원가가 할인가보다 작거나 같음: {iid} ({orig} / {price})")
+                else:
+                    real = round((os_ - ps) / os_ * 100)
+                    shown = to_int(disc)
+                    if abs(real - shown) > 1:
+                        errors.append(f"할인율과 가격이 맞지 않음: {iid} 표기 {disc} · 계산 {real}% ({orig} → {price})")
+        if it.get("kind") == "꿀템" and disc:
+            warnings.append(f"꿀템인데 할인율이 있음: {iid}")
+        until = str(it.get("deal_until") or "")
+        if until and until != "상시" and not re.match(r"^\d{4}-\d{2}-\d{2}", until):
+            errors.append(f"할인기한 표기 형식 오류: {iid} -> {until}")
+    curated = [i for i in hotdeals if i.get("source_key") == "baby_picks"]
+    for it in curated:
+        if not it.get("deal_until"):
+            errors.append(f"육아 큐레이션에 할인기한(deal_until) 누락 — '상시' 또는 날짜 필요: {it.get('id')}")
+        if not it.get("checked_at"):
+            errors.append(f"육아 큐레이션에 확인일(checked_at) 누락: {it.get('id')}")
+    if curated and "deal-note" not in html:
+        errors.append("데이터에 원가·할인율·할인기한이 있는데 index.html 에 가격 표기(.deal-note) 렌더링이 없음")
+    if curated and "untilLabel" not in html:
+        errors.append("index.html 에 할인기한 표기(untilLabel) 함수가 없음")
     counts = payload.get("counts") or {}
     for key, real, label in (("hotdeal_baby", len(baby), "육아"), ("hotdeal_living", len(living), "생필품")):
         if counts.get(key) != real:
