@@ -23,7 +23,6 @@ jobs:
     # 봇이 남긴 커밋([skip ci])으로 다시 돌지 않도록 push 트리거만 걸러냅니다.
     if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
-    environment: github-pages
     steps:
       - name: 저장소 체크아웃
         uses: actions/checkout@v4
