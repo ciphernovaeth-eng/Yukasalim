@@ -5,14 +5,14 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-16T00:47:31+09:00",
- "generated_label": "2026-12-16 00:47",
+ "generated_at": "2026-12-16T02:37:08+09:00",
+ "generated_label": "2026-12-16 02:37",
  "counts": {
-  "total": 124,
+  "total": 123,
   "benefit": 37,
   "hotdeal_baby": 16,
-  "hotdeal_living": 59,
-  "hotdeal": 75,
+  "hotdeal_living": 58,
+  "hotdeal": 74,
   "hotdeal_coupang": 16,
   "hotdeal_image": 49,
   "hotdeal_preserved": 0,
@@ -40,7 +40,7 @@
    "ok": true,
    "items": 51,
    "note": "국내·이건어때·해외핫딜 16페이지(최근 14일)",
-   "ms": 181070
+   "ms": 47929
   },
   {
    "key": "clien",
@@ -48,15 +48,15 @@
    "ok": true,
    "items": 0,
    "note": "3페이지(최근 14일)",
-   "ms": 4143
+   "ms": 3494
   },
   {
    "key": "ppomppu",
    "label": "뽐뿌 RSS",
    "ok": true,
-   "items": 6,
+   "items": 5,
    "note": "RSS",
-   "ms": 857
+   "ms": 691
   },
   {
    "key": "childcare",
@@ -64,7 +64,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2000
+   "ms": 1687
   },
   {
    "key": "childcare_news",
@@ -72,7 +72,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 2250
+   "ms": 1935
   },
   {
    "key": "childcare_event",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 42859
+   "ms": 36278
   },
   {
    "key": "childcare_edu",
@@ -88,7 +88,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 5997
+   "ms": 4190
   },
   {
    "key": "ddalkak",
@@ -96,7 +96,7 @@
    "ok": true,
    "items": 2,
    "note": "agent.md",
-   "ms": 952
+   "ms": 303
   },
   {
    "key": "goldbox",
@@ -172,7 +172,7 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 75,
+  "hotdeals_total": 74,
   "hotdeals": 60,
   "with_image": 49,
   "new": 0,
@@ -186,8 +186,8 @@
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 72,
-  "new_hotdeal": 75,
+  "prev_hotdeal": 75,
+  "new_hotdeal": 74,
   "preserved": 0,
   "dropped_old": 0
  },
@@ -1927,6 +1927,56 @@
    "image_url": ""
   },
   {
+   "id": "hot-ppomppu-756819",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 네이버멤버십_ 하림 크런치킹, 냉장 통닭다리살 장각 2kg, 센소다인 치약, 신라면10+너구리10, 오뚜기 한강라면 (다양/무료)",
+   "summary": "",
+   "price": "",
+   "source": "뽐뿌",
+   "source_key": "ppomppu",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756819",
+   "board": "뽐뿌게시판",
+   "posted": "",
+   "comments": 0,
+   "matched": [
+    "라면",
+    "치약"
+   ],
+   "tags": [
+    "구강",
+    "식품"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "hot-ppomppu-756818",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[토스쇼핑] (깜짝쿠폰대상) 더치앤빈 원두커피, 치간칫솔, 밀키스제로 (7,500원/무료)",
+   "summary": "",
+   "price": "7,500원",
+   "source": "뽐뿌",
+   "source_key": "ppomppu",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756818",
+   "board": "뽐뿌게시판",
+   "posted": "",
+   "comments": 0,
+   "matched": [
+    "커피",
+    "원두",
+    "칫솔"
+   ],
+   "tags": [
+    "커피"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
    "id": "hot-ppomppu-756815",
    "category": "hotdeal_living",
    "tier": "living",
@@ -1992,73 +2042,6 @@
    "tags": [
     "식품"
    ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "hot-ppomppu-756804",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 도브 바디워시 1L 3개 + 샤워볼 증정 (15,990원/무료)",
-   "summary": "",
-   "price": "15,990원",
-   "source": "뽐뿌",
-   "source_key": "ppomppu",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756804",
-   "board": "뽐뿌게시판",
-   "posted": "",
-   "comments": 0,
-   "matched": [
-    "바디워시"
-   ],
-   "tags": [
-    "욕실"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "hot-ppomppu-756802",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[오늘의집] 조선호텔 특제육수 포기김치 4kg (29,796원/무료)",
-   "summary": "",
-   "price": "29,796원",
-   "source": "뽐뿌",
-   "source_key": "ppomppu",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756802",
-   "board": "뽐뿌게시판",
-   "posted": "",
-   "comments": 0,
-   "matched": [
-    "김치"
-   ],
-   "tags": [
-    "김치"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "hot-ppomppu-756801",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 모노케어 국내제조 고용량 멀티탭 4000W (12,970원/무료)",
-   "summary": "",
-   "price": "12,970원",
-   "source": "뽐뿌",
-   "source_key": "ppomppu",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756801",
-   "board": "뽐뿌게시판",
-   "posted": "",
-   "comments": 0,
-   "matched": [
-    "멀티탭"
-   ],
-   "tags": [],
    "image": "",
    "image_url": ""
   },
