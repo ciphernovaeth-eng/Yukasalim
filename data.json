@@ -5,30 +5,35 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-16T18:02:07+09:00",
- "generated_label": "2026-12-16 18:02",
+ "generated_at": "2026-12-16T18:57:38+09:00",
+ "generated_label": "2026-12-16 18:57",
  "counts": {
-  "total": 100,
+  "total": 121,
   "benefit": 37,
   "hotdeal_baby": 16,
-  "hotdeal_living": 35,
-  "hotdeal": 51,
-  "hotdeal_coupang": 15,
-  "hotdeal_image": 40,
-  "hotdeal_preserved": 33,
+  "hotdeal_living": 55,
+  "hotdeal": 71,
+  "hotdeal_coupang": 16,
+  "hotdeal_image": 49,
+  "hotdeal_preserved": 0,
   "hotdeal_malls": {
-   "쿠팡": 18,
-   "지마켓": 10,
-   "네이버 브랜드스토어": 6,
+   "쿠팡": 20,
+   "지마켓": 13,
+   "네이버 브랜드스토어": 8,
+   "공식몰": 5,
    "쿠팡 골드박스": 4,
-   "공식몰": 4,
+   "네이버 스마트스토어": 4,
+   "토스쇼핑": 4,
+   "카카오톡딜": 4,
    "11번가": 3,
-   "네이버 스마트스토어": 2,
-   "토스쇼핑": 2,
    "옥션": 1,
-   "CJ온스타일": 1
+   "CJ온스타일": 1,
+   "네이버 쇼핑": 1,
+   "아이허브": 1,
+   "롯데온": 1,
+   "알리익스프레스": 1
   },
-  "event": 12,
+  "event": 13,
   "benefit_groups": {
    "현금·수당": 8,
    "보육·돌봄": 2,
@@ -50,10 +55,10 @@
   {
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
-   "ok": false,
-   "items": 0,
-   "note": "TimeoutError: The read operation timed out",
-   "ms": 202442
+   "ok": true,
+   "items": 53,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 53건 · 원문 링크 없어 제외 2건",
+   "ms": 118103
   },
   {
    "key": "childcare",
@@ -61,7 +66,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2587
+   "ms": 2510
   },
   {
    "key": "childcare_news",
@@ -69,7 +74,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 3261
+   "ms": 2990
   },
   {
    "key": "childcare_event",
@@ -77,7 +82,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 49751
+   "ms": 46923
   },
   {
    "key": "childcare_edu",
@@ -85,15 +90,15 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 9608
+   "ms": 10333
   },
   {
    "key": "ddalkak",
    "label": "딸깍",
    "ok": true,
-   "items": 2,
+   "items": 3,
    "note": "agent.md",
-   "ms": 960
+   "ms": 318
   },
   {
    "key": "goldbox",
@@ -110,18 +115,10 @@
    "items": 14,
    "note": "14건",
    "ms": 0
-  },
-  {
-   "key": "hotdeal_guard",
-   "label": "핫딜 보존 안전장치",
-   "ok": true,
-   "items": 33,
-   "note": "핫딜 게시판 수집 실패 · 새 핫딜 18건 < 기준(25건) → 직전 51건 중 33건 보존",
-   "ms": 0
   }
  ],
  "sources_ok": 8,
- "sources_total": 9,
+ "sources_total": 8,
  "places_updated": "2026-12-16",
  "place_regions": [
   {
@@ -175,7 +172,7 @@
    "AF6033415",
    "AF8716228"
   ],
-  "linked_items": 15,
+  "linked_items": 16,
   "dropped_links": 0,
   "note": "42건",
   "auto": {
@@ -189,23 +186,23 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 51,
-  "hotdeals": 51,
-  "with_image": 40,
-  "new": 0,
-  "reused": 40,
-  "removed": 0,
-  "files": 41,
+  "hotdeals_total": 71,
+  "hotdeals": 60,
+  "with_image": 49,
+  "new": 10,
+  "reused": 39,
+  "removed": 1,
+  "files": 50,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 51
+  "all_files": 60
  },
  "hotdeal_guard": {
-  "triggered": true,
-  "reason": "핫딜 게시판 수집 실패 · 새 핫딜 18건 < 기준(25건)",
+  "triggered": false,
+  "reason": "",
   "prev_hotdeal": 51,
-  "new_hotdeal": 18,
-  "preserved": 33,
+  "new_hotdeal": 71,
+  "preserved": 0,
   "dropped_old": 0
  },
  "items": [
@@ -706,8 +703,7 @@
     "보습"
    ],
    "image": "img/hot-feed-573331.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573388",
@@ -729,8 +725,7 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573388.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573387",
@@ -754,8 +749,7 @@
     "커피"
    ],
    "image": "img/hot-feed-573387.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573385",
@@ -779,8 +773,7 @@
     "보습"
    ],
    "image": "img/hot-feed-573385.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573381",
@@ -804,8 +797,7 @@
     "놀이"
    ],
    "image": "img/hot-feed-573381.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573380",
@@ -829,8 +821,7 @@
     "김치"
    ],
    "image": "img/hot-feed-573380.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573376",
@@ -854,8 +845,7 @@
     "목욕"
    ],
    "image": "img/hot-feed-573376.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573374",
@@ -879,8 +869,7 @@
     "영양제"
    ],
    "image": "img/hot-feed-573374.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573373",
@@ -905,8 +894,244 @@
     "생활"
    ],
    "image": "img/hot-feed-573373.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573368",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 얼라이브 원스데일리 포맨 멀티비타민 60정, 3개+멀티비타구미 30개 2개 증정 (59,900원/무료)",
+   "summary": "",
+   "price": "59,900원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
+   "source_key": "deal_feed",
+   "url": "https://brand.naver.com/nlmall/products/10404590163",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "비타민"
+   ],
+   "tags": [
+    "영양제"
+   ],
+   "image": "img/hot-feed-573368.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573367",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[쿠팡] 제주 감귤 10kg (9,900원/무료)",
+   "summary": "",
+   "price": "9,900원",
+   "source": "쿠팡",
+   "mall": "쿠팡",
+   "source_key": "deal_feed",
+   "url": "https://www.coupang.com/vp/products/9786083376?itemId=29404892711&vendorItemId=96315568455",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "귤",
+    "감귤"
+   ],
+   "tags": [],
+   "coupang_partner_url": "https://link.coupang.com/a/jv1obdpmDY",
+   "image": "img/hot-feed-573367.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573365",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 필립스 소닉케어 다이아몬드클린 9000 전동칫솔 HX9914/77 (239,000원/무료)",
+   "summary": "",
+   "price": "239,000원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
+   "source_key": "deal_feed",
+   "url": "https://brand.naver.com/sonicare/products/12026153249",
+   "board": "",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "칫솔"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573365.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573364",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓]댄클 치과칫솔 16개입+치약(30,360원/무배)",
+   "summary": "",
+   "price": "30,360원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4387346991",
+   "board": "",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "치약",
+    "칫솔"
+   ],
+   "tags": [
+    "구강"
+   ],
+   "image": "img/hot-feed-573364.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573360",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[11번가] SK브로드밴드 인터넷tv+모바일 결합할인 (월40,500원/무료)",
+   "summary": "",
+   "price": "40,500원",
+   "source": "11번가",
+   "mall": "11번가",
+   "source_key": "deal_feed",
+   "url": "https://www.11st.co.kr/products/9675945672",
+   "board": "",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "밴드"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573360.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573359",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[쿠팡] 제주 고당도 효돈감귤 10kg 로얄과 (13,800원/무배)",
+   "summary": "",
+   "price": "13,800원",
+   "source": "쿠팡",
+   "mall": "쿠팡",
+   "source_key": "deal_feed",
+   "url": "https://www.coupang.com/vp/products/9854905690?vendorItemId=96234867356",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "귤",
+    "감귤"
+   ],
+   "tags": [],
+   "coupang_partner_url": "https://link.coupang.com/a/jv1p0dLJBI",
+   "image": "img/hot-feed-573359.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573358",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 품질보장 정품 부사 사과 3kg 14과내 10710원/무배",
+   "summary": "",
+   "price": "10710원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=3301698712",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "사과"
+   ],
+   "tags": [
+    "과일"
+   ],
+   "image": "img/hot-feed-573358.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573347",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 롯데샌드 롯샌 파스퇴르 순우유맛 315g 4개 (10,660원/무료)",
+   "summary": "",
+   "price": "10,660원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4695695417",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "우유"
+   ],
+   "tags": [
+    "유제품"
+   ],
+   "image": "img/hot-feed-573347.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573344",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[옥션] 락토바이오틱스맥스 프로바이오틱스 유산균 4개월분 (23,900원/무료)",
+   "summary": "",
+   "price": "23,900원",
+   "source": "옥션",
+   "mall": "옥션",
+   "source_key": "deal_feed",
+   "url": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=B477928532",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "유산균"
+   ],
+   "tags": [
+    "영양제"
+   ],
+   "image": "img/hot-feed-573344.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573343",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓]크라운제과 한정수량 13종구성 종합과자세트 10620원/무료배",
+   "summary": "",
+   "price": "10620원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4471169227",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "과자"
+   ],
+   "tags": [
+    "간식"
+   ],
+   "image": "img/hot-feed-573343.jpg",
+   "image_url": ""
   },
   {
    "id": "goldbox-0930-2",
@@ -1010,253 +1235,6 @@
    "coupang_partner_url": "https://link.coupang.com/a/juqT8K5qA8"
   },
   {
-   "id": "hot-feed-573368",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 얼라이브 원스데일리 포맨 멀티비타민 60정, 3개+멀티비타구미 30개 2개 증정 (59,900원/무료)",
-   "summary": "",
-   "price": "59,900원",
-   "source": "네이버 브랜드스토어",
-   "mall": "네이버 브랜드스토어",
-   "source_key": "deal_feed",
-   "url": "https://brand.naver.com/nlmall/products/10404590163",
-   "board": "식품/건강",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "비타민"
-   ],
-   "tags": [
-    "영양제"
-   ],
-   "image": "img/hot-feed-573368.jpg",
-   "image_url": "",
-   "preserved": true
-  },
-  {
-   "id": "hot-feed-573367",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[쿠팡] 제주 감귤 10kg (9,900원/무료)",
-   "summary": "",
-   "price": "9,900원",
-   "source": "쿠팡",
-   "mall": "쿠팡",
-   "source_key": "deal_feed",
-   "url": "https://www.coupang.com/vp/products/9786083376?itemId=29404892711&vendorItemId=96315568455",
-   "board": "식품/건강",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "귤",
-    "감귤"
-   ],
-   "tags": [],
-   "coupang_partner_url": "https://link.coupang.com/a/jv1obdpmDY",
-   "image": "img/hot-feed-573367.jpg",
-   "image_url": "",
-   "preserved": true
-  },
-  {
-   "id": "hot-feed-573365",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 필립스 소닉케어 다이아몬드클린 9000 전동칫솔 HX9914/77 (239,000원/무료)",
-   "summary": "",
-   "price": "239,000원",
-   "source": "네이버 브랜드스토어",
-   "mall": "네이버 브랜드스토어",
-   "source_key": "deal_feed",
-   "url": "https://brand.naver.com/sonicare/products/12026153249",
-   "board": "",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "칫솔"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573365.jpg",
-   "image_url": "",
-   "preserved": true
-  },
-  {
-   "id": "hot-feed-573364",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓]댄클 치과칫솔 16개입+치약(30,360원/무배)",
-   "summary": "",
-   "price": "30,360원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4387346991",
-   "board": "",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "치약",
-    "칫솔"
-   ],
-   "tags": [
-    "구강"
-   ],
-   "image": "img/hot-feed-573364.jpg",
-   "image_url": "",
-   "preserved": true
-  },
-  {
-   "id": "hot-feed-573360",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[11번가] SK브로드밴드 인터넷tv+모바일 결합할인 (월40,500원/무료)",
-   "summary": "",
-   "price": "40,500원",
-   "source": "11번가",
-   "mall": "11번가",
-   "source_key": "deal_feed",
-   "url": "https://www.11st.co.kr/products/9675945672",
-   "board": "",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "밴드"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573360.jpg",
-   "image_url": "",
-   "preserved": true
-  },
-  {
-   "id": "hot-feed-573359",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[쿠팡] 제주 고당도 효돈감귤 10kg 로얄과 (13,800원/무배)",
-   "summary": "",
-   "price": "13,800원",
-   "source": "쿠팡",
-   "mall": "쿠팡",
-   "source_key": "deal_feed",
-   "url": "https://www.coupang.com/vp/products/9854905690?vendorItemId=96234867356",
-   "board": "식품/건강",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "귤",
-    "감귤"
-   ],
-   "tags": [],
-   "coupang_partner_url": "https://link.coupang.com/a/jv1p0dLJBI",
-   "image": "img/hot-feed-573359.jpg",
-   "image_url": "",
-   "preserved": true
-  },
-  {
-   "id": "hot-feed-573358",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 품질보장 정품 부사 사과 3kg 14과내 10710원/무배",
-   "summary": "",
-   "price": "10710원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=3301698712",
-   "board": "식품/건강",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "사과"
-   ],
-   "tags": [
-    "과일"
-   ],
-   "image": "img/hot-feed-573358.jpg",
-   "image_url": "",
-   "preserved": true
-  },
-  {
-   "id": "hot-feed-573347",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 롯데샌드 롯샌 파스퇴르 순우유맛 315g 4개 (10,660원/무료)",
-   "summary": "",
-   "price": "10,660원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4695695417",
-   "board": "식품/건강",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "우유"
-   ],
-   "tags": [
-    "유제품"
-   ],
-   "image": "img/hot-feed-573347.jpg",
-   "image_url": "",
-   "preserved": true
-  },
-  {
-   "id": "hot-feed-573344",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[옥션] 락토바이오틱스맥스 프로바이오틱스 유산균 4개월분 (23,900원/무료)",
-   "summary": "",
-   "price": "23,900원",
-   "source": "옥션",
-   "mall": "옥션",
-   "source_key": "deal_feed",
-   "url": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=B477928532",
-   "board": "식품/건강",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "유산균"
-   ],
-   "tags": [
-    "영양제"
-   ],
-   "image": "img/hot-feed-573344.jpg",
-   "image_url": "",
-   "preserved": true
-  },
-  {
-   "id": "hot-feed-573343",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓]크라운제과 한정수량 13종구성 종합과자세트 10620원/무료배",
-   "summary": "",
-   "price": "10620원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4471169227",
-   "board": "식품/건강",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "과자"
-   ],
-   "tags": [
-    "간식"
-   ],
-   "image": "img/hot-feed-573343.jpg",
-   "image_url": "",
-   "preserved": true
-  },
-  {
    "id": "hot-feed-573332",
    "category": "hotdeal_living",
    "tier": "living",
@@ -1278,8 +1256,7 @@
     "영양제"
    ],
    "image": "img/hot-feed-573332.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573325",
@@ -1301,8 +1278,7 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573325.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573324",
@@ -1326,8 +1302,7 @@
     "간식"
    ],
    "image": "img/hot-feed-573324.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573323",
@@ -1351,8 +1326,7 @@
     "위생"
    ],
    "image": "img/hot-feed-573323.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573322",
@@ -1376,8 +1350,7 @@
     "김치"
    ],
    "image": "img/hot-feed-573322.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573316",
@@ -1401,8 +1374,7 @@
     "보습"
    ],
    "image": "img/hot-feed-573316.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573315",
@@ -1424,8 +1396,7 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573315.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573295",
@@ -1449,8 +1420,7 @@
     "생활"
    ],
    "image": "img/hot-feed-573295.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573288",
@@ -1472,8 +1442,7 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573288.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573279",
@@ -1495,8 +1464,7 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573279.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573278",
@@ -1520,8 +1488,7 @@
     "위생"
    ],
    "image": "img/hot-feed-573278.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573273",
@@ -1547,8 +1514,7 @@
    ],
    "coupang_partner_url": "https://link.coupang.com/a/jutqBMGnAa",
    "image": "img/hot-feed-573273.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573268",
@@ -1572,8 +1538,459 @@
     "구강"
    ],
    "image": "img/hot-feed-573268.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573267",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 더마비 데일리 세라마이드 바디워시 할인 (9,450원/네멤무배)",
+   "summary": "",
+   "price": "9,450원",
+   "source": "네이버 쇼핑",
+   "mall": "네이버 쇼핑",
+   "source_key": "deal_feed",
+   "url": "https://view.shoppinglive.naver.com/lives/2090701",
+   "board": "",
+   "posted": "2026-12-10",
+   "comments": 0,
+   "matched": [
+    "바디워시"
+   ],
+   "tags": [
+    "욕실"
+   ],
+   "image": "img/hot-feed-573267.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573260",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[토스]삼립호빵 4종세트, 단팥+고구마+야채+피자 4봉, 총 16개 15900원/무배",
+   "summary": "",
+   "price": "15900원",
+   "source": "토스쇼핑",
+   "mall": "토스쇼핑",
+   "source_key": "deal_feed",
+   "url": "https://toss.shopping/t/2744895869",
+   "board": "식품/건강",
+   "posted": "2026-12-10",
+   "comments": 0,
+   "matched": [
+    "고구마"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573260.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573256",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 고당도 제주 노지 감귤 대과(2L~) 10kg (8,500원/무료)",
+   "summary": "",
+   "price": "8,500원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4879009951",
+   "board": "식품/건강",
+   "posted": "2026-12-09",
+   "comments": 0,
+   "matched": [
+    "귤",
+    "감귤"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573256.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573255",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[톡딜] 시즈더데이 40수 코마사 호텔수건 12장+핸드타월 1장 (28,900원/무료)",
+   "summary": "",
+   "price": "28,900원",
+   "source": "카카오톡딜",
+   "mall": "카카오톡딜",
+   "source_key": "deal_feed",
+   "url": "https://store.kakao.com/kazt/products/818547196",
+   "board": "",
+   "posted": "2026-12-09",
+   "comments": 0,
+   "matched": [
+    "수건"
+   ],
+   "tags": [
+    "생활"
+   ],
+   "image": "img/hot-feed-573255.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573250",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 올챌린지 천연펄프 3겹 화장지 30m 30롤×2팩 총 60롤 (19,900원 / 무료)",
+   "summary": "",
+   "price": "19,900원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
+   "source_key": "deal_feed",
+   "url": "https://brand.naver.com/allchallenge/products/8142221139",
+   "board": "",
+   "posted": "2026-12-09",
+   "comments": 0,
+   "matched": [
+    "화장지"
+   ],
+   "tags": [
+    "생활"
+   ],
+   "image": "img/hot-feed-573250.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573248",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[자사몰] 라비킷 캡슐세제 38개입 사은품 증정(8500원/무배)",
+   "summary": "",
+   "price": "8500원",
+   "source": "공식몰",
+   "mall": "공식몰",
+   "source_key": "deal_feed",
+   "url": "https://lavikit.com/product/detail.html?product_no=673",
+   "board": "",
+   "posted": "2026-12-09",
+   "comments": 0,
+   "matched": [
+    "세제",
+    "캡슐세제"
+   ],
+   "tags": [
+    "생활"
+   ],
+   "image": "img/hot-feed-573248.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573246",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[쿠팡] 얼라이브 원스데일리 포 우먼 멀티비타민, 80정, 1개 (22,720원/무료)",
+   "summary": "",
+   "price": "22,720원",
+   "source": "쿠팡",
+   "mall": "쿠팡",
+   "source_key": "deal_feed",
+   "url": "https://www.coupang.com/vp/products/3961975?itemId=26273933266&vendorItemId=81351466902",
+   "board": "식품/건강",
+   "posted": "2026-12-09",
+   "comments": 0,
+   "matched": [
+    "비타민"
+   ],
+   "tags": [
+    "영양제"
+   ],
+   "image": "img/hot-feed-573246.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573239",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버]시골내음 100%복숭아즙 착즙주스 30팩 ×1박스(25,000원/무료배송)",
+   "summary": "",
+   "price": "25,000원",
+   "source": "네이버 스마트스토어",
+   "mall": "네이버 스마트스토어",
+   "source_key": "deal_feed",
+   "url": "https://smartstore.naver.com/sigolmall/products/135202978",
+   "board": "식품/건강",
+   "posted": "2026-12-09",
+   "comments": 0,
+   "matched": [
+    "주스"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573239.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573238",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 딥큐 3in1 캡슐세제 오션브리즈 100개입+100개입 (14,480원/무료)",
+   "summary": "",
+   "price": "14,480원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "http://mitem.gmarket.co.kr/Item?goodscode=4037784316",
+   "board": "",
+   "posted": "2026-12-09",
+   "comments": 0,
+   "matched": [
+    "세제",
+    "캡슐세제"
+   ],
+   "tags": [
+    "생활"
+   ],
+   "image": "img/hot-feed-573238.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573233",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[카카오] 박경도 포차 꼬치어묵 30꼬치+장국 6봉 (11,900원/무배)",
+   "summary": "",
+   "price": "11,900원",
+   "source": "카카오톡딜",
+   "mall": "카카오톡딜",
+   "source_key": "deal_feed",
+   "url": "https://store.kakao.com/chamdoggaebi/products/59337712",
+   "board": "식품/건강",
+   "posted": "2026-12-08",
+   "comments": 0,
+   "matched": [
+    "어묵"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573233.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573229",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[쿠팡] 얼라이브 원스데일리 포 맨 멀티비타민, 80정, 1개 (22,130원/무료)",
+   "summary": "",
+   "price": "22,130원",
+   "source": "쿠팡",
+   "mall": "쿠팡",
+   "source_key": "deal_feed",
+   "url": "https://www.coupang.com/vp/products/9405085004?itemId=27136780037&vendorItemId=81352051865",
+   "board": "식품/건강",
+   "posted": "2026-12-08",
+   "comments": 0,
+   "matched": [
+    "비타민"
+   ],
+   "tags": [
+    "영양제"
+   ],
+   "coupang_partner_url": "https://link.coupang.com/a/jutuuOoBoG",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573227",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[톡딜] 삼립호빵 단팥+고구마+야채+피자 4종세트 총 16개, 17500원",
+   "summary": "",
+   "price": "17500원",
+   "source": "카카오톡딜",
+   "mall": "카카오톡딜",
+   "source_key": "deal_feed",
+   "url": "https://store.kakao.com/dboss/products/827504766",
+   "board": "식품/건강",
+   "posted": "2026-12-08",
+   "comments": 0,
+   "matched": [
+    "고구마"
+   ],
+   "tags": [],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573226",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 블랙모어스 프로바이오틱스 플러스 100억 유산균 4병 (39,900원 / 무료)",
+   "summary": "",
+   "price": "39,900원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
+   "source_key": "deal_feed",
+   "url": "https://brand.naver.com/blackmoreskorea/products/7317572180",
+   "board": "식품/건강",
+   "posted": "2026-12-08",
+   "comments": 0,
+   "matched": [
+    "유산균"
+   ],
+   "tags": [
+    "영양제"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573221",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[톡딜] 프레시웰 2L 생수 24병 대용량 (11,900원/무배)",
+   "summary": "",
+   "price": "11,900원",
+   "source": "카카오톡딜",
+   "mall": "카카오톡딜",
+   "source_key": "deal_feed",
+   "url": "https://store.kakao.com/jcurve/products/462656941",
+   "board": "식품/건강",
+   "posted": "2026-12-07",
+   "comments": 0,
+   "matched": [
+    "생수"
+   ],
+   "tags": [
+    "생수"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573219",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 오뚜기 얼큰북엇국라면 3팩+북엇국라면 1팩 총16개입 (13,730원/무료)",
+   "summary": "",
+   "price": "13,730원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4885534118",
+   "board": "식품/건강",
+   "posted": "2026-12-07",
+   "comments": 0,
+   "matched": [
+    "라면"
+   ],
+   "tags": [
+    "식품"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573217",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[아이허브] 리추얼 에센셜 포 여성 종합비타민 18+ 민트 베지 캡슐 60정 (36,296원/4만이상무료)",
+   "summary": "",
+   "price": "36,296원",
+   "source": "아이허브",
+   "mall": "아이허브",
+   "source_key": "deal_feed",
+   "url": "https://kr.iherb.com/pr/ritual-essential-for-women-multivitamin-18-mint-60-vegan-capsules/153099",
+   "board": "식품/건강",
+   "posted": "2026-12-07",
+   "comments": 0,
+   "matched": [
+    "비타민"
+   ],
+   "tags": [
+    "영양제"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573216",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[토스] 다몽 제주 산지직송 노지감귤 대과 10kg (10,900원/무료배송)",
+   "summary": "",
+   "price": "10,900원",
+   "source": "토스쇼핑",
+   "mall": "토스쇼핑",
+   "source_key": "deal_feed",
+   "url": "https://toss.shopping/_m/Pzii67Dw",
+   "board": "식품/건강",
+   "posted": "2026-12-07",
+   "comments": 0,
+   "matched": [
+    "귤",
+    "감귤"
+   ],
+   "tags": [],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573215",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 팝핑 비타민C 20포 (3,480원/네멤무료)",
+   "summary": "",
+   "price": "3,480원",
+   "source": "네이버 스마트스토어",
+   "mall": "네이버 스마트스토어",
+   "source_key": "deal_feed",
+   "url": "https://smartstore.naver.com/nutritionmate/products/12761744110",
+   "board": "식품/건강",
+   "posted": "2026-12-07",
+   "comments": 0,
+   "matched": [
+    "비타민"
+   ],
+   "tags": [
+    "영양제"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573209",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[롯데온] 엔젯오리진 멀티비타민 바이탈 구미 60g 2통+프로폴리스 미니치약 2개+귤젤리 파우치 15구미 (15,900원/무료)",
+   "summary": "",
+   "price": "15,900원",
+   "source": "롯데온",
+   "mall": "롯데온",
+   "source_key": "deal_feed",
+   "url": "https://www.lotteon.com/p/product/bundle/LO1560859081",
+   "board": "식품/건강",
+   "posted": "2026-12-07",
+   "comments": 0,
+   "matched": [
+    "귤",
+    "비타민",
+    "치약"
+   ],
+   "tags": [
+    "영양제",
+    "구강"
+   ],
+   "image": "",
+   "image_url": ""
   },
   {
    "id": "hot-feed-79326",
@@ -1597,9 +2014,32 @@
     "간식"
    ],
    "coupang_partner_url": "https://link.coupang.com/a/jutD2l0WUm",
-   "image": "img/hot-feed-79326.jpg",
-   "image_url": "",
-   "preserved": true
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-308165",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[알리] 8L 가정용 바닥 장착형 초음파 UV 공기 미스트 가습기(47,170원/무료)",
+   "summary": "",
+   "price": "47,170원",
+   "source": "알리익스프레스",
+   "mall": "알리익스프레스",
+   "source_key": "deal_feed",
+   "url": "https://www.aliexpress.com/item/1005008558364506.html",
+   "board": "가전",
+   "posted": "2026-12-02",
+   "comments": 0,
+   "matched": [
+    "가습기"
+   ],
+   "tags": [
+    "계절가전"
+   ],
+   "image": "",
+   "image_url": ""
   },
   {
    "id": "event-childcare-edu-53384",
@@ -1833,6 +2273,352 @@
    "needs_login": false,
    "days_left": 4,
    "dday": "D-4",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-ddalkak-gimcheon-best-youtube-content-2612",
+   "category": "event",
+   "title": "올해 최고의 김천시 유튜브 콘텐츠 선정 이벤트",
+   "summary": "로그인, SNS 계정 필요",
+   "prize": "오삼이네 가족 레디백 (5명), 오삼이네 가족 볼펜 (20명), 투썸플레이스 5,000원 모바일쿠폰 (10명), 컴포즈커피 HOT 아메리카노 TAKE-OUT (20명)",
+   "host": "김천시",
+   "source": "딸깍",
+   "source_key": "ddalkak",
+   "url": "https://ddalkak.work/events/gimcheon-best-youtube-content-2612",
+   "deadline": "2026-12-22",
+   "posted": "",
+   "tags": [
+    "딸깍"
+   ],
+   "needs_login": true,
+   "days_left": 6,
+   "dday": "D-6",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-first-meet",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "현금·수당",
+   "title": "첫만남이용권",
+   "summary": "유흥·사행·레저·면세점 등 목적 외 업종은 사용 제한",
+   "amount": "첫째 200만원 · 둘째 이상 300만원 (국민행복카드 바우처)",
+   "target": "'24.1.1 이후 출생아, 출생일부터 2년 내 사용",
+   "how": "출생신고 시 행복출산 원스톱 신청 · 복지로/정부24",
+   "source": "보건복지부 출산정책",
+   "source_key": "seed",
+   "url": "https://www.mohw.go.kr/menu.es?mid=a10711020100",
+   "apply_url": "https://www.bokjiro.go.kr",
+   "posted": "",
+   "basis": "2026년 기준",
+   "verified_at": "2026-12-14",
+   "priority": 1,
+   "tags": [
+    "출산",
+    "바우처"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-parent-pay",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "현금·수당",
+   "title": "부모급여",
+   "summary": "어린이집 이용 시 보육료를 뺀 차액 지급(26년 0세 41.6만원, 1세 차액 없음). 출생 60일 내 신청 시 출생월부터 소급",
+   "amount": "0세 월 100만원 · 1세 월 50만원 (가정양육 시 현금)",
+   "target": "만 2세 미만(0~23개월) 모든 아동",
+   "how": "읍면동 행정복지센터 방문 · 복지로/정부24 온라인",
+   "source": "보건복지부 아동정책",
+   "source_key": "seed",
+   "url": "https://www.mohw.go.kr/menu.es?mid=a10711030600",
+   "apply_url": "https://www.bokjiro.go.kr",
+   "posted": "",
+   "basis": "2026년 기준",
+   "verified_at": "2026-12-14",
+   "priority": 2,
+   "tags": [
+    "영아",
+    "현금"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-child-allowance",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "현금·수당",
+   "title": "아동수당",
+   "summary": "지역화폐로 받으면 1만원 추가 지급되는 지역 있음. 매월 25일 지급",
+   "amount": "월 10만~13만원 (수도권 10만 · 비수도권 10.5만 · 인구감소지역 11~12만)",
+   "target": "만 9세 미만 모든 아동 (2026년부터 매년 1세씩 확대)",
+   "how": "주민센터 방문 · 복지로/정부24 · 출생신고 시 원스톱 신청",
+   "source": "보건복지부 아동정책",
+   "source_key": "seed",
+   "url": "https://www.mohw.go.kr/menu.es?mid=a10711030100",
+   "apply_url": "https://www.bokjiro.go.kr",
+   "posted": "",
+   "basis": "2026년 기준 (최종수정 2026-03-31)",
+   "verified_at": "2026-12-14",
+   "priority": 3,
+   "tags": [
+    "아동",
+    "현금"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-childcare-fee",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "보육·돌봄",
+   "title": "영유아보육료 (어린이집)",
+   "summary": "2026년 1월 이용분부터 인상 단가 적용. 부모부담금 없이 단가 내 전액 지원",
+   "amount": "만0세 58.4만 · 만1세 51.5만 · 만2세 42.6만 · 만3~5세 28만원/월",
+   "target": "어린이집을 이용하는 만 0~5세 아동 (소득 무관)",
+   "how": "주민센터 또는 복지로 신청 후 국민행복카드로 결제",
+   "source": "아이사랑(한국사회보장정보원) 공지",
+   "source_key": "seed",
+   "url": "https://www.childcare.go.kr/index.html?BVIEWGB=2&bgb=1&bid=1895876&flag=Sl&menuno=325",
+   "apply_url": "https://www.bokjiro.go.kr",
+   "posted": "",
+   "basis": "2026년 단가",
+   "verified_at": "2026-12-14",
+   "priority": 4,
+   "tags": [
+    "보육",
+    "바우처"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-home-care-allowance",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "현금·수당",
+   "title": "가정양육수당",
+   "summary": "농어촌양육수당은 24~35개월 15.6만·36~47개월 12.9만·48개월 이상 10만원",
+   "amount": "월 10만원 (24~86개월 미만)",
+   "target": "어린이집·유치원·종일제 아이돌봄을 이용하지 않는 가정양육 아동",
+   "how": "주민센터 또는 복지로 신청, 출생 60일 내 신청 시 출생일 소급",
+   "source": "지자체 보육안내(교육부 보육사업안내 기준)",
+   "source_key": "seed",
+   "url": "http://www.gimpo.go.kr/portal/contents.do?key=1395",
+   "apply_url": "https://www.bokjiro.go.kr",
+   "posted": "",
+   "basis": "2026년 기준",
+   "verified_at": "2026-12-14",
+   "priority": 5,
+   "tags": [
+    "보육",
+    "현금"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-parental-leave",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "현금·수당",
+   "title": "육아휴직급여",
+   "summary": "부모가 함께 쓰면 첫 6개월 상한이 250~450만원으로 올라감(자녀 생후 18개월 내)",
+   "amount": "1~3개월 통상임금 100%(상한 250만) · 4~6개월 100%(200만) · 7개월~ 80%(160만), 하한 70만원",
+   "target": "30일 이상 육아휴직을 준 근로자 (피보험 단위기간 180일 이상)",
+   "how": "고용센터 또는 고용24 온라인 신청",
+   "source": "고용노동부·정책브리핑 / 고용보험법 시행령",
+   "source_key": "seed",
+   "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148967119",
+   "apply_url": "https://www.ei.go.kr",
+   "posted": "",
+   "basis": "2026년 기준",
+   "verified_at": "2026-12-14",
+   "priority": 6,
+   "tags": [
+    "일·가정",
+    "현금"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-maternity-leave",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "현금·수당",
+   "title": "출산전후휴가급여",
+   "summary": "우선지원대상기업은 90일분을 고용보험에서 지급, 대규모기업은 60일 초과분만",
+   "amount": "통상임금 100% · 90일 상한 660만원 (월 220만원) · 다태아 880만 · 미숙아 733.3만원",
+   "target": "출산전후휴가(유산·사산휴가 포함)를 쓴 근로자, 피보험 단위기간 180일 이상",
+   "how": "고용센터 또는 고용24 신청 (휴가 시작 1개월 후 ~ 종료 12개월 내)",
+   "source": "고용노동부 고시(제2025-124호)",
+   "source_key": "seed",
+   "url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000271634",
+   "apply_url": "https://www.ei.go.kr",
+   "posted": "",
+   "basis": "2026.1.1 시행 고시",
+   "verified_at": "2026-12-14",
+   "priority": 7,
+   "tags": [
+    "출산",
+    "현금"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-spouse-leave",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "현금·수당",
+   "title": "배우자 출산전후휴가",
+   "summary": "2026.9.18부터 명칭이 '배우자 출산전후휴가'로 변경, 대규모기업은 회사가 유급 지급",
+   "amount": "20일 유급 · 고용보험 급여 상한 1,684,210원(우선지원대상기업)",
+   "target": "배우자가 출산한 근로자 (출산예정일 50일 전 ~ 출산 후 120일 내, 3회 분할 가능)",
+   "how": "회사에 휴가 신청 후 고용센터에 급여 신청",
+   "source": "고용노동부 고시(제2025-124호)",
+   "source_key": "seed",
+   "url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000271634",
+   "apply_url": "https://www.ei.go.kr",
+   "posted": "",
+   "basis": "2026년 기준",
+   "verified_at": "2026-12-14",
+   "priority": 8,
+   "tags": [
+    "출산",
+    "휴가"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-infertility",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "의료·생활",
+   "title": "난임부부 시술비 지원",
+   "summary": "비급여 일부 항목(유산방지제·착상유도제 20만, 배아동결비 30만)도 한도 내 지원",
+   "amount": "체외수정 신선배아 최대 110만 · 동결배아 50만 · 인공수정 30만원 (본인부담 90% 지원)",
+   "target": "난임 진단을 받은 난임부부 (출산당 체외수정 20회, 인공수정 5회)",
+   "how": "여성 주소지 보건소 방문 · 정부24/e보건소 온라인",
+   "source": "복지로 「2026 나에게 힘이 되는 복지서비스」",
+   "source_key": "seed",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/common/download/2026%20%EB%82%98%EC%97%90%EA%B2%8C%20%ED%9E%98%EC%9D%B4%20%EB%90%98%EB%8A%94%20%EB%B3%B5%EC%A7%80%EC%84%9C%EB%B9%84%EC%8A%A4_%EB%B6%84%EA%B6%8C(%EC%9E%84%EC%8B%A0%EC%B6%9C%EC%82%B0%EC%98%81%EC%9C%A0%EC%95%84).pdf",
+   "apply_url": "https://www.e-health.go.kr",
+   "posted": "",
+   "basis": "2026년 기준",
+   "verified_at": "2026-12-14",
+   "priority": 9,
+   "tags": [
+    "임신",
+    "의료비"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-idolbom",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "보육·돌봄",
+   "title": "아이돌봄서비스",
+   "summary": "시간제 연 960시간(한부모·장애아동 등 1,080시간), 영아종일제 월 200시간",
+   "amount": "시간당 12,790원 중 소득구간별 15~85% 정부지원 (가형 85% → 본인부담 1,918원)",
+   "target": "생후 3개월~12세 아동이 있는 맞벌이·양육공백 가정 (2026년 중위 250% 이하까지 확대)",
+   "how": "복지로에서 정부지원 신청 → 아이돌봄 누리집에서 서비스 신청",
+   "source": "복지로 「2026 나에게 힘이 되는 복지서비스」",
+   "source_key": "seed",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/common/download/2026%20%EB%82%98%EC%97%90%EA%B2%8C%20%ED%9E%98%EC%9D%B4%20%EB%90%98%EB%8A%94%20%EB%B3%B5%EC%A7%80%EC%84%9C%EB%B9%84%EC%8A%A4_%ED%91%9C%EC%A7%80%ED%95%A9%EB%B3%B8%20%EC%B5%9C%EC%A2%85.pdf",
+   "apply_url": "https://www.idolbom.go.kr",
+   "posted": "",
+   "basis": "2026년 기준",
+   "verified_at": "2026-12-14",
+   "priority": 10,
+   "tags": [
+    "돌봄",
+    "서비스"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-checkup",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "의료·생활",
+   "title": "영유아 건강검진",
+   "summary": "발달선별검사 '심화평가권고' 시 발달정밀검사비 최대 20만원(기초수급·차상위 40만원) 추가 지원",
+   "amount": "건강검진 8회 + 구강검진 4회 비용 전액",
+   "target": "6세 미만 영유아",
+   "how": "국민건강보험공단 안내문 수령 후 검진기관 방문 (예약 없이 가능한 곳 많음)",
+   "source": "복지로 「2026 나에게 힘이 되는 복지서비스」",
+   "source_key": "seed",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/common/download/2026%20%EB%82%98%EC%97%90%EA%B2%8C%20%ED%9E%98%EC%9D%B4%20%EB%90%98%EB%8A%94%20%EB%B3%B5%EC%A7%80%EC%84%9C%EB%B9%84%EC%8A%A4_%ED%91%9C%EC%A7%80%ED%95%A9%EB%B3%B8%20%EC%B5%9C%EC%A2%85.pdf",
+   "apply_url": "https://www.nhis.or.kr",
+   "posted": "",
+   "basis": "2026년 기준",
+   "verified_at": "2026-12-14",
+   "priority": 11,
+   "tags": [
+    "건강",
+    "검진"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-vaccine",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "의료·생활",
+   "title": "어린이 국가예방접종",
+   "summary": "2026년 가을부터 14세 청소년 인플루엔자 접종도 지원. 접종기관은 예방접종도우미에서 확인",
+   "amount": "17개 감염병 접종비 전액 지원",
+   "target": "12세 이하 어린이 (2013.1.1 이후 출생)",
+   "how": "위탁의료기관·보건소 방문 (사전 신청 없음)",
+   "source": "복지로 「2026 나에게 힘이 되는 복지서비스」",
+   "source_key": "seed",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/common/download/2026%20%EB%82%98%EC%97%90%EA%B2%8C%20%ED%9E%98%EC%9D%B4%20%EB%90%98%EB%8A%94%20%EB%B3%B5%EC%A7%80%EC%84%9C%EB%B9%84%EC%8A%A4_%ED%91%9C%EC%A7%80%ED%95%A9%EB%B3%B8%20%EC%B5%9C%EC%A2%85.pdf",
+   "apply_url": "https://nip.kdca.go.kr",
+   "posted": "",
+   "basis": "2026년 기준",
+   "verified_at": "2026-12-14",
+   "priority": 12,
+   "tags": [
+    "건강",
+    "예방접종"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-teen-parent",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "현금·수당",
+   "title": "청소년부모 아동양육비",
+   "summary": "부·모 모두 24세 이하여야 하며, 2026년 3인 가구 기준 348만 3,373원 이하",
+   "amount": "자녀 1인당 월 25만원",
+   "target": "아동을 양육하는 24세 이하 청소년부모 (소득인정액 중위 65% 이하)",
+   "how": "읍면동 행정복지센터 문의 후 신청 (가족상담전화 1577-4206)",
+   "source": "복지로 「2026 나에게 힘이 되는 복지서비스」",
+   "source_key": "seed",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/common/download/2026%20%EB%82%98%EC%97%90%EA%B2%8C%20%ED%9E%98%EC%9D%B4%20%EB%90%98%EB%8A%94%20%EB%B3%B5%EC%A7%80%EC%84%9C%EB%B9%84%EC%8A%A4_%ED%91%9C%EC%A7%80%ED%95%A9%EB%B3%B8%20%EC%B5%9C%EC%A2%85.pdf",
+   "apply_url": "https://www.bokjiro.go.kr",
+   "posted": "",
+   "basis": "2026년 기준",
+   "verified_at": "2026-12-14",
+   "priority": 13,
+   "tags": [
+    "청소년부모",
+    "현금"
+   ],
    "image": "",
    "image_url": ""
   },
@@ -2322,331 +3108,6 @@
    "tags": [
     "지자체",
     "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-first-meet",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "현금·수당",
-   "title": "첫만남이용권",
-   "summary": "유흥·사행·레저·면세점 등 목적 외 업종은 사용 제한",
-   "amount": "첫째 200만원 · 둘째 이상 300만원 (국민행복카드 바우처)",
-   "target": "'24.1.1 이후 출생아, 출생일부터 2년 내 사용",
-   "how": "출생신고 시 행복출산 원스톱 신청 · 복지로/정부24",
-   "source": "보건복지부 출산정책",
-   "source_key": "seed",
-   "url": "https://www.mohw.go.kr/menu.es?mid=a10711020100",
-   "apply_url": "https://www.bokjiro.go.kr",
-   "posted": "",
-   "basis": "2026년 기준",
-   "verified_at": "2026-12-14",
-   "priority": 1,
-   "tags": [
-    "출산",
-    "바우처"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-parent-pay",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "현금·수당",
-   "title": "부모급여",
-   "summary": "어린이집 이용 시 보육료를 뺀 차액 지급(26년 0세 41.6만원, 1세 차액 없음). 출생 60일 내 신청 시 출생월부터 소급",
-   "amount": "0세 월 100만원 · 1세 월 50만원 (가정양육 시 현금)",
-   "target": "만 2세 미만(0~23개월) 모든 아동",
-   "how": "읍면동 행정복지센터 방문 · 복지로/정부24 온라인",
-   "source": "보건복지부 아동정책",
-   "source_key": "seed",
-   "url": "https://www.mohw.go.kr/menu.es?mid=a10711030600",
-   "apply_url": "https://www.bokjiro.go.kr",
-   "posted": "",
-   "basis": "2026년 기준",
-   "verified_at": "2026-12-14",
-   "priority": 2,
-   "tags": [
-    "영아",
-    "현금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-child-allowance",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "현금·수당",
-   "title": "아동수당",
-   "summary": "지역화폐로 받으면 1만원 추가 지급되는 지역 있음. 매월 25일 지급",
-   "amount": "월 10만~13만원 (수도권 10만 · 비수도권 10.5만 · 인구감소지역 11~12만)",
-   "target": "만 9세 미만 모든 아동 (2026년부터 매년 1세씩 확대)",
-   "how": "주민센터 방문 · 복지로/정부24 · 출생신고 시 원스톱 신청",
-   "source": "보건복지부 아동정책",
-   "source_key": "seed",
-   "url": "https://www.mohw.go.kr/menu.es?mid=a10711030100",
-   "apply_url": "https://www.bokjiro.go.kr",
-   "posted": "",
-   "basis": "2026년 기준 (최종수정 2026-03-31)",
-   "verified_at": "2026-12-14",
-   "priority": 3,
-   "tags": [
-    "아동",
-    "현금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-childcare-fee",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "보육·돌봄",
-   "title": "영유아보육료 (어린이집)",
-   "summary": "2026년 1월 이용분부터 인상 단가 적용. 부모부담금 없이 단가 내 전액 지원",
-   "amount": "만0세 58.4만 · 만1세 51.5만 · 만2세 42.6만 · 만3~5세 28만원/월",
-   "target": "어린이집을 이용하는 만 0~5세 아동 (소득 무관)",
-   "how": "주민센터 또는 복지로 신청 후 국민행복카드로 결제",
-   "source": "아이사랑(한국사회보장정보원) 공지",
-   "source_key": "seed",
-   "url": "https://www.childcare.go.kr/index.html?BVIEWGB=2&bgb=1&bid=1895876&flag=Sl&menuno=325",
-   "apply_url": "https://www.bokjiro.go.kr",
-   "posted": "",
-   "basis": "2026년 단가",
-   "verified_at": "2026-12-14",
-   "priority": 4,
-   "tags": [
-    "보육",
-    "바우처"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-home-care-allowance",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "현금·수당",
-   "title": "가정양육수당",
-   "summary": "농어촌양육수당은 24~35개월 15.6만·36~47개월 12.9만·48개월 이상 10만원",
-   "amount": "월 10만원 (24~86개월 미만)",
-   "target": "어린이집·유치원·종일제 아이돌봄을 이용하지 않는 가정양육 아동",
-   "how": "주민센터 또는 복지로 신청, 출생 60일 내 신청 시 출생일 소급",
-   "source": "지자체 보육안내(교육부 보육사업안내 기준)",
-   "source_key": "seed",
-   "url": "http://www.gimpo.go.kr/portal/contents.do?key=1395",
-   "apply_url": "https://www.bokjiro.go.kr",
-   "posted": "",
-   "basis": "2026년 기준",
-   "verified_at": "2026-12-14",
-   "priority": 5,
-   "tags": [
-    "보육",
-    "현금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-parental-leave",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "현금·수당",
-   "title": "육아휴직급여",
-   "summary": "부모가 함께 쓰면 첫 6개월 상한이 250~450만원으로 올라감(자녀 생후 18개월 내)",
-   "amount": "1~3개월 통상임금 100%(상한 250만) · 4~6개월 100%(200만) · 7개월~ 80%(160만), 하한 70만원",
-   "target": "30일 이상 육아휴직을 준 근로자 (피보험 단위기간 180일 이상)",
-   "how": "고용센터 또는 고용24 온라인 신청",
-   "source": "고용노동부·정책브리핑 / 고용보험법 시행령",
-   "source_key": "seed",
-   "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148967119",
-   "apply_url": "https://www.ei.go.kr",
-   "posted": "",
-   "basis": "2026년 기준",
-   "verified_at": "2026-12-14",
-   "priority": 6,
-   "tags": [
-    "일·가정",
-    "현금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-maternity-leave",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "현금·수당",
-   "title": "출산전후휴가급여",
-   "summary": "우선지원대상기업은 90일분을 고용보험에서 지급, 대규모기업은 60일 초과분만",
-   "amount": "통상임금 100% · 90일 상한 660만원 (월 220만원) · 다태아 880만 · 미숙아 733.3만원",
-   "target": "출산전후휴가(유산·사산휴가 포함)를 쓴 근로자, 피보험 단위기간 180일 이상",
-   "how": "고용센터 또는 고용24 신청 (휴가 시작 1개월 후 ~ 종료 12개월 내)",
-   "source": "고용노동부 고시(제2025-124호)",
-   "source_key": "seed",
-   "url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000271634",
-   "apply_url": "https://www.ei.go.kr",
-   "posted": "",
-   "basis": "2026.1.1 시행 고시",
-   "verified_at": "2026-12-14",
-   "priority": 7,
-   "tags": [
-    "출산",
-    "현금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-spouse-leave",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "현금·수당",
-   "title": "배우자 출산전후휴가",
-   "summary": "2026.9.18부터 명칭이 '배우자 출산전후휴가'로 변경, 대규모기업은 회사가 유급 지급",
-   "amount": "20일 유급 · 고용보험 급여 상한 1,684,210원(우선지원대상기업)",
-   "target": "배우자가 출산한 근로자 (출산예정일 50일 전 ~ 출산 후 120일 내, 3회 분할 가능)",
-   "how": "회사에 휴가 신청 후 고용센터에 급여 신청",
-   "source": "고용노동부 고시(제2025-124호)",
-   "source_key": "seed",
-   "url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000271634",
-   "apply_url": "https://www.ei.go.kr",
-   "posted": "",
-   "basis": "2026년 기준",
-   "verified_at": "2026-12-14",
-   "priority": 8,
-   "tags": [
-    "출산",
-    "휴가"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-infertility",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "의료·생활",
-   "title": "난임부부 시술비 지원",
-   "summary": "비급여 일부 항목(유산방지제·착상유도제 20만, 배아동결비 30만)도 한도 내 지원",
-   "amount": "체외수정 신선배아 최대 110만 · 동결배아 50만 · 인공수정 30만원 (본인부담 90% 지원)",
-   "target": "난임 진단을 받은 난임부부 (출산당 체외수정 20회, 인공수정 5회)",
-   "how": "여성 주소지 보건소 방문 · 정부24/e보건소 온라인",
-   "source": "복지로 「2026 나에게 힘이 되는 복지서비스」",
-   "source_key": "seed",
-   "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/common/download/2026%20%EB%82%98%EC%97%90%EA%B2%8C%20%ED%9E%98%EC%9D%B4%20%EB%90%98%EB%8A%94%20%EB%B3%B5%EC%A7%80%EC%84%9C%EB%B9%84%EC%8A%A4_%EB%B6%84%EA%B6%8C(%EC%9E%84%EC%8B%A0%EC%B6%9C%EC%82%B0%EC%98%81%EC%9C%A0%EC%95%84).pdf",
-   "apply_url": "https://www.e-health.go.kr",
-   "posted": "",
-   "basis": "2026년 기준",
-   "verified_at": "2026-12-14",
-   "priority": 9,
-   "tags": [
-    "임신",
-    "의료비"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-idolbom",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "보육·돌봄",
-   "title": "아이돌봄서비스",
-   "summary": "시간제 연 960시간(한부모·장애아동 등 1,080시간), 영아종일제 월 200시간",
-   "amount": "시간당 12,790원 중 소득구간별 15~85% 정부지원 (가형 85% → 본인부담 1,918원)",
-   "target": "생후 3개월~12세 아동이 있는 맞벌이·양육공백 가정 (2026년 중위 250% 이하까지 확대)",
-   "how": "복지로에서 정부지원 신청 → 아이돌봄 누리집에서 서비스 신청",
-   "source": "복지로 「2026 나에게 힘이 되는 복지서비스」",
-   "source_key": "seed",
-   "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/common/download/2026%20%EB%82%98%EC%97%90%EA%B2%8C%20%ED%9E%98%EC%9D%B4%20%EB%90%98%EB%8A%94%20%EB%B3%B5%EC%A7%80%EC%84%9C%EB%B9%84%EC%8A%A4_%ED%91%9C%EC%A7%80%ED%95%A9%EB%B3%B8%20%EC%B5%9C%EC%A2%85.pdf",
-   "apply_url": "https://www.idolbom.go.kr",
-   "posted": "",
-   "basis": "2026년 기준",
-   "verified_at": "2026-12-14",
-   "priority": 10,
-   "tags": [
-    "돌봄",
-    "서비스"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-checkup",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "의료·생활",
-   "title": "영유아 건강검진",
-   "summary": "발달선별검사 '심화평가권고' 시 발달정밀검사비 최대 20만원(기초수급·차상위 40만원) 추가 지원",
-   "amount": "건강검진 8회 + 구강검진 4회 비용 전액",
-   "target": "6세 미만 영유아",
-   "how": "국민건강보험공단 안내문 수령 후 검진기관 방문 (예약 없이 가능한 곳 많음)",
-   "source": "복지로 「2026 나에게 힘이 되는 복지서비스」",
-   "source_key": "seed",
-   "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/common/download/2026%20%EB%82%98%EC%97%90%EA%B2%8C%20%ED%9E%98%EC%9D%B4%20%EB%90%98%EB%8A%94%20%EB%B3%B5%EC%A7%80%EC%84%9C%EB%B9%84%EC%8A%A4_%ED%91%9C%EC%A7%80%ED%95%A9%EB%B3%B8%20%EC%B5%9C%EC%A2%85.pdf",
-   "apply_url": "https://www.nhis.or.kr",
-   "posted": "",
-   "basis": "2026년 기준",
-   "verified_at": "2026-12-14",
-   "priority": 11,
-   "tags": [
-    "건강",
-    "검진"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-vaccine",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "의료·생활",
-   "title": "어린이 국가예방접종",
-   "summary": "2026년 가을부터 14세 청소년 인플루엔자 접종도 지원. 접종기관은 예방접종도우미에서 확인",
-   "amount": "17개 감염병 접종비 전액 지원",
-   "target": "12세 이하 어린이 (2013.1.1 이후 출생)",
-   "how": "위탁의료기관·보건소 방문 (사전 신청 없음)",
-   "source": "복지로 「2026 나에게 힘이 되는 복지서비스」",
-   "source_key": "seed",
-   "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/common/download/2026%20%EB%82%98%EC%97%90%EA%B2%8C%20%ED%9E%98%EC%9D%B4%20%EB%90%98%EB%8A%94%20%EB%B3%B5%EC%A7%80%EC%84%9C%EB%B9%84%EC%8A%A4_%ED%91%9C%EC%A7%80%ED%95%A9%EB%B3%B8%20%EC%B5%9C%EC%A2%85.pdf",
-   "apply_url": "https://nip.kdca.go.kr",
-   "posted": "",
-   "basis": "2026년 기준",
-   "verified_at": "2026-12-14",
-   "priority": 12,
-   "tags": [
-    "건강",
-    "예방접종"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-teen-parent",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "현금·수당",
-   "title": "청소년부모 아동양육비",
-   "summary": "부·모 모두 24세 이하여야 하며, 2026년 3인 가구 기준 348만 3,373원 이하",
-   "amount": "자녀 1인당 월 25만원",
-   "target": "아동을 양육하는 24세 이하 청소년부모 (소득인정액 중위 65% 이하)",
-   "how": "읍면동 행정복지센터 문의 후 신청 (가족상담전화 1577-4206)",
-   "source": "복지로 「2026 나에게 힘이 되는 복지서비스」",
-   "source_key": "seed",
-   "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/common/download/2026%20%EB%82%98%EC%97%90%EA%B2%8C%20%ED%9E%98%EC%9D%B4%20%EB%90%98%EB%8A%94%20%EB%B3%B5%EC%A7%80%EC%84%9C%EB%B9%84%EC%8A%A4_%ED%91%9C%EC%A7%80%ED%95%A9%EB%B3%B8%20%EC%B5%9C%EC%A2%85.pdf",
-   "apply_url": "https://www.bokjiro.go.kr",
-   "posted": "",
-   "basis": "2026년 기준",
-   "verified_at": "2026-12-14",
-   "priority": 13,
-   "tags": [
-    "청소년부모",
-    "현금"
    ],
    "image": "",
    "image_url": ""
