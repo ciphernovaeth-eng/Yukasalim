@@ -808,12 +808,10 @@
        뜨는 경우가 있어 없앴습니다. 구매 링크 순서: 쿠팡 파트너스 발급 링크 → 상품·판매 페이지 주소 */
     var partnerUrl = it.coupang_partner_url ? String(it.coupang_partner_url) : "";
     var partner = isHotdeal(it.category) && partnerUrl ? safeUrl(partnerUrl) : "";
-    /* 쿠팡 상품 화면 주소인지 — 상품 주소는 '구매하러 가기'에만 쓰고, 두 번째 버튼으로 또 붙이지 않습니다 */
-    var isProductPage = !!url && /^https?:\/\/(www\.|m\.)?coupang\.com\//i.test(url);
-    var buyUrl = partner || (isHotdeal(it.category) && isProductPage ? url : "");
-    var sourceUrl = isHotdeal(it.category)
-      ? (url && url !== buyUrl && !isProductPage ? url : "")
-      : url;
+    /* 2026-12-16: 핫딜 링크는 모두 실제 판매 페이지(쇼핑몰 원문 또는 우리 쿠팡 파트너스 링크)라서
+       버튼을 '구매하러 가기' 하나로 통일했습니다. 게시글 주소는 더 이상 쓰지 않습니다. */
+    var buyUrl = isHotdeal(it.category) ? (partner || url) : "";
+    var sourceUrl = isHotdeal(it.category) ? "" : url;
     parts.push('<div class="card-foot">');
     if (buyUrl) {
       parts.push('<a class="go' + (partner ? ' coupang' : '') + '" href="' + esc(buyUrl) + '" target="_blank" rel="noopener noreferrer'
@@ -821,9 +819,7 @@
         + '구매하러 가기 <span aria-hidden="true">↗</span></a>');
     }
     if (sourceUrl) {
-      var goLabel = isHotdeal(it.category)
-        ? (partner ? "원문 글" : "딜 보기")
-        : (it.category === "event" ? "참여하기" : "자세히");
+      var goLabel = it.category === "event" ? "참여하기" : "자세히";
       parts.push('<a class="go" href="' + esc(sourceUrl) + '" target="_blank" rel="noopener noreferrer">'
         + goLabel + ' <span aria-hidden="true">↗</span></a>');
     }
