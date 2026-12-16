@@ -5,8 +5,8 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-16T09:26:58+09:00",
- "generated_label": "2026-12-16 09:26",
+ "generated_at": "2026-12-16T09:31:30+09:00",
+ "generated_label": "2026-12-16 09:31",
  "counts": {
   "total": 115,
   "benefit": 37,
@@ -15,7 +15,7 @@
   "hotdeal": 66,
   "hotdeal_coupang": 17,
   "hotdeal_image": 49,
-  "hotdeal_preserved": 40,
+  "hotdeal_preserved": 48,
   "hotdeal_malls": {
    "쿠팡": 21,
    "지마켓": 11,
@@ -54,10 +54,10 @@
   {
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
-   "ok": true,
-   "items": 8,
-   "note": "국내·이건어때·해외핫딜 5페이지(최근 14일) · 쇼핑몰 원문 8건 · 원문 링크 없어 제외 3건",
-   "ms": 140416
+   "ok": false,
+   "items": 0,
+   "note": "TimeoutError: The read operation timed out",
+   "ms": 141518
   },
   {
    "key": "childcare",
@@ -65,7 +65,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 1542
+   "ms": 2224
   },
   {
    "key": "childcare_news",
@@ -73,7 +73,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 1788
+   "ms": 2457
   },
   {
    "key": "childcare_event",
@@ -81,7 +81,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 33143
+   "ms": 44726
   },
   {
    "key": "childcare_edu",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 3603
+   "ms": 4901
   },
   {
    "key": "ddalkak",
@@ -97,7 +97,7 @@
    "ok": true,
    "items": 2,
    "note": "agent.md",
-   "ms": 644
+   "ms": 256
   },
   {
    "key": "goldbox",
@@ -116,24 +116,16 @@
    "ms": 0
   },
   {
-   "key": "coupang_api",
-   "label": "쿠팡 파트너스 Open API 자동 변환",
-   "ok": true,
-   "items": 0,
-   "note": "새로 변환할 쿠팡 상품 없음",
-   "ms": 0
-  },
-  {
    "key": "hotdeal_guard",
    "label": "핫딜 보존 안전장치",
    "ok": true,
-   "items": 40,
-   "note": "새 핫딜 26건 < 기준(33건) → 직전 66건 중 40건 보존",
+   "items": 48,
+   "note": "핫딜 게시판 수집 실패 · 새 핫딜 18건 < 기준(33건) → 직전 66건 중 48건 보존",
    "ms": 0
   }
  ],
- "sources_ok": 10,
- "sources_total": 10,
+ "sources_ok": 8,
+ "sources_total": 9,
  "places_updated": "2026-12-15",
  "place_regions": [
   {
@@ -187,16 +179,16 @@
    "AF6033415",
    "AF8716228"
   ],
-  "linked_items": 13,
+  "linked_items": 11,
   "dropped_links": 0,
   "note": "19건",
   "auto": {
-   "enabled": true,
+   "enabled": false,
    "requested": 0,
    "converted": 0,
    "rejected": 0,
    "error": "",
-   "note": "새로 변환할 쿠팡 상품 없음"
+   "note": "API 키 없음 — data/coupang_links.json 캐시만 사용"
   },
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
@@ -214,10 +206,10 @@
  },
  "hotdeal_guard": {
   "triggered": true,
-  "reason": "새 핫딜 26건 < 기준(33건)",
+  "reason": "핫딜 게시판 수집 실패 · 새 핫딜 18건 < 기준(33건)",
   "prev_hotdeal": 66,
-  "new_hotdeal": 26,
-  "preserved": 40,
+  "new_hotdeal": 18,
+  "preserved": 48,
   "dropped_old": 0
  },
  "items": [
@@ -722,175 +714,6 @@
    "preserved": true
   },
   {
-   "id": "hot-feed-573368",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 얼라이브 원스데일리 포맨 멀티비타민 60정, 3개+멀티비타구미 30개 2개 증정 (59,900원/무료)",
-   "summary": "",
-   "price": "59,900원",
-   "source": "네이버 브랜드스토어",
-   "mall": "네이버 브랜드스토어",
-   "source_key": "deal_feed",
-   "url": "https://brand.naver.com/nlmall/products/10404590163",
-   "board": "식품/건강",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "비타민"
-   ],
-   "tags": [
-    "영양제"
-   ],
-   "image": "img/hot-feed-573368.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573367",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[쿠팡] 제주 감귤 10kg (9,900원/무료)",
-   "summary": "",
-   "price": "9,900원",
-   "source": "쿠팡",
-   "mall": "쿠팡",
-   "source_key": "deal_feed",
-   "url": "https://www.coupang.com/vp/products/9786083376?itemId=29404892711&vendorItemId=96315568455",
-   "board": "식품/건강",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "귤",
-    "감귤"
-   ],
-   "tags": [],
-   "coupang_partner_url": "https://link.coupang.com/a/jv1obdpmDY",
-   "image": "img/hot-feed-573367.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573364",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓]댄클 치과칫솔 16개입+치약(30,360원/무배)",
-   "summary": "",
-   "price": "30,360원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4387346991",
-   "board": "",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "치약",
-    "칫솔"
-   ],
-   "tags": [
-    "구강"
-   ],
-   "image": "img/hot-feed-573364.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573359",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[쿠팡] 제주 고당도 효돈감귤 10kg 로얄과 (13,800원/무배)",
-   "summary": "",
-   "price": "13,800원",
-   "source": "쿠팡",
-   "mall": "쿠팡",
-   "source_key": "deal_feed",
-   "url": "https://www.coupang.com/vp/products/9854905690?vendorItemId=96234867356",
-   "board": "식품/건강",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "귤",
-    "감귤"
-   ],
-   "tags": [],
-   "coupang_partner_url": "https://link.coupang.com/a/jv1p0dLJBI",
-   "image": "img/hot-feed-573359.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573358",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 품질보장 정품 부사 사과 3kg 14과내 10710원/무배",
-   "summary": "",
-   "price": "10710원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=3301698712",
-   "board": "식품/건강",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "사과"
-   ],
-   "tags": [
-    "과일"
-   ],
-   "image": "img/hot-feed-573358.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573347",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 롯데샌드 롯샌 파스퇴르 순우유맛 315g 4개 (10,660원/무료)",
-   "summary": "",
-   "price": "10,660원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4695695417",
-   "board": "식품/건강",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "우유"
-   ],
-   "tags": [
-    "유제품"
-   ],
-   "image": "img/hot-feed-573347.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573344",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[옥션] 락토바이오틱스맥스 프로바이오틱스 유산균 4개월분 (23,900원/무료)",
-   "summary": "",
-   "price": "23,900원",
-   "source": "옥션",
-   "mall": "옥션",
-   "source_key": "deal_feed",
-   "url": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=B477928532",
-   "board": "식품/건강",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "유산균"
-   ],
-   "tags": [
-    "영양제"
-   ],
-   "image": "img/hot-feed-573344.jpg",
-   "image_url": ""
-  },
-  {
    "id": "goldbox-0930-2",
    "category": "hotdeal_living",
    "tier": "living",
@@ -990,6 +813,182 @@
    "days_left": 0,
    "dday": "오늘 마감",
    "coupang_partner_url": "https://link.coupang.com/a/juqT8K5qA8"
+  },
+  {
+   "id": "hot-feed-573368",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 얼라이브 원스데일리 포맨 멀티비타민 60정, 3개+멀티비타구미 30개 2개 증정 (59,900원/무료)",
+   "summary": "",
+   "price": "59,900원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
+   "source_key": "deal_feed",
+   "url": "https://brand.naver.com/nlmall/products/10404590163",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "비타민"
+   ],
+   "tags": [
+    "영양제"
+   ],
+   "image": "img/hot-feed-573368.jpg",
+   "image_url": "",
+   "preserved": true
+  },
+  {
+   "id": "hot-feed-573367",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[쿠팡] 제주 감귤 10kg (9,900원/무료)",
+   "summary": "",
+   "price": "9,900원",
+   "source": "쿠팡",
+   "mall": "쿠팡",
+   "source_key": "deal_feed",
+   "url": "https://www.coupang.com/vp/products/9786083376?itemId=29404892711&vendorItemId=96315568455",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "귤",
+    "감귤"
+   ],
+   "tags": [],
+   "coupang_partner_url": "https://link.coupang.com/a/jv1obdpmDY",
+   "image": "img/hot-feed-573367.jpg",
+   "image_url": "",
+   "preserved": true
+  },
+  {
+   "id": "hot-feed-573364",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓]댄클 치과칫솔 16개입+치약(30,360원/무배)",
+   "summary": "",
+   "price": "30,360원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4387346991",
+   "board": "",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "치약",
+    "칫솔"
+   ],
+   "tags": [
+    "구강"
+   ],
+   "image": "img/hot-feed-573364.jpg",
+   "image_url": "",
+   "preserved": true
+  },
+  {
+   "id": "hot-feed-573359",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[쿠팡] 제주 고당도 효돈감귤 10kg 로얄과 (13,800원/무배)",
+   "summary": "",
+   "price": "13,800원",
+   "source": "쿠팡",
+   "mall": "쿠팡",
+   "source_key": "deal_feed",
+   "url": "https://www.coupang.com/vp/products/9854905690?vendorItemId=96234867356",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "귤",
+    "감귤"
+   ],
+   "tags": [],
+   "coupang_partner_url": "https://link.coupang.com/a/jv1p0dLJBI",
+   "image": "img/hot-feed-573359.jpg",
+   "image_url": "",
+   "preserved": true
+  },
+  {
+   "id": "hot-feed-573358",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 품질보장 정품 부사 사과 3kg 14과내 10710원/무배",
+   "summary": "",
+   "price": "10710원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=3301698712",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "사과"
+   ],
+   "tags": [
+    "과일"
+   ],
+   "image": "img/hot-feed-573358.jpg",
+   "image_url": "",
+   "preserved": true
+  },
+  {
+   "id": "hot-feed-573347",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 롯데샌드 롯샌 파스퇴르 순우유맛 315g 4개 (10,660원/무료)",
+   "summary": "",
+   "price": "10,660원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4695695417",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "우유"
+   ],
+   "tags": [
+    "유제품"
+   ],
+   "image": "img/hot-feed-573347.jpg",
+   "image_url": "",
+   "preserved": true
+  },
+  {
+   "id": "hot-feed-573344",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[옥션] 락토바이오틱스맥스 프로바이오틱스 유산균 4개월분 (23,900원/무료)",
+   "summary": "",
+   "price": "23,900원",
+   "source": "옥션",
+   "mall": "옥션",
+   "source_key": "deal_feed",
+   "url": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=B477928532",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "유산균"
+   ],
+   "tags": [
+    "영양제"
+   ],
+   "image": "img/hot-feed-573344.jpg",
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573365",
@@ -1975,7 +1974,8 @@
     "계절가전"
    ],
    "image": "",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "event-childcare-edu-53384",
