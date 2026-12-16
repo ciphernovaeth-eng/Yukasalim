@@ -5,14 +5,14 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-17T06:46:02+09:00",
- "generated_label": "2026-12-17 06:46",
+ "generated_at": "2026-12-17T07:42:33+09:00",
+ "generated_label": "2026-12-17 07:42",
  "counts": {
-  "total": 115,
+  "total": 114,
   "benefit": 37,
   "hotdeal_baby": 15,
-  "hotdeal_living": 50,
-  "hotdeal": 65,
+  "hotdeal_living": 49,
+  "hotdeal": 64,
   "hotdeal_coupang": 12,
   "hotdeal_image": 53,
   "hotdeal_preserved": 0,
@@ -24,7 +24,7 @@
    "네이버 스마트스토어": 4,
    "토스쇼핑": 4,
    "카카오톡딜": 4,
-   "11번가": 3,
+   "11번가": 2,
    "옥션": 1,
    "CJ온스타일": 1,
    "네이버 쇼핑": 1,
@@ -53,9 +53,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 51,
-   "note": "국내·이건어때·해외핫딜 26페이지(최근 14일) · 쇼핑몰 원문 51건 · 원문 링크 없어 제외 2건",
-   "ms": 225241
+   "items": 50,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 50건 · 원문 링크 없어 제외 3건",
+   "ms": 235566
   },
   {
    "key": "childcare",
@@ -63,7 +63,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2719
+   "ms": 2186
   },
   {
    "key": "childcare_news",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 3116
+   "ms": 2696
   },
   {
    "key": "childcare_event",
@@ -79,7 +79,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 50442
+   "ms": 45913
   },
   {
    "key": "childcare_edu",
@@ -87,7 +87,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 10902
+   "ms": 9498
   },
   {
    "key": "ddalkak",
@@ -95,7 +95,7 @@
    "ok": true,
    "items": 3,
    "note": "agent.md",
-   "ms": 1002
+   "ms": 814
   },
   {
    "key": "goldbox",
@@ -183,12 +183,12 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 65,
+  "hotdeals_total": 64,
   "hotdeals": 60,
   "with_image": 53,
-  "new": 0,
-  "reused": 53,
-  "removed": 0,
+  "new": 1,
+  "reused": 52,
+  "removed": 1,
   "files": 54,
   "place_files": 11,
   "thumb_limit": 60,
@@ -198,7 +198,7 @@
   "triggered": false,
   "reason": "",
   "prev_hotdeal": 65,
-  "new_hotdeal": 65,
+  "new_hotdeal": 64,
   "preserved": 0,
   "dropped_old": 0
  },
@@ -784,30 +784,6 @@
     "김치"
    ],
    "image": "img/hot-feed-573380.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573376",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[11번가] 로더베르 대용량 퍼퓸샴푸 10000ml 2개 (15,670원/무배)",
-   "summary": "",
-   "price": "15,670원",
-   "source": "11번가",
-   "mall": "11번가",
-   "source_key": "deal_feed",
-   "url": "https://www.11st.co.kr/products/3443260920",
-   "board": "",
-   "posted": "2026-12-16",
-   "comments": 0,
-   "matched": [
-    "샴푸"
-   ],
-   "tags": [
-    "목욕"
-   ],
-   "image": "img/hot-feed-573376.jpg",
    "image_url": ""
   },
   {
@@ -1753,7 +1729,7 @@
    "tags": [
     "식품"
    ],
-   "image": "",
+   "image": "img/hot-feed-573219.jpg",
    "image_url": ""
   },
   {
