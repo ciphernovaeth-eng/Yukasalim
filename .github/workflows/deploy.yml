@@ -1,7 +1,5 @@
 name: deploy
 
-# 매시 10분(KST·UTC 동일) 자동 수집 → data.json·index.html·img 갱신 → GitHub Pages 발행.
-# AI 호출은 없습니다. 표준 라이브러리 수집기(collect.py)만 돌아갑니다.
 on:
   push:
     branches: [main]
@@ -10,8 +8,8 @@ on:
     - cron: '10 * * * *'
 
 permissions:
-  contents: write # 수집 결과 커밋 · gh-pages 발행
-  pages: write # Pages 소스가 'GitHub Actions'인 경우 배포
+  contents: write
+  pages: write
   id-token: write
 
 concurrency:
@@ -20,7 +18,6 @@ concurrency:
 
 jobs:
   collect-and-deploy:
-    # 봇이 남긴 커밋([skip ci])으로 다시 돌지 않도록 push 트리거만 걸러냅니다.
     if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
@@ -39,6 +36,9 @@ jobs:
         run: cp data.json /tmp/prev-data.json
 
       - name: 수집 (collect.py)
+        env:
+          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
         run: python3 collect.py --quiet
         continue-on-error: true
 
@@ -88,7 +88,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          # 생성 시각·소요시간만 달라진 경우는 커밋하지 않음 (매시간 커밋이 쌓이는 것 방지)
           same=0
           if git cat-file -e HEAD:data.json 2>/dev/null; then
             git show HEAD:data.json > /tmp/head-data.json
@@ -117,7 +116,7 @@ jobs:
             git checkout -- data.json index.html || true
           fi
 
-          git add -A data.json index.html img
+          git add -A data.json index.html img data/coupang_links.json
           if git diff --staged --quiet; then
             echo "스테이징된 변경 없음"
           else
