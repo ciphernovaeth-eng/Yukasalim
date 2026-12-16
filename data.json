@@ -5,33 +5,31 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-16T09:49:54+09:00",
- "generated_label": "2026-12-16 09:49",
+ "generated_at": "2026-12-16T10:21:30+09:00",
+ "generated_label": "2026-12-16 10:21",
  "counts": {
-  "total": 116,
+  "total": 109,
   "benefit": 37,
-  "hotdeal_baby": 16,
-  "hotdeal_living": 51,
-  "hotdeal": 67,
-  "hotdeal_coupang": 17,
-  "hotdeal_image": 49,
+  "hotdeal_baby": 15,
+  "hotdeal_living": 45,
+  "hotdeal": 60,
+  "hotdeal_coupang": 16,
+  "hotdeal_image": 46,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
-   "쿠팡": 21,
+   "쿠팡": 20,
    "지마켓": 11,
-   "네이버 브랜드스토어": 7,
+   "네이버 브랜드스토어": 5,
    "쿠팡 골드박스": 4,
    "공식몰": 4,
-   "네이버 스마트스토어": 4,
    "토스쇼핑": 4,
-   "카카오톡딜": 4,
+   "네이버 스마트스토어": 3,
+   "카카오톡딜": 3,
    "11번가": 2,
    "옥션": 1,
    "CJ온스타일": 1,
    "네이버 쇼핑": 1,
-   "아이허브": 1,
-   "롯데온": 1,
-   "알리익스프레스": 1
+   "롯데온": 1
   },
   "event": 12,
   "benefit_groups": {
@@ -55,9 +53,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 50,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 50건 · 원문 링크 없어 제외 1건",
-   "ms": 139089
+   "items": 43,
+   "note": "국내·이건어때·해외핫딜 20페이지(최근 14일) · 쇼핑몰 원문 43건 · 원문 링크 없어 제외 8건",
+   "ms": 354959
   },
   {
    "key": "childcare",
@@ -65,7 +63,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2174
+   "ms": 1763
   },
   {
    "key": "childcare_news",
@@ -73,7 +71,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 2623
+   "ms": 1834
   },
   {
    "key": "childcare_event",
@@ -81,7 +79,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 44218
+   "ms": 34863
   },
   {
    "key": "childcare_edu",
@@ -89,7 +87,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 4590
+   "ms": 3607
   },
   {
    "key": "ddalkak",
@@ -97,7 +95,7 @@
    "ok": true,
    "items": 2,
    "note": "agent.md",
-   "ms": 294
+   "ms": 254
   },
   {
    "key": "goldbox",
@@ -171,7 +169,7 @@
    "AF6033415",
    "AF8716228"
   ],
-  "linked_items": 17,
+  "linked_items": 16,
   "dropped_links": 0,
   "note": "19건",
   "auto": {
@@ -185,22 +183,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 67,
+  "hotdeals_total": 60,
   "hotdeals": 60,
-  "with_image": 49,
-  "new": 1,
-  "reused": 48,
-  "removed": 1,
-  "files": 50,
+  "with_image": 46,
+  "new": 3,
+  "reused": 43,
+  "removed": 6,
+  "files": 47,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 60
+  "all_files": 57
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 66,
-  "new_hotdeal": 67,
+  "prev_hotdeal": 67,
+  "new_hotdeal": 60,
   "preserved": 0,
   "dropped_old": 0
  },
@@ -681,27 +679,27 @@
    "coupang_partner_url": "https://link.coupang.com/a/juqN7kBaCq"
   },
   {
-   "id": "hot-feed-573331",
-   "category": "hotdeal_baby",
-   "tier": "baby",
-   "sub": "육아",
-   "title": "[몽디에스] 아토크림240ml 1+1 (31,500원/무료)",
+   "id": "hot-feed-573374",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[SK스토아] 서울약사신협 유산균 골드/블루 120포 2세트 라이브 (15,960원/무료)",
    "summary": "",
-   "price": "31,500원",
+   "price": "15,960원",
    "source": "공식몰",
    "mall": "공식몰",
    "source_key": "deal_feed",
-   "url": "https://mongdies.cafe24.com/event/26adieu-event.html?cate_no=159",
-   "board": "화장품",
-   "posted": "2026-12-14",
+   "url": "https://www.shoplive.show/v1/player.html?ak=jnOQlcY6pMQg5j5t3EMS&ck=794f573899c1",
+   "board": "식품/건강",
+   "posted": "2026-12-16",
    "comments": 0,
    "matched": [
-    "몽디에스"
+    "유산균"
    ],
    "tags": [
-    "보습"
+    "영양제"
    ],
-   "image": "img/hot-feed-573331.jpg",
+   "image": "",
    "image_url": ""
   },
   {
@@ -1162,30 +1160,6 @@
    "image_url": ""
   },
   {
-   "id": "hot-feed-573322",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 선담지 국내산 전라도 포기김치 4kg (14,900원/무배)",
-   "summary": "",
-   "price": "14,900원",
-   "source": "네이버 브랜드스토어",
-   "mall": "네이버 브랜드스토어",
-   "source_key": "deal_feed",
-   "url": "https://brand.naver.com/kimchi/products/10650333059",
-   "board": "식품/건강",
-   "posted": "2026-12-14",
-   "comments": 0,
-   "matched": [
-    "김치"
-   ],
-   "tags": [
-    "김치"
-   ],
-   "image": "img/hot-feed-573322.jpg",
-   "image_url": ""
-  },
-  {
    "id": "hot-feed-573316",
    "category": "hotdeal_living",
    "tier": "living",
@@ -1609,31 +1583,6 @@
    "image_url": ""
   },
   {
-   "id": "hot-feed-573229",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[쿠팡] 얼라이브 원스데일리 포 맨 멀티비타민, 80정, 1개 (22,130원/무료)",
-   "summary": "",
-   "price": "22,130원",
-   "source": "쿠팡",
-   "mall": "쿠팡",
-   "source_key": "deal_feed",
-   "url": "https://www.coupang.com/vp/products/9405085004?itemId=27136780037&vendorItemId=81352051865",
-   "board": "식품/건강",
-   "posted": "2026-12-08",
-   "comments": 0,
-   "matched": [
-    "비타민"
-   ],
-   "tags": [
-    "영양제"
-   ],
-   "coupang_partner_url": "https://link.coupang.com/a/jutuuOoBoG",
-   "image": "img/hot-feed-573229.jpg",
-   "image_url": ""
-  },
-  {
    "id": "hot-feed-573227",
    "category": "hotdeal_living",
    "tier": "living",
@@ -1653,54 +1602,6 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573227.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573226",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 블랙모어스 프로바이오틱스 플러스 100억 유산균 4병 (39,900원 / 무료)",
-   "summary": "",
-   "price": "39,900원",
-   "source": "네이버 브랜드스토어",
-   "mall": "네이버 브랜드스토어",
-   "source_key": "deal_feed",
-   "url": "https://brand.naver.com/blackmoreskorea/products/7317572180",
-   "board": "식품/건강",
-   "posted": "2026-12-08",
-   "comments": 0,
-   "matched": [
-    "유산균"
-   ],
-   "tags": [
-    "영양제"
-   ],
-   "image": "img/hot-feed-573226.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573221",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[톡딜] 프레시웰 2L 생수 24병 대용량 (11,900원/무배)",
-   "summary": "",
-   "price": "11,900원",
-   "source": "카카오톡딜",
-   "mall": "카카오톡딜",
-   "source_key": "deal_feed",
-   "url": "https://store.kakao.com/jcurve/products/462656941",
-   "board": "식품/건강",
-   "posted": "2026-12-07",
-   "comments": 0,
-   "matched": [
-    "생수"
-   ],
-   "tags": [
-    "생수"
-   ],
-   "image": "img/hot-feed-573221.jpg",
    "image_url": ""
   },
   {
@@ -1728,30 +1629,6 @@
    "image_url": ""
   },
   {
-   "id": "hot-feed-573217",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[아이허브] 리추얼 에센셜 포 여성 종합비타민 18+ 민트 베지 캡슐 60정 (36,296원/4만이상무료)",
-   "summary": "",
-   "price": "36,296원",
-   "source": "아이허브",
-   "mall": "아이허브",
-   "source_key": "deal_feed",
-   "url": "https://kr.iherb.com/pr/ritual-essential-for-women-multivitamin-18-mint-60-vegan-capsules/153099",
-   "board": "식품/건강",
-   "posted": "2026-12-07",
-   "comments": 0,
-   "matched": [
-    "비타민"
-   ],
-   "tags": [
-    "영양제"
-   ],
-   "image": "img/hot-feed-573217.jpg",
-   "image_url": ""
-  },
-  {
    "id": "hot-feed-573216",
    "category": "hotdeal_living",
    "tier": "living",
@@ -1772,30 +1649,6 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573216.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573215",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 팝핑 비타민C 20포 (3,480원/네멤무료)",
-   "summary": "",
-   "price": "3,480원",
-   "source": "네이버 스마트스토어",
-   "mall": "네이버 스마트스토어",
-   "source_key": "deal_feed",
-   "url": "https://smartstore.naver.com/nutritionmate/products/12761744110",
-   "board": "식품/건강",
-   "posted": "2026-12-07",
-   "comments": 0,
-   "matched": [
-    "비타민"
-   ],
-   "tags": [
-    "영양제"
-   ],
-   "image": "",
    "image_url": ""
   },
   {
@@ -1822,7 +1675,7 @@
     "영양제",
     "구강"
    ],
-   "image": "",
+   "image": "img/hot-feed-573209.jpg",
    "image_url": ""
   },
   {
@@ -1846,7 +1699,7 @@
    ],
    "tags": [],
    "coupang_partner_url": "https://link.coupang.com/a/jutyeVpzm8",
-   "image": "",
+   "image": "img/hot-feed-573207.jpg",
    "image_url": ""
   },
   {
@@ -1870,7 +1723,7 @@
    "tags": [
     "커피"
    ],
-   "image": "",
+   "image": "img/hot-feed-573201.jpg",
    "image_url": ""
   },
   {
@@ -1919,30 +1772,6 @@
     "간식"
    ],
    "coupang_partner_url": "https://link.coupang.com/a/jutD2l0WUm",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-308165",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[알리] 8L 가정용 바닥 장착형 초음파 UV 공기 미스트 가습기(47,170원/무료)",
-   "summary": "",
-   "price": "47,170원",
-   "source": "알리익스프레스",
-   "mall": "알리익스프레스",
-   "source_key": "deal_feed",
-   "url": "https://www.aliexpress.com/item/1005008558364506.html",
-   "board": "가전",
-   "posted": "2026-12-02",
-   "comments": 0,
-   "matched": [
-    "가습기"
-   ],
-   "tags": [
-    "계절가전"
-   ],
    "image": "",
    "image_url": ""
   },
