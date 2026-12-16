@@ -5,8 +5,8 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-17T00:47:39+09:00",
- "generated_label": "2026-12-17 00:47",
+ "generated_at": "2026-12-17T01:48:46+09:00",
+ "generated_label": "2026-12-17 01:48",
  "counts": {
   "total": 115,
   "benefit": 37,
@@ -54,8 +54,8 @@
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
    "items": 51,
-   "note": "국내·이건어때·해외핫딜 24페이지(최근 14일) · 쇼핑몰 원문 51건 · 원문 링크 없어 제외 2건",
-   "ms": 159252
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 51건 · 원문 링크 없어 제외 2건",
+   "ms": 121145
   },
   {
    "key": "childcare",
@@ -63,7 +63,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2604
+   "ms": 2443
   },
   {
    "key": "childcare_news",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 3027
+   "ms": 2771
   },
   {
    "key": "childcare_event",
@@ -79,7 +79,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 49053
+   "ms": 45897
   },
   {
    "key": "childcare_edu",
@@ -87,7 +87,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 10161
+   "ms": 9556
   },
   {
    "key": "ddalkak",
@@ -95,7 +95,7 @@
    "ok": true,
    "items": 3,
    "note": "agent.md",
-   "ms": 292
+   "ms": 1112
   },
   {
    "key": "goldbox",
@@ -186,8 +186,8 @@
   "hotdeals_total": 65,
   "hotdeals": 60,
   "with_image": 53,
-  "new": 4,
-  "reused": 49,
+  "new": 0,
+  "reused": 53,
   "removed": 0,
   "files": 54,
   "place_files": 11,
@@ -197,7 +197,7 @@
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 70,
+  "prev_hotdeal": 65,
   "new_hotdeal": 65,
   "preserved": 0,
   "dropped_old": 0
