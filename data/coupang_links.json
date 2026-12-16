@@ -3,7 +3,7 @@
  "verified_at": "2026-12-16T08:52:00+09:00",
  "verified_by": "curl -sI <short link> → HTTP 302, Location 에 lptag=AF6033415 확인",
  "source_file": "outputs/2026-12-15-yukasalim-coupang-links.json",
- "note": "정지훈님(룩무드) 쿠팡 파트너스 계정 lptag=AF6033415 로 발급한 링크만 등록합니다. 타인 제휴(링크프라이스 A100527415)·다른 lptag 링크는 collect.py 가 걸러내고 게시하지 않습니다. data.json 의 항목 id(deal_id)와 매칭해 coupang_partner_url 로 붙입니다. issued_orphan(링크는 있으나 수집 목록에서 빠진 딜)은 사이트에 쓰지 않으므로 여기에도 넣지 않았습니다.",
+ "note": "정지훈님 쿠팡 파트너스 계정에서 발급한 링크만 등록합니다 — 파트너스 웹 발급본은 lptag=AF6033415, Partner Open API(자동 변환) 발급본은 lptag=AF8716228 이며 둘 다 본인 계정입니다. 타인 제휴(링크프라이스 A100527415)·다른 lptag 링크는 collect.py 가 걸러내고 게시하지 않습니다. data.json 의 항목 id(deal_id)와 매칭해 coupang_partner_url(구매 버튼 링크)로 붙입니다. links[].issued_via 는 web(파트너스 웹 수동 발급) 또는 openapi(collect.py 자동 변환) 입니다. rejected_api 는 Open API 가 쿠팡 정책상 발급을 거부한 상품 기록으로, checked_at 기준 7일간 재시도하지 않고 그 딜은 원문 주소(url)로 게시합니다. issued_orphan(링크는 있으나 수집 목록에서 빠진 딜)은 사이트에 쓰지 않으므로 여기에도 넣지 않았습니다.",
  "links": [
   {
    "deal_id": "hot-feed-573273",
@@ -265,5 +265,9 @@
   "converted": 0,
   "rejected": 8,
   "error": ""
- }
+ },
+ "partner_ids": [
+  "AF6033415",
+  "AF8716228"
+ ]
 }
