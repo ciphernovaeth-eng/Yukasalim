@@ -5,20 +5,20 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-16T09:43:09+09:00",
- "generated_label": "2026-12-16 09:43",
+ "generated_at": "2026-12-16T09:49:54+09:00",
+ "generated_label": "2026-12-16 09:49",
  "counts": {
-  "total": 115,
+  "total": 116,
   "benefit": 37,
   "hotdeal_baby": 16,
-  "hotdeal_living": 50,
-  "hotdeal": 66,
+  "hotdeal_living": 51,
+  "hotdeal": 67,
   "hotdeal_coupang": 17,
   "hotdeal_image": 49,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
    "쿠팡": 21,
-   "지마켓": 10,
+   "지마켓": 11,
    "네이버 브랜드스토어": 7,
    "쿠팡 골드박스": 4,
    "공식몰": 4,
@@ -55,9 +55,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 49,
-   "note": "국내·이건어때·해외핫딜 34페이지(최근 14일) · 쇼핑몰 원문 49건 · 원문 링크 없어 제외 2건",
-   "ms": 216613
+   "items": 50,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 50건 · 원문 링크 없어 제외 1건",
+   "ms": 139089
   },
   {
    "key": "childcare",
@@ -65,7 +65,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 1895
+   "ms": 2174
   },
   {
    "key": "childcare_news",
@@ -73,7 +73,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 2126
+   "ms": 2623
   },
   {
    "key": "childcare_event",
@@ -81,7 +81,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 52264
+   "ms": 44218
   },
   {
    "key": "childcare_edu",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 4345
+   "ms": 4590
   },
   {
    "key": "ddalkak",
@@ -97,7 +97,7 @@
    "ok": true,
    "items": 2,
    "note": "agent.md",
-   "ms": 373
+   "ms": 294
   },
   {
    "key": "goldbox",
@@ -185,12 +185,12 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 66,
+  "hotdeals_total": 67,
   "hotdeals": 60,
   "with_image": 49,
-  "new": 2,
-  "reused": 47,
-  "removed": 2,
+  "new": 1,
+  "reused": 48,
+  "removed": 1,
   "files": 50,
   "place_files": 11,
   "thumb_limit": 60,
@@ -200,7 +200,7 @@
   "triggered": false,
   "reason": "",
   "prev_hotdeal": 66,
-  "new_hotdeal": 66,
+  "new_hotdeal": 67,
   "preserved": 0,
   "dropped_old": 0
  },
@@ -1562,6 +1562,31 @@
    "image_url": ""
   },
   {
+   "id": "hot-feed-573238",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 딥큐 3in1 캡슐세제 오션브리즈 100개입+100개입 (14,480원/무료)",
+   "summary": "",
+   "price": "14,480원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "http://mitem.gmarket.co.kr/Item?goodscode=4037784316",
+   "board": "",
+   "posted": "2026-12-09",
+   "comments": 0,
+   "matched": [
+    "세제",
+    "캡슐세제"
+   ],
+   "tags": [
+    "생활"
+   ],
+   "image": "img/hot-feed-573238.jpg",
+   "image_url": ""
+  },
+  {
    "id": "hot-feed-573233",
    "category": "hotdeal_living",
    "tier": "living",
@@ -1770,7 +1795,7 @@
    "tags": [
     "영양제"
    ],
-   "image": "img/hot-feed-573215.jpg",
+   "image": "",
    "image_url": ""
   },
   {
@@ -2081,7 +2106,7 @@
    "category": "event",
    "title": "임신·출산 모바일 앱 '아이마중' 기능 소문내기 이벤트",
    "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "상세 페이지 확인",
+   "prize": "네이버페이 포인트 쿠폰 5,000원권 (50명)",
    "host": "인구보건복지협회",
    "source": "아이사랑 이벤트",
    "source_key": "childcare_event",
