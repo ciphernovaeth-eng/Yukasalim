@@ -2332,8 +2332,7 @@ def run(args) -> int:
                 "ms": 0,
             }
         )
-    # 이번 실행에서 API로 새로 받은 링크까지 포함한 최종 계산
-    coupang_attached = sum(1 for it in all_items if is_hotdeal(it) and it.get("coupang_partner_url"))
+    # 이번 실행에서 API로 새로 받은 링크까지 포함한 최종 계산은 counts['hotdeal_coupang'] 에서 합니다.
 
     # 외부 제휴·추천인 링크는 게시하지 않습니다 (링크프라이스·타인 lptag·추천인 파라미터)
     for it in all_items:
@@ -2440,7 +2439,7 @@ def run(args) -> int:
             "name": "쿠팡 파트너스",
             "partner_id": COUPANG_PARTNER_ID,
             "partner_ids": list(COUPANG_PARTNER_IDS),
-            "linked_items": coupang_attached,
+            "linked_items": counts["hotdeal_coupang"],
             "dropped_links": coupang_dropped,
             "note": coupang_note,
             "auto": {
