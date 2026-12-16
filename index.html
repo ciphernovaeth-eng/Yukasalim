@@ -396,6 +396,7 @@
   .place-tools, .benefit-tools {
     display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
     margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--line);
+    min-width: 0; max-width: 100%;
   }
   .region-chips { display: flex; gap: 6px; overflow-x: auto; padding: 2px; margin: -2px; scrollbar-width: none; }
   .region-chips::-webkit-scrollbar { display: none; }
@@ -446,8 +447,8 @@
     .chip { padding: 8px 13px; min-height: 36px; font-size: 13px; }
     .region-chips { margin: 0 -14px; padding: 2px 14px; gap: 6px; }
     .region-chips .chip { padding: 6px 11px; min-height: 34px; font-size: 12.5px; }
-    .place-tools, .benefit-tools { margin-top: 4px; padding-top: 8px; gap: 6px; }
-    .place-tools .region-chips { flex: 1 1 100%; }
+    .place-tools, .benefit-tools { margin-top: 4px; padding-top: 8px; gap: 6px; width: 100%; min-width: 0; }
+    .place-tools .region-chips, .benefit-tools .region-chips { flex: 1 1 100%; min-width: 0; max-width: 100%; }
     .geo-btn { margin-left: 0; flex: 1 1 auto; min-height: 38px; }
     .tools { flex: 1 1 100%; justify-content: space-between; gap: 6px; }
     .search { max-width: none; min-height: 42px; padding: 6px 14px; }
