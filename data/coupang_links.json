@@ -1,12 +1,12 @@
 {
  "partner_id": "AF6033415",
- "verified_at": "2026-12-15T16:25:00+09:00",
+ "verified_at": "2026-12-16T08:52:00+09:00",
  "verified_by": "curl -sI <short link> → HTTP 302, Location 에 lptag=AF6033415 확인",
  "source_file": "outputs/2026-12-15-yukasalim-coupang-links.json",
  "note": "정지훈님(룩무드) 쿠팡 파트너스 계정 lptag=AF6033415 로 발급한 링크만 등록합니다. 타인 제휴(링크프라이스 A100527415)·다른 lptag 링크는 collect.py 가 걸러내고 게시하지 않습니다. data.json 의 항목 id(deal_id)와 매칭해 coupang_partner_url 로 붙입니다. issued_orphan(링크는 있으나 수집 목록에서 빠진 딜)은 사이트에 쓰지 않으므로 여기에도 넣지 않았습니다.",
  "links": [
   {
-   "deal_id": "hot-dealbada-573273",
+   "deal_id": "hot-feed-573273",
    "title": "[쿠팡] 초고농축 국산 캡슐세제 100개입 (5,900원/무배)",
    "coupang_partner_url": "https://link.coupang.com/a/jutqBMGnAa",
    "coupang_url": "https://www.coupang.com/vp/products/9816873710",
@@ -15,7 +15,7 @@
    "status": "issued"
   },
   {
-   "deal_id": "hot-dealbada-573229",
+   "deal_id": "hot-feed-573229",
    "title": "[쿠팡] 얼라이브 원스데일리 포 맨 멀티비타민, 80정, 1개 (22,130원/무료)",
    "coupang_partner_url": "https://link.coupang.com/a/jutuuOoBoG",
    "coupang_url": "https://www.coupang.com/vp/products/9405085004?itemId=27136780037&vendorItemId=81352051865",
@@ -24,7 +24,7 @@
    "status": "issued"
   },
   {
-   "deal_id": "hot-dealbada-573220",
+   "deal_id": "hot-feed-573220",
    "title": "[쿠팡] 수제 두부과자 80g 10팩 (9890원/무배배송)",
    "coupang_partner_url": "https://link.coupang.com/a/jutwqznEfQ",
    "coupang_url": "https://www.coupang.com/vp/products/8847417860?itemId=25748750306&vendorItemId=92737063712",
@@ -33,7 +33,7 @@
    "status": "issued"
   },
   {
-   "deal_id": "hot-dealbada-573207",
+   "deal_id": "hot-feed-573207",
    "title": "[쿠팡] 한정특가 최대 14brix 초고당도 제주 감귤 5kg (8,800원/무배)",
    "coupang_partner_url": "https://link.coupang.com/a/jutyeVpzm8",
    "coupang_url": "https://www.coupang.com/vp/products/9858980458?vendorItemId=96435027247",
@@ -42,7 +42,7 @@
    "status": "issued"
   },
   {
-   "deal_id": "hot-dealbada-573171",
+   "deal_id": "hot-feed-573171",
    "title": "[쿠팡] 필립스 소닉케어 3100 시리즈 전동칫솔 (45,900원/무료배송)",
    "coupang_partner_url": "https://link.coupang.com/a/jutz3RFgUS",
    "coupang_url": "https://www.coupang.com/vp/products/6239624318?itemId=27622386096",
@@ -51,7 +51,7 @@
    "status": "issued"
   },
   {
-   "deal_id": "hot-dealbada-79326",
+   "deal_id": "hot-feed-79326",
    "title": "[쿠팡] 와우 파격가 ! 두부과자 6팩 9500원 ! 무료배송!",
    "coupang_partner_url": "https://link.coupang.com/a/jutD2l0WUm",
    "coupang_url": "https://www.coupang.com/vp/products/8847417860?itemId=25748746625&vendorItemId=92737059867",
@@ -157,6 +157,56 @@
    "deal_price": "56,680원",
    "source": "baby_picks_2026-12-15",
    "status": "issued"
+  },
+  {
+   "deal_id": "hot-feed-573367",
+   "coupang_partner_url": "https://link.coupang.com/a/jv1obdpmDY",
+   "title": "[쿠팡] 제주 감귤 10kg (9,900원/무료)",
+   "coupang_url": "https://www.coupang.com/vp/products/9786083376?itemId=29404892711&vendorItemId=96315568455",
+   "issued_at": "2026-12-16T08:51:00+09:00",
+   "issued_by": "partners.coupang.com 간편 링크 만들기(채널 기본값)"
+  },
+  {
+   "deal_id": "hot-feed-573359",
+   "coupang_partner_url": "https://link.coupang.com/a/jv1p0dLJBI",
+   "title": "[쿠팡] 제주 고당도 효돈감귤 10kg 로얄과 (13,800원/무배)",
+   "coupang_url": "https://www.coupang.com/vp/products/9854905690?vendorItemId=96234867356",
+   "issued_at": "2026-12-16T08:51:00+09:00",
+   "issued_by": "partners.coupang.com 간편 링크 만들기(채널 기본값)"
+  }
+ ],
+ "excluded": [
+  {
+   "deal_id": "baby-diaper-pampers-angelbreeze-5",
+   "reason": "쿠팡 파트너스 링크 생성 거부(법적·판매자 요청 제한) — 2026-12-16 확인"
+  },
+  {
+   "deal_id": "baby-diaper-huggies-crinbebe-3",
+   "reason": "쿠팡 파트너스 링크 생성 거부(법적·판매자 요청 제한) — 2026-12-16 확인"
+  },
+  {
+   "deal_id": "baby-diaper-goodnite-l",
+   "reason": "쿠팡 파트너스 링크 생성 거부(법적·판매자 요청 제한) — 2026-12-16 확인"
+  },
+  {
+   "deal_id": "baby-diaper-pampers-tongjam-3",
+   "reason": "쿠팡 파트너스 링크 생성 거부(법적·판매자 요청 제한) — 2026-12-16 확인"
+  },
+  {
+   "deal_id": "baby-diaper-cooing-l",
+   "reason": "쿠팡 파트너스 링크 생성 거부(법적·판매자 요청 제한) — 2026-12-16 확인"
+  },
+  {
+   "deal_id": "baby-diaper-huggies-bosong-panty-4",
+   "reason": "쿠팡 파트너스 링크 생성 거부(법적·판매자 요청 제한) — 2026-12-16 확인"
+  },
+  {
+   "deal_id": "baby-diaper-huggies-bosong-band-3",
+   "reason": "쿠팡 파트너스 링크 생성 거부(법적·판매자 요청 제한) — 2026-12-16 확인"
+  },
+  {
+   "deal_id": "hot-feed-573246",
+   "reason": "쿠팡 파트너스 링크 생성 거부(법적·판매자 요청 제한) — 2026-12-16 확인"
   }
  ]
 }

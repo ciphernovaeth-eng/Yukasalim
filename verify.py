@@ -10,6 +10,8 @@
   3. JS 가 참조하는 모든 element id 가 HTML 에 존재
   4. 항목 필수 필드·URL 스킴 검사, 중복 id 검사, 카테고리 검사
   5. 한푼줍줍(hanpun.xyz) 잔여 0건 검사
+  5-1. 커뮤니티 게시판 이름·주소(딜바다·클리앙·뽐뿌) 노출 0건 검사
+  5-2. 핫딜 구매·원문 링크 검사: 쇼핑몰 원문 주소 또는 우리 쿠팡 파트너스 링크만 허용 (게시판·타인 제휴 링크 차단)
   6. 육아·생필품 핫딜 확대 기준(건수) 검사 (hotdeal_baby / hotdeal_living 분리, 육아 10건 이상)
   6-1. 핫딜 가격 표기(원가·할인가·할인율·할인기한) 검사: 할인율↔가격 일치·할인기한 형식·확인일
   7. 「아이와 갈만한 곳」 데이터 정합성(좌표·주소·공식 URL·지역 커버리지)
@@ -64,6 +66,14 @@ COUPANG_SHORT_RE = re.compile(r"^https://link\.coupang\.com/a/[A-Za-z0-9]+$")
 COUPANG_FULL_RE = re.compile(r"^https://(?:www\.)?coupang\.com/[^\s]*[?&]lptag=AF6033415(?:&[^\s]*)?$")
 COUPANG_DISCLOSURE = "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
 AFFILIATE_BLOCK_SIGNS = ("linkprice", "partners.coupang.com", "coupangpartners", "utm_source=affiliate", "referral")
+# 게시하면 안 되는 커뮤니티 게시판 (이름·주소·CDN 모두)
+COMMUNITY_NAMES = ("딜바다", "클리앙", "뽐뿌")
+COMMUNITY_DOMAINS = ("dealbada.com", "clien.net", "ppomppu.co.kr")
+COMMUNITY_KEYS = ("dealbada", "clien", "ppomppu")
+# 핫딜 링크로 쓰면 안 되는 호스트 (게시판·제휴 클릭 리다이렉트)
+HOTDEAL_BLOCK_HOSTS = COMMUNITY_DOMAINS + (
+    "linkprice.com", "link.coupang.com", "s.click.aliexpress.com", "anrdoezrs.net",
+)
 
 
 def sniff_ext(path: Path) -> str:
@@ -311,6 +321,36 @@ def main() -> int:
             errors.append("수집 소스 목록에 한푼줍줍이 남아 있음")
     if "__pycache__" in html:
         warnings.append("index.html 에 불필요한 문자열(__pycache__)이 들어 있음")
+
+    # 5-1) 커뮤니티 게시판 이름·주소 노출 금지 (2026-12-16 사용자 지시)
+    data_blob_low = json.dumps(payload, ensure_ascii=False).lower()
+    html_low_all = html.lower()
+    for word in COMMUNITY_NAMES + COMMUNITY_DOMAINS:
+        if word.lower() in html_low_all:
+            errors.append(f"커뮤니티 게시판 표기가 index.html 에 남아 있음: '{word}'")
+        if word.lower() in data_blob_low:
+            errors.append(f"커뮤니티 게시판 표기가 데이터에 남아 있음: '{word}'")
+    for s in (payload.get("sources") or []):
+        if s.get("key") in COMMUNITY_KEYS or any(n in (s.get("label") or "") for n in COMMUNITY_NAMES):
+            errors.append(f"수집 소스 목록에 커뮤니티 게시판이 남아 있음: {s.get('label')}")
+
+    # 5-2) 핫딜 링크 — 쇼핑몰 원문 주소 또는 우리 쿠팡 파트너스 발급 링크만
+    hotdeal_items = [i for i in items if i.get("category") in HOTDEAL_CATS]
+    for it in hotdeal_items:
+        iid = it.get("id", "")
+        url = it.get("url") or ""
+        if it.get("source_key") in COMMUNITY_KEYS:
+            errors.append(f"핫딜 출처가 커뮤니티 게시판임: {iid} -> {it.get('source_key')}")
+        if any(n in (it.get("source") or "") for n in COMMUNITY_NAMES):
+            errors.append(f"핫딜 몰 표기가 커뮤니티 게시판임: {iid} -> {it.get('source')}")
+        if not url and not it.get("coupang_partner_url"):
+            errors.append(f"핫딜에 원문·구매 링크가 없음: {iid}")
+        if url:
+            low = url.lower()
+            for host in HOTDEAL_BLOCK_HOSTS:
+                if host in low:
+                    errors.append(f"핫딜 링크가 게시판·제휴 리다이렉트임: {iid} -> {url[:70]}")
+                    break
 
     # 6) 핫딜 확대 기준 (육아 / 생필품 분리)
     hotdeals = [i for i in items if i.get("category") in HOTDEAL_CATS]

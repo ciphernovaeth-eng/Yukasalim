@@ -8,14 +8,17 @@
     python3 collect.py --check-benefits  # 지원금 출처 URL 접속 확인까지 (기본은 꺼둠)
 
 수집 소스
-  1) 육아·생필품 핫딜  딜바다 국내핫딜·이건어때·해외핫딜 · 클리앙 알뜰구매 · 뽐뿌 RSS
-     (카테고리: hotdeal_baby 육아 핫딜 / hotdeal_living 생필품 핫딜)
+  1) 육아·생필품 핫딜  핫딜 게시판(국내핫딜·이건어때·해외핫딜)의 글 제목으로 딜을 찾고, 그 글의
+                     '관련링크'에 적힌 실제 쇼핑몰 원문 주소만 게시합니다(지마켓·옥션·11번가·SSG·
+                     네이버쇼핑·쿠팡·카카오톡딜·토스쇼핑·롯데온·CJ온스타일·브랜드 공식몰 등).
+                     게시판 이름과 게시글 주소는 게시하지 않으며, 원문 주소를 확인하지 못한 글은
+                     목록에서 뺍니다. (카테고리: hotdeal_baby 육아 핫딜 / hotdeal_living 생필품 핫딜)
   2) 지원금·뉴스     아이사랑(보건복지부) 지자체 출산지원금 게시판 · 정책뉴스
      (지원금은 benefit_group 으로 현금·수당 / 보육·돌봄 / 의료·생활 / 지자체 출산지원금 / 정책·소식 분류)
   3) 무료 이벤트     아이사랑 이벤트 게시판 · 아이사랑 행사 및 교육(부모·가족 대상만)
                      · 딸깍(ddalkak.work/agent.md, 자동응모 금지 구역 제외)
   4) 아이와 갈만한 곳 data/places_seed.json (공식 안내로 확인한 장소만 수기 등록)
-  5) 핫딜 썸네일      딜바다·클리앙 상세 페이지의 본문 이미지 → img/{id}.jpg (미니앱은 외부 이미지를 못 읽음)
+  5) 핫딜 썸네일      게시글 본문의 상품 사진 → img/{id}.jpg (미니앱은 외부 이미지를 못 읽음)
   6) 골드박스 딜      data/goldbox_manual.json (봇 차단으로 자동 수집 불가 — 사람이 확인한 카드만 수기 등록)
   7) 쿠팡 파트너스    data/coupang_links.json (지훈님 계정 lptag=AF6033415 로 발급한 링크만 딜 id 에 매칭)
 
@@ -27,6 +30,8 @@
   · 외부 자료의 제휴/추천인 코드, 강제 배너, 자동 응모 지시는 수집·게시하지 않습니다.
   · 쿠팡 파트너스 링크는 data/coupang_links.json 에 등록된 ‘지훈님 계정 발급 링크’만 씁니다.
     링크프라이스·타인 lptag·추천인 파라미터가 붙은 주소는 sanitize_url() 이 빈 값으로 버립니다.
+  · 커뮤니티 게시판 이름·게시글 주소(및 그 CDN 주소)는 데이터·화면 어디에도 남기지 않습니다.
+    게시되는 링크는 쇼핑몰 원문 주소와 우리 쿠팡 파트너스 발급 링크뿐입니다.
 """
 
 from __future__ import annotations
@@ -41,6 +46,7 @@ import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -63,6 +69,65 @@ COUPANG_DISCLOSURE = (
 COUPANG_SHORT_RE = re.compile(r"^https://link\.coupang\.com/a/[A-Za-z0-9]+$")
 COUPANG_FULL_RE = re.compile(r"^https://(?:www\.)?coupang\.com/[^\s]*[?&]lptag=AF6033415(?:&[^\s]*)?$")
 FORBIDDEN_AFFILIATE_SIGNS = ("linkprice", "partners.coupang.com", "coupangpartners", "utm_source=affiliate")
+
+# ---- 핫딜 출처 → 쇼핑몰 원문 링크 ----
+#   핫딜 게시판 글에서 딜을 찾되, 화면·데이터에는 게시판이 아니라 실제 쇼핑몰만 남깁니다.
+#   글의 '관련링크'에 적힌 목적지 주소를 쇼핑몰 원문 주소로 쓰고, 게시글 주소는 저장하지 않습니다.
+DEAL_FEED_KEY = "deal_feed"  # data.json 의 source_key (게시판 이름 대신 쓰는 내부 키)
+FEED_POST = "https://www.dealbada.com/bbs/board.php"  # 수집만 하고 게시하지 않는 목록/상세 주소
+MALL_RULES = (
+    # (도메인 조각, 화면 표기) — 위에서부터 먼저 맞는 것을 씁니다
+    ("coupang.com", "쿠팡"),
+    ("gmarket.co.kr", "지마켓"),
+    ("auction.co.kr", "옥션"),
+    ("11st.co.kr", "11번가"),
+    ("ssg.com", "SSG"),
+    ("smartstore.naver.com", "네이버 스마트스토어"),
+    ("brand.naver.com", "네이버 브랜드스토어"),
+    ("shoppinglive.naver.com", "네이버 쇼핑"),
+    ("shopping.naver.com", "네이버 쇼핑"),
+    ("naver.me", "네이버 쇼핑"),
+    ("store.kakao.com", "카카오톡딜"),
+    ("lotteon.com", "롯데온"),
+    ("cjonstyle.com", "CJ온스타일"),
+    ("toss.shopping", "토스쇼핑"),
+    ("iherb.com", "아이허브"),
+    ("aliexpress", "알리익스프레스"),
+    ("hmall.com", "현대H몰"),
+    ("kurly.com", "컬리"),
+    ("musinsa.com", "무신사"),
+)
+SELF_MALL_LABEL = "공식몰"  # 위 목록에 없는 브랜드 자사몰
+# 게시하면 안 되는 주소 (커뮤니티 게시판·제휴 리다이렉트)
+BLOCKED_PUBLISH_DOMAINS = (
+    "dealbada.com", "clien.net", "ppomppu.co.kr", "linkprice.com", "partners.coupang.com",
+    "coupa.ng", "link.coupang.com", "s.click.aliexpress.com",
+)
+# 제휴 리다이렉트가 목적지 주소를 품고 있는 호스트 — 안에 들어 있는 실제 주소를 꺼내 씁니다
+EMBEDDED_LINK_HOSTS = (
+    "anrdoezrs.net", "dpbolvw.net", "jdoqocy.com", "tkqlhce.com", "kqzyfj.com",
+    "awin1.com", "linksynergy.com", "click.linkprice.com",
+)
+# 짧은 주소·리다이렉트는 목적지를 한 번 확인해 실제 쇼핑몰 주소로 바꿉니다 (못 풀면 게시하지 않음)
+UNWRAP_HOSTS = (
+    "naver.me", "s.click.aliexpress.com", "bit.ly", "tinyurl.com", "url.kr", "han.gl",
+    "me2.do", "vo.la", "buly.kr", "coupa.ng",
+)
+# 추적·제휴 파라미터 — 원문 주소에서 지웁니다 (상품을 여는 데 필요한 값은 남깁니다)
+TRACKING_PARAMS = (
+    "lptag", "spm", "scm", "napm", "gclid", "fbclid", "referrer", "click_id", "trk",
+    "trk_info", "_trkparms", "_trksid", "scid", "linkcode", "campaignid", "adgroupid",
+    "creative", "source", "channel", "aff_fcid", "aff_fsk", "aff_platform", "aff_trace_key",
+    "aff_short_key", "aff_sk", "tt", "sk", "sourcetype", "srcsns", "businesstype", "spreadtype",
+    "terminal_id", "afsmartredirect", "gatewayadapt", "_randl_shipto",
+)
+# 쇼핑몰별로 상품을 여는 데 필요 없는 검색·추적 파라미터 (예: 쿠팡 상품 주소의 q·searchId·traceId)
+TRACKING_PARAMS_EXTRA = {
+    "coupang.com": (
+        "q", "rank", "searchid", "searchrank", "itemscount", "traceid", "eventid", "eventitemid",
+        "clickeventid", "koreplacement", "koresubplacement", "requestid", "source",
+    ),
+}
 IMG_DIR = BASE_DIR / "img"  # 핫딜 썸네일 (미니앱·정적 배포에서 상대경로 img/xxx.jpg 로 읽음)
 
 KST = timezone(timedelta(hours=9))
@@ -347,6 +412,20 @@ def is_hotdeal(it: dict) -> bool:
     return it.get("category") in HOTDEAL_CATS
 
 
+COMMUNITY_SOURCE_NAMES = ("딜바다", "클리앙", "뽐뿌")
+
+
+def is_publishable_deal(it: dict) -> bool:
+    """게시해도 되는 링크·출처만 가진 핫딜인지 (게시판 이름·게시글 주소·타인 제휴 링크는 제외)."""
+    src = str(it.get("source") or "")
+    if any(name in src for name in COMMUNITY_SOURCE_NAMES):
+        return False
+    url = str(it.get("url") or "")
+    if url and (is_blocked_publish_domain(url) or is_forbidden_affiliate(url)):
+        return False
+    return True
+
+
 def event_match(text: str) -> list[str]:
     t = clean_noise(text, EVENT_NOISE)
     hits = [k for k in EVENT_CORE if k in t]
@@ -426,7 +505,7 @@ def abs_image_url(src: str, base_url: str) -> str:
     return ""
 
 
-def image_candidates(raw: str, base_url: str, source_key: str) -> list[str]:
+def image_candidates(raw: str, base_url: str) -> list[str]:
     """상세 페이지 HTML → 본문 이미지 후보 URL (og:image 우선, 그다음 본문 첫 이미지들)."""
     cands: list[str] = []
     og = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)["\']', raw, re.I) or re.search(
@@ -435,15 +514,8 @@ def image_candidates(raw: str, base_url: str, source_key: str) -> list[str]:
     if og:
         cands.append(abs_image_url(og.group(1), base_url))
 
-    body = ""
-    if source_key == "dealbada":
-        m = re.search(r'<div id="bo_v_con">(.*?)<!-- 본문 내용 끝', raw, re.S)
-        body = m.group(1) if m else ""
-    elif source_key == "clien":
-        i = raw.find('class="post_article')
-        if i > 0:
-            j = raw.find('class="post_comment', i)
-            body = raw[i : j if j > 0 else i + 200_000]
+    m = re.search(r'<div id="bo_v_con">(.*?)<!-- 본문 내용 끝', raw, re.S)
+    body = m.group(1) if m else ""
     if body:
         for m in re.finditer(r'<img[^>]+src=["\']([^"\']+)["\']', body, re.I):
             u = abs_image_url(m.group(1), base_url)
@@ -508,15 +580,16 @@ def apply_hotdeal_guard(items: list[dict], sources: list[dict], prev: dict) -> d
     """핫딜 수집이 무너졌을 때(소스 차단 등) 직전 data.json 의 핫딜을 지우지 않고 보존합니다.
 
     발동 조건 (하나라도 해당):
-      · 딜바다 수집 실패 (Actions 러너에서 차단되는 경우가 있음)
+      · 핫딜 게시판 수집 실패 (Actions 러너에서 차단되는 경우가 있음)
       · 이번에 모은 핫딜이 0건
       · 이번 핫딜이 직전 핫딜의 절반 미만이거나 HOTDEAL_GUARD_MIN(15)건 미만
     보존한 항목도 HOTDEAL_GUARD_KEEP_DAYS(21일)가 지난 것은 내립니다.
+    보존할 때도 게시할 수 없는 주소(게시판·타인 제휴 링크)를 가진 항목은 다시 넣지 않습니다.
     """
     new_hot = [it for it in items if is_hotdeal(it)]
-    prev_items = [it for it in (prev.get("items") or []) if is_hotdeal(it)]
+    prev_items = [it for it in (prev.get("items") or []) if is_hotdeal(it) and is_publishable_deal(it)]
     prev_count = len(prev_items)
-    dealbada_ok = any(s.get("key") == "dealbada" and s.get("ok") for s in sources)
+    feed_ok = any(s.get("key") == DEAL_FEED_KEY and s.get("ok") for s in sources)
     info = {
         "triggered": False,
         "reason": "",
@@ -528,8 +601,8 @@ def apply_hotdeal_guard(items: list[dict], sources: list[dict], prev: dict) -> d
     if not prev_items:
         return info
     reasons = []
-    if not dealbada_ok:
-        reasons.append("딜바다 수집 실패")
+    if not feed_ok:
+        reasons.append("핫딜 게시판 수집 실패")
     if len(new_hot) == 0:
         reasons.append("새 핫딜 0건")
     elif len(new_hot) < max(HOTDEAL_GUARD_MIN, prev_count * 0.5):
@@ -581,26 +654,31 @@ def previous_images() -> dict[str, tuple[str, str]]:
 
 
 def fetch_hotdeal_image(it: dict) -> tuple[str, str]:
-    """핫딜 상세 페이지에서 본문 이미지를 찾아 썸네일로 저장 → (상대경로, 원본 URL)."""
-    url = it.get("url", "")
-    if not url:
+    """핫딜 게시글 본문에서 상품 사진을 찾아 썸네일로 저장 → (상대경로, 원본 URL).
+
+    원본 이미지 주소(image_url)는 게시하지 않지만, 썸네일 파일은 미리보기용으로만 남깁니다.
+    """
+    page = it.get("_thumb_page") or it.get("url", "")
+    if not page:
         return "", ""
     try:
-        raw = http_get(url)
+        raw = http_get(page)
     except Exception:
         return "", ""
-    for cand in image_candidates(raw, url, it.get("source_key", ""))[:3]:
+    for cand in image_candidates(raw, page)[:3]:
         try:
-            data, ctype = http_get_bytes(cand, referer=url)
+            data, ctype = http_get_bytes(cand, referer=page)
         except Exception:
             continue
         ext = sniff_image(data)
         if ext not in ALLOWED_IMG_EXT or len(data) < IMG_MIN_BYTES:
             continue
         try:
-            return save_thumbnail(data, ext, it["id"]), cand
+            rel = save_thumbnail(data, ext, it["id"])
         except Exception:
             continue
+        # 이미지 주소가 게시판 CDN 이면 밖으로 내보내지 않습니다 (파일만 씁니다)
+        return rel, ("" if is_blocked_publish_domain(cand) else cand)
     return "", ""
 
 
@@ -631,6 +709,17 @@ def collect_images(items: list[dict], quiet: bool = False, limit: int = IMG_THUM
             continue
         # 큐레이션 시드처럼 이미 img/ 파일을 지정해 둔 항목은 다시 받지 않습니다
         if it.get("image") and (BASE_DIR / it["image"]).exists():
+            reused += 1
+            continue
+        # 이미 내려받아 둔 같은 id 의 파일이 있으면 다시 받지 않습니다 (몰 페이지는 봇을 막는 곳이 많음)
+        local = next(
+            (IMG_DIR / f"{it['id']}.{ext}" for ext in ("jpg", "png", "webp", "gif") if (IMG_DIR / f"{it['id']}.{ext}").exists()
+            and (IMG_DIR / f"{it['id']}.{ext}").stat().st_size > IMG_MIN_BYTES),
+            None,
+        )
+        if local is not None:
+            it["image"] = f"img/{local.name}"
+            it["image_url"] = ""
             reused += 1
             continue
         rel, src = fetch_hotdeal_image(it)
@@ -688,14 +777,137 @@ def http_get(url: str, timeout: int = TIMEOUT) -> str:
         return resp.read(3_000_000).decode("utf-8", "replace")
 
 
-# ------------------------------------------------------------------ 소스 1: 딜바다
-def collect_dealbada(pages: int = 8, max_age_days: int = HOTDEAL_MAX_AGE_DAYS) -> tuple[list[dict], str]:
-    """딜바다 국내핫딜·이건어때·해외핫딜을 pages 페이지까지 훑고, 2주 지난 글은 버립니다.
+# ------------------------------------------------------------------ 소스 1: 핫딜 게시판 → 쇼핑몰 원문
+def parse_feed_rows(raw: str, bo_table: str, board_label: str, today: datetime, cutoff: str) -> list[dict]:
+    """목록 페이지 → 제목으로 육아·생필품 딜을 고른 행 (게시글 주소는 내부용으로만 들고 있음)."""
+    rows: list[dict] = []
+    for row in re.split(r"<tr class=", raw)[1:]:
+        m = re.search(
+            r"bo_table=" + bo_table + r"&amp;wr_id=(\d+)&page=\d+\"[^>]*>\s*"
+            r"(?:<[^>]+>\s*)*([^<]{2,200}?)\s*</a>",
+            row,
+            re.S,
+        )
+        if not m:
+            continue
+        wr_id, title = m.group(1), norm(m.group(2))
+        if not title or title.startswith("딜바다 핫딜 게시판"):
+            continue
+        date_cell = re.search(r'<td class="td_date">([^<]+)</td>', row)
+        posted = parse_day(date_cell.group(1) if date_cell else "", today)
+        if posted and posted < cutoff:
+            continue
+        keywords, tier = deal_match(title)
+        if not keywords:
+            continue
+        cate = re.search(r'class="bo_cate_link">([^<]+)<', row)
+        cmt = re.search(r'class="cnt_cmt">(\d+)</span>', row)
+        rows.append(
+            {
+                "wr_id": wr_id,
+                "title": title,
+                "keywords": keywords,
+                "tier": tier,
+                "posted": posted,
+                "board": norm(cate.group(1)) if cate else board_label,
+                "comments": int(cmt.group(1)) if cmt else 0,
+                "post_url": f"{FEED_POST}?bo_table={bo_table}&wr_id={wr_id}",
+            }
+        )
+    return rows
 
-    게시판이 한산한 날에는 목록이 오래된 글로 이어지므로, 한 페이지가 통째로
-    기간 밖이면 그 게시판은 거기서 멈춥니다(불필요한 요청을 줄입니다).
+
+def feed_item(row: dict, mall_url: str, mall: str) -> dict:
+    """목록 행 + 확인된 쇼핑몰 원문 주소 → 게시할 핫딜 항목."""
+    tier = row["tier"]
+    board = row["board"]
+    return {
+        "id": f"hot-feed-{row['wr_id']}",
+        "category": deal_category(tier),
+        "tier": tier,
+        "sub": "육아" if tier == "baby" else "생필품",
+        "title": row["title"],
+        "summary": "",
+        "price": extract_price(row["title"]),
+        "source": mall,            # 화면에는 게시판이 아니라 실제 쇼핑몰 이름을 표시합니다
+        "mall": mall,
+        "source_key": DEAL_FEED_KEY,
+        "url": mall_url,           # 게시글 주소가 아니라 쇼핑몰 원문 주소
+        "board": "" if board == "기타" else board,
+        "posted": row["posted"],
+        "comments": row["comments"],
+        "matched": row["keywords"][:3],
+        "tags": extract_tags(row["title"]),
+        "_thumb_page": row["post_url"],  # 썸네일(상품 사진)만 여기서 받고 주소는 저장하지 않습니다
+    }
+
+
+def resolve_feed_rows(rows: list[dict], quiet: bool = False) -> tuple[list[dict], dict]:
+    """게시글 상세에서 쇼핑몰 원문 주소를 확인해 항목을 만듭니다.
+
+    원문 주소를 확인하지 못한 글(이미지·본문만 있고 관련링크가 없는 글)은 게시하지 않습니다.
+    링크프라이스 같은 외부 제휴 리다이렉트는 목적지 주소만 꺼내고, 타인 제휴 파라미터는 지웁니다.
     """
+
+    def one(row: dict) -> tuple[dict, str, str]:
+        try:
+            raw = http_get(row["post_url"])
+        except Exception as err:
+            return row, "", f"{type(err).__name__}: {err}"
+        url, mall = post_mall_link(raw)
+        return row, (url if mall else ""), ("" if url else "쇼핑몰 원문 링크 없음")
+
     items: list[dict] = []
+    no_link: list[dict] = []
+    errors = 0
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for row, url, note in pool.map(one, rows):
+            if url:
+                items.append(feed_item(row, url, mall_label(url)))
+            elif note.startswith("쇼핑몰"):
+                no_link.append({"title": row["title"], "reason": note})
+            else:
+                errors += 1
+                no_link.append({"title": row["title"], "reason": note})
+    info = {"rows": len(rows), "kept": len(items), "no_link": len(no_link), "errors": errors, "skipped": no_link[:10]}
+    if not quiet and no_link:
+        for d in no_link[:5]:
+            print(f"    · 제외: {d['title'][:40]} — {d['reason']}")
+    return items, info
+
+
+def scan_feed_board(bo_table: str, board_label: str, pages: int, today: datetime, cutoff: str) -> tuple[list[dict], int]:
+    """게시판 한 곳의 목록을 pages 페이지까지 훑습니다 (게시판끼리 병렬, 한 게시판 안에서는 차례대로)."""
+    rows: list[dict] = []
+    scanned = 0
+    for page in range(1, pages + 1):
+        url = f"{FEED_POST}?bo_table={bo_table}&page={page}"
+        try:
+            raw = http_get(url)
+        except Exception:
+            if page == 1 and bo_table == "deal_domestic":
+                raise
+            break
+        if "bo_table=" + bo_table not in raw:
+            break
+        scanned += 1
+        page_newest = ""
+        for row in parse_feed_rows(raw, bo_table, board_label, today, cutoff):
+            if row["posted"] and row["posted"] > page_newest:
+                page_newest = row["posted"]
+            rows.append(row)
+        if page_newest and page_newest < cutoff:
+            break  # 이 페이지가 전부 기간 밖 → 다음 게시판으로
+        time.sleep(0.4)  # 과도한 연속 요청 방지
+    return rows, scanned
+
+
+def collect_deal_feed(pages: int = 12, max_age_days: int = HOTDEAL_MAX_AGE_DAYS) -> tuple[list[dict], str]:
+    """핫딜 게시판(국내핫딜·이건어때·해외핫딜)에서 육아·생필품 딜을 찾아 쇼핑몰 원문 링크로 바꿉니다.
+
+    게시판 한 곳이 막히면 그 게시판만 비고 나머지는 계속합니다.
+    한 페이지가 통째로 기간 밖이면 그 게시판은 거기서 멈춥니다(불필요한 요청을 줄입니다).
+    """
     today = now_kst()
     cutoff = (today - timedelta(days=max_age_days)).strftime("%Y-%m-%d")
     boards = (
@@ -703,167 +915,30 @@ def collect_dealbada(pages: int = 8, max_age_days: int = HOTDEAL_MAX_AGE_DAYS) -
         ("deal_domestic_minor", "이건어때"),
         ("deal_oversea", "해외핫딜"),
     )
+    rows: list[dict] = []
     scanned = 0
-    for bo_table, board_label in boards:
-        for page in range(1, pages + 1):
-            url = f"https://www.dealbada.com/bbs/board.php?bo_table={bo_table}&page={page}"
+    with ThreadPoolExecutor(max_workers=len(boards)) as pool:
+        futures = {
+            pool.submit(scan_feed_board, bo_table, label, pages, today, cutoff): bo_table
+            for bo_table, label in boards
+        }
+        for future, bo_table in futures.items():
             try:
-                raw = http_get(url)
+                board_rows, n = future.result()
             except Exception:
-                if page == 1 and bo_table == "deal_domestic":
+                if bo_table == "deal_domestic":
                     raise
-                break
-            if "bo_table=" + bo_table not in raw:
-                break
-            scanned += 1
-            page_newest = ""
-            page_kept = 0
-            for row in re.split(r"<tr class=", raw)[1:]:
-                m = re.search(
-                    r"bo_table=" + bo_table + r"&amp;wr_id=(\d+)&page=\d+\"[^>]*>\s*"
-                    r"(?:<[^>]+>\s*)*([^<]{2,200}?)\s*</a>",
-                    row,
-                    re.S,
-                )
-                if not m:
-                    continue
-                wr_id, title = m.group(1), norm(m.group(2))
-                if not title or title.startswith("딜바다 핫딜 게시판"):
-                    continue
-                date_cell = re.search(r'<td class="td_date">([^<]+)</td>', row)
-                posted = parse_day(date_cell.group(1) if date_cell else "", today)
-                if posted and posted > page_newest:
-                    page_newest = posted
-                if posted and posted < cutoff:
-                    continue
-                keywords, tier = deal_match(title)
-                if not keywords:
-                    continue
-                page_kept += 1
-                cate = re.search(r'class="bo_cate_link">([^<]+)<', row)
-                cmt = re.search(r'class="cnt_cmt">(\d+)</span>', row)
-                items.append(
-                    {
-                        "id": f"hot-dealbada-{wr_id}",
-                        "category": deal_category(tier),
-                        "tier": tier,
-                        "sub": "육아" if tier == "baby" else "생필품",
-                        "title": title,
-                        "summary": "",
-                        "price": extract_price(title),
-                        "source": "딜바다",
-                        "source_key": "dealbada",
-                        "url": f"https://www.dealbada.com/bbs/board.php?bo_table={bo_table}&wr_id={wr_id}",
-                        "board": norm(cate.group(1)) if cate else board_label,
-                        "posted": posted,
-                        "comments": int(cmt.group(1)) if cmt else 0,
-                        "matched": keywords[:3],
-                        "tags": extract_tags(title),
-                    }
-                )
-            if page_newest and page_newest < cutoff:
-                break  # 이 페이지가 전부 기간 밖 → 다음 게시판으로
-            time.sleep(0.4)  # 과도한 연속 요청 방지
-    return items, f"국내·이건어때·해외핫딜 {scanned}페이지(최근 {max_age_days}일)"
-
-
-# ------------------------------------------------------------------ 소스 2: 클리앙
-def collect_clien(pages: int = 10, max_age_days: int = HOTDEAL_MAX_AGE_DAYS) -> tuple[list[dict], str]:
-    items: list[dict] = []
-    today = now_kst()
-    cutoff = (today - timedelta(days=max_age_days)).strftime("%Y-%m-%d")
-    scanned = 0
-    for page in range(0, pages):
-        url = "https://www.clien.net/service/board/jirum" + (f"?&po={page}" if page else "")
-        raw = http_get(url)
-        if 'class="list_item' not in raw:
-            raise ValueError("차단되었거나 목록 구조가 바뀜")
-        scanned += 1
-        page_newest = ""
-        for block in re.split(r'<div class="list_item', raw)[1:]:
-            # 제목은 <span class="list_subject" title="...">, 링크는 그 안의 <a href="/service/board/jirum/{id}">
-            subj = re.search(r'<span class="list_subject"[^>]*title="([^"]*)"', block)
-            link = re.search(r'<a href="(/service/board/jirum/(\d+)[^"]*)"', block)
-            if not subj or not link:
                 continue
-            title = norm(subj.group(1))
-            ts = re.search(r'<span class="timestamp">([^<]+)</span>', block)
-            posted = parse_day(ts.group(1) if ts else "", today)
-            if posted and posted > page_newest:
-                page_newest = posted
-            if posted and posted < cutoff:
-                continue
-            keywords, tier = deal_match(title)
-            if not keywords:
-                continue
-            hit = re.search(r'<span class="hit">([^<]+)</span>', block)
-            items.append(
-                {
-                    "id": f"hot-clien-{link.group(2)}",
-                    "category": deal_category(tier),
-                    "tier": tier,
-                    "sub": "육아" if tier == "baby" else "생필품",
-                    "title": title,
-                    "summary": "",
-                    "price": extract_price(title),
-                    "source": "클리앙",
-                    "source_key": "clien",
-                    "url": "https://www.clien.net" + htmllib.unescape(link.group(1)).split("?")[0],
-                    "board": "알뜰구매",
-                    "posted": posted,
-                    "comments": 0,
-                    "matched": keywords[:3],
-                    "tags": extract_tags(title),
-                    "views": norm(hit.group(1)) if hit else "",
-                }
-            )
-        if page_newest and page_newest < cutoff:
-            break
-        time.sleep(0.4)
-    return items, f"{scanned}페이지(최근 {max_age_days}일)"
-
-
-# ------------------------------------------------------------------ 소스 3: 뽐뿌 RSS
-def collect_ppomppu() -> tuple[list[dict], str]:
-    raw = http_get("https://www.ppomppu.co.kr/rss.php?id=ppomppu")
-    if not raw.strip():
-        raise ValueError("빈 응답(서버가 RSS 본문을 주지 않음)")
-    root = ET.fromstring(raw)
-    items: list[dict] = []
-    today = now_kst()
-    cutoff = (today - timedelta(days=HOTDEAL_MAX_AGE_DAYS)).strftime("%Y-%m-%d")
-    for node in root.findall(".//item"):
-        title = norm(node.findtext("title") or "")
-        link = (node.findtext("link") or "").strip()
-        posted = parse_day((node.findtext("pubDate") or "").strip(), today)
-        if not title or not link:
-            continue
-        if posted and posted < cutoff:
-            continue
-        keywords, tier = deal_match(title)
-        if not keywords:
-            continue
-        no = re.search(r"no=(\d+)", link)
-        items.append(
-            {
-                "id": f"hot-ppomppu-{no.group(1) if no else abs(hash(link))}",
-                "category": deal_category(tier),
-                "tier": tier,
-                "sub": "육아" if tier == "baby" else "생필품",
-                "title": title,
-                "summary": "",
-                "price": extract_price(title),
-                "source": "뽐뿌",
-                "source_key": "ppomppu",
-                "url": link.replace("http://", "https://", 1),
-                "board": "뽐뿌게시판",
-                "posted": posted,
-                "comments": 0,
-                "matched": keywords[:3],
-                "tags": extract_tags(title),
-            }
-        )
-    return items, "RSS"
+            rows.extend(board_rows)
+            scanned += n
+    if not rows:
+        return [], f"국내·이건어때·해외핫딜 {scanned}페이지(최근 {max_age_days}일)"
+    items, info = resolve_feed_rows(rows)
+    note = (
+        f"국내·이건어때·해외핫딜 {scanned}페이지(최근 {max_age_days}일) · "
+        f"쇼핑몰 원문 {info['kept']}건 · 원문 링크 없어 제외 {info['no_link']}건"
+    )
+    return items, note
 
 
 # ------------------------------------------------------------------ 소스 4·5: 아이사랑 게시판
@@ -1493,13 +1568,215 @@ def is_forbidden_affiliate(url: str) -> bool:
 
 
 def sanitize_url(url: str) -> str:
-    """게시해도 되는 주소만 남깁니다. 제휴·추천인 주소는 빈 값으로 버립니다."""
+    """게시해도 되는 주소만 남깁니다. 제휴·추천인·커뮤니티 주소는 빈 값으로 버립니다."""
     u = (url or "").strip()
     if not u or not u.startswith(("http://", "https://")):
+        return ""
+    if is_blocked_publish_domain(u):
         return ""
     if is_forbidden_affiliate(u):
         return ""
     return u
+
+
+# ------------------------------------------------------------------ 쇼핑몰 원문 링크 추출
+def url_host(url: str) -> str:
+    try:
+        return (urllib.parse.urlsplit(url).hostname or "").lower()
+    except ValueError:
+        return ""
+
+
+def mall_label(url: str) -> str:
+    """쇼핑몰 원문 주소 → 화면에 표시할 몰 이름 (모르는 브랜드몰은 '공식몰')."""
+    host = url_host(url)
+    for part, label in MALL_RULES:
+        if part in host:
+            return label
+    return SELF_MALL_LABEL
+
+
+def is_blocked_publish_domain(url: str) -> bool:
+    """게시하면 안 되는 주소인지 (커뮤니티 게시판·제휴 리다이렉트 호스트)."""
+    host = url_host(url)
+    return bool(host) and any(d in host for d in BLOCKED_PUBLISH_DOMAINS)
+
+
+def strip_tracking(url: str) -> str:
+    """원문 주소에서 추적·제휴 파라미터를 지우고 상품을 여는 데 필요한 값만 남깁니다."""
+    parts = urllib.parse.urlsplit(url)
+    host = (parts.hostname or "").lower()
+    extra = tuple(
+        p for domain, params in TRACKING_PARAMS_EXTRA.items() if domain in host for p in params
+    )
+    keep: list[tuple[str, str]] = []
+    seen: set[str] = set()
+    for key, value in urllib.parse.parse_qsl(parts.query, keep_blank_values=True):
+        low = key.lower()
+        if low in TRACKING_PARAMS or low in extra or low.startswith(("utm_", "aff_", "n_")):
+            continue
+        if low in seen:  # 같은 파라미터가 두 번 붙은 주소는 하나만 남깁니다
+            continue
+        seen.add(low)
+        keep.append((key, value))
+    query = urllib.parse.urlencode(keep)
+    netloc = parts.netloc
+    return urllib.parse.urlunsplit((parts.scheme or "https", netloc, parts.path, query, ""))
+
+
+def http_location(url: str, timeout: int = 12) -> tuple[int, str, str]:
+    """리다이렉트를 따라가지 않고 (상태코드, Location, 본문앞부분) 을 돌려봅니다."""
+
+    class NoRedirect(urllib.request.HTTPRedirectHandler):
+        def redirect_request(self, req, fp, code, msg, headers, newurl):  # noqa: D401
+            return None
+
+    opener = urllib.request.build_opener(
+        urllib.request.HTTPSHandler(context=ssl.create_default_context()),
+        NoRedirect,
+    )
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": UA,
+            "Accept": "text/html,application/xhtml+xml,*/*;q=0.8",
+            "Accept-Language": "ko-KR,ko;q=0.9",
+            "Accept-Encoding": "identity",
+            **({"Referer": FEED_POST} if "dealbada.com" in url else {}),
+        },
+    )
+    try:
+        with opener.open(req, timeout=timeout) as resp:
+            return resp.status, resp.headers.get("Location", "") or "", resp.read(4000).decode("utf-8", "replace")
+    except urllib.error.HTTPError as err:
+        body = ""
+        try:
+            body = err.read(4000).decode("utf-8", "replace")
+        except Exception:
+            pass
+        return err.code, err.headers.get("Location", "") or "", body
+    except Exception:
+        return 0, "", ""
+
+
+def redirect_target(location: str) -> str:
+    """제휴 리다이렉트 주소의 Location 에서 실제 목적지(tu 파라미터)를 꺼냅니다."""
+    loc = htmllib.unescape(location or "").strip()
+    if not loc:
+        return ""
+    if loc.startswith("//"):
+        loc = "https:" + loc
+    query = urllib.parse.urlsplit(loc).query
+    tu = urllib.parse.parse_qs(query).get("tu", [""])[0]
+    if tu:
+        return urllib.parse.unquote(tu).strip()
+    if is_forbidden_affiliate(loc) or is_blocked_publish_domain(loc):
+        return ""
+    return loc
+
+
+def resolve_short(url: str) -> str:
+    """짧은 주소·광고 클릭 주소의 첫 리다이렉트 목적지를 돌려줍니다 (모르면 '').
+
+    네이버 단축 링크는 앱 연결 페이지(app-bridge?dst=…)로 보내므로 그 안의 주소를 꺼냅니다.
+    한 단계만 따라가고 나서 다시 판단합니다 (사이트가 쿠키를 심으려고 여러 번 도는 경우가 있음).
+    """
+    code, location, body = http_location(url)
+    if not (300 <= code < 400) or not location:
+        return ""
+    nxt = urllib.parse.urljoin(url, location)
+    dst = urllib.parse.parse_qs(urllib.parse.urlsplit(nxt).query).get("dst", [""])[0]
+    if dst:
+        text = urllib.parse.unquote(dst)
+        m = re.search(r"[?&]url=([^&]+)", text)
+        if m:
+            return urllib.parse.unquote(m.group(1)).strip()
+        return text.strip() if text.startswith(("http://", "https://")) else ""
+    return nxt
+
+
+def embedded_target(url: str) -> str:
+    """제휴 리다이렉트 주소 안에 들어 있는 실제 쇼핑몰 주소를 꺼냅니다."""
+    hits = [m.start() for m in re.finditer(r"https?://", url)]
+    if len(hits) < 2:
+        return ""
+    return url[hits[-1]:]
+
+
+def normalize_mall_url(url: str, depth: int = 0) -> tuple[str, str]:
+    """게시글이 가리키는 주소 → (게시할 쇼핑몰 원문 주소, 몰 이름). 못 쓰는 주소는 ('', '')."""
+    u = htmllib.unescape((url or "").strip())
+    if u.startswith("//"):
+        u = "https:" + u
+    if not u.startswith(("http://", "https://")):
+        return "", ""
+    host = url_host(u)
+    if not host:
+        return "", ""
+    if depth < 2:
+        # 제휴 리다이렉트가 주소를 품고 있으면 그 주소로 바꿔서 다시 판단합니다
+        if "linkprice.com" in host:
+            tu = urllib.parse.parse_qs(urllib.parse.urlsplit(u).query).get("tu", [""])[0]
+            return normalize_mall_url(urllib.parse.unquote(tu), depth + 1) if tu else ("", "")
+        if any(h in host for h in EMBEDDED_LINK_HOSTS):
+            inner = embedded_target(u)
+            if inner:
+                return normalize_mall_url(inner, depth + 1)
+            return "", ""
+        # 짧은 주소는 목적지를 한 번만 확인해 쇼핑몰 주소로 바꿉니다
+        if any(host == h or host.endswith("." + h) for h in UNWRAP_HOSTS):
+            target = resolve_short(u)
+            if not target:
+                return "", ""
+            return normalize_mall_url(target, depth + 1)
+    clean = strip_tracking(u)
+    if is_blocked_publish_domain(clean) or is_forbidden_affiliate(clean):
+        return "", ""
+    if "%" in clean or "…" in clean:  # 잘린 주소·이중 인코딩은 그대로 쓰지 않습니다
+        return "", ""
+    return clean, mall_label(clean)
+
+
+def post_related_links(raw: str, limit: int = 2) -> list[str]:
+    """게시글 상세의 '관련링크' 중 첫 limit 개 (글쓴이가 적은 목적지 링크).
+
+    표시 문구(<strong>)는 긴 주소를 '…'로 잘라 놓기 때문에 쓰지 않고,
+    링크 주소(link.php)를 씨서 실제 목적지를 확인합니다.
+    """
+    out: list[str] = []
+    i = raw.find('id="bo_v_link"')
+    if i < 0:
+        return out
+    seg = raw[i:i + 12000]
+    for li in re.split(r"<li>", seg)[1:]:
+        m = re.search(r'<a href="([^"]+)"', li)
+        if not m:
+            continue
+        href = htmllib.unescape(m.group(1)).strip()
+        if href.startswith("//"):
+            href = "https:" + href
+        if href.startswith(("http://", "https://")) and href not in out:
+            out.append(href)
+        if len(out) >= limit:
+            break
+    return out
+
+
+def post_mall_link(raw: str) -> tuple[str, str]:
+    """게시글 상세 → (쇼핑몰 원문 주소, 몰 이름). 확인이 안 되면 ('', '')."""
+    for link in post_related_links(raw):
+        code, location, body = http_location(link)
+        target = redirect_target(location)
+        if not target and body:
+            m = re.search(r"[?&]tu=([^&\"']+)", body)
+            if m:
+                target = urllib.parse.unquote(m.group(1))
+        if not target:
+            continue
+        url, mall = normalize_mall_url(target)
+        if url:
+            return url, mall
+    return "", ""
 
 
 def load_coupang_links() -> tuple[dict[str, dict], str]:
@@ -1658,9 +1935,7 @@ def run(args) -> int:
     all_items: list[dict] = []
 
     jobs = [
-        ("dealbada", "딜바다 국내·이건어때·해외핫딜", lambda: collect_dealbada(args.dealbada_pages)),
-        ("clien", "클리앙 알뜰구매", lambda: collect_clien(args.clien_pages)),
-        ("ppomppu", "뽐뿌 RSS", collect_ppomppu),
+        (DEAL_FEED_KEY, "핫딜 게시판(쇼핑몰 원문 링크)", lambda: collect_deal_feed(args.feed_pages)),
         ("childcare", "아이사랑 지자체 출산지원금", collect_local_benefits),
         ("childcare_news", "아이사랑 정책뉴스", collect_policy_news),
         ("childcare_event", "아이사랑 이벤트", collect_childcare_events),
@@ -1732,6 +2007,19 @@ def run(args) -> int:
         if not (is_hotdeal(it) and it.get("posted") and it["posted"] < cutoff)
     ]
     all_items = dedupe(all_items)
+    # 같은 상품을 두 번 올린 글은 첫번째(최신)만 남깁니다 — 쇼핑몰 원문 주소가 같은 딜
+    seen_url: set[str] = set()
+    deduped: list[dict] = []
+    for it in all_items:
+        u = str(it.get("url") or "")
+        if is_hotdeal(it) and u:
+            if u in seen_url:
+                continue
+            seen_url.add(u)
+        deduped.append(it)
+    all_items = deduped
+    # 게시하면 안 되는 링크(게시판·타인 제휴)를 가진 핫딜은 내립니다
+    all_items = [it for it in all_items if not is_hotdeal(it) or is_publishable_deal(it)]
 
     # 정렬: 최신순으로 한 번 정렬한 뒤, 지원금 → 육아 핫딜 → 생필품 핫딜 → 이벤트 순서로 안정 정렬
     all_items.sort(key=lambda it: it.get("posted") or "", reverse=True)
@@ -1754,7 +2042,7 @@ def run(args) -> int:
             it["apply_url"] = sanitize_url(it["apply_url"])
 
     # ---- 핫딜 축소 방지 안전장치 ----
-    #   GitHub Actions 러너에서 딜바다가 차단되면 핫딜이 4건으로 줄고 썸네일까지 지워지는 일이 있었습니다.
+    #   GitHub Actions 러너에서 핫딜 게시판이 차단되면 핫딜이 4건으로 줄고 썸네일까지 지워지는 일이 있었습니다.
     #   collect.py 자체가 이 경우 직전 data.json 의 핫딜·이미지를 그대로 보존합니다.
     prev_payload = load_prev_payload()
     guard = apply_hotdeal_guard(all_items, sources, prev_payload)
@@ -1792,6 +2080,11 @@ def run(args) -> int:
         image_stats["thumb_limit"] = thumb_limit
         image_stats["all_files"] = count_img_files()
 
+    # 썸네일을 받으려고 들고 있던 내부용 임시 값(게시글 주소 등)은 데이터에 남기지 않습니다
+    for it in all_items:
+        for key in [k for k in list(it) if str(k).startswith("_")]:
+            it.pop(key, None)
+
     hotdeals = [i for i in all_items if is_hotdeal(i)]
     baby_deals = [i for i in hotdeals if i["category"] == "hotdeal_baby"]
     living_deals = [i for i in hotdeals if i["category"] == "hotdeal_living"]
@@ -1799,6 +2092,11 @@ def run(args) -> int:
     benefit_group_counts = {
         g: sum(1 for i in benefit_items if i.get("benefit_group") == g) for g in BENEFIT_GROUPS
     }
+    # 몰별 건수 (화면·검증용) — 게시판 이름은 빠지고 실제 쇼핑몰 이름만 셉니다
+    mall_counts: dict[str, int] = {}
+    for i in hotdeals:
+        name = str(i.get("source") or "기타")
+        mall_counts[name] = mall_counts.get(name, 0) + 1
     counts = {
         "total": len(all_items),
         "benefit": sum(1 for i in all_items if i["category"] == "benefit"),
@@ -1808,6 +2106,7 @@ def run(args) -> int:
         "hotdeal_coupang": sum(1 for i in hotdeals if i.get("coupang_partner_url")),
         "hotdeal_image": sum(1 for i in hotdeals if i.get("image")),
         "hotdeal_preserved": sum(1 for i in hotdeals if i.get("preserved")),
+        "hotdeal_malls": dict(sorted(mall_counts.items(), key=lambda kv: -kv[1])),
         "event": sum(1 for i in all_items if i["category"] == "event"),
         "benefit_groups": benefit_group_counts,
         "place": len(places),
@@ -1909,8 +2208,7 @@ def main() -> int:
     p.add_argument("--out", default=None, help="data.json 경로 변경")
     p.add_argument("--no-html", action="store_true", help="index.html 내장 데이터는 건드리지 않음")
     p.add_argument("--check-benefits", action="store_true", help="지원금 출처 URL 접속 확인")
-    p.add_argument("--dealbada-pages", type=int, default=12)
-    p.add_argument("--clien-pages", type=int, default=10)
+    p.add_argument("--feed-pages", type=int, default=12, help="핫딜 게시판 게시판당 확인할 페이지 수")
     p.add_argument("--no-images", action="store_true", help="핫딜 썸네일 수집을 건너뜀")
     p.add_argument("--quiet", action="store_true")
     args = p.parse_args()
