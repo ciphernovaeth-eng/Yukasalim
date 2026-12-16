@@ -20,7 +20,9 @@
   4) 아이와 갈만한 곳 data/places_seed.json (공식 안내로 확인한 장소만 수기 등록)
   5) 핫딜 썸네일      게시글 본문의 상품 사진 → img/{id}.jpg (미니앱은 외부 이미지를 못 읽음)
   6) 골드박스 딜      data/goldbox_manual.json (봇 차단으로 자동 수집 불가 — 사람이 확인한 카드만 수기 등록)
-  7) 쿠팡 파트너스    data/coupang_links.json (지훈님 계정 lptag=AF6033415 로 발급한 링크만 딜 id 에 매칭)
+  7) 쿠팡 파트너스    data/coupang_links.json (지훈님 계정 lptag=AF6033415·AF8716228 로 발급한 링크만 딜 id 에 매칭)
+  8) 쿠팡 자동 변환   파트너스 Open API(환경변수 COUPANG_ACCESS_KEY·COUPANG_SECRET_KEY) 로 쿠팡 상품 주소를
+                     우리 딥링크(link.coupang.com/a/…)로 바꿔 캐시에 저장 (키가 없으면 캐시만 사용)
 
 설계 원칙
   · 사이트 한 곳이 막히면 그 소스만 실패로 기록하고 나머지는 계속 수집합니다.
@@ -37,8 +39,11 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
+import hmac
 import html as htmllib
 import json
+import os
 import re
 import ssl
 import sys
@@ -62,12 +67,31 @@ BABY_PICKS = BASE_DIR / "data" / "baby_picks.json"          # 육아 꿀템·할
 # ---- 쿠팡 파트너스 링크 규칙 ----
 #   우리 계정(lptag=AF6033415)으로 발급한 주소만 게시합니다. 간편 링크(link.coupang.com/a/xxx)는
 #   주소만으로 소유자를 알 수 없으므로, data/coupang_links.json 에 등록된 발급 링크와 대조해 씁니다.
-COUPANG_PARTNER_ID = "AF6033415"
+COUPANG_PARTNER_ID = "AF6033415"       # 파트너스 웹에서 발급해 온 링크의 계정 lptag
+COUPANG_API_PARTNER_ID = "AF8716228"   # Partner Open API(딥링크 자동 변환) 계정 lptag
+# 둘 다 지훈님 본인 계정입니다 — 발급 경로가 달라 lptag 가 다를 뿐이라 검증 규칙에서 모두 허용합니다.
+COUPANG_PARTNER_IDS = (COUPANG_PARTNER_ID, COUPANG_API_PARTNER_ID)
 COUPANG_DISCLOSURE = (
     "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
 )
 COUPANG_SHORT_RE = re.compile(r"^https://link\.coupang\.com/a/[A-Za-z0-9]+$")
-COUPANG_FULL_RE = re.compile(r"^https://(?:www\.)?coupang\.com/[^\s]*[?&]lptag=AF6033415(?:&[^\s]*)?$")
+COUPANG_FULL_RE = re.compile(
+    r"^https://(?:www\.)?coupang\.com/[^\s]*[?&]lptag=(?:" + "|".join(COUPANG_PARTNER_IDS) + r")(?:&[^\s]*)?$"
+)
+# 쿠팡 상품 페이지 호스트 (Open API 딥링크 변환 대상)
+COUPANG_PRODUCT_HOSTS = ("www.coupang.com", "coupang.com", "m.coupang.com")
+# ---- 쿠팡 파트너스 Open API 자동 딥링크 변환 ----
+#   · 키는 환경변수 COUPANG_ACCESS_KEY / COUPANG_SECRET_KEY 로만 읽습니다.
+#     값은 코드·데이터·로그·화면 어디에도 남기지 않습니다. 키가 없으면 이 단계를 조용히 건너뜁니다.
+#   · 성공한 링크는 data/coupang_links.json 캐시에 남겨 다음 실행부터 API를 다시 부르지 않습니다.
+#   · 쿠팡 정책상 거부된 상품(기저귀 등)은 rejected_api 에 날짜와 함께 남기고
+#     COUPANG_REJECT_RETRY_DAYS 동안은 다시 묻지 않은 채 원문 주소로 게시합니다.
+COUPANG_API_HOST = "https://api-gateway.coupang.com"
+COUPANG_DEEPLINK_PATH = "/v2/providers/affiliate_open_api/apis/openapi/v1/deeplink"
+COUPANG_API_BATCH = 10        # 한 번에 묻는 상품 수 (API Gateway rate limit 배려)
+COUPANG_API_PAUSE = 0.5       # 묶음 사이 대기(초)
+COUPANG_API_TIMEOUT = 20
+COUPANG_REJECT_RETRY_DAYS = 7 # API가 거부한 상품을 다시 시도하기까지
 FORBIDDEN_AFFILIATE_SIGNS = ("linkprice", "partners.coupang.com", "coupangpartners", "utm_source=affiliate")
 
 # ---- 핫딜 출처 → 쇼핑몰 원문 링크 ----
@@ -1547,7 +1571,7 @@ def period_label(start: str, end: str) -> str:
 
 
 def is_our_coupang_link(url: str) -> bool:
-    """우리 계정으로 발급한 쿠팡 파트너스 링크 형식인지 (간편 링크 또는 lptag=AF6033415 URL)."""
+    """우리 계정으로 발급한 쿠팡 파트너스 링크 형식인지 (간편 링크 또는 lptag=AF6033415·AF8716228 URL)."""
     u = (url or "").strip()
     if not u:
         return False
@@ -1562,7 +1586,7 @@ def is_forbidden_affiliate(url: str) -> bool:
     if any(sign in low for sign in FORBIDDEN_AFFILIATE_SIGNS):
         return True
     m = re.search(r"[?&]lptag=([A-Za-z0-9]+)", low)
-    if m and m.group(1).upper() != COUPANG_PARTNER_ID:
+    if m and m.group(1).upper() not in COUPANG_PARTNER_IDS:
         return True  # 다른 사람의 쿠팡 파트너스 lptag
     return False
 
@@ -1800,6 +1824,265 @@ def load_coupang_links() -> tuple[dict[str, dict], str]:
     return out, note
 
 
+def load_coupang_cache() -> dict:
+    """data/coupang_links.json 전체 (links · rejected_api 등을 그대로). 없거나 깨지면 빈 틀."""
+    try:
+        raw = json.loads(COUPANG_LINKS.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {"links": [], "rejected_api": []}
+    except (json.JSONDecodeError, OSError):
+        return {"links": [], "rejected_api": []}
+    if not isinstance(raw, dict):
+        return {"links": [], "rejected_api": []}
+    if not isinstance(raw.get("links"), list):
+        raw["links"] = []
+    if not isinstance(raw.get("rejected_api"), list):
+        raw["rejected_api"] = []
+    return raw
+
+
+def save_coupang_cache(cache: dict) -> None:
+    """data/coupang_links.json 을 원자적으로 저장 (임시 파일 → 교체)."""
+    tmp = COUPANG_LINKS.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
+    tmp.replace(COUPANG_LINKS)
+
+
+def coupang_api_keys() -> tuple[str, str]:
+    """Open API 키를 환경변수에서만 읽습니다. 값은 어떤 경우에도 출력하지 않습니다."""
+    access = (os.environ.get("COUPANG_ACCESS_KEY") or "").strip()
+    secret = (os.environ.get("COUPANG_SECRET_KEY") or "").strip()
+    return access, secret
+
+
+def coupang_authorization(access_key: str, secret_key: str, method: str, path: str, query: str = "") -> str:
+    """쿠팡 파트너스 Open API 서명 헤더 (HMAC-SHA256 · GMT 기준 YYMMDDTHHMMSSZ)."""
+    signed_date = datetime.now(timezone.utc).strftime("%y%m%dT%H%M%SZ")
+    message = signed_date + method + path + query
+    signature = hmac.new(secret_key.encode("utf-8"), message.encode("utf-8"), hashlib.sha256).hexdigest()
+    return (
+        f"CEA algorithm=HmacSHA256, access-key={access_key}, "
+        f"signed-date={signed_date}, signature={signature}"
+    )
+
+
+def coupang_deeplink_batch(urls: list[str], access_key: str, secret_key: str) -> dict[str, str]:
+    """상품 주소 묶음 → {원문 주소: https://link.coupang.com/a/…}.
+
+    쿠팡이 거부한 주소는 shortenUrl 없이 돌아오므로 결과에서 빠집니다.
+    묶음 응답 자체가 실패(rCode≠0)하면 ValueError — 부르는 쪽이 낱개 재시도로 넘어갑니다.
+    """
+    payload = json.dumps({"coupangUrls": list(urls)}, ensure_ascii=False).encode("utf-8")
+    req = urllib.request.Request(COUPANG_API_HOST + COUPANG_DEEPLINK_PATH, data=payload, method="POST")
+    req.add_header("Authorization", coupang_authorization(access_key, secret_key, "POST", COUPANG_DEEPLINK_PATH))
+    req.add_header("Content-Type", "application/json")
+    req.add_header("Accept", "application/json")
+    req.add_header("User-Agent", UA)
+    with urllib.request.urlopen(req, timeout=COUPANG_API_TIMEOUT, context=ssl.create_default_context()) as resp:
+        raw = resp.read(1_000_000).decode("utf-8", "replace")
+    try:
+        body = json.loads(raw)
+    except json.JSONDecodeError:
+        raise ValueError("응답을 해석하지 못함")
+    code = str(body.get("rCode") or "")
+    if code != "0":
+        raise ValueError(f"rCode {code} · {str(body.get('rMessage') or '')[:60]}")
+    out: dict[str, str] = {}
+    for row in body.get("data") or []:
+        original = str(row.get("originalUrl") or "").strip()
+        short = str(row.get("shortenUrl") or "").strip()
+        if original and short and COUPANG_SHORT_RE.match(short) and not is_forbidden_affiliate(short):
+            out[original] = short
+    return out
+
+
+def coupang_convert_chunk(chunk: list[str], access_key: str, secret_key: str) -> tuple[dict[str, str], dict[str, str], str]:
+    """주소 묶음 하나 변환 → ({원문: 단축}, {원문: 거부 사유}, 오류 메시지).
+
+    묶음에 거부 상품만 있으면 API 가 묶음 전체를 rCode≠0 으로 돌려주므로,
+    그때는 낱개로 나눠 어느 주소가 거부된 것인지 가립니다(네트워크·인증 오류와 구분).
+    """
+    out: dict[str, str] = {}
+    rejected: dict[str, str] = {}
+    try:
+        out = coupang_deeplink_batch(chunk, access_key, secret_key)
+    except ValueError as err:
+        if len(chunk) == 1:
+            return {}, {chunk[0]: str(err)[:60]}, ""
+        for one in chunk:
+            try:
+                out.update(coupang_deeplink_batch([one], access_key, secret_key))
+            except ValueError as one_err:
+                rejected[one] = str(one_err)[:60]
+            except Exception as one_err:  # 네트워크·인증 오류 — 거부로 기록하지 않음
+                return out, rejected, f"{type(one_err).__name__}: {str(one_err)[:70]}"
+            time.sleep(COUPANG_API_PAUSE)
+        return out, rejected, ""
+    except Exception as err:  # 네트워크·인증·서버 오류 — 이번 실행은 여기서 멈춥니다
+        return {}, {}, f"{type(err).__name__}: {str(err)[:70]}"
+    for one in chunk:
+        if one not in out:
+            rejected[one] = "변환 결과 없음"
+    return out, rejected, ""
+
+
+def recent_coupang_rejections(cache: dict, today: datetime | None = None) -> dict[str, str]:
+    """최근 COUPANG_REJECT_RETRY_DAYS 안에 API가 거부한 딜 id → 확인일."""
+    today = today or now_kst()
+    cutoff = (today - timedelta(days=COUPANG_REJECT_RETRY_DAYS)).strftime("%Y-%m-%d")
+    out: dict[str, str] = {}
+    for row in cache.get("rejected_api") or []:
+        iid = str(row.get("deal_id") or "")
+        when = str(row.get("checked_at") or "")[:10]
+        if iid and when >= cutoff:
+            out[iid] = when
+    return out
+
+
+def coupang_api_targets(items: list[dict], registry: dict[str, dict], rejected: dict[str, str]) -> list[dict]:
+    """아직 파트너스 링크가 없는 ‘쿠팡 상품 페이지’ 항목만 (중복 주소는 한 번에 처리)."""
+    out: list[dict] = []
+    seen: set[str] = set()
+    for it in items:
+        if not is_hotdeal(it) or it.get("coupang_partner_url"):
+            continue
+        iid = str(it.get("id") or "")
+        url = str(it.get("url") or "")
+        if not iid or not url or iid in registry or iid in rejected or iid in seen:
+            continue
+        if url_host(url) not in COUPANG_PRODUCT_HOSTS:
+            continue
+        if not urllib.parse.urlsplit(url).path.startswith("/vp/products/"):
+            continue  # 상품 페이지 주소만 딥링크로 바꿀 수 있습니다 (검색·기획전 주소 제외)
+        seen.add(iid)
+        out.append(it)
+    return out
+
+
+def convert_coupang_links(items: list[dict], registry: dict[str, dict], quiet: bool = False) -> dict:
+    """아직 파트너스 링크가 없는 쿠팡 상품을 Open API 딥링크로 바꿉니다.
+
+    · 키가 없으면 아무 것도 하지 않고 기존 캐시만 씁니다(오류 없음).
+    · API가 실패해도 수집은 계속합니다(그 실행만 건너뜀).
+    · 성공: 항목의 coupang_partner_url 과 registry(딜 id → 링크) · 캐시 파일을 같이 갱신합니다.
+    · 거부: 캐시의 rejected_api 에 날짜와 함께 남기고, 원문 주소는 그대로 둡니다.
+    """
+    stats = {
+        "enabled": False,
+        "requested": 0,
+        "converted": 0,
+        "rejected": 0,
+        "skipped_recent": 0,
+        "error": "",
+        "note": "",
+    }
+    access_key, secret_key = coupang_api_keys()
+    if not (access_key and secret_key):
+        stats["note"] = "API 키 없음 — data/coupang_links.json 캐시만 사용"
+        if not quiet:
+            print("[쿠팡 API] 키 없음 — 기존 발급 링크 캐시만 사용합니다")
+        return stats
+    stats["enabled"] = True
+
+    cache = load_coupang_cache()
+    rejected_recent = recent_coupang_rejections(cache)
+    stats["skipped_recent"] = len(rejected_recent)
+    targets = coupang_api_targets(items, registry, rejected_recent)
+    if not targets:
+        stats["note"] = "새로 변환할 쿠팡 상품 없음"
+        if not quiet:
+            print(f"[쿠팡 API] 새로 변환할 쿠팡 상품 없음 (이번주 거부 {len(rejected_recent)}건은 건너뜀)")
+        return stats
+    stats["requested"] = len(targets)
+
+    url_of: dict[str, list[dict]] = {}
+    for it in targets:
+        url_of.setdefault(str(it["url"]), []).append(it)
+
+    converted: dict[str, str] = {}
+    failed: dict[str, str] = {}
+    todo = list(url_of)
+    for start in range(0, len(todo), COUPANG_API_BATCH):
+        chunk = todo[start:start + COUPANG_API_BATCH]
+        got, bad, err = coupang_convert_chunk(chunk, access_key, secret_key)
+        converted.update(got)
+        failed.update(bad)
+        if err:
+            stats["error"] = err
+            break  # 이번 실행은 여기서 멈추고, 이미 받은 링크만 반영합니다
+        time.sleep(COUPANG_API_PAUSE)
+
+    # ---- 성공한 링크 반영 ----
+    today = now_kst()
+    stamp = today.strftime("%Y-%m-%d")
+    issued_at = today.isoformat(timespec="seconds")
+    new_links: list[dict] = []
+    for url, short in converted.items():
+        for it in url_of.get(url, []):
+            iid = str(it.get("id") or "")
+            it["coupang_partner_url"] = short
+            if not iid:
+                continue
+            registry[iid] = {"deal_id": iid, "coupang_partner_url": short}
+            new_links.append(
+                {
+                    "deal_id": iid,
+                    "title": str(it.get("title") or "")[:120],
+                    "coupang_partner_url": short,
+                    "coupang_url": url,
+                    "deal_price": it.get("price", ""),
+                    "source": it.get("mall") or it.get("source") or "쿠팡",
+                    "status": "issued",
+                    "issued_via": "openapi",
+                    "issued_at": issued_at,
+                }
+            )
+    stats["converted"] = len(new_links)
+    stats["rejected"] = len({str(it.get("id")) for url in failed for it in url_of.get(url, []) if it.get("id")})
+
+    # ---- 캐시 저장 (새 링크 · 거부 기록) ----
+    if new_links or failed:
+        cache = load_coupang_cache()
+        have = {str(link.get("deal_id") or "") for link in cache.get("links") or []}
+        for link in new_links:
+            if link["deal_id"] not in have:
+                cache["links"].append(link)
+                have.add(link["deal_id"])
+        rej_map = {str(row.get("deal_id") or ""): row for row in cache.get("rejected_api") or []}
+        for url, reason in failed.items():
+            for it in url_of.get(url, []):
+                iid = str(it.get("id") or "")
+                if iid:
+                    rej_map[iid] = {"deal_id": iid, "coupang_url": url, "reason": reason, "checked_at": stamp}
+        cache["rejected_api"] = [row for row in rej_map.values() if row.get("deal_id")]
+        cache["api"] = {
+            "last_run": issued_at,
+            "partner_id": COUPANG_API_PARTNER_ID,
+            "converted": len(new_links),
+            "rejected": len({row.get("coupang_url") for row in rej_map.values() if row.get("checked_at") == stamp}),
+            "error": stats["error"],
+        }
+        try:
+            save_coupang_cache(cache)
+        except OSError as err:
+            stats["error"] = stats["error"] or f"캐시 저장 실패: {err}"
+
+    if not stats["note"]:
+        notes = [f"새 링크 {stats['converted']}건"]
+        if stats["rejected"]:
+            notes.append(f"쿠팡 거부 {stats['rejected']}건(원문 주소 유지)")
+        if rejected_recent:
+            notes.append(f"최근 거부로 건너뀸 {len(rejected_recent)}건")
+        if stats["error"]:
+            notes.append("API 오류 — 다음 실행에 재시도")
+        stats["note"] = " · ".join(notes)
+    if not quiet:
+        print(
+            f"[쿠팡 API] 변환 요청 {stats['requested']}건 → 신규 {stats['converted']}건 · "
+            f"거부 {stats['rejected']}건"
+            + (f" · 오류 {stats['error']}" if stats["error"] else "")
+        )
+    return stats
 def load_goldbox_manual() -> tuple[list[dict], str]:
     """data/goldbox_manual.json → 핫딜 항목 목록. 골드박스는 봇 차단이라 사람이 확인한 카드만 넣습니다."""
     try:
@@ -2035,6 +2318,23 @@ def run(args) -> int:
     coupang_registry, coupang_note = load_coupang_links()
     coupang_attached, coupang_dropped = attach_coupang_links(all_items, coupang_registry)
 
+    # 쿠팡 상품 중 아직 파트너스 링크가 없는 것은 Open API 로 자동 변환합니다.
+    #   환경변수 COUPANG_ACCESS_KEY·COUPANG_SECRET_KEY 가 없으면 조용히 건너뜁니다(기존 캐시만 사용).
+    coupang_api = convert_coupang_links(all_items, coupang_registry, args.quiet)
+    if coupang_api["enabled"]:
+        sources.append(
+            {
+                "key": "coupang_api",
+                "label": "쿠팡 파트너스 Open API 자동 변환",
+                "ok": not coupang_api["error"],
+                "items": coupang_api["converted"],
+                "note": coupang_api["note"],
+                "ms": 0,
+            }
+        )
+    # 이번 실행에서 API로 새로 받은 링크까지 포함한 최종 계산
+    coupang_attached = sum(1 for it in all_items if is_hotdeal(it) and it.get("coupang_partner_url"))
+
     # 외부 제휴·추천인 링크는 게시하지 않습니다 (링크프라이스·타인 lptag·추천인 파라미터)
     for it in all_items:
         it["url"] = sanitize_url(it.get("url", ""))
@@ -2139,9 +2439,18 @@ def run(args) -> int:
         "partner": {
             "name": "쿠팡 파트너스",
             "partner_id": COUPANG_PARTNER_ID,
+            "partner_ids": list(COUPANG_PARTNER_IDS),
             "linked_items": coupang_attached,
             "dropped_links": coupang_dropped,
             "note": coupang_note,
+            "auto": {
+                "enabled": coupang_api["enabled"],
+                "requested": coupang_api["requested"],
+                "converted": coupang_api["converted"],
+                "rejected": coupang_api["rejected"],
+                "error": coupang_api["error"],
+                "note": coupang_api["note"],
+            },
             "disclosure": COUPANG_DISCLOSURE,
         },
         "images": image_stats,

@@ -60,10 +60,14 @@ IMG_MAX_BYTES = 5 * 1024 * 1024  # 1개당 5MB
 errors, warnings = [], []
 
 # ---- 쿠팡 파트너스 규칙 (collect.py 와 같아야 함) ----
-#   허용: data/coupang_links.json 에 등록된 ‘지훈님 계정(lptag=AF6033415)’ 발급 링크만.
+#   허용: data/coupang_links.json 에 등록된 ‘지훈님 계정’ 발급 링크만.
+#   lptag 는 발급 경로에 따라 둘입니다 — 파트너스 웹 AF6033415 · Partner Open API AF8716228.
 #   차단: 링크프라이스·타인 lptag·쿠팡 파트너스 어필리에이트·추천인 파라미터.
+COUPANG_PARTNER_IDS = ("AF6033415", "AF8716228")
 COUPANG_SHORT_RE = re.compile(r"^https://link\.coupang\.com/a/[A-Za-z0-9]+$")
-COUPANG_FULL_RE = re.compile(r"^https://(?:www\.)?coupang\.com/[^\s]*[?&]lptag=AF6033415(?:&[^\s]*)?$")
+COUPANG_FULL_RE = re.compile(
+    r"^https://(?:www\.)?coupang\.com/[^\s]*[?&]lptag=(?:" + "|".join(COUPANG_PARTNER_IDS) + r")(?:&[^\s]*)?$"
+)
 COUPANG_DISCLOSURE = "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
 AFFILIATE_BLOCK_SIGNS = ("linkprice", "partners.coupang.com", "coupangpartners", "utm_source=affiliate", "referral")
 # 게시하면 안 되는 커뮤니티 게시판 (이름·주소·CDN 모두)
@@ -128,7 +132,7 @@ def check_coupang(url: str) -> str:
         return "빈 링크"
     if COUPANG_SHORT_RE.match(u) or COUPANG_FULL_RE.match(u):
         return ""
-    return "우리 계정(lptag=AF6033415) 링크 형식이 아님"
+    return "우리 계정(lptag=AF6033415·AF8716228) 링크 형식이 아님"
 
 
 def load_coupang_registry() -> tuple[set[str], set[str]]:
@@ -630,7 +634,7 @@ def main() -> int:
         if needle in html_low or needle.lower() in data_blob.lower():
             errors.append(f"금지 패턴 발견(제휴·추천인): {needle}")
     for m in re.finditer(r"[?&]lptag=([A-Za-z0-9]+)", data_blob):
-        if m.group(1) != "AF6033415":
+        if m.group(1) not in COUPANG_PARTNER_IDS:
             errors.append(f"다른 사람의 쿠팡 파트너스 lptag 발견: {m.group(1)}")
     # html(index.html 내장 데이터 포함)에 있는 쿠팡 링크는 모두 등록된 발급 링크여야 합니다
     html_coupang = set(re.findall(r"https://link\.coupang\.com/a/[A-Za-z0-9]+", html))

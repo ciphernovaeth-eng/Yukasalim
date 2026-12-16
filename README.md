@@ -38,6 +38,7 @@ works/parenting-hub/
 | 장소 사진(로컬) | `img/places/*.jpg` | 위키미디어 공용 자유이용 사진 | 미니앱·오프라인용 10장(CC0·CC BY·CC BY-SA·KOGL만 사용). 외부 이미지가 막히는 미니앱에서 이 파일이 대신 보입니다 |
 | 핫딜 | `data/goldbox_manual.json` + `data/coupang_links.json` | 수기 등록 → 병합 | 쿠팡 골드박스 딜(가격·할인율·마감)과 그 딜의 쿠팡 파트너스 구매 링크 |
 | 육아 핫딜·꿀템 | `data/baby_picks.json` + `data/coupang_links.json` | 수기 확인 → 병합 | 기저귀·물티슈·로션·세제·아기치즈·듀플로 등 4살·2살 집 실제 소비템. 쿠팡 화면에서 확인한 **원가·할인율·판매가·확인일**과 파트너스 링크 |
+| 쿠팡 자동 변환 | 쿠팡 파트너스 Open API (`POST /v2/providers/affiliate_open_api/apis/openapi/v1/deeplink`) | HMAC-SHA256 서명 · 배치 10건 | 환경변수 `COUPANG_ACCESS_KEY`·`COUPANG_SECRET_KEY` 가 있을 때만. 아직 파트너스 링크가 없는 **쿠팡 상품 주소**(`/vp/products/…`)를 우리 딥링크(`link.coupang.com/a/…`)로 바꿔 `data/coupang_links.json` 에 캐시. 키가 없거나 API가 실패해도 수집은 계속 (→ [2번 항목](#쿠팡-파트너스-open-api-자동-변환-2026-12-16)) |
 
 **핫딜 판정 방식 (2단계 → 카테고리 2개)**
 
@@ -102,6 +103,25 @@ python3 verify.py               # 페이지·데이터 정합성 검사 (썸네�
 ```
 
 종료 코드: `0` 정상(한 소스 이상 성공) / `2` 모든 소스 실패.
+
+### 쿠팡 파트너스 Open API 자동 변환 (2026-12-16)
+
+```bash
+# 키는 금고(named secret)에서 환경변수로만 넣습니다. 코드·데이터·로그에 값을 쓰지 않습니다.
+COUPANG_ACCESS_KEY="$COUPANG_ACCESS_KEY" COUPANG_SECRET_KEY="$COUPANG_SECRET_KEY" python3 collect.py
+```
+
+- 수집이 끝난 뒤, **아직 파트너스 링크가 없는 쿠팡 상품 주소**(`coupang.com/vp/products/…`)를 모아 Open API로 10건씩 변환합니다.
+- 성공한 링크는 ① 해당 항목의 `coupang_partner_url`(구매 버튼 링크) ② `data/coupang_links.json` 의 `links` 에 함께 저장되어,
+  다음 실행부터는 API를 다시 부르지 않습니다.
+- 쿠팡 정책상 발급이 거부되는 상품(기저귀 등)은 `data/coupang_links.json` 의 `rejected_api` 에 `checked_at` 과 함께 남기고
+  7일(`COUPANG_REJECT_RETRY_DAYS`) 동안은 다시 묻지 않습니다. 그 상품은 **원문 주소(`url`)가 그대로 남아** 그 주소로 연결됩니다.
+- 키가 없으면 이 단계는 조용히 건너뜁니다(오류 없이 기존 캐시만 사용). 네트워크·인증 오류는 `partner.auto.error` 에만 기록하고 수집은 계속합니다.
+- 발급 경로가 둘이라 `lptag` 도 둘입니다 — 파트너스 웹 `AF6033415` · Open API `AF8716228`. 둘 다 지훈님 계정이고,
+  `collect.py`·`verify.py` 의 검증 규칙이 둘 다 허용하며 그 밖의 `lptag` 는 그대로 차단합니다.
+- **GitHub Actions 에서도 돌리려면** 저장소 Secrets 에 `COUPANG_ACCESS_KEY`·`COUPANG_SECRET_KEY` 를 넣고,
+  `deploy.yml` 의 수집 단계에 `env:` 로 넘기고, 커밋 단계에 `data/coupang_links.json` 을 추가해야 합니다
+  (`git add -A data.json index.html img data/coupang_links.json`).
 
 ## 3. 페이지
 

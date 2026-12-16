@@ -208,5 +208,62 @@
    "deal_id": "hot-feed-573246",
    "reason": "쿠팡 파트너스 링크 생성 거부(법적·판매자 요청 제한) — 2026-12-16 확인"
   }
- ]
+ ],
+ "rejected_api": [
+  {
+   "deal_id": "baby-diaper-pampers-angelbreeze-5",
+   "coupang_url": "https://www.coupang.com/vp/products/9731959011?itemId=29122548471&vendorItemId=96046815422",
+   "reason": "rCode 400 · url convert failed",
+   "checked_at": "2026-12-16"
+  },
+  {
+   "deal_id": "baby-diaper-huggies-crinbebe-3",
+   "coupang_url": "https://www.coupang.com/vp/products/8359635936?itemId=19853511114&vendorItemId=96045424709",
+   "reason": "rCode 400 · url convert failed",
+   "checked_at": "2026-12-16"
+  },
+  {
+   "deal_id": "baby-diaper-goodnite-l",
+   "coupang_url": "https://www.coupang.com/vp/products/7180897268?itemId=6370299183&vendorItemId=73665487196",
+   "reason": "rCode 400 · url convert failed",
+   "checked_at": "2026-12-16"
+  },
+  {
+   "deal_id": "baby-diaper-pampers-tongjam-3",
+   "coupang_url": "https://www.coupang.com/vp/products/9352178908?itemId=28528850687&vendorItemId=94705775005",
+   "reason": "rCode 400 · url convert failed",
+   "checked_at": "2026-12-16"
+  },
+  {
+   "deal_id": "baby-diaper-cooing-l",
+   "coupang_url": "https://www.coupang.com/vp/products/8678583378?itemId=17680690503&vendorItemId=84845930025",
+   "reason": "rCode 400 · url convert failed",
+   "checked_at": "2026-12-16"
+  },
+  {
+   "deal_id": "baby-diaper-huggies-bosong-panty-4",
+   "coupang_url": "https://www.coupang.com/vp/products/8449829217?itemId=29335041621&vendorItemId=96248715251",
+   "reason": "rCode 400 · url convert failed",
+   "checked_at": "2026-12-16"
+  },
+  {
+   "deal_id": "baby-diaper-huggies-bosong-band-3",
+   "coupang_url": "https://www.coupang.com/vp/products/9335163808?itemId=25211577227&vendorItemId=88838254531",
+   "reason": "rCode 400 · url convert failed",
+   "checked_at": "2026-12-16"
+  },
+  {
+   "deal_id": "hot-feed-573246",
+   "coupang_url": "https://www.coupang.com/vp/products/3961975?itemId=26273933266&vendorItemId=81351466902",
+   "reason": "rCode 400 · url convert failed",
+   "checked_at": "2026-12-16"
+  }
+ ],
+ "api": {
+  "last_run": "2026-12-16T09:23:42+09:00",
+  "partner_id": "AF8716228",
+  "converted": 0,
+  "rejected": 8,
+  "error": ""
+ }
 }
