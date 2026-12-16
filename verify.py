@@ -195,6 +195,14 @@ def check_place(p: dict) -> None:
                 errors.append(f"예매 링크에 제휴·추천인 희석: {pid} -> {sign}")
         if not p.get("ticket_provider"):
             warnings.append(f"예매 링크에 예매처 표기 누락: {pid}")
+    if p.get("ticket_coupang"):
+        # 쿠팡 파트너스 제휴 예매 링크 — 우리 계정 발급 링크 형식만 허용
+        if not ticket or "link.coupang.com" not in ticket:
+            errors.append(f"ticket_coupang 인데 쿠팡 제휴 링크 형식이 아님: {pid} -> {ticket[:60]}")
+        else:
+            reason = check_coupang(ticket)
+            if reason:
+                errors.append(f"장소 쿠팡 제휴 링크 이상: {pid} -> {reason}")
     if p.get("paid") and ticket and not p.get("price_info"):
         warnings.append(f"유료·예매 링크가 있는데 가격 안내(price_info) 없음: {pid}")
     if p.get("kind") == "축제":
@@ -445,12 +453,18 @@ def main() -> int:
         ("place_paid", len(paid_places), "유료 명소"),
         ("place_festival", len(festivals), "축제"),
         ("place_ticket", sum(1 for p in places if p.get("ticket_url")), "예매 링크"),
+        ("place_coupang", sum(1 for p in places if p.get("ticket_coupang")), "쿠팡 제휴 예매 링크"),
         ("place_image", sum(1 for p in places if p.get("image")), "대표 사진"),
     ):
         if key in counts and counts.get(key) != real:
             errors.append(f"counts.{key}({counts.get(key)}) 와 실제 {label} 수({real}) 불일치")
     if places and "예매·최저가 보기" not in html:
         errors.append("index.html 에 예매·최저가 보기 버튼 렌더링이 없음")
+    if places and any(p.get("ticket_coupang") for p in places):
+        if "쿠팡 특가 예매" not in html:
+            errors.append("index.html 에 쿠팡 제휴 예매 버튼 문구(쿠팡 특가 예매)가 없음")
+        if "hasCoupangTicket" not in html:
+            errors.append("index.html 나들이 목록의 쿠팡 대가성 고지 토글(hasCoupangTicket)이 없음")
     if places and "card-media tile" not in html:
         errors.append("index.html 에 사진 없는 장소용 아이콘 타일(.card-media.tile) 렌더링이 없음")
     if 'id="placeKindChips"' not in html:

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15",
+ "updated_at": "2026-12-16",
  "note": "아이와 갈 만한 곳 — 주소·좌표·운영시간·요금을 공식 안내에서 확인해 수기 등록한 목록입니다. 요금·시간은 바뀔 수 있으니 방문 전에 공식 누리집에서 다시 확인하세요.",
  "sources": [
   "각 시설 공식 누리집(관람 안내·이용 요금)",
@@ -113,7 +113,10 @@
    "url": "https://www.visitsealife.com/coex-seoul/",
    "image_url": "https://www.visitsealife.com/coex-seoul/media/ylodxwnr/2415x990-hp-pc.jpg",
    "image_source": "씨라이프 코엑스 아쿠아리움 공식 홈페이지",
-   "verified_at": "2026-12-15"
+   "verified_at": "2026-12-16",
+   "ticket_url": "https://link.coupang.com/a/jwpT4SIx6O",
+   "ticket_provider": "쿠팡",
+   "price_info": "쿠팡 어린이권 25,000원~ (VR 패키지 29,500원~) · 2026-12-16 확인"
   },
   {
    "id": "place-lotte-aquarium",
@@ -136,7 +139,10 @@
    "url": "https://aquarium.lotteworld.com/price/ticket/price",
    "image_url": "https://access.visitkorea.or.kr/bfvk_img/call?cmd=VIEW&id=d9cdb97c-798f-4230-87c6-3b9d9565eb2b",
    "image_source": "한국관광공사 열린관광 모두의 여행(KOGL 제1유형)",
-   "verified_at": "2026-12-15"
+   "verified_at": "2026-12-16",
+   "ticket_url": "https://link.coupang.com/a/jwpTYDPhOS",
+   "ticket_provider": "쿠팡",
+   "price_info": "쿠팡 AFTER5 1인권 24,500원~ (아쿠아리움+서울스카이 패키지 51,000원~) · 2026-12-16 확인"
   },
   {
    "id": "place-national-children-science",
@@ -231,7 +237,10 @@
    "url": "https://koreanfolk.co.kr/ticket/admission-fees",
    "image_url": "https://pub.koreanfolk.co.kr/uploads/poi/20250829_q0zobi___________1_.jpg",
    "image_source": "한국민속촌 공식 홈페이지",
-   "verified_at": "2026-12-15"
+   "verified_at": "2026-12-16",
+   "ticket_url": "https://link.coupang.com/a/jwpT1Ikzpk",
+   "ticket_provider": "쿠팡",
+   "price_info": "쿠팡 입장권 17,500원~ · 15시 이후 입장권 19,000원~ · 2026-12-16 확인"
   },
   {
    "id": "place-everland",
@@ -256,7 +265,10 @@
    "image_credit": "사진: by Nagyman / Wikimedia Commons (CC BY-SA 2.0)",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/T_Express_Everland_Resort.jpg/1280px-T_Express_Everland_Resort.jpg",
    "image_source": "사진: Jeremy Thompson / Wikimedia Commons (PD)",
-   "verified_at": "2026-12-15"
+   "verified_at": "2026-12-16",
+   "ticket_url": "https://link.coupang.com/a/jwpTiMBeSa",
+   "ticket_provider": "쿠팡",
+   "price_info": "쿠팡 에버랜드 종일권 55,000원~ (26.12.1~27.1.31 사용·대소공통, 36개월 미만 무료) · 2026-12-16 확인"
   },
   {
    "id": "place-gwacheon-science",
@@ -466,7 +478,10 @@
    "url": "http://www.onemount.co.kr",
    "image_url": "https://access.visitkorea.or.kr/bfvk_img/call?cmd=VIEW&id=8f05904b-3935-4adc-9010-93ce100e1132",
    "image_source": "한국관광공사 열린관광 모두의 여행(KOGL 제1유형)",
-   "verified_at": "2026-12-15"
+   "verified_at": "2026-12-16",
+   "ticket_url": "https://link.coupang.com/a/jwpTVazTrw",
+   "ticket_provider": "쿠팡",
+   "price_info": "쿠팡 오후 15시권 1인 27,900원~ (정가 45,000원) · 2026-12-16 확인"
   },
   {
    "id": "place-national-arboretum",
@@ -652,7 +667,10 @@
    "url": "https://www.oworld.kr",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Daejeon_Zooland.JPG/1280px-Daejeon_Zooland.JPG",
    "image_source": "사진: Ryuch / Wikimedia Commons (CC BY-SA 3.0)",
-   "verified_at": "2026-12-15"
+   "verified_at": "2026-12-16",
+   "ticket_url": "https://link.coupang.com/a/jwpTRUrfe8",
+   "ticket_provider": "쿠팡",
+   "price_info": "쿠팡 동절기 자유이용권 어린이 14,000원~ · 2026-12-16 확인"
   },
   {
    "id": "place-independence-hall",
@@ -790,7 +808,10 @@
    "url": "https://www.aquaplanet.co.kr/jeju/information/use_price.do",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Hanwha_Aquaplanet_Jeju_Island_Entrance.JPG/1280px-Hanwha_Aquaplanet_Jeju_Island_Entrance.JPG",
    "image_source": "사진: Camodr25 / Wikimedia Commons (CC BY-SA 4.0)",
-   "verified_at": "2026-12-15"
+   "verified_at": "2026-12-16",
+   "ticket_url": "https://link.coupang.com/a/jwpTOPYoXQ",
+   "ticket_provider": "쿠팡",
+   "price_info": "쿠팡 제주 아쿠아플라넷 입장권 36,300원~ (심쿵혜택 포함) · 2026-12-16 확인"
   },
   {
    "id": "place-jeju-aerospace",
@@ -860,14 +881,14 @@
     "비 올 때"
    ],
    "url": "https://adventure.lotteworld.com/",
-   "ticket_url": "https://adventure.lotteworld.com/",
-   "ticket_provider": "공식 홈페이지 예매",
-   "price_info": "공식 정가 67,000원(어른 1Day) · 제휴카드·예매처 할인으로 더 낮게 살 수 있어 결제 전 가격 비교 권장",
+   "ticket_url": "https://link.coupang.com/a/jwpTmbnjqu",
+   "ticket_provider": "쿠팡",
+   "price_info": "쿠팡 AFTER4 종합이용권(16시~) 1인 38,500원~ · AFTER3 종합이용권(어른) 30,500원~ · 2026-12-16 확인",
    "image": "img/places/lotteworld-adventure.jpg",
    "image_credit": "사진: kallerna / Wikimedia Commons (CC BY-SA 4.0)",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Khitai7.jpg/1280px-Khitai7.jpg",
    "image_source": "사진: Khitai (a flickr user) / Wikimedia Commons (CC BY-SA 2.0)",
-   "verified_at": "2026-12-15"
+   "verified_at": "2026-12-16"
   },
   {
    "id": "place-kidzania-seoul",
@@ -891,12 +912,12 @@
     "예약제"
    ],
    "url": "https://www.kidzania.co.kr/",
-   "ticket_url": "https://www.kidzania.co.kr/experience_guide/charge_guide.do",
-   "ticket_provider": "공식 홈페이지 예매",
-   "price_info": "평일 5시간권이 종일권보다 5,000원 저렴 · 주말 2부(15시~) 반일권이 가장 저렴한 조합",
+   "ticket_url": "https://link.coupang.com/a/jwpTpiDTpY",
+   "ticket_provider": "쿠팡",
+   "price_info": "쿠팡 키자니아 서울 주말·공휴일 2부 보호자(성인)권 12,750원 (12.1~20 사용) · 2026-12-16 확인",
    "image_url": "https://access.visitkorea.or.kr/bfvk_img/call?cmd=VIEW&id=49851c3f-9a5c-4b1f-9a8f-a66ebb13c8fe",
    "image_source": "한국관광공사 열린관광 모두의 여행(KOGL 제1유형)",
-   "verified_at": "2026-12-15"
+   "verified_at": "2026-12-16"
   },
   {
    "id": "place-pororo-park-geumcheon",
@@ -951,14 +972,14 @@
     "겨울"
    ],
    "url": "https://seoulland.co.kr/",
-   "ticket_url": "https://seoulland.co.kr/?p=15",
-   "ticket_provider": "공식 홈페이지 예매·프로모션",
-   "price_info": "제휴카드·통신사 현장 할인으로 21,900~26,000원대 구매 안내가 올라와 있음(카드·기간 조건 확인)",
+   "ticket_url": "https://link.coupang.com/a/jwpTsysGTQ",
+   "ticket_provider": "쿠팡",
+   "price_info": "쿠팡 오후 6시 이후 자유이용권 20,000원 (주중·주말·대소공통) · 2026-12-16 확인",
    "image": "img/places/seoulland.jpg",
    "image_credit": "사진: Striker9498 / Wikimedia Commons (CC0)",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/2015%EB%85%84_5%EC%9B%94_5%EC%9D%BC_%EC%84%9C%EC%9A%B8%EB%9E%9C%EB%93%9C_%EC%A0%84%EA%B2%BD_DSC09925.jpg/1280px-2015%EB%85%84_5%EC%9B%94_5%EC%9D%BC_%EC%84%9C%EC%9A%B8%EB%9E%9C%EB%93%9C_%EC%A0%84%EA%B2%BD_DSC09925.jpg",
    "image_source": "사진: 최광모 / Wikimedia Commons (CC0)",
-   "verified_at": "2026-12-15"
+   "verified_at": "2026-12-16"
   },
   {
    "id": "place-aquaplanet-ilsan",
@@ -981,12 +1002,12 @@
     "비 올 때"
    ],
    "url": "https://www.aquaplanet.co.kr/ilsan/information/use_price.do",
-   "ticket_url": "https://www.aquaplanet.co.kr/ilsan/index.do",
-   "ticket_provider": "공식 홈페이지",
-   "price_info": "정상가 단일 요금 35,000원 · 제휴 할인은 공식 '제휴할인' 안내에서 확인",
+   "ticket_url": "https://link.coupang.com/a/jwpTvKZ0bQ",
+   "ticket_provider": "쿠팡",
+   "price_info": "쿠팡 1인 입장권 28,000원~ (더아쿠아+더정글+더스카이팜) · 2026-12-16 확인",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Hanwha_Aqua_Planet_Ilsan_02_%2816312736056%29.jpg/1280px-Hanwha_Aqua_Planet_Ilsan_02_%2816312736056%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "image_source": "사진: 대한민국 정부 / Wikimedia Commons (CC BY-SA 2.0)",
-   "verified_at": "2026-12-15"
+   "verified_at": "2026-12-16"
   },
   {
    "id": "place-legoland-korea",
@@ -1009,12 +1030,12 @@
     "겨울"
    ],
    "url": "https://www.legoland.kr/",
-   "ticket_url": "https://www.legoland.kr/%ED%8B%B0%EC%BC%93%EC%9A%94%EA%B8%88%ED%95%A0%EC%9D%B8/%EC%9D%B4%EC%9A%A9%EC%9A%94%EA%B8%88/1%EC%9D%BC-%EC%9D%B4%EC%9A%A9%EA%B6%8C/",
-   "ticket_provider": "공식 홈페이지 사전구매",
-   "price_info": "공식 홈페이지 사전구매가 정상가보다 20% 저렴(32,000원) · 당일·현장 구매는 정상가",
+   "ticket_url": "https://link.coupang.com/a/jwpTyXzvR6",
+   "ticket_provider": "쿠팡",
+   "price_info": "쿠팡 동절기 1일 이용권 32,000원 (대·소 공통) · 2026-12-16 확인",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/20231226_%EB%A0%88%EA%B3%A0%EB%9E%9C%EB%93%9C%EC%BD%94%EB%A6%AC%EC%95%84_%EC%A0%95%EB%AC%B8_%EC%A0%84%EA%B2%BD.jpg/1280px-20231226_%EB%A0%88%EA%B3%A0%EB%9E%9C%EB%93%9C%EC%BD%94%EB%A6%AC%EC%95%84_%EC%A0%95%EB%AC%B8_%EC%A0%84%EA%B2%BD.jpg",
    "image_source": "사진: YellowTurtle9 / Wikimedia Commons (CC BY 4.0)",
-   "verified_at": "2026-12-15"
+   "verified_at": "2026-12-16"
   },
   {
    "id": "place-aquaplanet-yeosu",
@@ -1037,14 +1058,14 @@
     "여수"
    ],
    "url": "https://www.aquaplanet.co.kr/yeosu/information/use_price.do",
-   "ticket_url": "https://www.aquaplanet.co.kr/yeosu/index.do",
-   "ticket_provider": "공식 홈페이지",
-   "price_info": "여수·순천·광양 시민 25% 할인(거주 증빙 본인) · 단체는 36개월 미만 무료 미적용",
+   "ticket_url": "https://link.coupang.com/a/jwpTB52ZyL",
+   "ticket_provider": "쿠팡",
+   "price_info": "쿠팡 입장권 대소공통 31,000원 (12.1부터 사용·주중·주말 공통) · 2026-12-16 확인",
    "image": "img/places/aquaplanet-yeosu.jpg",
    "image_credit": "사진: Altostratus / Wikimedia Commons (CC BY-SA 4.0)",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Yeosu_aqua_planet.jpg/1280px-Yeosu_aqua_planet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "image_source": "사진: User:Altostratus / Wikimedia Commons (CC BY-SA 4.0)",
-   "verified_at": "2026-12-15"
+   "verified_at": "2026-12-16"
   },
   {
    "id": "place-sealife-busan",
@@ -1067,14 +1088,14 @@
     "비 올 때"
    ],
    "url": "https://www.visitsealife.com/busan/",
-   "ticket_url": "https://www.visitsealife.com/busan/tickets-passes/",
-   "ticket_provider": "공식 온라인 예매",
-   "price_info": "온라인 사전예매가 현장가보다 최대 31% 저렴 · 방문 전날까지 일정변경 5회 가능",
+   "ticket_url": "https://link.coupang.com/a/jwpTE8mVS8",
+   "ticket_provider": "쿠팡",
+   "price_info": "쿠팡 부산 아쿠아리움 1일종일권 소인 22,500원 (36개월~13세) · 2026-12-16 확인",
    "image": "img/places/sealife-busan.jpg",
    "image_credit": "사진: Ryan Bodenstein / Wikimedia Commons (CC BY 2.0)",
    "image_url": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=855ab5e2-58f4-4bd9-9740-9f32d9f3ceed",
    "image_source": "한국관광공사 대한민국 구석구석(KOGL 제1유형)",
-   "verified_at": "2026-12-15"
+   "verified_at": "2026-12-16"
   },
   {
    "id": "place-eworld",
@@ -1097,14 +1118,14 @@
     "야간개장"
    ],
    "url": "https://eworld.kr/",
-   "ticket_url": "https://eworld.kr/ticketing",
-   "ticket_provider": "공식 홈페이지 예매",
-   "price_info": "12월 홈페이지 예매 종일 28,900원·야간 19,900원(핫팩 포함, 12/31까지) — 정가 대비 약 41% 저렴",
+   "ticket_url": "https://link.coupang.com/a/jwpTIgmqbc",
+   "ticket_provider": "쿠팡",
+   "price_info": "쿠팡 12월 종일 자유이용권 1인 + 핫팩 30,900원~ · 2026-12-16 확인",
    "image": "img/places/eworld.jpg",
    "image_credit": "사진: Choi2451 / Wikimedia Commons (CC BY-SA 3.0)",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/E_WORLD_in_Daegu_on_April_5th_2013.jpg/1280px-E_WORLD_in_Daegu_on_April_5th_2013.jpg",
    "image_source": "사진: Choi2451 / Wikimedia Commons (CC BY-SA 3.0)",
-   "verified_at": "2026-12-15"
+   "verified_at": "2026-12-16"
   },
   {
    "id": "place-gyeongjuworld",
@@ -1128,14 +1149,14 @@
     "겨울"
    ],
    "url": "https://www.gjw.co.kr/Contents/contents.php?cmsNo=DA0300",
-   "ticket_url": "https://m.booking.naver.com/booking/5/bizes/209520/",
-   "ticket_provider": "네이버 예약",
-   "price_info": "홈페이지 회원 스마트예약 34,400원 · 제휴카드 27,000원 · 미취학 아동 현장 우대 23,000원(12/19~31) — 정가 54,000원",
+   "ticket_url": "https://link.coupang.com/a/jwpTLvTCw0",
+   "ticket_provider": "쿠팡",
+   "price_info": "쿠팡 종일이용권 소인 30,900원~ (12.31까지) · 패밀리(대인1+소인1) 93,000원 · 2026-12-16 확인",
    "image": "img/places/gyeongjuworld.jpg",
    "image_credit": "사진: Christophe95 / Wikimedia Commons (CC BY-SA 4.0)",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Gyeongju_World.jpg/1280px-Gyeongju_World.jpg",
    "image_source": "사진: Christophe95 / Wikimedia Commons (CC BY-SA 4.0)",
-   "verified_at": "2026-12-15"
+   "verified_at": "2026-12-16"
   },
   {
    "id": "place-seoul-botanic-park",
@@ -1460,6 +1481,218 @@
    "image_url": "https://www.hpftf.or.kr/home/www/images/sub/intro_img251208_02_1.jpg",
    "image_source": "함평군문화관광재단 공식 홈페이지",
    "verified_at": "2026-12-15"
+  },
+  {
+   "id": "place-zoolung-dongtan",
+   "name": "주렁주렁 동물원 동탄점",
+   "region": "gyeonggi_south",
+   "city": "화성 동탄",
+   "address": "경기도 화성시 동탄대로5길 21 라크몽 B동 4층",
+   "lat": 37.1669132,
+   "lng": 127.1051388,
+   "hours": "평일 11:00~19:00(입장 마감 17:30) · 주말·공휴일 10:30~20:00(입장 마감 18:30)",
+   "closed": "매월 첫째·셋째 주 월요일 휴무 (12월 7일·21일)",
+   "fee": "평일 종일 29,000원 · 주말·공휴일 4시간 29,000원 (대인·소인 동일) · 18개월 미만 무료, 18~36개월 30% 할인",
+   "age": "전 연령 (18개월 미만 무료·증빙 지참 · 유모차 반입 불가, B동 3층 보관소)",
+   "indoor": true,
+   "kind": "동물원",
+   "paid": true,
+   "tags": [
+    "실내",
+    "동물원",
+    "화성",
+    "비 올 때"
+   ],
+   "url": "https://zoolungzoolung.com/%EC%A7%80%EC%A0%90%EC%95%88%EB%82%B4/%EB%8F%99%ED%83%84%EC%A0%90/",
+   "ticket_url": "https://link.coupang.com/a/jwpT8iDcT6",
+   "ticket_provider": "쿠팡",
+   "price_info": "쿠팡 주렁주렁 동탄점 1인 입장권 23,500원~ (현장가 29,000원) · 2026-12-16 확인",
+   "note": "온라인 입장권도 현장 매표소(라크몽 B동 4층)·키오스크에서 실물 입장권으로 교환합니다. 라크몽 주차장 3시간 무료.",
+   "image_url": "https://i0.wp.com/zoolungzoolung.com/wp-content/uploads/2026/01/%ED%8C%8C%EC%B6%A9%EB%A5%98%EC%88%B2%EA%B8%B82.webp",
+   "image_source": "주렁주렁 공식 홈페이지",
+   "verified_at": "2026-12-16"
+  },
+  {
+   "id": "place-zoolung-hanam",
+   "name": "주렁주렁 동물원 하남점",
+   "region": "gyeonggi_south",
+   "city": "하남",
+   "address": "경기도 하남시 하남유니온로 120 (하남도시공사 1층)",
+   "lat": 37.5437197,
+   "lng": 127.2236719,
+   "hours": "평일 12:00~19:00(입장 마감 18:00) · 주말·공휴일 10:30~20:00(입장 마감 18:30)",
+   "closed": "매월 첫째·셋째 주 월요일 휴무 (12월 7일·21일)",
+   "fee": "평일 종일 29,000원 · 주말·공휴일 4시간 29,000원 (대인·소인 동일) · 18개월 미만 무료, 18~36개월 30% 할인",
+   "age": "전 연령 (18개월 미만 무료·증빙 지참 · 유모차 반입 불가)",
+   "indoor": true,
+   "kind": "동물원",
+   "paid": true,
+   "tags": [
+    "실내",
+    "동물원",
+    "하남",
+    "비 올 때"
+   ],
+   "url": "https://zoolungzoolung.com/%EC%A7%80%EC%A0%90%EC%95%88%EB%82%B4/%ED%95%98%EB%82%A8%EC%A0%90/",
+   "ticket_url": "https://link.coupang.com/a/jwpUbwiUIm",
+   "ticket_provider": "쿠팡",
+   "price_info": "쿠팡 주렁주렁 하남점 1인 입장권 23,500원~ (현장가 29,000원) · 2026-12-16 확인",
+   "note": "온라인 입장권도 현장 매표소(하남도시공사 건물 1층)·키오스크에서 실물 입장권으로 교환합니다. 하남도시공사 주차장 5시간 무료.",
+   "image_url": "https://i0.wp.com/zoolungzoolung.com/wp-content/uploads/2026/01/%EB%AA%A8%ED%89%81%EC%9D%B4%EC%83%81%EB%8B%B4%EC%86%8C1.webp",
+   "image_source": "주렁주렁 공식 홈페이지",
+   "verified_at": "2026-12-16"
+  },
+  {
+   "id": "place-zoolung-yeongdeungpo",
+   "name": "주렁주렁 동물원 영등포점",
+   "region": "seoul",
+   "city": "서울 영등포구",
+   "address": "서울특별시 영등포구 영중로 15 타임스퀘어 4·5층",
+   "lat": 37.5170751,
+   "lng": 126.9033411,
+   "hours": "평일 12:00~20:00(입장 마감 18:30) · 주말·공휴일 10:30~20:30(입장 마감 19:00)",
+   "closed": "매월 첫째·셋째 주 월요일 휴무 (12월 7일·21일)",
+   "fee": "평일 종일 29,000원 · 주말·공휴일 4시간 29,000원 (대인·소인 동일) · 18개월 미만 무료, 18~36개월 30% 할인",
+   "age": "전 연령 (18개월 미만 무료·증빙 지참 · 유모차 반입 불가)",
+   "indoor": true,
+   "kind": "동물원",
+   "paid": true,
+   "tags": [
+    "실내",
+    "동물원",
+    "영등포",
+    "비 올 때"
+   ],
+   "url": "https://zoolungzoolung.com/%EC%A7%80%EC%A0%90%EC%95%88%EB%82%B4/%EC%98%81%EB%93%B1%ED%8F%AC%EC%A0%90/",
+   "ticket_url": "https://link.coupang.com/a/jwpUe4B4XA",
+   "ticket_provider": "쿠팡",
+   "price_info": "쿠팡 영등포점 1인 입장권 23,500원~ (현장가 29,000원) · 2026-12-16 확인",
+   "note": "온라인 입장권도 타임스퀘어 지상 4층 매표소·키오스크에서 실물 입장권으로 교환합니다. 입장은 지상 5층.",
+   "image_url": "https://i0.wp.com/zoolungzoolung.com/wp-content/uploads/2026/01/%EC%95%88%EA%B0%AF%EA%B8%B8%ED%8F%AC%ED%86%A0%EC%A1%B41.webp",
+   "image_source": "주렁주렁 공식 홈페이지",
+   "verified_at": "2026-12-16"
+  },
+  {
+   "id": "place-zoolung-gyeongju",
+   "name": "주렁주렁 동물원 경주점",
+   "region": "gyeongsang",
+   "city": "경주 보문",
+   "address": "경북 경주시 엑스포로 80 미탐시티 3층",
+   "lat": 35.834637,
+   "lng": 129.2896086,
+   "hours": "평일 11:00~17:00(입장 마감 16:00) · 주말·공휴일 11:00~18:00(입장 마감 17:00)",
+   "closed": "매월 첫째·셋째 주 월요일 휴무 (12월 7일·21일)",
+   "fee": "평일·주말 종일 19,000원 (대인·소인 동일) · 18개월 미만 무료, 18~36개월 30% 할인 · 초과요금 없음",
+   "age": "전 연령 (18개월 미만 무료·증빙 지참 · 유모차 반입 불가)",
+   "indoor": true,
+   "kind": "동물원",
+   "paid": true,
+   "tags": [
+    "실내",
+    "동물원",
+    "경주",
+    "보문",
+    "비 올 때"
+   ],
+   "url": "https://zoolungzoolung.com/%EC%A7%80%EC%A0%90%EC%95%88%EB%82%B4/%EA%B2%BD%EC%A3%BC%EC%A0%90/",
+   "ticket_url": "https://link.coupang.com/a/jwpUisdvpc",
+   "ticket_provider": "쿠팡",
+   "price_info": "쿠팡 주렁주렁 경주점 1인 입장권 15,000원~ (현장가 19,000원) · 2026-12-16 확인",
+   "note": "온라인 입장권도 미탐시티 1층·3층 매표소에서 실물 입장권으로 교환합니다. 미탐시티 주차장 무료.",
+   "image_url": "https://i0.wp.com/zoolungzoolung.com/wp-content/uploads/2026/01/%EC%A3%BC%EB%A0%81%EC%A3%BC%EB%A0%81%EC%88%B2%EC%88%A8%EA%B2%A8%EC%A7%84%EB%B3%B4%EB%AC%BC5.webp",
+   "image_source": "주렁주렁 공식 홈페이지",
+   "verified_at": "2026-12-16"
+  },
+  {
+   "id": "place-seoulsky",
+   "name": "서울스카이 (롯데월드타워 전망대)",
+   "region": "seoul",
+   "city": "서울 송파구",
+   "address": "서울특별시 송파구 올림픽로 300 롯데월드타워 117~123층",
+   "lat": 37.5125295,
+   "lng": 127.102305,
+   "hours": "월~목·일 10:30~22:00 · 금·토·공휴일 전일 10:30~23:00 (매표·입장 마감은 종료 1시간 전)",
+   "closed": "연중무휴",
+   "fee": "입장권 대인(13세 이상) 33,000원 · 소인(36개월~만 12세) 29,000원 · 36개월 미만 무료(증빙 지참) · 아쿠아리움 패키지 62,000원",
+   "age": "전 연령 (36개월 미만 보호자 동반 무료·증빙 지참)",
+   "indoor": true,
+   "kind": "기타",
+   "paid": true,
+   "tags": [
+    "실내",
+    "전망대",
+    "송파",
+    "비 올 때"
+   ],
+   "url": "https://seoulsky.lotteworld.com/",
+   "ticket_url": "https://link.coupang.com/a/jwpUlqjIm4",
+   "ticket_provider": "쿠팡",
+   "price_info": "쿠팡 ★특가★ 서울스카이 1인권 33,000원~ · 소인권 24,500원~ · 2026-12-16 확인",
+   "note": "쿠팡권은 현장 입장용이며 사전 예약은 되지 않습니다. 36개월 미만은 보호자 동반 시 무료입니다.",
+   "image_url": "https://seoulsky.lotteworld.com/og/og_img_seoulsky.jpg",
+   "image_source": "서울스카이 공식 홈페이지",
+   "verified_at": "2026-12-16"
+  },
+  {
+   "id": "place-aquaplanet-gwanggyo",
+   "name": "아쿠아플라넷 광교",
+   "region": "gyeonggi_south",
+   "city": "수원 영통구",
+   "address": "경기도 수원시 영통구 광교호수공원로 300 포레나 광교 B1F (갤러리아 광교 파사쥬)",
+   "lat": 37.2850876,
+   "lng": 127.0570992,
+   "hours": "10:30~19:30 (매표·입장 마감 18:30)",
+   "closed": "연중무휴",
+   "fee": "정상가(14세 이상) 30,000원 · 특별 할인가(13세 이하·65세 이상) 27,000원 · 36개월 미만 무료(증빙 지참, 직계가족 동반)",
+   "age": "전 연령 (36개월 미만 무료 · 웨건·킥보드·자전거 반입 제한, 유모차 입장 가능)",
+   "indoor": true,
+   "kind": "아쿠아리움",
+   "paid": true,
+   "tags": [
+    "실내",
+    "아쿠아리움",
+    "수원",
+    "비 올 때"
+   ],
+   "url": "https://www.aquaplanet.co.kr/gwanggyo/index.do",
+   "ticket_url": "https://link.coupang.com/a/jwpUov96Zw",
+   "ticket_provider": "쿠팡",
+   "price_info": "쿠팡 아쿠아플라넷광교 입장권+투썸플레이스 패키지 26,100원~ · 2026-12-16 확인",
+   "note": "쿠팡 상품은 입장권에 카페(투썸플레이스) 이용권이 함께 든 패키지입니다. 갤러리아 광교 주차 최대 2시간 인증.",
+   "image_url": "https://ggtour.or.kr/data/ggtour/place/comm_board/comm_board/20220425153006.jpg",
+   "image_source": "경기관광플랫폼(ggtour.or.kr)",
+   "verified_at": "2026-12-16"
+  },
+  {
+   "id": "place-asan-spavis",
+   "name": "아산 스파비스",
+   "region": "chungcheong",
+   "city": "아산 음봉면",
+   "address": "충청남도 아산시 음봉면 아산온천로157번길 67",
+   "lat": 36.8556905,
+   "lng": 126.981379,
+   "hours": "온천탕(사우나) 09:00~18:00 · 실내 바데풀·실외 온천풀 10:00~17:00 (12.24~3.7 주말 유수풀 11:00~16:00)",
+   "closed": "연중무휴 (매년 3월 중 2주간 휴장)",
+   "fee": "스파(워터파크+온천) 50,000원 · 온천(대욕장/사우나) 12,000원 · 오후권(14시 이후) 20,000원 · 36개월 미만 무료(증빙 지참)",
+   "age": "전 연령 (36개월 미만 무료·증빙 지참 · 만 4세 이상 이성 혼탕 불가)",
+   "indoor": true,
+   "kind": "기타",
+   "paid": true,
+   "tags": [
+    "실내",
+    "야외",
+    "온천",
+    "스파",
+    "물놀이"
+   ],
+   "url": "https://www.spavis.co.kr/reservation.guide.asp",
+   "ticket_url": "https://link.coupang.com/a/jwpUrG11To",
+   "ticket_provider": "쿠팡",
+   "price_info": "쿠팡 1인 종일권 25,600원~ (정가 50,000원) · 2026-12-16 확인",
+   "note": "겨울에는 실내 바데풀·실외 온천풀 위주로 운영합니다. 파도풀·슬라이드 운영 여부는 방문 전 공지에서 확인하세요.",
+   "image_url": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=b9ed732c-4e48-4eb6-a180-76411a20a9f6",
+   "image_source": "한국관광공사 대한민국 구석구석(KOGL 제1유형)",
+   "verified_at": "2026-12-16"
   }
  ],
  "image_note": "대표 이미지는 카드 순서대로 ① 시설·축제 공식 홈페이지, 지자체·공공기관 안내 페이지의 대표 이미지 ② 한국관광공사 대한민국 구석구석·열린관광 모두의 여행(KOGL 제1유형) ③ 위키미디어 공용의 자유이용(CC0·CC BY·CC BY-SA·KOGL) 사진을 씁니다. 출처는 각 카드 하단에 표시하고, 웹페이지는 외부 공식 이미지를 불러오며 실패하면 저장된 로컬 사진(11곳) → 유형 아이콘 순으로 대체합니다. 뽀로로파크 금천점은 공식 홈페이지에 사진 자료가 없어, 네이버 플레이스에 업체가 직접 등록한 대표 이미지(롯데마트맥스 금천점)를 출처와 함께 씁니다."

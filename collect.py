@@ -1494,6 +1494,8 @@ def load_places() -> tuple[list[dict], list[dict], str]:
                 "url": p.get("url", ""),
                 "ticket_url": p.get("ticket_url", ""),
                 "ticket_provider": p.get("ticket_provider", ""),
+                # 쿠팡 파트너스 제휴 예매 링크인지 — 화면에서 '쿠팡 특가 예매' 버튼·대가성 고지 표시에 씁니다
+                "ticket_coupang": is_our_coupang_link(str(p.get("ticket_url") or "")),
                 "price_info": p.get("price_info", ""),
                 "period_start": period_start,
                 "period_end": period_end,
@@ -2412,6 +2414,7 @@ def run(args) -> int:
         "place_paid": sum(1 for p in places if p.get("paid")),
         "place_festival": sum(1 for p in places if p.get("kind") == "축제"),
         "place_ticket": sum(1 for p in places if p.get("ticket_url")),
+        "place_coupang": sum(1 for p in places if p.get("ticket_coupang")),
         "place_image": sum(1 for p in places if p.get("image")),
         "place_image_url": sum(1 for p in places if p.get("image_url")),
         "place_image_any": sum(1 for p in places if p.get("image_url") or p.get("image")),
@@ -2488,7 +2491,7 @@ def run(args) -> int:
             f"({', '.join(f'{g} {n}' for g, n in benefit_group_counts.items())}) · "
             f"핫딜 {counts['hotdeal']}(육아 {counts['hotdeal_baby']} · 생필품 {counts['hotdeal_living']} · "
             f"쿠팡파트너스 {counts['hotdeal_coupang']} · 썸네일 {counts['hotdeal_image']}) · 이벤트 {counts['event']} · "
-            f"장소 {counts['place']}(유료 {counts['place_paid']} · 축제 {counts['place_festival']} · 예매링크 {counts['place_ticket']} · 사진 {counts['place_image']})"
+            f"장소 {counts['place']}(유료 {counts['place_paid']} · 축제 {counts['place_festival']} · 예매링크 {counts['place_ticket']} · 쿠팡예매 {counts['place_coupang']} · 사진 {counts['place_image']})"
         )
     return 0 if ok else 2
 
