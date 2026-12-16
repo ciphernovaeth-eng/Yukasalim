@@ -566,6 +566,14 @@
     placeRegion: "all", placeKind: "all", benefitGroup: "all", geo: null, geoNote: "" };
   var $ = function (id) { return document.getElementById(id); };
 
+  /* data.json·img/ 상대 경로 — what2.today/babylife 처럼 하위 경로로 열렸을 때는 접두사를 붙입니다.
+     GitHub Pages(/Yukasalim/)·미니앱처럼 다른 경로에서는 접두사 없이 그대로 씁니다. */
+  var ASSET_PREFIX = (function () {
+    var p = location.pathname || "";
+    if (p === "/babylife" || p === "/babylife/" || p.indexOf("/babylife/") === 0) return "/babylife/";
+    return "";
+  })();
+
   /* ---------------- 유틸 ---------------- */
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
@@ -612,7 +620,7 @@
 
   function load() {
     var fallback = inlineData();
-    return fetch("data.json", { cache: "no-store" })
+    return fetch(ASSET_PREFIX + "data.json", { cache: "no-store" })
       .then(function (r) {
         if (!r.ok) throw new Error("HTTP " + r.status);
         return r.json();
@@ -722,7 +730,7 @@
   function thumb(it) {
     var img = it && it.image ? String(it.image) : "";
     if (!/^img\/[A-Za-z0-9_-]+\.(jpg|png|webp|gif|svg)$/.test(img)) return "";
-    return '<div class="card-media"><img src="' + esc(img) + '" alt="" width="78" height="78"' +
+    return '<div class="card-media"><img src="' + esc(ASSET_PREFIX + img) + '" alt="" width="78" height="78"' +
       ' loading="lazy" decoding="async" onerror="this.parentNode.hidden=true"></div>';
   }
 
@@ -848,9 +856,9 @@
        미니앱은 외부 주소를 막고(data.json fetch 실패 → inline 모드) 저장된 로컬 사진만 보입니다. */
     var hasExt = state.mode === "live" && /^https?:\/\//i.test(ext);
     if (hasExt || hasLoc) {
-      var src = hasExt ? ext : loc;
+      var src = hasExt ? ext : (ASSET_PREFIX + loc);
       var fb = (hasExt && hasLoc)
-        ? ' data-fallback="' + esc(loc) + '" data-fallbackcredit="' + esc(p.image_credit || "") + '"'
+        ? ' data-fallback="' + esc(ASSET_PREFIX + loc) + '" data-fallbackcredit="' + esc(p.image_credit || "") + '"'
         : "";
       return '<div class="card-media"><img src="' + esc(src) + '" alt="' + esc(p.name || "") +
         ' 대표 사진" width="78" height="78" loading="lazy" decoding="async" referrerpolicy="no-referrer"' + fb +
