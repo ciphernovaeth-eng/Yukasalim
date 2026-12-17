@@ -5,22 +5,22 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-17T18:54:25+09:00",
- "generated_label": "2026-12-17 18:54",
+ "generated_at": "2026-12-17T19:50:14+09:00",
+ "generated_label": "2026-12-17 19:50",
  "counts": {
   "total": 113,
   "benefit": 37,
   "hotdeal_baby": 15,
   "hotdeal_living": 48,
   "hotdeal": 63,
-  "hotdeal_coupang": 12,
+  "hotdeal_coupang": 11,
   "hotdeal_image": 53,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
-   "쿠팡": 20,
+   "쿠팡": 19,
    "지마켓": 16,
    "네이버 브랜드스토어": 7,
-   "공식몰": 5,
+   "공식몰": 6,
    "카카오톡딜": 3,
    "11번가": 3,
    "네이버 스마트스토어": 3,
@@ -54,7 +54,7 @@
    "ok": true,
    "items": 50,
    "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 50건 · 원문 링크 없어 제외 1건",
-   "ms": 203301
+   "ms": 142109
   },
   {
    "key": "childcare",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2404
+   "ms": 2537
   },
   {
    "key": "childcare_news",
@@ -70,7 +70,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 2829
+   "ms": 2953
   },
   {
    "key": "childcare_event",
@@ -78,7 +78,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 48323
+   "ms": 49785
   },
   {
    "key": "childcare_edu",
@@ -86,7 +86,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 9690
+   "ms": 10152
   },
   {
    "key": "ddalkak",
@@ -94,7 +94,7 @@
    "ok": true,
    "items": 3,
    "note": "agent.md",
-   "ms": 931
+   "ms": 287
   },
   {
    "key": "goldbox",
@@ -176,7 +176,7 @@
    "AF6033415",
    "AF8716228"
   ],
-  "linked_items": 12,
+  "linked_items": 11,
   "dropped_links": 0,
   "note": "42건",
   "auto": {
@@ -193,9 +193,9 @@
   "hotdeals_total": 63,
   "hotdeals": 60,
   "with_image": 53,
-  "new": 0,
-  "reused": 53,
-  "removed": 0,
+  "new": 1,
+  "reused": 52,
+  "removed": 1,
   "files": 54,
   "place_files": 11,
   "thumb_limit": 60,
@@ -204,7 +204,7 @@
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 64,
+  "prev_hotdeal": 63,
   "new_hotdeal": 63,
   "preserved": 0,
   "dropped_old": 0
@@ -673,6 +673,30 @@
     "보습"
    ],
    "image": "img/hot-feed-573331.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573412",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[라엘공식몰] 라엘 팬티라이너 3팩 9,900원 외 패밀리세일",
+   "summary": "",
+   "price": "9,900원",
+   "source": "공식몰",
+   "mall": "공식몰",
+   "source_key": "deal_feed",
+   "url": "https://getrael.co.kr/product/list.html?cate_no=346",
+   "board": "",
+   "posted": "2026-12-17",
+   "comments": 0,
+   "matched": [
+    "팬티라이너"
+   ],
+   "tags": [
+    "위생"
+   ],
+   "image": "img/hot-feed-573412.jpg",
    "image_url": ""
   },
   {
@@ -1732,7 +1756,7 @@
    "tags": [
     "생활"
    ],
-   "image": "img/hot-feed-573238.jpg",
+   "image": "",
    "image_url": ""
   },
   {
@@ -1754,31 +1778,6 @@
     "어묵"
    ],
    "tags": [],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573229",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[쿠팡] 얼라이브 원스데일리 포 맨 멀티비타민, 80정, 1개 (22,130원/무료)",
-   "summary": "",
-   "price": "22,130원",
-   "source": "쿠팡",
-   "mall": "쿠팡",
-   "source_key": "deal_feed",
-   "url": "https://www.coupang.com/vp/products/9405085004?itemId=27136780037&vendorItemId=81352051865",
-   "board": "식품/건강",
-   "posted": "2026-12-08",
-   "comments": 0,
-   "matched": [
-    "비타민"
-   ],
-   "tags": [
-    "영양제"
-   ],
-   "coupang_partner_url": "https://link.coupang.com/a/jutuuOoBoG",
    "image": "",
    "image_url": ""
   },
