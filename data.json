@@ -5,14 +5,14 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-17T19:50:14+09:00",
- "generated_label": "2026-12-17 19:50",
+ "generated_at": "2026-12-17T23:02:58+09:00",
+ "generated_label": "2026-12-17 23:02",
  "counts": {
-  "total": 113,
+  "total": 112,
   "benefit": 37,
   "hotdeal_baby": 15,
-  "hotdeal_living": 48,
-  "hotdeal": 63,
+  "hotdeal_living": 47,
+  "hotdeal": 62,
   "hotdeal_coupang": 11,
   "hotdeal_image": 53,
   "hotdeal_preserved": 0,
@@ -20,7 +20,7 @@
    "쿠팡": 19,
    "지마켓": 16,
    "네이버 브랜드스토어": 7,
-   "공식몰": 6,
+   "공식몰": 5,
    "카카오톡딜": 3,
    "11번가": 3,
    "네이버 스마트스토어": 3,
@@ -52,9 +52,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 50,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 50건 · 원문 링크 없어 제외 1건",
-   "ms": 142109
+   "items": 49,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 49건 · 원문 링크 없어 제외 2건",
+   "ms": 278361
   },
   {
    "key": "childcare",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2537
+   "ms": 3322
   },
   {
    "key": "childcare_news",
@@ -70,7 +70,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 2953
+   "ms": 2992
   },
   {
    "key": "childcare_event",
@@ -78,7 +78,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 49785
+   "ms": 46164
   },
   {
    "key": "childcare_edu",
@@ -86,7 +86,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 10152
+   "ms": 9477
   },
   {
    "key": "ddalkak",
@@ -94,7 +94,7 @@
    "ok": true,
    "items": 3,
    "note": "agent.md",
-   "ms": 287
+   "ms": 292
   },
   {
    "key": "goldbox",
@@ -190,7 +190,7 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 63,
+  "hotdeals_total": 62,
   "hotdeals": 60,
   "with_image": 53,
   "new": 1,
@@ -205,7 +205,7 @@
   "triggered": false,
   "reason": "",
   "prev_hotdeal": 63,
-  "new_hotdeal": 63,
+  "new_hotdeal": 62,
   "preserved": 0,
   "dropped_old": 0
  },
@@ -673,30 +673,6 @@
     "보습"
    ],
    "image": "img/hot-feed-573331.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573412",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[라엘공식몰] 라엘 팬티라이너 3팩 9,900원 외 패밀리세일",
-   "summary": "",
-   "price": "9,900원",
-   "source": "공식몰",
-   "mall": "공식몰",
-   "source_key": "deal_feed",
-   "url": "https://getrael.co.kr/product/list.html?cate_no=346",
-   "board": "",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "팬티라이너"
-   ],
-   "tags": [
-    "위생"
-   ],
-   "image": "img/hot-feed-573412.jpg",
    "image_url": ""
   },
   {
@@ -1756,7 +1732,7 @@
    "tags": [
     "생활"
    ],
-   "image": "",
+   "image": "img/hot-feed-573238.jpg",
    "image_url": ""
   },
   {
