@@ -5,20 +5,20 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-18T07:41:38+09:00",
- "generated_label": "2026-12-18 07:41",
+ "generated_at": "2026-12-18T08:39:30+09:00",
+ "generated_label": "2026-12-18 08:39",
  "counts": {
-  "total": 112,
-  "benefit": 37,
+  "total": 78,
+  "benefit": 13,
   "hotdeal_baby": 15,
-  "hotdeal_living": 48,
-  "hotdeal": 63,
+  "hotdeal_living": 47,
+  "hotdeal": 62,
   "hotdeal_coupang": 11,
   "hotdeal_image": 53,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
    "쿠팡": 19,
-   "지마켓": 16,
+   "지마켓": 15,
    "네이버 브랜드스토어": 7,
    "공식몰": 6,
    "카카오톡딜": 3,
@@ -29,13 +29,13 @@
    "CJ온스타일": 1,
    "네이버 쇼핑": 1
   },
-  "event": 12,
+  "event": 3,
   "benefit_groups": {
    "현금·수당": 8,
    "보육·돌봄": 2,
    "의료·생활": 3,
-   "지자체 출산지원금": 10,
-   "정책·소식": 14
+   "지자체 출산지원금": 0,
+   "정책·소식": 0
   },
   "place": 61,
   "place_paid": 20,
@@ -52,41 +52,41 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 50,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 50건 · 원문 링크 없어 제외 1건",
-   "ms": 103275
+   "items": 49,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 49건 · 원문 링크 없어 제외 2건",
+   "ms": 214164
   },
   {
    "key": "childcare",
    "label": "아이사랑 지자체 출산지원금",
-   "ok": true,
-   "items": 10,
-   "note": "지자체 출산지원금 게시판",
-   "ms": 2463
+   "ok": false,
+   "items": 0,
+   "note": "URLError: <urlopen error timed out>",
+   "ms": 12293
   },
   {
    "key": "childcare_news",
    "label": "아이사랑 정책뉴스",
-   "ok": true,
-   "items": 14,
-   "note": "정책뉴스",
-   "ms": 3938
+   "ok": false,
+   "items": 0,
+   "note": "URLError: <urlopen error timed out>",
+   "ms": 12016
   },
   {
    "key": "childcare_event",
    "label": "아이사랑 이벤트",
-   "ok": true,
-   "items": 9,
-   "note": "이벤트 게시판",
-   "ms": 66256
+   "ok": false,
+   "items": 0,
+   "note": "URLError: <urlopen error timed out>",
+   "ms": 12016
   },
   {
    "key": "childcare_edu",
    "label": "아이사랑 행사·교육",
-   "ok": true,
-   "items": 1,
-   "note": "행사 및 교육(부모·가족)",
-   "ms": 9508
+   "ok": false,
+   "items": 0,
+   "note": "URLError: <urlopen error timed out>",
+   "ms": 12011
   },
   {
    "key": "ddalkak",
@@ -94,7 +94,7 @@
    "ok": true,
    "items": 3,
    "note": "agent.md",
-   "ms": 1263
+   "ms": 267
   },
   {
    "key": "goldbox",
@@ -121,7 +121,7 @@
    "ms": 0
   }
  ],
- "sources_ok": 9,
+ "sources_ok": 5,
  "sources_total": 9,
  "places_updated": "2026-12-16",
  "place_regions": [
@@ -190,12 +190,12 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 63,
+  "hotdeals_total": 62,
   "hotdeals": 60,
   "with_image": 53,
-  "new": 16,
-  "reused": 37,
-  "removed": 2,
+  "new": 1,
+  "reused": 52,
+  "removed": 1,
   "files": 54,
   "place_files": 11,
   "thumb_limit": 60,
@@ -204,8 +204,8 @@
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 49,
-  "new_hotdeal": 63,
+  "prev_hotdeal": 63,
+  "new_hotdeal": 62,
   "preserved": 0,
   "dropped_old": 0
  },
@@ -1451,28 +1451,6 @@
    "image_url": ""
   },
   {
-   "id": "hot-feed-573279",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 소비기한 임박특가) 삼립호빵 2026 단팥+고구마+야채+피자 4종세트 14770원 무배",
-   "summary": "",
-   "price": "14770원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4928630034",
-   "board": "식품/건강",
-   "posted": "2026-12-10",
-   "comments": 0,
-   "matched": [
-    "고구마"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573279.jpg",
-   "image_url": ""
-  },
-  {
    "id": "hot-feed-573278",
    "category": "hotdeal_living",
    "tier": "living",
@@ -1756,7 +1734,7 @@
    "tags": [
     "생활"
    ],
-   "image": "",
+   "image": "img/hot-feed-573238.jpg",
    "image_url": ""
   },
   {
@@ -1807,199 +1785,6 @@
    "image_url": ""
   },
   {
-   "id": "event-childcare-edu-53384",
-   "category": "event",
-   "title": "[기관부모] 12~1월 초등준비 부모집단신청",
-   "summary": "경기북부 육아종합지원센터 행사 · 2026-12-01 ~ 2027-01-29",
-   "prize": "상세 페이지 확인",
-   "host": "경기북부 육아종합지원센터",
-   "region": "경기북부",
-   "source": "아이사랑 행사·교육",
-   "source_key": "childcare_edu",
-   "url": "https://www.childcare.go.kr/?menuno=328&flag=Sl&EDCEVENTSEQ=53384",
-   "deadline": "2027-01-29",
-   "posted": "2026-12-01",
-   "tags": [
-    "행사",
-    "부모·가족"
-   ],
-   "days_left": 42,
-   "dday": "D-42",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20261102131635635",
-   "category": "event",
-   "title": "'아이마중' 앱 만족도조사 이벤트 📱✨",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "스타벅스 디카페인 아메리카노 쿠폰 (200명)",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EB%A7%8C%EC%A1%B1%EB%8F%84%EC%A1%B0%EC%82%AC",
-   "deadline": "",
-   "posted": "2026-11-02",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20261102101535972",
-   "category": "event",
-   "title": "아이사랑, 상담실 만족도 조사 이벤트",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "네이버페이 포인트 쿠폰 1만원권 (80명)",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%95%84%EC%9D%B4%EC%82%AC%EB%9E%91",
-   "deadline": "",
-   "posted": "2026-11-02",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20261022140917369",
-   "category": "event",
-   "title": "🎁임신·출산 모바일 앱 퀴즈 이벤트🎁",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "해피콘 모바일금액권 5,000원권 (55명)",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EB%AA%A8%EB%B0%94%EC%9D%BC",
-   "deadline": "",
-   "posted": "2026-10-22",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260922094330195",
-   "category": "event",
-   "title": "함께 만드는 육아, 아빠의 이야기를 들려주세요.",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "배달의민족 상품권 1만원 (20명)",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EB%93%A4%EB%A0%A4%EC%A3%BC%EC%84%B8%EC%9A%94",
-   "deadline": "",
-   "posted": "2026-09-22",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260917134002027",
-   "category": "event",
-   "title": "아빠들의 육아모임, 100인의 아빠단 같이 알려요! 이벤트(~9.20.)",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "메가커피 상품권 1만원 모바일 쿠폰 (100명)",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=100%EC%9D%B8%EC%9D%98",
-   "deadline": "",
-   "posted": "2026-09-17",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260917092207061",
-   "category": "event",
-   "title": "💬 궁금할 땐, 아이사랑에 톡!",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "배달의민족 상품권 1만원권 (50명)",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%95%84%EC%9D%B4%EC%82%AC%EB%9E%91%EC%97%90",
-   "deadline": "",
-   "posted": "2026-09-17",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260810093332669",
-   "category": "event",
-   "title": "쌍둥이 육아공감 캠페인",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "배달 모바일상품권 (10,000원권) (60명)",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%9C%A1%EC%95%84%EA%B3%B5%EA%B0%90",
-   "deadline": "",
-   "posted": "2026-08-10",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260805164930212",
-   "category": "event",
-   "title": "임신·출산 모바일 앱 '아이마중' 기능 소문내기 이벤트",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "네이버페이 포인트 쿠폰 5,000원권 (50명)",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%95%84%EC%9D%B4%EB%A7%88%EC%A4%91",
-   "deadline": "",
-   "posted": "2026-08-05",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260624095045123",
-   "category": "event",
-   "title": "[검색보다 아이사랑] 지금 가장 궁금한 육아 고민을 선택하라!",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "배달의민족 모바일 상품권(1만원권) (50명)",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%80%EC%83%89%EB%B3%B4%EB%8B%A4",
-   "deadline": "",
-   "posted": "2026-06-24",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
    "id": "event-ddalkak-seoulmetro-priority-seat-survey-2612",
    "category": "event",
    "title": "교통약자 배려문화 및 임산부 배려석 설문조사",
@@ -2017,6 +1802,27 @@
    "needs_login": false,
    "days_left": 2,
    "dday": "D-2",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-ddalkak-daedeok-lifelong-course-demand-2612",
+   "category": "event",
+   "title": "평생학습관 야간·주말 및 어린이·청소년 강좌 수요조사",
+   "summary": "로그인 불필요",
+   "prize": "모바일 기프티콘 (100명)",
+   "host": "대덕구",
+   "source": "딸깍",
+   "source_key": "ddalkak",
+   "url": "https://ddalkak.work/events/daedeok-lifelong-course-demand-2612",
+   "deadline": "2027-01-29",
+   "posted": "",
+   "tags": [
+    "딸깍"
+   ],
+   "needs_login": false,
+   "days_left": 42,
+   "dday": "D-42",
    "image": "",
    "image_url": ""
   },
@@ -2362,496 +2168,6 @@
    "tags": [
     "청소년부모",
     "현금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261216162234748",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "임산부 10명 중 7명 \"임신기간 배려 받아\"…모성보호제도 사용은 여전히 '어려움'",
-   "summary": "임신기간 중 배려를 받았다는 임산부의 응답이 67.7%로 나타난 가운데, 임산부와 일반인이 인식하는 임산부 ..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-16",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261216162119618",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "맘카페 문턱 못넘는 아빠들…육아 동지 찾는다",
-   "summary": "육아휴직을 하고 18개월 아들을 키우는 최정우 씨(35)는 올해 초 지역 기반 플랫폼 당근에서 '25..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-16",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261216161930369",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "LH, 지역 유휴공간을 아이들 놀이시설로…육아부담 완화 지원",
-   "summary": "한국토지주택공사(LH)가 지역 내 유휴공간을 아동과 보호자가 함께 이용할 수 있는 공공 실내 놀이시설로 조성..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-16",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261216161844811",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "영유아 공공 육아공간 '부산형 키즈카페' 강서구 명지점 개소",
-   "summary": "부산시는 16일 오후 강서구에 영유아 전용 공공 놀이·육아 공간인 부산형 키즈카페 강서구 명지점..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-16",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261216161453309",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "내년 진도에서 결혼해 출산하면 3600만원… 충북 음성의 2배",
-   "summary": "내년 전남광주 진도에서 결혼해 아이를 낳으면 첫 돌까지 받는 지원금이 3600만원에 이를 것으로 보인다. 전..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-16",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261216161140199",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "양산시, 출산장려금·산후조리비 지원 확대",
-   "summary": "양산시가 출산가정에게 실질적인 지원을 확대해 경제적 부담을 덜어주고 지역상품권을 활용해 지역경제 활성화에 이..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-16",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261216161010755",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "권익위, 다문화가족 결혼·출산 지원 제도 개선 권고",
-   "summary": "국민권익위원회는 다문화가족이 출입국 절차나 언어 문제 등으로 각종 지원에서 소외되지 않도록 법무부와 지방정부..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-16",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261216160908954",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "충주시, 임신-출산-산후관리 촘촘한 지원체계 구축",
-   "summary": "충주시가 임신 준비부터 출산, 산후관리까지 이어지는 촘촘한 지원체계를 구축하고, 지역 여건을 반영한 자체 출..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-16",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261215135718978",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "국세청) 하숙집·놀이방도 10만 원 이상 현금 거래 때 현금영수증 의무 발급",
-   "summary": "기타 숙박업·보육시설 운영업 추가…의무발행업종 144개로 확대 계좌이체 대금도 발..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-15",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261214093421104",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "국무조정실) 둘째 출산 가구, 비수도권 특공 기회 확대…청년적금·학자금도 개선",
-   "summary": "한 총리, 제4차 청년정책 관계장관회의 겸 제20차 청년정책조정위원회 주재 비수도권 비규제지역 특공 기회 ..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-14",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261207151835083",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "의왕시 출산장려금 최대 1000만원으로 확대",
-   "summary": "의왕시의회 김은영 의원이 발의한 '의왕시 출산장려 지원에 관한 조례' 전부개정조례안이 7일 열..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-07",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261207151711883",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "프리랜서·배달기사라면 챙기세요…고용보험료·출산급여 지원",
-   "summary": "프리랜서 예술인과 배달기사 등도 일정 요건을 충족하면 고용보험료를 지원받고 구직급여와 출산급여 등을 받을 수..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-07",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261207151028303",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "수원시, 내년 1월부터 임신부 가사지원금 최대 20만원 지원",
-   "summary": "경기 수원시는 시민들이 체감하는 생활비 절감을 위해 임신부 가사지원금 지급과 인터넷 강의 수강권 제공, 무상..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-07",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261204180004721",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "오산시, 출산장려금 첫째 5배, 둘째 4배 확대",
-   "summary": "경기 오산시가 출산장려금을 대폭 인상하고 맞춤형 보육과 가족복지 서비스를 확대하는 등 출산·양육..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-04",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260812173535307",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "충북 괴산 출산장려금",
-   "region": "충북 괴산",
-   "summary": "첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(202..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EC%B6%A9%EB%B6%81%20%EA%B4%B4%EC%82%B0",
-   "apply_url": "",
-   "posted": "2026-08-12",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260812173027535",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경기 광주시 출산장려금",
-   "region": "경기 광주시",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(주민등록..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EA%B8%B0%20%EA%B4%91%EC%A3%BC%EC%8B%9C",
-   "apply_url": "",
-   "posted": "2026-08-12",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260812170757025",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경기 안양시 출산지원금",
-   "region": "경기 안양시",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(주민등록..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EA%B8%B0%20%EC%95%88%EC%96%91%EC%8B%9C",
-   "apply_url": "",
-   "posted": "2026-08-12",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260317163331629",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "제주도 출산지원금",
-   "region": "제주도",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(20..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EC%A0%9C%EC%A3%BC%EB%8F%84",
-   "apply_url": "",
-   "posted": "2026-03-17",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260317162917002",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경남 합천군 출산지원금",
-   "region": "경남 합천군",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(20..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EB%82%A8%20%ED%95%A9%EC%B2%9C%EA%B5%B0",
-   "apply_url": "",
-   "posted": "2026-03-17",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260317161621625",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경남 함안군 출산지원금",
-   "region": "경남 함안군",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(20..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EB%82%A8%20%ED%95%A8%EC%95%88%EA%B5%B0",
-   "apply_url": "",
-   "posted": "2026-03-17",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260317161408328",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경남 하동군 출산지원금",
-   "region": "경남 하동군",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(20..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EB%82%A8%20%ED%95%98%EB%8F%99%EA%B5%B0",
-   "apply_url": "",
-   "posted": "2026-03-17",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260317160954369",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경남 통영시 출산지원금",
-   "region": "경남 통영시",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(20..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EB%82%A8%20%ED%86%B5%EC%98%81%EC%8B%9C",
-   "apply_url": "",
-   "posted": "2026-03-17",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260317160740064",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경남 창원시 출산지원금",
-   "region": "경남 창원시",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(20..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EB%82%A8%20%EC%B0%BD%EC%9B%90%EC%8B%9C",
-   "apply_url": "",
-   "posted": "2026-03-17",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260317160454853",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경남 창녕군 출산지원금",
-   "region": "경남 창녕군",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(20..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EB%82%A8%20%EC%B0%BD%EB%85%95%EA%B5%B0",
-   "apply_url": "",
-   "posted": "2026-03-17",
-   "tags": [
-    "지자체",
-    "출산지원금"
    ],
    "image": "",
    "image_url": ""
