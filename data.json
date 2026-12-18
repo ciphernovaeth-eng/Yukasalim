@@ -5,24 +5,20 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-18T14:49:28+09:00",
- "generated_label": "2026-12-18 14:49",
+ "generated_at": "2026-12-18T16:05:23+09:00",
+ "generated_label": "2026-12-18 16:05",
  "counts": {
-  "total": 71,
+  "total": 66,
   "benefit": 37,
   "hotdeal_baby": 14,
-  "hotdeal_living": 7,
-  "hotdeal": 21,
-  "hotdeal_coupang": 7,
-  "hotdeal_image": 14,
+  "hotdeal_living": 2,
+  "hotdeal": 16,
+  "hotdeal_coupang": 8,
+  "hotdeal_image": 8,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
-   "쿠팡": 14,
-   "지마켓": 3,
-   "CJ온스타일": 1,
-   "공식몰": 1,
-   "카카오톡딜": 1,
-   "네이버 브랜드스토어": 1
+   "쿠팡": 15,
+   "CJ온스타일": 1
   },
   "event": 13,
   "benefit_groups": {
@@ -47,9 +43,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 8,
-   "note": "국내·이건어때·해외핫딜 5페이지(최근 14일) · 쇼핑몰 원문 8건 · 원문 링크 없어 제외 3건",
-   "ms": 126865
+   "items": 2,
+   "note": "국내·이건어때·해외핫딜 8페이지(최근 14일) · 쇼핑몰 원문 2건 · 원문 링크 없어 제외 0건",
+   "ms": 190915
   },
   {
    "key": "childcare",
@@ -57,7 +53,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2573
+   "ms": 2383
   },
   {
    "key": "childcare_news",
@@ -65,7 +61,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 4164
+   "ms": 2880
   },
   {
    "key": "childcare_event",
@@ -73,7 +69,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 53148
+   "ms": 47569
   },
   {
    "key": "childcare_edu",
@@ -81,7 +77,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 10338
+   "ms": 10059
   },
   {
    "key": "ddalkak",
@@ -89,7 +85,7 @@
    "ok": true,
    "items": 3,
    "note": "agent.md",
-   "ms": 333
+   "ms": 379
   },
   {
    "key": "goldbox",
@@ -171,7 +167,7 @@
    "AF6033415",
    "AF8716228"
   ],
-  "linked_items": 7,
+  "linked_items": 8,
   "dropped_links": 0,
   "note": "42건",
   "auto": {
@@ -185,22 +181,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 21,
-  "hotdeals": 21,
-  "with_image": 14,
+  "hotdeals_total": 16,
+  "hotdeals": 16,
+  "with_image": 8,
   "new": 0,
-  "reused": 14,
-  "removed": 18,
-  "files": 15,
+  "reused": 8,
+  "removed": 6,
+  "files": 9,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 25
+  "all_files": 19
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 39,
-  "new_hotdeal": 21,
+  "prev_hotdeal": 21,
+  "new_hotdeal": 16,
   "preserved": 0,
   "dropped_old": 0
  },
@@ -671,140 +667,28 @@
    "image_url": ""
   },
   {
-   "id": "hot-feed-573412",
+   "id": "hot-feed-79326",
    "category": "hotdeal_living",
    "tier": "living",
    "sub": "생필품",
-   "title": "[라엘공식몰] 라엘 팬티라이너 3팩 9,900원 외 패밀리세일",
+   "title": "[쿠팡] 와우 파격가 ! 두부과자 6팩 9500원 ! 무료배송!",
    "summary": "",
-   "price": "9,900원",
-   "source": "공식몰",
-   "mall": "공식몰",
+   "price": "9500원",
+   "source": "쿠팡",
+   "mall": "쿠팡",
    "source_key": "deal_feed",
-   "url": "https://getrael.co.kr/product/list.html?cate_no=346",
-   "board": "",
-   "posted": "2026-12-17",
+   "url": "https://www.coupang.com/vp/products/8847417860?itemId=25748746625&vendorItemId=92737059867",
+   "board": "식품/건강",
+   "posted": "2026-12-05",
    "comments": 0,
    "matched": [
-    "팬티라이너"
+    "과자"
    ],
    "tags": [
-    "위생"
+    "간식"
    ],
-   "image": "img/hot-feed-573412.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573403",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓]크라운 그레이스 애플피넛버터 298g 3개 +아코티언 멀티백 증정",
-   "summary": "",
-   "price": "",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4929425573",
-   "board": "식품/건강",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "티백"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573403.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573401",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 먼지없는 극세사 차렵이불/패드/커버 (SS/Q) (14,430/무료)",
-   "summary": "",
-   "price": "",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4886267340",
-   "board": "",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "이불"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573401.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573398",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[카카오] 간장게장 소 1.5kg (27,900원/무료)",
-   "summary": "",
-   "price": "27,900원",
-   "source": "카카오톡딜",
-   "mall": "카카오톡딜",
-   "source_key": "deal_feed",
-   "url": "https://store.kakao.com/leeyoofood/products/313430044",
-   "board": "식품/건강",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "간장"
-   ],
-   "tags": [
-    "장류"
-   ],
-   "image": "img/hot-feed-573398.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573395",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 제주 노지감귤 대과 10kg (8,000원/무배)",
-   "summary": "",
-   "price": "8,000원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4566600754",
-   "board": "식품/건강",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "귤",
-    "감귤"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573395.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573388",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버]실내 고체 탈취제 코튼브리즈 300g 2개 13,900원/무배",
-   "summary": "",
-   "price": "13,900원",
-   "source": "네이버 브랜드스토어",
-   "mall": "네이버 브랜드스토어",
-   "source_key": "deal_feed",
-   "url": "https://brand.naver.com/allchallenge/products/13754079255",
-   "board": "",
-   "posted": "2026-12-16",
-   "comments": 0,
-   "matched": [
-    "탈취제"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573388.jpg",
+   "coupang_partner_url": "https://link.coupang.com/a/jutD2l0WUm",
+   "image": "",
    "image_url": ""
   },
   {
