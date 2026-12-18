@@ -5,16 +5,16 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-18T19:50:22+09:00",
- "generated_label": "2026-12-18 19:50",
+ "generated_at": "2026-12-18T20:47:50+09:00",
+ "generated_label": "2026-12-18 20:47",
  "counts": {
-  "total": 111,
+  "total": 110,
   "benefit": 37,
   "hotdeal_baby": 15,
-  "hotdeal_living": 46,
-  "hotdeal": 61,
+  "hotdeal_living": 45,
+  "hotdeal": 60,
   "hotdeal_coupang": 11,
-  "hotdeal_image": 50,
+  "hotdeal_image": 53,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
    "쿠팡": 18,
@@ -24,8 +24,8 @@
    "11번가": 3,
    "토스쇼핑": 3,
    "CJ온스타일": 2,
-   "카카오톡딜": 2,
    "네이버 스마트스토어": 2,
+   "카카오톡딜": 1,
    "옥션": 1,
    "네이버 쇼핑": 1
   },
@@ -52,9 +52,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 48,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 48건 · 원문 링크 없어 제외 1건",
-   "ms": 74298
+   "items": 47,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 47건 · 원문 링크 없어 제외 1건",
+   "ms": 68914
   },
   {
    "key": "childcare",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2534
+   "ms": 2969
   },
   {
    "key": "childcare_news",
@@ -70,7 +70,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 3002
+   "ms": 3015
   },
   {
    "key": "childcare_event",
@@ -78,7 +78,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 47948
+   "ms": 45807
   },
   {
    "key": "childcare_edu",
@@ -86,7 +86,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 9742
+   "ms": 8529
   },
   {
    "key": "ddalkak",
@@ -94,7 +94,7 @@
    "ok": true,
    "items": 3,
    "note": "agent.md",
-   "ms": 423
+   "ms": 546
   },
   {
    "key": "goldbox",
@@ -116,8 +116,8 @@
    "key": "coupang_api",
    "label": "쿠팡 파트너스 Open API 자동 변환",
    "ok": true,
-   "items": 1,
-   "note": "새 링크 1건 · 최근 거부로 건너뀸 8건",
+   "items": 0,
+   "note": "새로 변환할 쿠팡 상품 없음",
    "ms": 0
   }
  ],
@@ -178,34 +178,34 @@
   ],
   "linked_items": 11,
   "dropped_links": 0,
-  "note": "42건",
+  "note": "43건",
   "auto": {
    "enabled": true,
-   "requested": 1,
-   "converted": 1,
+   "requested": 0,
+   "converted": 0,
    "rejected": 0,
    "error": "",
-   "note": "새 링크 1건 · 최근 거부로 건너뀸 8건"
+   "note": "새로 변환할 쿠팡 상품 없음"
   },
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 61,
+  "hotdeals_total": 60,
   "hotdeals": 60,
-  "with_image": 50,
-  "new": 21,
-  "reused": 29,
+  "with_image": 53,
+  "new": 4,
+  "reused": 49,
   "removed": 1,
-  "files": 51,
+  "files": 54,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 61
+  "all_files": 64
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 37,
-  "new_hotdeal": 61,
+  "prev_hotdeal": 61,
+  "new_hotdeal": 60,
   "preserved": 0,
   "dropped_old": 0
  },
@@ -1306,7 +1306,7 @@
    "tags": [
     "영양제"
    ],
-   "image": "",
+   "image": "img/hot-feed-573344.jpg",
    "image_url": ""
   },
   {
@@ -1400,7 +1400,7 @@
    "tags": [
     "간식"
    ],
-   "image": "",
+   "image": "img/hot-feed-573324.jpg",
    "image_url": ""
   },
   {
@@ -1494,7 +1494,7 @@
     "이불"
    ],
    "tags": [],
-   "image": "",
+   "image": "img/hot-feed-573315.jpg",
    "image_url": ""
   },
   {
@@ -1709,30 +1709,6 @@
    "image_url": ""
   },
   {
-   "id": "hot-feed-573255",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[톡딜] 시즈더데이 40수 코마사 호텔수건 12장+핸드타월 1장 (28,900원/무료)",
-   "summary": "",
-   "price": "28,900원",
-   "source": "카카오톡딜",
-   "mall": "카카오톡딜",
-   "source_key": "deal_feed",
-   "url": "https://store.kakao.com/kazt/products/818547196",
-   "board": "",
-   "posted": "2026-12-09",
-   "comments": 0,
-   "matched": [
-    "수건"
-   ],
-   "tags": [
-    "생활"
-   ],
-   "image": "img/hot-feed-573255.jpg",
-   "image_url": ""
-  },
-  {
    "id": "hot-feed-79326",
    "category": "hotdeal_living",
    "tier": "living",
@@ -1754,7 +1730,7 @@
     "간식"
    ],
    "coupang_partner_url": "https://link.coupang.com/a/jutD2l0WUm",
-   "image": "",
+   "image": "img/hot-feed-79326.jpg",
    "image_url": ""
   },
   {
