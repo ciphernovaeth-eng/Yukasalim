@@ -472,6 +472,17 @@
    "product_id": "10000011365396",
    "kind": "place_ticket",
    "checked_at": "2026-12-16"
+  },
+  {
+   "deal_id": "hot-feed-573437",
+   "title": "[쿠팡] 동호식품 명태 배추김치 2kg (30,500원/무배)",
+   "coupang_partner_url": "https://link.coupang.com/a/jz6E0IzM6e",
+   "coupang_url": "https://www.coupang.com/vp/products/9425482608?vendorItemId=94789794242&src=1032001&spec=10305199&addtag=400&ctag=9425482608&itime=20261218121708&pageType=PRODUCT&pageValue=9425482608&wPcid=17647477492333304437001&wRef=cr.shopping.naver.com&wTime=20261218121708&redirect=landing&mcid=0a6ec516d26c465fa4a63c8b9ae175be",
+   "deal_price": "30,500원",
+   "source": "쿠팡",
+   "status": "issued",
+   "issued_via": "openapi",
+   "issued_at": "2026-12-18T19:52:41+09:00"
   }
  ],
  "excluded": [
@@ -559,10 +570,10 @@
   }
  ],
  "api": {
-  "last_run": "2026-12-16T09:23:42+09:00",
+  "last_run": "2026-12-18T19:52:41+09:00",
   "partner_id": "AF8716228",
-  "converted": 0,
-  "rejected": 8,
+  "converted": 1,
+  "rejected": 0,
   "error": ""
  },
  "partner_ids": [
