@@ -5,8 +5,8 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-19T23:40:49+09:00",
- "generated_label": "2026-12-19 23:40",
+ "generated_at": "2026-12-20T00:39:39+09:00",
+ "generated_label": "2026-12-20 00:39",
  "counts": {
   "total": 112,
   "benefit": 37,
@@ -15,7 +15,7 @@
   "hotdeal": 61,
   "hotdeal_coupang": 11,
   "hotdeal_image": 53,
-  "hotdeal_preserved": 42,
+  "hotdeal_preserved": 38,
   "hotdeal_malls": {
    "쿠팡": 18,
    "지마켓": 16,
@@ -51,9 +51,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 5,
-   "note": "국내·이건어때·해외핫딜 3페이지(최근 14일) · 쇼핑몰 원문 5건 · 원문 링크 없어 제외 4건",
-   "ms": 155679
+   "items": 9,
+   "note": "국내·이건어때·해외핫딜 5페이지(최근 14일) · 쇼핑몰 원문 9건 · 원문 링크 없어 제외 6건",
+   "ms": 264775
   },
   {
    "key": "childcare",
@@ -61,7 +61,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2666
+   "ms": 2412
   },
   {
    "key": "childcare_news",
@@ -69,7 +69,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 2746
+   "ms": 3139
   },
   {
    "key": "childcare_event",
@@ -77,7 +77,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 48335
+   "ms": 45259
   },
   {
    "key": "childcare_edu",
@@ -85,7 +85,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 10263
+   "ms": 9247
   },
   {
    "key": "ddalkak",
@@ -93,7 +93,7 @@
    "ok": true,
    "items": 4,
    "note": "agent.md",
-   "ms": 943
+   "ms": 388
   },
   {
    "key": "goldbox",
@@ -123,8 +123,8 @@
    "key": "hotdeal_guard",
    "label": "핫딜 보존 안전장치",
    "ok": true,
-   "items": 42,
-   "note": "새 핫딜 19건 < 기준(30건) → 직전 61건 중 42건 보존",
+   "items": 38,
+   "note": "새 핫딜 23건 < 기준(30건) → 직전 61건 중 38건 보존",
    "ms": 0
   }
  ],
@@ -210,10 +210,10 @@
  },
  "hotdeal_guard": {
   "triggered": true,
-  "reason": "새 핫딜 19건 < 기준(30건)",
+  "reason": "새 핫딜 23건 < 기준(30건)",
   "prev_hotdeal": 61,
-  "new_hotdeal": 19,
-  "preserved": 42,
+  "new_hotdeal": 23,
+  "preserved": 38,
   "dropped_old": 0
  },
  "items": [
@@ -239,8 +239,7 @@
     "물티슈"
    ],
    "image": "img/hot-feed-573449.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "baby-wipes-bebeshop-origin",
@@ -730,7 +729,8 @@
     "영양제"
    ],
    "image": "img/hot-feed-573453.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573450",
@@ -754,7 +754,8 @@
     "오일"
    ],
    "image": "img/hot-feed-573450.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573442",
@@ -778,7 +779,8 @@
     "냉동식품"
    ],
    "image": "img/hot-feed-573442.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573447",
@@ -807,25 +809,28 @@
    "preserved": true
   },
   {
-   "id": "hot-feed-573436",
+   "id": "hot-feed-573437",
    "category": "hotdeal_living",
    "tier": "living",
    "sub": "생필품",
-   "title": "[네이버] 대구 서문시장 빨간어묵 20꼬치 + 매운소스 2봉 (11,900원/무배)",
+   "title": "[쿠팡] 동호식품 명태 배추김치 2kg (30,500원/무배)",
    "summary": "",
-   "price": "11,900원",
-   "source": "네이버 브랜드스토어",
-   "mall": "네이버 브랜드스토어",
+   "price": "30,500원",
+   "source": "쿠팡",
+   "mall": "쿠팡",
    "source_key": "deal_feed",
-   "url": "https://brand.naver.com/lohasmart/products/10268733131",
+   "url": "https://www.coupang.com/vp/products/9425482608?vendorItemId=94789794242&src=1032001&spec=10305199&addtag=400&ctag=9425482608&itime=20261218121708&pageType=PRODUCT&pageValue=9425482608&wPcid=17647477492333304437001&wRef=cr.shopping.naver.com&wTime=20261218121708&redirect=landing&mcid=0a6ec516d26c465fa4a63c8b9ae175be",
    "board": "식품/건강",
    "posted": "2026-12-18",
    "comments": 0,
    "matched": [
-    "어묵"
+    "김치"
    ],
-   "tags": [],
-   "image": "img/hot-feed-573436.jpg",
+   "tags": [
+    "김치"
+   ],
+   "coupang_partner_url": "https://link.coupang.com/a/jz6E0IzM6e",
+   "image": "img/hot-feed-573437.jpg",
    "image_url": ""
   },
   {
@@ -874,32 +879,28 @@
     "식품"
    ],
    "image": "img/hot-feed-573421.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
-   "id": "hot-feed-573437",
+   "id": "hot-feed-573436",
    "category": "hotdeal_living",
    "tier": "living",
    "sub": "생필품",
-   "title": "[쿠팡] 동호식품 명태 배추김치 2kg (30,500원/무배)",
+   "title": "[네이버] 대구 서문시장 빨간어묵 20꼬치 + 매운소스 2봉 (11,900원/무배)",
    "summary": "",
-   "price": "30,500원",
-   "source": "쿠팡",
-   "mall": "쿠팡",
+   "price": "11,900원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
    "source_key": "deal_feed",
-   "url": "https://www.coupang.com/vp/products/9425482608?vendorItemId=94789794242&src=1032001&spec=10305199&addtag=400&ctag=9425482608&itime=20261218121708&pageType=PRODUCT&pageValue=9425482608&wPcid=17647477492333304437001&wRef=cr.shopping.naver.com&wTime=20261218121708&redirect=landing&mcid=0a6ec516d26c465fa4a63c8b9ae175be",
+   "url": "https://brand.naver.com/lohasmart/products/10268733131",
    "board": "식품/건강",
    "posted": "2026-12-18",
    "comments": 0,
    "matched": [
-    "김치"
+    "어묵"
    ],
-   "tags": [
-    "김치"
-   ],
-   "coupang_partner_url": "https://link.coupang.com/a/jz6E0IzM6e",
-   "image": "img/hot-feed-573437.jpg",
+   "tags": [],
+   "image": "img/hot-feed-573436.jpg",
    "image_url": "",
    "preserved": true
   },
@@ -925,8 +926,7 @@
     "위생"
    ],
    "image": "img/hot-feed-573412.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573404",
@@ -948,8 +948,7 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573404.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573403",
@@ -971,8 +970,29 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573403.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573401",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 먼지없는 극세사 차렵이불/패드/커버 (SS/Q) (14,430/무료)",
+   "summary": "",
+   "price": "",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4886267340",
+   "board": "",
+   "posted": "2026-12-17",
+   "comments": 0,
+   "matched": [
+    "이불"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573401.jpg",
+   "image_url": ""
   },
   {
    "id": "hot-feed-573398",
@@ -996,8 +1016,7 @@
     "장류"
    ],
    "image": "img/hot-feed-573398.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573395",
@@ -1020,29 +1039,6 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573395.jpg",
-   "image_url": "",
-   "preserved": true
-  },
-  {
-   "id": "hot-feed-573401",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 먼지없는 극세사 차렵이불/패드/커버 (SS/Q) (14,430/무료)",
-   "summary": "",
-   "price": "",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4886267340",
-   "board": "",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "이불"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573401.jpg",
    "image_url": "",
    "preserved": true
   },
@@ -1827,8 +1823,8 @@
     "행사",
     "부모·가족"
    ],
-   "days_left": 41,
-   "dday": "D-41",
+   "days_left": 40,
+   "dday": "D-40",
    "image": "",
    "image_url": ""
   },
@@ -2019,8 +2015,8 @@
     "딸깍"
    ],
    "needs_login": false,
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2040,8 +2036,8 @@
     "딸깍"
    ],
    "needs_login": false,
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2061,8 +2057,8 @@
     "딸깍"
    ],
    "needs_login": false,
-   "days_left": 41,
-   "dday": "D-41",
+   "days_left": 40,
+   "dday": "D-40",
    "image": "",
    "image_url": ""
   },
@@ -2082,8 +2078,8 @@
     "딸깍"
    ],
    "needs_login": true,
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -4940,8 +4936,8 @@
    "period_start": "2026-12-11",
    "period_end": "2027-01-31",
    "period": "26.12.11~27.1.31",
-   "days_left": 43,
-   "dday": "D-43",
+   "days_left": 42,
+   "dday": "D-42",
    "note": "",
    "image": "img/places/festival-cheonggye.jpg",
    "image_credit": "사진: Striker9498 / Wikimedia Commons (CC0)",
@@ -4986,8 +4982,8 @@
    "period_start": "2026-12-11",
    "period_end": "2026-12-31",
    "period": "12.11~12.31",
-   "days_left": 12,
-   "dday": "D-12",
+   "days_left": 11,
+   "dday": "D-11",
    "note": "",
    "image": "",
    "image_credit": "",
@@ -5033,8 +5029,8 @@
    "period_start": "2026-12-11",
    "period_end": "2027-01-10",
    "period": "26.12.11~27.1.10",
-   "days_left": 22,
-   "dday": "D-22",
+   "days_left": 21,
+   "dday": "D-21",
    "note": "",
    "image": "img/places/festival-gwanghwamun.jpg",
    "image_credit": "사진: 서울관광재단 / Wikimedia Commons (KOGL 제1유형)",
@@ -5080,8 +5076,8 @@
    "period_start": "2026-12-04",
    "period_end": "2027-03-14",
    "period": "26.12.4~27.3.14",
-   "days_left": 85,
-   "dday": "D-85",
+   "days_left": 84,
+   "dday": "D-84",
    "note": "",
    "image": "",
    "image_credit": "",
@@ -5127,8 +5123,8 @@
    "period_start": "2026-11-21",
    "period_end": "2026-12-31",
    "period": "11.21~12.31",
-   "days_left": 12,
-   "dday": "D-12",
+   "days_left": 11,
+   "dday": "D-11",
    "note": "포토존 등 일부 시설은 2027-01-17까지 연장 운영",
    "image": "",
    "image_credit": "",
@@ -5174,8 +5170,8 @@
    "period_start": "2026-10-30",
    "period_end": "2026-12-27",
    "period": "10.30~12.27",
-   "days_left": 8,
-   "dday": "D-8",
+   "days_left": 7,
+   "dday": "D-7",
    "note": "12월 매주 토요일 15:00 일루미네이션 콘서트(무료, 선착순)도 함께 운영",
    "image": "",
    "image_credit": "",
@@ -5221,8 +5217,8 @@
    "period_start": "2026-11-28",
    "period_end": "2027-01-10",
    "period": "26.11.28~27.1.10",
-   "days_left": 22,
-   "dday": "D-22",
+   "days_left": 21,
+   "dday": "D-21",
    "note": "",
    "image": "img/places/festival-haeundae.jpg",
    "image_credit": "사진: 해운대구청 / Wikimedia Commons (CC BY 4.0)",
@@ -5268,8 +5264,8 @@
    "period_start": "2026-11-26",
    "period_end": "2026-12-25",
    "period": "11.26~12.25",
-   "days_left": 6,
-   "dday": "D-6",
+   "days_left": 5,
+   "dday": "D-5",
    "note": "",
    "image": "",
    "image_credit": "",
@@ -5315,8 +5311,8 @@
    "period_start": "2026-12-18",
    "period_end": "2026-12-31",
    "period": "12.18~12.31",
-   "days_left": 12,
-   "dday": "D-12",
+   "days_left": 11,
+   "dday": "D-11",
    "note": "",
    "image": "",
    "image_credit": "",
