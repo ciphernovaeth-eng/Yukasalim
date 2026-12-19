@@ -5,8 +5,8 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-20T06:38:41+09:00",
- "generated_label": "2026-12-20 06:38",
+ "generated_at": "2026-12-20T07:38:43+09:00",
+ "generated_label": "2026-12-20 07:38",
  "counts": {
   "total": 112,
   "benefit": 37,
@@ -15,7 +15,7 @@
   "hotdeal": 61,
   "hotdeal_coupang": 10,
   "hotdeal_image": 53,
-  "hotdeal_preserved": 39,
+  "hotdeal_preserved": 38,
   "hotdeal_malls": {
    "쿠팡": 17,
    "지마켓": 16,
@@ -51,9 +51,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 8,
-   "note": "국내·이건어때·해외핫딜 6페이지(최근 14일) · 쇼핑몰 원문 8건 · 원문 링크 없어 제외 1건",
-   "ms": 171789
+   "items": 9,
+   "note": "국내·이건어때·해외핫딜 14페이지(최근 14일) · 쇼핑몰 원문 9건 · 원문 링크 없어 제외 2건",
+   "ms": 224531
   },
   {
    "key": "childcare",
@@ -69,7 +69,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 2836
+   "ms": 2860
   },
   {
    "key": "childcare_event",
@@ -77,7 +77,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 47895
+   "ms": 46513
   },
   {
    "key": "childcare_edu",
@@ -85,7 +85,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 10369
+   "ms": 9536
   },
   {
    "key": "ddalkak",
@@ -93,7 +93,7 @@
    "ok": true,
    "items": 4,
    "note": "agent.md",
-   "ms": 256
+   "ms": 260
   },
   {
    "key": "goldbox",
@@ -123,8 +123,8 @@
    "key": "hotdeal_guard",
    "label": "핫딜 보존 안전장치",
    "ok": true,
-   "items": 39,
-   "note": "새 핫딜 22건 < 기준(30건) → 직전 61건 중 39건 보존",
+   "items": 38,
+   "note": "새 핫딜 23건 < 기준(30건) → 직전 61건 중 38건 보존",
    "ms": 0
   }
  ],
@@ -210,10 +210,10 @@
  },
  "hotdeal_guard": {
   "triggered": true,
-  "reason": "새 핫딜 22건 < 기준(30건)",
+  "reason": "새 핫딜 23건 < 기준(30건)",
   "prev_hotdeal": 61,
-  "new_hotdeal": 22,
-  "preserved": 39,
+  "new_hotdeal": 23,
+  "preserved": 38,
   "dropped_old": 0
  },
  "items": [
@@ -729,6 +729,31 @@
     "구강"
    ],
    "image": "img/hot-feed-573456.jpg",
+   "image_url": "",
+   "preserved": true
+  },
+  {
+   "id": "hot-feed-573453",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 비타민C 1000mg 100정 (4,000원/1만이상네멤무배)",
+   "summary": "",
+   "price": "4,000원",
+   "source": "네이버 스마트스토어",
+   "mall": "네이버 스마트스토어",
+   "source_key": "deal_feed",
+   "url": "https://smartstore.naver.com/nutritionmate/products/7120901712",
+   "board": "식품/건강",
+   "posted": "2026-12-19",
+   "comments": 0,
+   "matched": [
+    "비타민"
+   ],
+   "tags": [
+    "영양제"
+   ],
+   "image": "img/hot-feed-573453.jpg",
    "image_url": ""
   },
   {
@@ -802,30 +827,6 @@
     "냉동식품"
    ],
    "image": "img/hot-feed-573442.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573453",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 비타민C 1000mg 100정 (4,000원/1만이상네멤무배)",
-   "summary": "",
-   "price": "4,000원",
-   "source": "네이버 스마트스토어",
-   "mall": "네이버 스마트스토어",
-   "source_key": "deal_feed",
-   "url": "https://smartstore.naver.com/nutritionmate/products/7120901712",
-   "board": "식품/건강",
-   "posted": "2026-12-19",
-   "comments": 0,
-   "matched": [
-    "비타민"
-   ],
-   "tags": [
-    "영양제"
-   ],
-   "image": "img/hot-feed-573453.jpg",
    "image_url": "",
    "preserved": true
   },
@@ -922,8 +923,7 @@
     "식품"
    ],
    "image": "img/hot-feed-573421.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573412",
@@ -947,8 +947,7 @@
     "위생"
    ],
    "image": "img/hot-feed-573412.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573404",
