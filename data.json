@@ -5,8 +5,8 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-19T11:50:06+09:00",
- "generated_label": "2026-12-19 11:50",
+ "generated_at": "2026-12-19T12:47:31+09:00",
+ "generated_label": "2026-12-19 12:47",
  "counts": {
   "total": 76,
   "benefit": 13,
@@ -15,7 +15,7 @@
   "hotdeal": 59,
   "hotdeal_coupang": 11,
   "hotdeal_image": 52,
-  "hotdeal_preserved": 0,
+  "hotdeal_preserved": 41,
   "hotdeal_malls": {
    "쿠팡": 18,
    "지마켓": 15,
@@ -52,9 +52,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 46,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 46건 · 원문 링크 없어 제외 1건",
-   "ms": 133117
+   "items": 4,
+   "note": "국내·이건어때·해외핫딜 15페이지(최근 14일) · 쇼핑몰 원문 4건 · 원문 링크 없어 제외 0건",
+   "ms": 120811
   },
   {
    "key": "childcare",
@@ -62,7 +62,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error timed out>",
-   "ms": 12295
+   "ms": 12327
   },
   {
    "key": "childcare_news",
@@ -94,7 +94,7 @@
    "ok": true,
    "items": 4,
    "note": "agent.md",
-   "ms": 253
+   "ms": 234
   },
   {
    "key": "goldbox",
@@ -119,10 +119,18 @@
    "items": 0,
    "note": "새로 변환할 쿠팡 상품 없음",
    "ms": 0
+  },
+  {
+   "key": "hotdeal_guard",
+   "label": "핫딜 보존 안전장치",
+   "ok": true,
+   "items": 41,
+   "note": "새 핫딜 18건 < 기준(29건) → 직전 59건 중 41건 보존",
+   "ms": 0
   }
  ],
- "sources_ok": 5,
- "sources_total": 9,
+ "sources_ok": 6,
+ "sources_total": 10,
  "places_updated": "2026-12-16",
  "place_regions": [
   {
@@ -195,18 +203,18 @@
   "with_image": 52,
   "new": 0,
   "reused": 52,
-  "removed": 1,
+  "removed": 0,
   "files": 53,
   "place_files": 11,
   "thumb_limit": 60,
   "all_files": 63
  },
  "hotdeal_guard": {
-  "triggered": false,
-  "reason": "",
-  "prev_hotdeal": 60,
-  "new_hotdeal": 59,
-  "preserved": 0,
+  "triggered": true,
+  "reason": "새 핫딜 18건 < 기준(29건)",
+  "prev_hotdeal": 59,
+  "new_hotdeal": 18,
+  "preserved": 41,
   "dropped_old": 0
  },
  "items": [
@@ -673,7 +681,8 @@
     "보습"
    ],
    "image": "img/hot-feed-573331.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573442",
@@ -768,7 +777,8 @@
     "생활"
    ],
    "image": "img/hot-feed-573431.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573421",
@@ -792,7 +802,8 @@
     "식품"
    ],
    "image": "img/hot-feed-573421.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573412",
@@ -816,7 +827,8 @@
     "위생"
    ],
    "image": "img/hot-feed-573412.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573404",
@@ -838,7 +850,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573404.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573403",
@@ -860,7 +873,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573403.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573401",
@@ -882,7 +896,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573401.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573398",
@@ -906,7 +921,8 @@
     "장류"
    ],
    "image": "img/hot-feed-573398.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573395",
@@ -929,7 +945,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573395.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573388",
@@ -951,7 +968,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573388.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573387",
@@ -975,7 +993,8 @@
     "커피"
    ],
    "image": "img/hot-feed-573387.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573385",
@@ -999,7 +1018,8 @@
     "보습"
    ],
    "image": "img/hot-feed-573385.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573381",
@@ -1023,7 +1043,8 @@
     "놀이"
    ],
    "image": "img/hot-feed-573381.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573380",
@@ -1047,7 +1068,8 @@
     "김치"
    ],
    "image": "img/hot-feed-573380.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573376",
@@ -1071,7 +1093,8 @@
     "목욕"
    ],
    "image": "img/hot-feed-573376.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573375",
@@ -1093,7 +1116,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573375.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573374",
@@ -1117,7 +1141,8 @@
     "영양제"
    ],
    "image": "img/hot-feed-573374.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573373",
@@ -1142,7 +1167,8 @@
     "생활"
    ],
    "image": "img/hot-feed-573373.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573368",
@@ -1166,7 +1192,8 @@
     "영양제"
    ],
    "image": "img/hot-feed-573368.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573367",
@@ -1190,7 +1217,8 @@
    "tags": [],
    "coupang_partner_url": "https://link.coupang.com/a/jv1obdpmDY",
    "image": "img/hot-feed-573367.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573365",
@@ -1212,7 +1240,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573365.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573364",
@@ -1237,7 +1266,8 @@
     "구강"
    ],
    "image": "img/hot-feed-573364.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573360",
@@ -1259,7 +1289,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573360.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573358",
@@ -1283,7 +1314,8 @@
     "과일"
    ],
    "image": "img/hot-feed-573358.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573347",
@@ -1307,7 +1339,8 @@
     "유제품"
    ],
    "image": "img/hot-feed-573347.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573344",
@@ -1331,7 +1364,8 @@
     "영양제"
    ],
    "image": "img/hot-feed-573344.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573343",
@@ -1355,7 +1389,8 @@
     "간식"
    ],
    "image": "img/hot-feed-573343.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573332",
@@ -1379,7 +1414,8 @@
     "영양제"
    ],
    "image": "img/hot-feed-573332.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573325",
@@ -1401,7 +1437,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573325.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573324",
@@ -1425,7 +1462,8 @@
     "간식"
    ],
    "image": "img/hot-feed-573324.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573323",
@@ -1449,7 +1487,8 @@
     "위생"
    ],
    "image": "img/hot-feed-573323.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573322",
@@ -1473,7 +1512,8 @@
     "김치"
    ],
    "image": "img/hot-feed-573322.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573316",
@@ -1497,7 +1537,8 @@
     "보습"
    ],
    "image": "img/hot-feed-573316.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573315",
@@ -1519,7 +1560,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573315.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573295",
@@ -1543,7 +1585,8 @@
     "생활"
    ],
    "image": "img/hot-feed-573295.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573288",
@@ -1565,7 +1608,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573288.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573279",
@@ -1587,7 +1631,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573279.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573278",
@@ -1611,7 +1656,8 @@
     "위생"
    ],
    "image": "img/hot-feed-573278.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573273",
@@ -1637,7 +1683,8 @@
    ],
    "coupang_partner_url": "https://link.coupang.com/a/jutqBMGnAa",
    "image": "img/hot-feed-573273.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573268",
@@ -1661,7 +1708,8 @@
     "구강"
    ],
    "image": "img/hot-feed-573268.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573267",
@@ -1685,7 +1733,8 @@
     "욕실"
    ],
    "image": "img/hot-feed-573267.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-79326",
