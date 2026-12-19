@@ -5,8 +5,8 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-19T21:52:04+09:00",
- "generated_label": "2026-12-19 21:52",
+ "generated_at": "2026-12-19T22:45:05+09:00",
+ "generated_label": "2026-12-19 22:45",
  "counts": {
   "total": 112,
   "benefit": 37,
@@ -15,7 +15,7 @@
   "hotdeal": 61,
   "hotdeal_coupang": 11,
   "hotdeal_image": 53,
-  "hotdeal_preserved": 41,
+  "hotdeal_preserved": 31,
   "hotdeal_malls": {
    "쿠팡": 18,
    "지마켓": 16,
@@ -51,9 +51,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 6,
-   "note": "국내·이건어때·해외핫딜 9페이지(최근 14일) · 쇼핑몰 원문 6건 · 원문 링크 없어 제외 0건",
-   "ms": 235637
+   "items": 16,
+   "note": "국내·이건어때·해외핫딜 16페이지(최근 14일) · 쇼핑몰 원문 16건 · 원문 링크 없어 제외 7건",
+   "ms": 289973
   },
   {
    "key": "childcare",
@@ -61,7 +61,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2521
+   "ms": 2256
   },
   {
    "key": "childcare_news",
@@ -69,7 +69,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 2849
+   "ms": 2483
   },
   {
    "key": "childcare_event",
@@ -77,7 +77,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 46041
+   "ms": 40216
   },
   {
    "key": "childcare_edu",
@@ -85,7 +85,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 9817
+   "ms": 7709
   },
   {
    "key": "ddalkak",
@@ -93,7 +93,7 @@
    "ok": true,
    "items": 4,
    "note": "agent.md",
-   "ms": 286
+   "ms": 840
   },
   {
    "key": "goldbox",
@@ -123,8 +123,8 @@
    "key": "hotdeal_guard",
    "label": "핫딜 보존 안전장치",
    "ok": true,
-   "items": 41,
-   "note": "새 핫딜 20건 < 기준(30건) → 직전 61건 중 41건 보존",
+   "items": 31,
+   "note": "새 핫딜 30건 < 기준(30건) → 직전 61건 중 31건 보존",
    "ms": 0
   }
  ],
@@ -210,10 +210,10 @@
  },
  "hotdeal_guard": {
   "triggered": true,
-  "reason": "새 핫딜 20건 < 기준(30건)",
+  "reason": "새 핫딜 30건 < 기준(30건)",
   "prev_hotdeal": 61,
-  "new_hotdeal": 20,
-  "preserved": 41,
+  "new_hotdeal": 30,
+  "preserved": 31,
   "dropped_old": 0
  },
  "items": [
@@ -708,54 +708,6 @@
    "preserved": true
   },
   {
-   "id": "hot-feed-573453",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 비타민C 1000mg 100정 (4,000원/1만이상네멤무배)",
-   "summary": "",
-   "price": "4,000원",
-   "source": "네이버 스마트스토어",
-   "mall": "네이버 스마트스토어",
-   "source_key": "deal_feed",
-   "url": "https://smartstore.naver.com/nutritionmate/products/7120901712",
-   "board": "식품/건강",
-   "posted": "2026-12-19",
-   "comments": 0,
-   "matched": [
-    "비타민"
-   ],
-   "tags": [
-    "영양제"
-   ],
-   "image": "img/hot-feed-573453.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573450",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[톡딜] 국내착유 통참깨 100% 저온압착 고소미가 참기름 350ml x 2병 (11,400원/무료)",
-   "summary": "",
-   "price": "11,400원",
-   "source": "카카오톡딜",
-   "mall": "카카오톡딜",
-   "source_key": "deal_feed",
-   "url": "https://store.kakao.com/freshvil/products/750820414",
-   "board": "식품/건강",
-   "posted": "2026-12-19",
-   "comments": 0,
-   "matched": [
-    "참기름"
-   ],
-   "tags": [
-    "오일"
-   ],
-   "image": "img/hot-feed-573450.jpg",
-   "image_url": ""
-  },
-  {
    "id": "hot-feed-573447",
    "category": "hotdeal_living",
    "tier": "living",
@@ -802,6 +754,104 @@
     "냉동식품"
    ],
    "image": "img/hot-feed-573442.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573453",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 비타민C 1000mg 100정 (4,000원/1만이상네멤무배)",
+   "summary": "",
+   "price": "4,000원",
+   "source": "네이버 스마트스토어",
+   "mall": "네이버 스마트스토어",
+   "source_key": "deal_feed",
+   "url": "https://smartstore.naver.com/nutritionmate/products/7120901712",
+   "board": "식품/건강",
+   "posted": "2026-12-19",
+   "comments": 0,
+   "matched": [
+    "비타민"
+   ],
+   "tags": [
+    "영양제"
+   ],
+   "image": "img/hot-feed-573453.jpg",
+   "image_url": "",
+   "preserved": true
+  },
+  {
+   "id": "hot-feed-573450",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[톡딜] 국내착유 통참깨 100% 저온압착 고소미가 참기름 350ml x 2병 (11,400원/무료)",
+   "summary": "",
+   "price": "11,400원",
+   "source": "카카오톡딜",
+   "mall": "카카오톡딜",
+   "source_key": "deal_feed",
+   "url": "https://store.kakao.com/freshvil/products/750820414",
+   "board": "식품/건강",
+   "posted": "2026-12-19",
+   "comments": 0,
+   "matched": [
+    "참기름"
+   ],
+   "tags": [
+    "오일"
+   ],
+   "image": "img/hot-feed-573450.jpg",
+   "image_url": "",
+   "preserved": true
+  },
+  {
+   "id": "hot-feed-573431",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[KT쇼핑라운지] 깨끗한나라 3겹 프레스티지 호텔 화장지 22M 30롤 3팩 (20,130원/무료)",
+   "summary": "",
+   "price": "20,130원",
+   "source": "공식몰",
+   "mall": "공식몰",
+   "source_key": "deal_feed",
+   "url": "https://ktmembership.page.link/9UzNuT7EnrSK2Ns77",
+   "board": "",
+   "posted": "2026-12-18",
+   "comments": 0,
+   "matched": [
+    "화장지"
+   ],
+   "tags": [
+    "생활"
+   ],
+   "image": "img/hot-feed-573431.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573421",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[CJ온스타일] 햇반 간편죽 8종 16개 방송특가 (39,690원/무료)",
+   "summary": "",
+   "price": "39,690원",
+   "source": "CJ온스타일",
+   "mall": "CJ온스타일",
+   "source_key": "deal_feed",
+   "url": "https://item.cjonstyle.com/nfront/mocode/M1244193",
+   "board": "식품/건강",
+   "posted": "2026-12-18",
+   "comments": 0,
+   "matched": [
+    "햇반"
+   ],
+   "tags": [
+    "식품"
+   ],
+   "image": "img/hot-feed-573421.jpg",
    "image_url": ""
   },
   {
@@ -854,56 +904,6 @@
    "preserved": true
   },
   {
-   "id": "hot-feed-573431",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[KT쇼핑라운지] 깨끗한나라 3겹 프레스티지 호텔 화장지 22M 30롤 3팩 (20,130원/무료)",
-   "summary": "",
-   "price": "20,130원",
-   "source": "공식몰",
-   "mall": "공식몰",
-   "source_key": "deal_feed",
-   "url": "https://ktmembership.page.link/9UzNuT7EnrSK2Ns77",
-   "board": "",
-   "posted": "2026-12-18",
-   "comments": 0,
-   "matched": [
-    "화장지"
-   ],
-   "tags": [
-    "생활"
-   ],
-   "image": "img/hot-feed-573431.jpg",
-   "image_url": "",
-   "preserved": true
-  },
-  {
-   "id": "hot-feed-573421",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[CJ온스타일] 햇반 간편죽 8종 16개 방송특가 (39,690원/무료)",
-   "summary": "",
-   "price": "39,690원",
-   "source": "CJ온스타일",
-   "mall": "CJ온스타일",
-   "source_key": "deal_feed",
-   "url": "https://item.cjonstyle.com/nfront/mocode/M1244193",
-   "board": "식품/건강",
-   "posted": "2026-12-18",
-   "comments": 0,
-   "matched": [
-    "햇반"
-   ],
-   "tags": [
-    "식품"
-   ],
-   "image": "img/hot-feed-573421.jpg",
-   "image_url": "",
-   "preserved": true
-  },
-  {
    "id": "hot-feed-573412",
    "category": "hotdeal_living",
    "tier": "living",
@@ -925,8 +925,7 @@
     "위생"
    ],
    "image": "img/hot-feed-573412.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573404",
@@ -948,8 +947,7 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573404.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573403",
@@ -971,8 +969,54 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573403.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573398",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[카카오] 간장게장 소 1.5kg (27,900원/무료)",
+   "summary": "",
+   "price": "27,900원",
+   "source": "카카오톡딜",
+   "mall": "카카오톡딜",
+   "source_key": "deal_feed",
+   "url": "https://store.kakao.com/leeyoofood/products/313430044",
+   "board": "식품/건강",
+   "posted": "2026-12-17",
+   "comments": 0,
+   "matched": [
+    "간장"
+   ],
+   "tags": [
+    "장류"
+   ],
+   "image": "img/hot-feed-573398.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573395",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 제주 노지감귤 대과 10kg (8,000원/무배)",
+   "summary": "",
+   "price": "8,000원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4566600754",
+   "board": "식품/건강",
+   "posted": "2026-12-17",
+   "comments": 0,
+   "matched": [
+    "귤",
+    "감귤"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573395.jpg",
+   "image_url": ""
   },
   {
    "id": "hot-feed-573401",
@@ -998,55 +1042,6 @@
    "preserved": true
   },
   {
-   "id": "hot-feed-573398",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[카카오] 간장게장 소 1.5kg (27,900원/무료)",
-   "summary": "",
-   "price": "27,900원",
-   "source": "카카오톡딜",
-   "mall": "카카오톡딜",
-   "source_key": "deal_feed",
-   "url": "https://store.kakao.com/leeyoofood/products/313430044",
-   "board": "식품/건강",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "간장"
-   ],
-   "tags": [
-    "장류"
-   ],
-   "image": "img/hot-feed-573398.jpg",
-   "image_url": "",
-   "preserved": true
-  },
-  {
-   "id": "hot-feed-573395",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 제주 노지감귤 대과 10kg (8,000원/무배)",
-   "summary": "",
-   "price": "8,000원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4566600754",
-   "board": "식품/건강",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "귤",
-    "감귤"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573395.jpg",
-   "image_url": "",
-   "preserved": true
-  },
-  {
    "id": "hot-feed-573388",
    "category": "hotdeal_living",
    "tier": "living",
@@ -1066,8 +1061,7 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573388.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573387",
@@ -1091,8 +1085,7 @@
     "커피"
    ],
    "image": "img/hot-feed-573387.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573385",
@@ -1116,8 +1109,7 @@
     "보습"
    ],
    "image": "img/hot-feed-573385.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573381",
@@ -1141,8 +1133,7 @@
     "놀이"
    ],
    "image": "img/hot-feed-573381.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573380",
@@ -1166,8 +1157,7 @@
     "김치"
    ],
    "image": "img/hot-feed-573380.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573376",
