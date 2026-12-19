@@ -5,8 +5,8 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-19T22:45:05+09:00",
- "generated_label": "2026-12-19 22:45",
+ "generated_at": "2026-12-19T23:40:49+09:00",
+ "generated_label": "2026-12-19 23:40",
  "counts": {
   "total": 112,
   "benefit": 37,
@@ -15,7 +15,7 @@
   "hotdeal": 61,
   "hotdeal_coupang": 11,
   "hotdeal_image": 53,
-  "hotdeal_preserved": 31,
+  "hotdeal_preserved": 42,
   "hotdeal_malls": {
    "쿠팡": 18,
    "지마켓": 16,
@@ -51,9 +51,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 16,
-   "note": "국내·이건어때·해외핫딜 16페이지(최근 14일) · 쇼핑몰 원문 16건 · 원문 링크 없어 제외 7건",
-   "ms": 289973
+   "items": 5,
+   "note": "국내·이건어때·해외핫딜 3페이지(최근 14일) · 쇼핑몰 원문 5건 · 원문 링크 없어 제외 4건",
+   "ms": 155679
   },
   {
    "key": "childcare",
@@ -61,7 +61,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2256
+   "ms": 2666
   },
   {
    "key": "childcare_news",
@@ -69,7 +69,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 2483
+   "ms": 2746
   },
   {
    "key": "childcare_event",
@@ -77,7 +77,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 40216
+   "ms": 48335
   },
   {
    "key": "childcare_edu",
@@ -85,7 +85,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 7709
+   "ms": 10263
   },
   {
    "key": "ddalkak",
@@ -93,7 +93,7 @@
    "ok": true,
    "items": 4,
    "note": "agent.md",
-   "ms": 840
+   "ms": 943
   },
   {
    "key": "goldbox",
@@ -123,8 +123,8 @@
    "key": "hotdeal_guard",
    "label": "핫딜 보존 안전장치",
    "ok": true,
-   "items": 31,
-   "note": "새 핫딜 30건 < 기준(30건) → 직전 61건 중 31건 보존",
+   "items": 42,
+   "note": "새 핫딜 19건 < 기준(30건) → 직전 61건 중 42건 보존",
    "ms": 0
   }
  ],
@@ -210,10 +210,10 @@
  },
  "hotdeal_guard": {
   "triggered": true,
-  "reason": "새 핫딜 30건 < 기준(30건)",
+  "reason": "새 핫딜 19건 < 기준(30건)",
   "prev_hotdeal": 61,
-  "new_hotdeal": 30,
-  "preserved": 31,
+  "new_hotdeal": 19,
+  "preserved": 42,
   "dropped_old": 0
  },
  "items": [
@@ -239,7 +239,8 @@
     "물티슈"
    ],
    "image": "img/hot-feed-573449.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "baby-wipes-bebeshop-origin",
@@ -708,28 +709,51 @@
    "preserved": true
   },
   {
-   "id": "hot-feed-573447",
+   "id": "hot-feed-573453",
    "category": "hotdeal_living",
    "tier": "living",
    "sub": "생필품",
-   "title": "[29CM] 프로쉬 독일 비건 식기세척기세제 미니 50개입 2개 (28,900원/무료)",
+   "title": "[네이버] 비타민C 1000mg 100정 (4,000원/1만이상네멤무배)",
    "summary": "",
-   "price": "28,900원",
-   "source": "공식몰",
-   "mall": "공식몰",
+   "price": "4,000원",
+   "source": "네이버 스마트스토어",
+   "mall": "네이버 스마트스토어",
    "source_key": "deal_feed",
-   "url": "https://www.29cm.co.kr/products/2800971",
-   "board": "",
+   "url": "https://smartstore.naver.com/nutritionmate/products/7120901712",
+   "board": "식품/건강",
    "posted": "2026-12-19",
    "comments": 0,
    "matched": [
-    "세제",
-    "식기세척기"
+    "비타민"
    ],
    "tags": [
-    "생활"
+    "영양제"
    ],
-   "image": "img/hot-feed-573447.jpg",
+   "image": "img/hot-feed-573453.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573450",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[톡딜] 국내착유 통참깨 100% 저온압착 고소미가 참기름 350ml x 2병 (11,400원/무료)",
+   "summary": "",
+   "price": "11,400원",
+   "source": "카카오톡딜",
+   "mall": "카카오톡딜",
+   "source_key": "deal_feed",
+   "url": "https://store.kakao.com/freshvil/products/750820414",
+   "board": "식품/건강",
+   "posted": "2026-12-19",
+   "comments": 0,
+   "matched": [
+    "참기름"
+   ],
+   "tags": [
+    "오일"
+   ],
+   "image": "img/hot-feed-573450.jpg",
    "image_url": ""
   },
   {
@@ -757,54 +781,52 @@
    "image_url": ""
   },
   {
-   "id": "hot-feed-573453",
+   "id": "hot-feed-573447",
    "category": "hotdeal_living",
    "tier": "living",
    "sub": "생필품",
-   "title": "[네이버] 비타민C 1000mg 100정 (4,000원/1만이상네멤무배)",
+   "title": "[29CM] 프로쉬 독일 비건 식기세척기세제 미니 50개입 2개 (28,900원/무료)",
    "summary": "",
-   "price": "4,000원",
-   "source": "네이버 스마트스토어",
-   "mall": "네이버 스마트스토어",
+   "price": "28,900원",
+   "source": "공식몰",
+   "mall": "공식몰",
    "source_key": "deal_feed",
-   "url": "https://smartstore.naver.com/nutritionmate/products/7120901712",
-   "board": "식품/건강",
+   "url": "https://www.29cm.co.kr/products/2800971",
+   "board": "",
    "posted": "2026-12-19",
    "comments": 0,
    "matched": [
-    "비타민"
+    "세제",
+    "식기세척기"
    ],
    "tags": [
-    "영양제"
+    "생활"
    ],
-   "image": "img/hot-feed-573453.jpg",
+   "image": "img/hot-feed-573447.jpg",
    "image_url": "",
    "preserved": true
   },
   {
-   "id": "hot-feed-573450",
+   "id": "hot-feed-573436",
    "category": "hotdeal_living",
    "tier": "living",
    "sub": "생필품",
-   "title": "[톡딜] 국내착유 통참깨 100% 저온압착 고소미가 참기름 350ml x 2병 (11,400원/무료)",
+   "title": "[네이버] 대구 서문시장 빨간어묵 20꼬치 + 매운소스 2봉 (11,900원/무배)",
    "summary": "",
-   "price": "11,400원",
-   "source": "카카오톡딜",
-   "mall": "카카오톡딜",
+   "price": "11,900원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
    "source_key": "deal_feed",
-   "url": "https://store.kakao.com/freshvil/products/750820414",
+   "url": "https://brand.naver.com/lohasmart/products/10268733131",
    "board": "식품/건강",
-   "posted": "2026-12-19",
+   "posted": "2026-12-18",
    "comments": 0,
    "matched": [
-    "참기름"
+    "어묵"
    ],
-   "tags": [
-    "오일"
-   ],
-   "image": "img/hot-feed-573450.jpg",
-   "image_url": "",
-   "preserved": true
+   "tags": [],
+   "image": "img/hot-feed-573436.jpg",
+   "image_url": ""
   },
   {
    "id": "hot-feed-573431",
@@ -852,7 +874,8 @@
     "식품"
    ],
    "image": "img/hot-feed-573421.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573437",
@@ -881,29 +904,6 @@
    "preserved": true
   },
   {
-   "id": "hot-feed-573436",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 대구 서문시장 빨간어묵 20꼬치 + 매운소스 2봉 (11,900원/무배)",
-   "summary": "",
-   "price": "11,900원",
-   "source": "네이버 브랜드스토어",
-   "mall": "네이버 브랜드스토어",
-   "source_key": "deal_feed",
-   "url": "https://brand.naver.com/lohasmart/products/10268733131",
-   "board": "식품/건강",
-   "posted": "2026-12-18",
-   "comments": 0,
-   "matched": [
-    "어묵"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573436.jpg",
-   "image_url": "",
-   "preserved": true
-  },
-  {
    "id": "hot-feed-573412",
    "category": "hotdeal_living",
    "tier": "living",
@@ -925,7 +925,8 @@
     "위생"
    ],
    "image": "img/hot-feed-573412.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573404",
@@ -947,7 +948,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573404.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573403",
@@ -969,7 +971,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573403.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573398",
@@ -993,7 +996,8 @@
     "장류"
    ],
    "image": "img/hot-feed-573398.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573395",
@@ -1016,7 +1020,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573395.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573401",
@@ -1061,7 +1066,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573388.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573387",
@@ -1085,7 +1091,8 @@
     "커피"
    ],
    "image": "img/hot-feed-573387.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573385",
@@ -1109,7 +1116,8 @@
     "보습"
    ],
    "image": "img/hot-feed-573385.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573381",
@@ -1133,7 +1141,8 @@
     "놀이"
    ],
    "image": "img/hot-feed-573381.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573380",
@@ -1157,7 +1166,8 @@
     "김치"
    ],
    "image": "img/hot-feed-573380.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573376",
@@ -1797,7 +1807,8 @@
    ],
    "coupang_partner_url": "https://link.coupang.com/a/jutD2l0WUm",
    "image": "",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "event-childcare-edu-53384",
