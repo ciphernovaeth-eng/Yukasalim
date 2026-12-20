@@ -5,19 +5,19 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-20T10:00:02+09:00",
- "generated_label": "2026-12-20 10:00",
+ "generated_at": "2026-12-20T10:51:50+09:00",
+ "generated_label": "2026-12-20 10:51",
  "counts": {
-  "total": 112,
+  "total": 111,
   "benefit": 37,
   "hotdeal_baby": 16,
-  "hotdeal_living": 45,
-  "hotdeal": 61,
-  "hotdeal_coupang": 10,
+  "hotdeal_living": 44,
+  "hotdeal": 60,
+  "hotdeal_coupang": 9,
   "hotdeal_image": 53,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
-   "쿠팡": 17,
+   "쿠팡": 16,
    "지마켓": 16,
    "네이버 브랜드스토어": 8,
    "공식몰": 7,
@@ -51,9 +51,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 48,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 48건 · 원문 링크 없어 제외 1건",
-   "ms": 79758
+   "items": 47,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 47건 · 원문 링크 없어 제외 1건",
+   "ms": 91806
   },
   {
    "key": "childcare",
@@ -61,7 +61,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2508
+   "ms": 2787
   },
   {
    "key": "childcare_news",
@@ -69,7 +69,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 2903
+   "ms": 3005
   },
   {
    "key": "childcare_event",
@@ -77,7 +77,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 49722
+   "ms": 48651
   },
   {
    "key": "childcare_edu",
@@ -85,7 +85,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 10104
+   "ms": 10065
   },
   {
    "key": "ddalkak",
@@ -93,7 +93,7 @@
    "ok": true,
    "items": 4,
    "note": "agent.md",
-   "ms": 280
+   "ms": 299
   },
   {
    "key": "goldbox",
@@ -175,7 +175,7 @@
    "AF6033415",
    "AF8716228"
   ],
-  "linked_items": 10,
+  "linked_items": 9,
   "dropped_links": 0,
   "note": "43건",
   "auto": {
@@ -189,7 +189,7 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 61,
+  "hotdeals_total": 60,
   "hotdeals": 60,
   "with_image": 53,
   "new": 0,
@@ -204,7 +204,7 @@
   "triggered": false,
   "reason": "",
   "prev_hotdeal": 61,
-  "new_hotdeal": 61,
+  "new_hotdeal": 60,
   "preserved": 0,
   "dropped_old": 0
  },
@@ -1731,32 +1731,6 @@
     "위생"
    ],
    "image": "img/hot-feed-573278.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573273",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[쿠팡] 초고농축 국산 캡슐세제 100개입 (5,900원/무배)",
-   "summary": "",
-   "price": "5,900원",
-   "source": "쿠팡",
-   "mall": "쿠팡",
-   "source_key": "deal_feed",
-   "url": "https://www.coupang.com/vp/products/9816873710",
-   "board": "",
-   "posted": "2026-12-10",
-   "comments": 0,
-   "matched": [
-    "세제",
-    "캡슐세제"
-   ],
-   "tags": [
-    "생활"
-   ],
-   "coupang_partner_url": "https://link.coupang.com/a/jutqBMGnAa",
-   "image": "",
    "image_url": ""
   },
   {
