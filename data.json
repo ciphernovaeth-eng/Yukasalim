@@ -5,25 +5,25 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-21T00:44:01+09:00",
- "generated_label": "2026-12-21 00:44",
+ "generated_at": "2026-12-21T02:00:06+09:00",
+ "generated_label": "2026-12-21 02:00",
  "counts": {
-  "total": 98,
+  "total": 99,
   "benefit": 37,
   "hotdeal_baby": 15,
-  "hotdeal_living": 34,
-  "hotdeal": 49,
+  "hotdeal_living": 35,
+  "hotdeal": 50,
   "hotdeal_coupang": 9,
-  "hotdeal_image": 42,
-  "hotdeal_preserved": 27,
+  "hotdeal_image": 43,
+  "hotdeal_preserved": 34,
   "hotdeal_malls": {
    "쿠팡": 16,
    "지마켓": 13,
    "네이버 브랜드스토어": 6,
    "공식몰": 5,
+   "11번가": 3,
    "네이버 스마트스토어": 3,
    "카카오톡딜": 2,
-   "11번가": 2,
    "CJ온스타일": 1,
    "토스쇼핑": 1
   },
@@ -50,9 +50,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 8,
-   "note": "국내·이건어때·해외핫딜 5페이지(최근 14일) · 쇼핑몰 원문 8건 · 원문 링크 없어 제외 4건",
-   "ms": 157966
+   "items": 2,
+   "note": "국내·이건어때·해외핫딜 3페이지(최근 14일) · 쇼핑몰 원문 2건 · 원문 링크 없어 제외 0건",
+   "ms": 95502
   },
   {
    "key": "childcare",
@@ -60,7 +60,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2240
+   "ms": 2613
   },
   {
    "key": "childcare_news",
@@ -68,7 +68,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 2768
+   "ms": 2863
   },
   {
    "key": "childcare_event",
@@ -76,7 +76,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 55578
+   "ms": 48999
   },
   {
    "key": "childcare_edu",
@@ -84,15 +84,15 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 9437
+   "ms": 10066
   },
   {
    "key": "ddalkak",
    "label": "딸깍",
    "ok": true,
-   "items": 4,
+   "items": 2,
    "note": "agent.md",
-   "ms": 745
+   "ms": 275
   },
   {
    "key": "goldbox",
@@ -122,8 +122,8 @@
    "key": "hotdeal_guard",
    "label": "핫딜 보존 안전장치",
    "ok": true,
-   "items": 27,
-   "note": "새 핫딜 22건 < 기준(23건) → 직전 47건 중 27건 보존",
+   "items": 34,
+   "note": "새 핫딜 16건 < 기준(24건) → 직전 49건 중 34건 보존",
    "ms": 0
   }
  ],
@@ -196,23 +196,23 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 49,
-  "hotdeals": 49,
-  "with_image": 42,
-  "new": 2,
-  "reused": 40,
+  "hotdeals_total": 50,
+  "hotdeals": 50,
+  "with_image": 43,
+  "new": 1,
+  "reused": 42,
   "removed": 0,
-  "files": 43,
+  "files": 44,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 53
+  "all_files": 54
  },
  "hotdeal_guard": {
   "triggered": true,
-  "reason": "새 핫딜 22건 < 기준(23건)",
-  "prev_hotdeal": 47,
-  "new_hotdeal": 22,
-  "preserved": 27,
+  "reason": "새 핫딜 16건 < 기준(24건)",
+  "prev_hotdeal": 49,
+  "new_hotdeal": 16,
+  "preserved": 34,
   "dropped_old": 0
  },
  "items": [
@@ -238,7 +238,8 @@
     "물티슈"
    ],
    "image": "img/hot-feed-573449.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "baby-wipes-bebeshop-origin",
@@ -707,6 +708,30 @@
    "image_url": ""
   },
   {
+   "id": "hot-feed-573456",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[11번가] 뷰카 고불소 구취제거치약 5개 (9,900원/무배)",
+   "summary": "",
+   "price": "9,900원",
+   "source": "11번가",
+   "mall": "11번가",
+   "source_key": "deal_feed",
+   "url": "https://www.11st.co.kr/products/6657165948",
+   "board": "의류/잡화",
+   "posted": "2026-12-20",
+   "comments": 0,
+   "matched": [
+    "치약"
+   ],
+   "tags": [
+    "구강"
+   ],
+   "image": "img/hot-feed-573456.jpg",
+   "image_url": ""
+  },
+  {
    "id": "hot-feed-573453",
    "category": "hotdeal_living",
    "tier": "living",
@@ -728,7 +753,8 @@
     "영양제"
    ],
    "image": "img/hot-feed-573453.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573447",
@@ -753,7 +779,8 @@
     "생활"
    ],
    "image": "img/hot-feed-573447.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573442",
@@ -777,7 +804,8 @@
     "냉동식품"
    ],
    "image": "img/hot-feed-573442.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573450",
@@ -827,7 +855,8 @@
    ],
    "coupang_partner_url": "https://link.coupang.com/a/jz6E0IzM6e",
    "image": "img/hot-feed-573437.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573436",
@@ -849,7 +878,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573436.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573421",
@@ -873,7 +903,8 @@
     "식품"
    ],
    "image": "img/hot-feed-573421.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573431",
@@ -1639,7 +1670,7 @@
    "host": "인구보건복지협회",
    "source": "아이사랑 이벤트",
    "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299",
+   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%95%84%EC%9D%B4%EC%82%AC%EB%9E%91%EC%97%90",
    "deadline": "",
    "posted": "2026-09-17",
    "tags": [
