@@ -5,8 +5,8 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-21T07:52:36+09:00",
- "generated_label": "2026-12-21 07:52",
+ "generated_at": "2026-12-21T08:46:24+09:00",
+ "generated_label": "2026-12-21 08:46",
  "counts": {
   "total": 50,
   "benefit": 13,
@@ -48,10 +48,10 @@
   {
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
-   "ok": true,
+   "ok": false,
    "items": 0,
-   "note": "국내·이건어때·해외핫딜 4페이지(최근 14일) · 쇼핑몰 원문 0건 · 원문 링크 없어 제외 2건",
-   "ms": 111728
+   "note": "TimeoutError: The read operation timed out",
+   "ms": 201241
   },
   {
    "key": "childcare",
@@ -59,7 +59,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error timed out>",
-   "ms": 12387
+   "ms": 12443
   },
   {
    "key": "childcare_news",
@@ -67,7 +67,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error timed out>",
-   "ms": 12008
+   "ms": 12010
   },
   {
    "key": "childcare_event",
@@ -75,7 +75,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error timed out>",
-   "ms": 12016
+   "ms": 12017
   },
   {
    "key": "childcare_edu",
@@ -83,7 +83,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error timed out>",
-   "ms": 12017
+   "ms": 12016
   },
   {
    "key": "ddalkak",
@@ -91,7 +91,7 @@
    "ok": true,
    "items": 2,
    "note": "agent.md",
-   "ms": 235
+   "ms": 253
   },
   {
    "key": "goldbox",
@@ -122,11 +122,11 @@
    "label": "핫딜 보존 안전장치",
    "ok": true,
    "items": 21,
-   "note": "새 핫딜 14건 < 기준(17건) → 직전 35건 중 21건 보존",
+   "note": "핫딜 게시판 수집 실패 · 새 핫딜 14건 < 기준(17건) → 직전 35건 중 21건 보존",
    "ms": 0
   }
  ],
- "sources_ok": 6,
+ "sources_ok": 5,
  "sources_total": 10,
  "places_updated": "2026-12-16",
  "place_regions": [
@@ -208,7 +208,7 @@
  },
  "hotdeal_guard": {
   "triggered": true,
-  "reason": "새 핫딜 14건 < 기준(17건)",
+  "reason": "핫딜 게시판 수집 실패 · 새 핫딜 14건 < 기준(17건)",
   "prev_hotdeal": 35,
   "new_hotdeal": 14,
   "preserved": 21,
