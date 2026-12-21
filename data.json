@@ -5,8 +5,8 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-21T20:52:59+09:00",
- "generated_label": "2026-12-21 20:52",
+ "generated_at": "2026-12-21T22:06:47+09:00",
+ "generated_label": "2026-12-21 22:06",
  "counts": {
   "total": 107,
   "benefit": 37,
@@ -15,7 +15,7 @@
   "hotdeal": 58,
   "hotdeal_coupang": 9,
   "hotdeal_image": 51,
-  "hotdeal_preserved": 34,
+  "hotdeal_preserved": 44,
   "hotdeal_malls": {
    "지마켓": 16,
    "쿠팡": 16,
@@ -49,10 +49,10 @@
   {
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
-   "ok": true,
-   "items": 10,
-   "note": "국내·이건어때·해외핫딜 10페이지(최근 14일) · 쇼핑몰 원문 10건 · 원문 링크 없어 제외 5건",
-   "ms": 212471
+   "ok": false,
+   "items": 0,
+   "note": "TimeoutError: The read operation timed out",
+   "ms": 182646
   },
   {
    "key": "childcare",
@@ -60,7 +60,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2144
+   "ms": 2869
   },
   {
    "key": "childcare_news",
@@ -68,7 +68,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 3140
+   "ms": 2973
   },
   {
    "key": "childcare_event",
@@ -76,7 +76,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 41864
+   "ms": 52410
   },
   {
    "key": "childcare_edu",
@@ -84,7 +84,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 8302
+   "ms": 10410
   },
   {
    "key": "ddalkak",
@@ -92,7 +92,7 @@
    "ok": true,
    "items": 2,
    "note": "agent.md",
-   "ms": 176
+   "ms": 820
   },
   {
    "key": "goldbox",
@@ -122,12 +122,12 @@
    "key": "hotdeal_guard",
    "label": "핫딜 보존 안전장치",
    "ok": true,
-   "items": 34,
-   "note": "새 핫딜 24건 < 기준(29건) → 직전 58건 중 34건 보존",
+   "items": 44,
+   "note": "핫딜 게시판 수집 실패 · 새 핫딜 14건 < 기준(29건) → 직전 58건 중 44건 보존",
    "ms": 0
   }
  ],
- "sources_ok": 10,
+ "sources_ok": 9,
  "sources_total": 10,
  "places_updated": "2026-12-16",
  "place_regions": [
@@ -209,10 +209,10 @@
  },
  "hotdeal_guard": {
   "triggered": true,
-  "reason": "새 핫딜 24건 < 기준(29건)",
+  "reason": "핫딜 게시판 수집 실패 · 새 핫딜 14건 < 기준(29건)",
   "prev_hotdeal": 58,
-  "new_hotdeal": 24,
-  "preserved": 34,
+  "new_hotdeal": 14,
+  "preserved": 44,
   "dropped_old": 0
  },
  "items": [
@@ -238,7 +238,8 @@
     "물티슈"
    ],
    "image": "img/hot-feed-573449.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "baby-wipes-bebeshop-origin",
@@ -705,7 +706,8 @@
     "생활"
    ],
    "image": "img/hot-feed-573479.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573474",
@@ -728,7 +730,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573474.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573490",
@@ -803,7 +806,8 @@
     "목욕"
    ],
    "image": "img/hot-feed-573467.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573456",
@@ -827,7 +831,8 @@
     "구강"
    ],
    "image": "img/hot-feed-573456.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573450",
@@ -851,7 +856,8 @@
     "오일"
    ],
    "image": "img/hot-feed-573450.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573453",
@@ -952,7 +958,8 @@
    ],
    "coupang_partner_url": "https://link.coupang.com/a/jz6E0IzM6e",
    "image": "img/hot-feed-573437.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573436",
@@ -974,7 +981,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573436.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573431",
@@ -998,7 +1006,8 @@
     "생활"
    ],
    "image": "img/hot-feed-573431.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573421",
@@ -1022,7 +1031,8 @@
     "식품"
    ],
    "image": "img/hot-feed-573421.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573412",
