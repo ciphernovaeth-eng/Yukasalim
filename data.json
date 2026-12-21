@@ -5,8 +5,8 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-21T19:08:18+09:00",
- "generated_label": "2026-12-21 19:08",
+ "generated_at": "2026-12-21T20:01:39+09:00",
+ "generated_label": "2026-12-21 20:01",
  "counts": {
   "total": 107,
   "benefit": 37,
@@ -52,7 +52,7 @@
    "ok": true,
    "items": 45,
    "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 45건 · 원문 링크 없어 제외 1건",
-   "ms": 111637
+   "ms": 96796
   },
   {
    "key": "childcare",
@@ -60,7 +60,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2177
+   "ms": 2691
   },
   {
    "key": "childcare_news",
@@ -68,7 +68,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 2374
+   "ms": 3004
   },
   {
    "key": "childcare_event",
@@ -76,7 +76,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 48623
+   "ms": 112352
   },
   {
    "key": "childcare_edu",
@@ -84,7 +84,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 20764
+   "ms": 23061
   },
   {
    "key": "ddalkak",
@@ -92,7 +92,7 @@
    "ok": true,
    "items": 2,
    "note": "agent.md",
-   "ms": 224
+   "ms": 256
   },
   {
    "key": "goldbox",
@@ -191,9 +191,9 @@
   "hotdeals_total": 58,
   "hotdeals": 58,
   "with_image": 51,
-  "new": 0,
-  "reused": 51,
-  "removed": 0,
+  "new": 1,
+  "reused": 50,
+  "removed": 1,
   "files": 52,
   "place_files": 11,
   "thumb_limit": 60,
@@ -671,6 +671,30 @@
     "물티슈"
    ],
    "image": "img/hot-feed-573449.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573490",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓]락토바이오틱스 맥스 프로바이오틱스 유산균 4개월분 (22,910원/무료)",
+   "summary": "",
+   "price": "22,910원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=1164625471",
+   "board": "식품/건강",
+   "posted": "2026-12-21",
+   "comments": 0,
+   "matched": [
+    "유산균"
+   ],
+   "tags": [
+    "영양제"
+   ],
+   "image": "img/hot-feed-573490.jpg",
    "image_url": ""
   },
   {
@@ -1527,30 +1551,6 @@
    "image_url": ""
   },
   {
-   "id": "hot-feed-573332",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 락토바이오틱스맥스 프로바이오틱스 유산균 4개월분 (23,900원/무료)",
-   "summary": "",
-   "price": "23,900원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=1164625471",
-   "board": "식품/건강",
-   "posted": "2026-12-14",
-   "comments": 0,
-   "matched": [
-    "유산균"
-   ],
-   "tags": [
-    "영양제"
-   ],
-   "image": "img/hot-feed-573332.jpg",
-   "image_url": ""
-  },
-  {
    "id": "hot-feed-573325",
    "category": "hotdeal_living",
    "tier": "living",
@@ -1717,7 +1717,7 @@
    "category": "event",
    "title": "'아이마중' 앱 만족도조사 이벤트 📱✨",
    "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "스타벅스 디카페인 아메리카노 쿠폰 (200명)",
+   "prize": "상세 페이지 확인",
    "host": "인구보건복지협회",
    "source": "아이사랑 이벤트",
    "source_key": "childcare_event",
@@ -1740,7 +1740,7 @@
    "host": "인구보건복지협회",
    "source": "아이사랑 이벤트",
    "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%95%84%EC%9D%B4%EC%82%AC%EB%9E%91",
+   "url": "https://www.childcare.go.kr/?menuno=299",
    "deadline": "",
    "posted": "2026-11-02",
    "tags": [
@@ -1759,7 +1759,7 @@
    "host": "인구보건복지협회",
    "source": "아이사랑 이벤트",
    "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EB%AA%A8%EB%B0%94%EC%9D%BC",
+   "url": "https://www.childcare.go.kr/?menuno=299",
    "deadline": "",
    "posted": "2026-10-22",
    "tags": [
@@ -1793,7 +1793,7 @@
    "category": "event",
    "title": "아빠들의 육아모임, 100인의 아빠단 같이 알려요! 이벤트(~9.20.)",
    "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "메가커피 상품권 1만원 모바일 쿠폰 (100명)",
+   "prize": "상세 페이지 확인",
    "host": "인구보건복지협회",
    "source": "아이사랑 이벤트",
    "source_key": "childcare_event",
@@ -1816,7 +1816,7 @@
    "host": "인구보건복지협회",
    "source": "아이사랑 이벤트",
    "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%95%84%EC%9D%B4%EC%82%AC%EB%9E%91%EC%97%90",
+   "url": "https://www.childcare.go.kr/?menuno=299",
    "deadline": "",
    "posted": "2026-09-17",
    "tags": [
@@ -1835,7 +1835,7 @@
    "host": "인구보건복지협회",
    "source": "아이사랑 이벤트",
    "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%9C%A1%EC%95%84%EA%B3%B5%EA%B0%90",
+   "url": "https://www.childcare.go.kr/?menuno=299",
    "deadline": "",
    "posted": "2026-08-10",
    "tags": [
@@ -1869,11 +1869,11 @@
    "category": "event",
    "title": "[검색보다 아이사랑] 지금 가장 궁금한 육아 고민을 선택하라!",
    "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "배달의민족 모바일 상품권(1만원권) (50명)",
+   "prize": "상세 페이지 확인",
    "host": "인구보건복지협회",
    "source": "아이사랑 이벤트",
    "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299",
+   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%80%EC%83%89%EB%B3%B4%EB%8B%A4",
    "deadline": "",
    "posted": "2026-06-24",
    "tags": [
