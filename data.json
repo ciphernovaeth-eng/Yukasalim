@@ -5,8 +5,8 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-21T22:06:47+09:00",
- "generated_label": "2026-12-21 22:06",
+ "generated_at": "2026-12-21T23:12:49+09:00",
+ "generated_label": "2026-12-21 23:12",
  "counts": {
   "total": 107,
   "benefit": 37,
@@ -15,7 +15,7 @@
   "hotdeal": 58,
   "hotdeal_coupang": 9,
   "hotdeal_image": 51,
-  "hotdeal_preserved": 44,
+  "hotdeal_preserved": 39,
   "hotdeal_malls": {
    "지마켓": 16,
    "쿠팡": 16,
@@ -49,10 +49,10 @@
   {
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
-   "ok": false,
-   "items": 0,
-   "note": "TimeoutError: The read operation timed out",
-   "ms": 182646
+   "ok": true,
+   "items": 5,
+   "note": "국내·이건어때·해외핫딜 16페이지(최근 14일) · 쇼핑몰 원문 5건 · 원문 링크 없어 제외 0건",
+   "ms": 76847
   },
   {
    "key": "childcare",
@@ -60,7 +60,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2869
+   "ms": 2102
   },
   {
    "key": "childcare_news",
@@ -68,7 +68,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 2973
+   "ms": 2401
   },
   {
    "key": "childcare_event",
@@ -76,7 +76,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 52410
+   "ms": 39835
   },
   {
    "key": "childcare_edu",
@@ -84,7 +84,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 10410
+   "ms": 7730
   },
   {
    "key": "ddalkak",
@@ -92,7 +92,7 @@
    "ok": true,
    "items": 2,
    "note": "agent.md",
-   "ms": 820
+   "ms": 245
   },
   {
    "key": "goldbox",
@@ -122,12 +122,12 @@
    "key": "hotdeal_guard",
    "label": "핫딜 보존 안전장치",
    "ok": true,
-   "items": 44,
-   "note": "핫딜 게시판 수집 실패 · 새 핫딜 14건 < 기준(29건) → 직전 58건 중 44건 보존",
+   "items": 39,
+   "note": "새 핫딜 19건 < 기준(29건) → 직전 58건 중 39건 보존",
    "ms": 0
   }
  ],
- "sources_ok": 9,
+ "sources_ok": 10,
  "sources_total": 10,
  "places_updated": "2026-12-16",
  "place_regions": [
@@ -209,10 +209,10 @@
  },
  "hotdeal_guard": {
   "triggered": true,
-  "reason": "핫딜 게시판 수집 실패 · 새 핫딜 14건 < 기준(29건)",
+  "reason": "새 핫딜 19건 < 기준(29건)",
   "prev_hotdeal": 58,
-  "new_hotdeal": 14,
-  "preserved": 44,
+  "new_hotdeal": 19,
+  "preserved": 39,
   "dropped_old": 0
  },
  "items": [
@@ -683,57 +683,6 @@
    "image_url": ""
   },
   {
-   "id": "hot-feed-573479",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 올챌린지 3겹 뽑아쓰는 키친타올 100매 9개 (7,900원 / 무료)",
-   "summary": "",
-   "price": "7,900원",
-   "source": "네이버 브랜드스토어",
-   "mall": "네이버 브랜드스토어",
-   "source_key": "deal_feed",
-   "url": "https://brand.naver.com/allchallenge/products/6631785129",
-   "board": "",
-   "posted": "2026-12-21",
-   "comments": 0,
-   "matched": [
-    "키친타올",
-    "타올"
-   ],
-   "tags": [
-    "주방",
-    "생활"
-   ],
-   "image": "img/hot-feed-573479.jpg",
-   "image_url": "",
-   "preserved": true
-  },
-  {
-   "id": "hot-feed-573474",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 제주 효돈감귤 10kg (9,830원/무배)",
-   "summary": "",
-   "price": "9,830원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4563639224",
-   "board": "식품/건강",
-   "posted": "2026-12-21",
-   "comments": 0,
-   "matched": [
-    "귤",
-    "감귤"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573474.jpg",
-   "image_url": "",
-   "preserved": true
-  },
-  {
    "id": "hot-feed-573490",
    "category": "hotdeal_living",
    "tier": "living",
@@ -755,8 +704,7 @@
     "영양제"
    ],
    "image": "img/hot-feed-573490.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573482",
@@ -780,8 +728,56 @@
     "영양제"
    ],
    "image": "img/hot-feed-573482.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573479",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 올챌린지 3겹 뽑아쓰는 키친타올 100매 9개 (7,900원 / 무료)",
+   "summary": "",
+   "price": "7,900원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
+   "source_key": "deal_feed",
+   "url": "https://brand.naver.com/allchallenge/products/6631785129",
+   "board": "",
+   "posted": "2026-12-21",
+   "comments": 0,
+   "matched": [
+    "키친타올",
+    "타올"
+   ],
+   "tags": [
+    "주방",
+    "생활"
+   ],
+   "image": "img/hot-feed-573479.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573474",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 제주 효돈감귤 10kg (9,830원/무배)",
+   "summary": "",
+   "price": "9,830원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4563639224",
+   "board": "식품/건강",
+   "posted": "2026-12-21",
+   "comments": 0,
+   "matched": [
+    "귤",
+    "감귤"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573474.jpg",
+   "image_url": ""
   },
   {
    "id": "hot-feed-573467",
@@ -806,8 +802,7 @@
     "목욕"
    ],
    "image": "img/hot-feed-573467.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573456",
