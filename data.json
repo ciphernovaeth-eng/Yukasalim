@@ -5,8 +5,8 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-21T18:06:47+09:00",
- "generated_label": "2026-12-21 18:06",
+ "generated_at": "2026-12-21T19:08:18+09:00",
+ "generated_label": "2026-12-21 19:08",
  "counts": {
   "total": 107,
   "benefit": 37,
@@ -52,7 +52,7 @@
    "ok": true,
    "items": 45,
    "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 45건 · 원문 링크 없어 제외 1건",
-   "ms": 198197
+   "ms": 111637
   },
   {
    "key": "childcare",
@@ -60,7 +60,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2940
+   "ms": 2177
   },
   {
    "key": "childcare_news",
@@ -68,7 +68,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 3703
+   "ms": 2374
   },
   {
    "key": "childcare_event",
@@ -76,7 +76,7 @@
    "ok": true,
    "items": 9,
    "note": "이벤트 게시판",
-   "ms": 49814
+   "ms": 48623
   },
   {
    "key": "childcare_edu",
@@ -84,7 +84,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 10307
+   "ms": 20764
   },
   {
    "key": "ddalkak",
@@ -92,7 +92,7 @@
    "ok": true,
    "items": 2,
    "note": "agent.md",
-   "ms": 745
+   "ms": 224
   },
   {
    "key": "goldbox",
@@ -1873,7 +1873,7 @@
    "host": "인구보건복지협회",
    "source": "아이사랑 이벤트",
    "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%80%EC%83%89%EB%B3%B4%EB%8B%A4",
+   "url": "https://www.childcare.go.kr/?menuno=299",
    "deadline": "",
    "posted": "2026-06-24",
    "tags": [
