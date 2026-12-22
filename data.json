@@ -5,14 +5,14 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-22T20:50:30+09:00",
- "generated_label": "2026-12-22 20:50",
+ "generated_at": "2026-12-22T22:02:19+09:00",
+ "generated_label": "2026-12-22 22:02",
  "counts": {
-  "total": 106,
+  "total": 107,
   "benefit": 35,
   "hotdeal_baby": 16,
-  "hotdeal_living": 44,
-  "hotdeal": 60,
+  "hotdeal_living": 45,
+  "hotdeal": 61,
   "hotdeal_coupang": 10,
   "hotdeal_image": 53,
   "hotdeal_preserved": 0,
@@ -20,7 +20,7 @@
    "쿠팡": 17,
    "지마켓": 16,
    "네이버 브랜드스토어": 8,
-   "공식몰": 6,
+   "공식몰": 7,
    "네이버 스마트스토어": 4,
    "11번가": 3,
    "옥션": 2,
@@ -51,9 +51,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 47,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 47건 · 원문 링크 없어 제외 1건",
-   "ms": 72217
+   "items": 48,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 48건 · 원문 링크 없어 제외 1건",
+   "ms": 105365
   },
   {
    "key": "childcare",
@@ -61,7 +61,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2536
+   "ms": 2144
   },
   {
    "key": "childcare_news",
@@ -69,7 +69,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 3006
+   "ms": 2637
   },
   {
    "key": "childcare_event",
@@ -77,7 +77,7 @@
    "ok": true,
    "items": 8,
    "note": "이벤트 게시판",
-   "ms": 44605
+   "ms": 37128
   },
   {
    "key": "childcare_edu",
@@ -85,7 +85,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 9905
+   "ms": 8136
   },
   {
    "key": "ddalkak",
@@ -93,7 +93,7 @@
    "ok": true,
    "items": 2,
    "note": "agent.md",
-   "ms": 319
+   "ms": 219
   },
   {
    "key": "goldbox",
@@ -189,12 +189,12 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 60,
+  "hotdeals_total": 61,
   "hotdeals": 60,
   "with_image": 53,
-  "new": 0,
-  "reused": 53,
-  "removed": 0,
+  "new": 1,
+  "reused": 52,
+  "removed": 1,
   "files": 54,
   "place_files": 11,
   "thumb_limit": 60,
@@ -204,7 +204,7 @@
   "triggered": false,
   "reason": "",
   "prev_hotdeal": 60,
-  "new_hotdeal": 60,
+  "new_hotdeal": 61,
   "preserved": 0,
   "dropped_old": 0
  },
@@ -696,6 +696,28 @@
     "물티슈"
    ],
    "image": "img/hot-feed-573449.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573527",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[29CM] 마지언타이틀 소티백(레더 블랙) (168,770원/무료)",
+   "summary": "",
+   "price": "168,770원",
+   "source": "공식몰",
+   "mall": "공식몰",
+   "source_key": "deal_feed",
+   "url": "https://www.29cm.co.kr/products/4222855",
+   "board": "",
+   "posted": "2026-12-22",
+   "comments": 0,
+   "matched": [
+    "티백"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573527.jpg",
    "image_url": ""
   },
   {
@@ -1743,7 +1765,7 @@
    "tags": [
     "간식"
    ],
-   "image": "img/hot-feed-573343.jpg",
+   "image": "",
    "image_url": ""
   },
   {
