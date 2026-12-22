@@ -5,20 +5,20 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-22T23:08:23+09:00",
- "generated_label": "2026-12-22 23:08",
+ "generated_at": "2026-12-22T23:59:57+09:00",
+ "generated_label": "2026-12-22 23:59",
  "counts": {
-  "total": 107,
+  "total": 105,
   "benefit": 35,
   "hotdeal_baby": 16,
-  "hotdeal_living": 45,
-  "hotdeal": 61,
+  "hotdeal_living": 44,
+  "hotdeal": 60,
   "hotdeal_coupang": 10,
   "hotdeal_image": 53,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
    "쿠팡": 17,
-   "지마켓": 16,
+   "지마켓": 15,
    "네이버 브랜드스토어": 8,
    "공식몰": 7,
    "네이버 스마트스토어": 4,
@@ -28,7 +28,7 @@
    "네이버 쇼핑": 1,
    "CJ온스타일": 1
   },
-  "event": 11,
+  "event": 10,
   "benefit_groups": {
    "현금·수당": 8,
    "보육·돌봄": 2,
@@ -53,7 +53,7 @@
    "ok": true,
    "items": 48,
    "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 48건 · 원문 링크 없어 제외 1건",
-   "ms": 111415
+   "ms": 226153
   },
   {
    "key": "childcare",
@@ -61,7 +61,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2647
+   "ms": 2561
   },
   {
    "key": "childcare_news",
@@ -69,7 +69,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 3116
+   "ms": 2934
   },
   {
    "key": "childcare_event",
@@ -77,7 +77,7 @@
    "ok": true,
    "items": 8,
    "note": "이벤트 게시판",
-   "ms": 47191
+   "ms": 44713
   },
   {
    "key": "childcare_edu",
@@ -85,7 +85,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 10116
+   "ms": 10676
   },
   {
    "key": "ddalkak",
@@ -93,7 +93,7 @@
    "ok": true,
    "items": 2,
    "note": "agent.md",
-   "ms": 610
+   "ms": 255
   },
   {
    "key": "goldbox",
@@ -189,7 +189,7 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 61,
+  "hotdeals_total": 60,
   "hotdeals": 60,
   "with_image": 53,
   "new": 0,
@@ -204,7 +204,7 @@
   "triggered": false,
   "reason": "",
   "prev_hotdeal": 61,
-  "new_hotdeal": 61,
+  "new_hotdeal": 60,
   "preserved": 0,
   "dropped_old": 0
  },
@@ -1745,30 +1745,6 @@
    "image_url": ""
   },
   {
-   "id": "hot-feed-573343",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓]크라운제과 한정수량 13종구성 종합과자세트 10620원/무료배",
-   "summary": "",
-   "price": "10620원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4471169227",
-   "board": "식품/건강",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "과자"
-   ],
-   "tags": [
-    "간식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
    "id": "event-childcare-edu-53384",
    "category": "event",
    "title": "[기관부모] 12~1월 초등준비 부모집단신청",
@@ -1785,8 +1761,8 @@
     "행사",
     "부모·가족"
    ],
-   "days_left": 38,
-   "dday": "D-38",
+   "days_left": 37,
+   "dday": "D-37",
    "image": "",
    "image_url": ""
   },
@@ -1958,29 +1934,8 @@
     "딸깍"
    ],
    "needs_login": false,
-   "days_left": 38,
-   "dday": "D-38",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-ddalkak-gimcheon-best-youtube-content-2612",
-   "category": "event",
-   "title": "올해 최고의 김천시 유튜브 콘텐츠 선정 이벤트",
-   "summary": "로그인, SNS 계정 필요",
-   "prize": "오삼이네 가족 레디백 (5명), 오삼이네 가족 볼펜 (20명), 투썸플레이스 5,000원 모바일쿠폰 (10명), 컴포즈커피 HOT 아메리카노 TAKE-OUT (20명)",
-   "host": "김천시",
-   "source": "딸깍",
-   "source_key": "ddalkak",
-   "url": "https://ddalkak.work/events/gimcheon-best-youtube-content-2612",
-   "deadline": "2026-12-22",
-   "posted": "",
-   "tags": [
-    "딸깍"
-   ],
-   "needs_login": true,
-   "days_left": 0,
-   "dday": "오늘 마감",
+   "days_left": 37,
+   "dday": "D-37",
    "image": "",
    "image_url": ""
   },
@@ -4797,8 +4752,8 @@
    "period_start": "2026-12-11",
    "period_end": "2027-01-31",
    "period": "26.12.11~27.1.31",
-   "days_left": 40,
-   "dday": "D-40",
+   "days_left": 39,
+   "dday": "D-39",
    "note": "",
    "image": "img/places/festival-cheonggye.jpg",
    "image_credit": "사진: Striker9498 / Wikimedia Commons (CC0)",
@@ -4843,8 +4798,8 @@
    "period_start": "2026-12-11",
    "period_end": "2026-12-31",
    "period": "12.11~12.31",
-   "days_left": 9,
-   "dday": "D-9",
+   "days_left": 8,
+   "dday": "D-8",
    "note": "",
    "image": "",
    "image_credit": "",
@@ -4890,8 +4845,8 @@
    "period_start": "2026-12-11",
    "period_end": "2027-01-10",
    "period": "26.12.11~27.1.10",
-   "days_left": 19,
-   "dday": "D-19",
+   "days_left": 18,
+   "dday": "D-18",
    "note": "",
    "image": "img/places/festival-gwanghwamun.jpg",
    "image_credit": "사진: 서울관광재단 / Wikimedia Commons (KOGL 제1유형)",
@@ -4937,8 +4892,8 @@
    "period_start": "2026-12-04",
    "period_end": "2027-03-14",
    "period": "26.12.4~27.3.14",
-   "days_left": 82,
-   "dday": "D-82",
+   "days_left": 81,
+   "dday": "D-81",
    "note": "",
    "image": "",
    "image_credit": "",
@@ -4984,8 +4939,8 @@
    "period_start": "2026-11-21",
    "period_end": "2026-12-31",
    "period": "11.21~12.31",
-   "days_left": 9,
-   "dday": "D-9",
+   "days_left": 8,
+   "dday": "D-8",
    "note": "포토존 등 일부 시설은 2027-01-17까지 연장 운영",
    "image": "",
    "image_credit": "",
@@ -5031,8 +4986,8 @@
    "period_start": "2026-10-30",
    "period_end": "2026-12-27",
    "period": "10.30~12.27",
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "note": "12월 매주 토요일 15:00 일루미네이션 콘서트(무료, 선착순)도 함께 운영",
    "image": "",
    "image_credit": "",
@@ -5078,8 +5033,8 @@
    "period_start": "2026-11-28",
    "period_end": "2027-01-10",
    "period": "26.11.28~27.1.10",
-   "days_left": 19,
-   "dday": "D-19",
+   "days_left": 18,
+   "dday": "D-18",
    "note": "",
    "image": "img/places/festival-haeundae.jpg",
    "image_credit": "사진: 해운대구청 / Wikimedia Commons (CC BY 4.0)",
@@ -5125,8 +5080,8 @@
    "period_start": "2026-11-26",
    "period_end": "2026-12-25",
    "period": "11.26~12.25",
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "note": "",
    "image": "",
    "image_credit": "",
@@ -5172,8 +5127,8 @@
    "period_start": "2026-12-18",
    "period_end": "2026-12-31",
    "period": "12.18~12.31",
-   "days_left": 9,
-   "dday": "D-9",
+   "days_left": 8,
+   "dday": "D-8",
    "note": "",
    "image": "",
    "image_credit": "",
