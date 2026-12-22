@@ -5,23 +5,23 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-22T12:03:21+09:00",
- "generated_label": "2026-12-22 12:03",
+ "generated_at": "2026-12-22T12:55:54+09:00",
+ "generated_label": "2026-12-22 12:55",
  "counts": {
-  "total": 103,
+  "total": 105,
   "benefit": 37,
   "hotdeal_baby": 16,
-  "hotdeal_living": 39,
-  "hotdeal": 55,
-  "hotdeal_coupang": 9,
-  "hotdeal_image": 47,
-  "hotdeal_preserved": 0,
+  "hotdeal_living": 41,
+  "hotdeal": 57,
+  "hotdeal_coupang": 10,
+  "hotdeal_image": 49,
+  "hotdeal_preserved": 32,
   "hotdeal_malls": {
-   "쿠팡": 16,
+   "쿠팡": 17,
    "지마켓": 15,
    "네이버 브랜드스토어": 7,
    "공식몰": 6,
-   "네이버 스마트스토어": 3,
+   "네이버 스마트스토어": 4,
    "11번가": 3,
    "카카오톡딜": 2,
    "네이버 쇼핑": 1,
@@ -51,9 +51,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 43,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 43건 · 원문 링크 없어 제외 1건",
-   "ms": 158091
+   "items": 11,
+   "note": "국내·이건어때·해외핫딜 16페이지(최근 14일) · 쇼핑몰 원문 11건 · 원문 링크 없어 제외 0건",
+   "ms": 189369
   },
   {
    "key": "childcare",
@@ -61,7 +61,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2528
+   "ms": 2279
   },
   {
    "key": "childcare_news",
@@ -69,7 +69,7 @@
    "ok": true,
    "items": 14,
    "note": "정책뉴스",
-   "ms": 3042
+   "ms": 2608
   },
   {
    "key": "childcare_event",
@@ -77,7 +77,7 @@
    "ok": true,
    "items": 8,
    "note": "이벤트 게시판",
-   "ms": 46644
+   "ms": 36173
   },
   {
    "key": "childcare_edu",
@@ -85,7 +85,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 9431
+   "ms": 7882
   },
   {
    "key": "ddalkak",
@@ -93,7 +93,7 @@
    "ok": true,
    "items": 2,
    "note": "agent.md",
-   "ms": 703
+   "ms": 258
   },
   {
    "key": "goldbox",
@@ -115,13 +115,21 @@
    "key": "coupang_api",
    "label": "쿠팡 파트너스 Open API 자동 변환",
    "ok": true,
-   "items": 0,
-   "note": "새로 변환할 쿠팡 상품 없음",
+   "items": 1,
+   "note": "새 링크 1건 · 최근 거부로 건너뀸 8건",
+   "ms": 0
+  },
+  {
+   "key": "hotdeal_guard",
+   "label": "핫딜 보존 안전장치",
+   "ok": true,
+   "items": 32,
+   "note": "새 핫딜 25건 < 기준(27건) → 직전 55건 중 32건 보존",
    "ms": 0
   }
  ],
- "sources_ok": 9,
- "sources_total": 9,
+ "sources_ok": 10,
+ "sources_total": 10,
  "places_updated": "2026-12-16",
  "place_regions": [
   {
@@ -175,40 +183,89 @@
    "AF6033415",
    "AF8716228"
   ],
-  "linked_items": 9,
+  "linked_items": 10,
   "dropped_links": 0,
   "note": "43건",
   "auto": {
    "enabled": true,
-   "requested": 0,
-   "converted": 0,
+   "requested": 1,
+   "converted": 1,
    "rejected": 0,
    "error": "",
-   "note": "새로 변환할 쿠팡 상품 없음"
+   "note": "새 링크 1건 · 최근 거부로 건너뀸 8건"
   },
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 55,
-  "hotdeals": 55,
-  "with_image": 47,
-  "new": 15,
-  "reused": 32,
+  "hotdeals_total": 57,
+  "hotdeals": 57,
+  "with_image": 49,
+  "new": 2,
+  "reused": 47,
   "removed": 0,
-  "files": 48,
+  "files": 50,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 58
+  "all_files": 60
  },
  "hotdeal_guard": {
-  "triggered": false,
-  "reason": "",
-  "prev_hotdeal": 39,
-  "new_hotdeal": 55,
-  "preserved": 0,
+  "triggered": true,
+  "reason": "새 핫딜 25건 < 기준(27건)",
+  "prev_hotdeal": 55,
+  "new_hotdeal": 25,
+  "preserved": 32,
   "dropped_old": 0
  },
  "items": [
+  {
+   "id": "hot-feed-573508",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "title": "[네이버] 루메나 가열 살균 신생아 복합식가습기 MIST TOWER PRO (100,670원/무배)",
+   "summary": "",
+   "price": "100,670원",
+   "source": "네이버 쇼핑",
+   "mall": "네이버 쇼핑",
+   "source_key": "deal_feed",
+   "url": "https://product.shopping.naver.com/shoppinglive/13781597996",
+   "board": "가전",
+   "posted": "2026-12-22",
+   "comments": 0,
+   "matched": [
+    "신생아"
+   ],
+   "tags": [
+    "계절가전"
+   ],
+   "image": "img/hot-feed-573508.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573449",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "title": "[지마켓] 아이러브베베 시그니앙 블랙라벨 70매 20팩 85g 물티슈 (21,900원/무료)",
+   "summary": "",
+   "price": "21,900원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "http://mitem.gmarket.co.kr/Item?goodscode=3717877195",
+   "board": "",
+   "posted": "2026-12-19",
+   "comments": 0,
+   "matched": [
+    "베베"
+   ],
+   "tags": [
+    "물티슈"
+   ],
+   "image": "img/hot-feed-573449.jpg",
+   "image_url": "",
+   "preserved": true
+  },
   {
    "id": "baby-wipes-bebeshop-origin",
    "category": "hotdeal_baby",
@@ -651,51 +708,52 @@
    "image_url": ""
   },
   {
-   "id": "hot-feed-573508",
-   "category": "hotdeal_baby",
-   "tier": "baby",
-   "sub": "육아",
-   "title": "[네이버] 루메나 가열 살균 신생아 복합식가습기 MIST TOWER PRO (100,670원/무배)",
+   "id": "hot-feed-573514",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 영천 미니사과 루비에스 1kg (2,500원/무료)",
    "summary": "",
-   "price": "100,670원",
-   "source": "네이버 쇼핑",
-   "mall": "네이버 쇼핑",
+   "price": "2,500원",
+   "source": "네이버 스마트스토어",
+   "mall": "네이버 스마트스토어",
    "source_key": "deal_feed",
-   "url": "https://product.shopping.naver.com/shoppinglive/13781597996",
-   "board": "가전",
+   "url": "https://smartstore.naver.com/onefarm/products/3585470656",
+   "board": "식품/건강",
    "posted": "2026-12-22",
    "comments": 0,
    "matched": [
-    "신생아"
+    "사과"
    ],
    "tags": [
-    "계절가전"
+    "과일"
    ],
-   "image": "img/hot-feed-573508.jpg",
+   "image": "img/hot-feed-573514.jpg",
    "image_url": ""
   },
   {
-   "id": "hot-feed-573449",
-   "category": "hotdeal_baby",
-   "tier": "baby",
-   "sub": "육아",
-   "title": "[지마켓] 아이러브베베 시그니앙 블랙라벨 70매 20팩 85g 물티슈 (21,900원/무료)",
+   "id": "hot-feed-573513",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[쿠팡] 구강유산균 M18 6박스 88,900원 / 1박스 120정 (17,900원/무료배송)",
    "summary": "",
-   "price": "21,900원",
-   "source": "지마켓",
-   "mall": "지마켓",
+   "price": "88,900원",
+   "source": "쿠팡",
+   "mall": "쿠팡",
    "source_key": "deal_feed",
-   "url": "http://mitem.gmarket.co.kr/Item?goodscode=3717877195",
-   "board": "",
-   "posted": "2026-12-19",
+   "url": "https://www.coupang.com/vp/products/9881030417?vendorItemId=96507524479",
+   "board": "식품/건강",
+   "posted": "2026-12-22",
    "comments": 0,
    "matched": [
-    "베베"
+    "유산균"
    ],
    "tags": [
-    "물티슈"
+    "영양제"
    ],
-   "image": "img/hot-feed-573449.jpg",
+   "coupang_partner_url": "https://link.coupang.com/a/jGgMhIQ4J2",
+   "image": "img/hot-feed-573513.jpg",
    "image_url": ""
   },
   {
@@ -914,7 +972,8 @@
     "영양제"
    ],
    "image": "img/hot-feed-573453.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573450",
@@ -938,7 +997,8 @@
     "오일"
    ],
    "image": "img/hot-feed-573450.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573447",
@@ -963,7 +1023,8 @@
     "생활"
    ],
    "image": "img/hot-feed-573447.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573442",
@@ -987,7 +1048,8 @@
     "냉동식품"
    ],
    "image": "img/hot-feed-573442.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573437",
@@ -1012,7 +1074,8 @@
    ],
    "coupang_partner_url": "https://link.coupang.com/a/jz6E0IzM6e",
    "image": "img/hot-feed-573437.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573436",
@@ -1034,7 +1097,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573436.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573431",
@@ -1058,7 +1122,8 @@
     "생활"
    ],
    "image": "img/hot-feed-573431.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573421",
@@ -1082,7 +1147,8 @@
     "식품"
    ],
    "image": "img/hot-feed-573421.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573412",
@@ -1106,7 +1172,8 @@
     "위생"
    ],
    "image": "img/hot-feed-573412.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573404",
@@ -1128,7 +1195,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573404.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573403",
@@ -1150,7 +1218,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573403.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573401",
@@ -1172,7 +1241,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573401.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573398",
@@ -1196,7 +1266,8 @@
     "장류"
    ],
    "image": "img/hot-feed-573398.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573395",
@@ -1219,7 +1290,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573395.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573388",
@@ -1241,7 +1313,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573388.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573387",
@@ -1265,7 +1338,8 @@
     "커피"
    ],
    "image": "img/hot-feed-573387.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573385",
@@ -1289,7 +1363,8 @@
     "보습"
    ],
    "image": "img/hot-feed-573385.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573381",
@@ -1313,7 +1388,8 @@
     "놀이"
    ],
    "image": "img/hot-feed-573381.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573380",
@@ -1337,7 +1413,8 @@
     "김치"
    ],
    "image": "img/hot-feed-573380.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573376",
@@ -1361,7 +1438,8 @@
     "목욕"
    ],
    "image": "img/hot-feed-573376.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573375",
@@ -1383,7 +1461,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573375.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573374",
@@ -1407,7 +1486,8 @@
     "영양제"
    ],
    "image": "img/hot-feed-573374.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573373",
@@ -1432,7 +1512,8 @@
     "생활"
    ],
    "image": "img/hot-feed-573373.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573368",
@@ -1456,7 +1537,8 @@
     "영양제"
    ],
    "image": "img/hot-feed-573368.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573367",
@@ -1480,7 +1562,8 @@
    "tags": [],
    "coupang_partner_url": "https://link.coupang.com/a/jv1obdpmDY",
    "image": "img/hot-feed-573367.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573365",
@@ -1502,7 +1585,8 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573365.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573364",
@@ -1527,7 +1611,8 @@
     "구강"
    ],
    "image": "img/hot-feed-573364.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573360",
@@ -1549,7 +1634,8 @@
    ],
    "tags": [],
    "image": "",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573358",
@@ -1573,7 +1659,8 @@
     "과일"
    ],
    "image": "img/hot-feed-573358.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573347",
@@ -1597,7 +1684,8 @@
     "유제품"
    ],
    "image": "img/hot-feed-573347.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573343",
@@ -1621,7 +1709,8 @@
     "간식"
    ],
    "image": "img/hot-feed-573343.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "event-childcare-edu-53384",
@@ -1836,331 +1925,6 @@
    "needs_login": true,
    "days_left": 0,
    "dday": "오늘 마감",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-first-meet",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "현금·수당",
-   "title": "첫만남이용권",
-   "summary": "유흥·사행·레저·면세점 등 목적 외 업종은 사용 제한",
-   "amount": "첫째 200만원 · 둘째 이상 300만원 (국민행복카드 바우처)",
-   "target": "'24.1.1 이후 출생아, 출생일부터 2년 내 사용",
-   "how": "출생신고 시 행복출산 원스톱 신청 · 복지로/정부24",
-   "source": "보건복지부 출산정책",
-   "source_key": "seed",
-   "url": "https://www.mohw.go.kr/menu.es?mid=a10711020100",
-   "apply_url": "https://www.bokjiro.go.kr",
-   "posted": "",
-   "basis": "2026년 기준",
-   "verified_at": "2026-12-14",
-   "priority": 1,
-   "tags": [
-    "출산",
-    "바우처"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-parent-pay",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "현금·수당",
-   "title": "부모급여",
-   "summary": "어린이집 이용 시 보육료를 뺀 차액 지급(26년 0세 41.6만원, 1세 차액 없음). 출생 60일 내 신청 시 출생월부터 소급",
-   "amount": "0세 월 100만원 · 1세 월 50만원 (가정양육 시 현금)",
-   "target": "만 2세 미만(0~23개월) 모든 아동",
-   "how": "읍면동 행정복지센터 방문 · 복지로/정부24 온라인",
-   "source": "보건복지부 아동정책",
-   "source_key": "seed",
-   "url": "https://www.mohw.go.kr/menu.es?mid=a10711030600",
-   "apply_url": "https://www.bokjiro.go.kr",
-   "posted": "",
-   "basis": "2026년 기준",
-   "verified_at": "2026-12-14",
-   "priority": 2,
-   "tags": [
-    "영아",
-    "현금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-child-allowance",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "현금·수당",
-   "title": "아동수당",
-   "summary": "지역화폐로 받으면 1만원 추가 지급되는 지역 있음. 매월 25일 지급",
-   "amount": "월 10만~13만원 (수도권 10만 · 비수도권 10.5만 · 인구감소지역 11~12만)",
-   "target": "만 9세 미만 모든 아동 (2026년부터 매년 1세씩 확대)",
-   "how": "주민센터 방문 · 복지로/정부24 · 출생신고 시 원스톱 신청",
-   "source": "보건복지부 아동정책",
-   "source_key": "seed",
-   "url": "https://www.mohw.go.kr/menu.es?mid=a10711030100",
-   "apply_url": "https://www.bokjiro.go.kr",
-   "posted": "",
-   "basis": "2026년 기준 (최종수정 2026-03-31)",
-   "verified_at": "2026-12-14",
-   "priority": 3,
-   "tags": [
-    "아동",
-    "현금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-childcare-fee",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "보육·돌봄",
-   "title": "영유아보육료 (어린이집)",
-   "summary": "2026년 1월 이용분부터 인상 단가 적용. 부모부담금 없이 단가 내 전액 지원",
-   "amount": "만0세 58.4만 · 만1세 51.5만 · 만2세 42.6만 · 만3~5세 28만원/월",
-   "target": "어린이집을 이용하는 만 0~5세 아동 (소득 무관)",
-   "how": "주민센터 또는 복지로 신청 후 국민행복카드로 결제",
-   "source": "아이사랑(한국사회보장정보원) 공지",
-   "source_key": "seed",
-   "url": "https://www.childcare.go.kr/index.html?BVIEWGB=2&bgb=1&bid=1895876&flag=Sl&menuno=325",
-   "apply_url": "https://www.bokjiro.go.kr",
-   "posted": "",
-   "basis": "2026년 단가",
-   "verified_at": "2026-12-14",
-   "priority": 4,
-   "tags": [
-    "보육",
-    "바우처"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-home-care-allowance",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "현금·수당",
-   "title": "가정양육수당",
-   "summary": "농어촌양육수당은 24~35개월 15.6만·36~47개월 12.9만·48개월 이상 10만원",
-   "amount": "월 10만원 (24~86개월 미만)",
-   "target": "어린이집·유치원·종일제 아이돌봄을 이용하지 않는 가정양육 아동",
-   "how": "주민센터 또는 복지로 신청, 출생 60일 내 신청 시 출생일 소급",
-   "source": "지자체 보육안내(교육부 보육사업안내 기준)",
-   "source_key": "seed",
-   "url": "http://www.gimpo.go.kr/portal/contents.do?key=1395",
-   "apply_url": "https://www.bokjiro.go.kr",
-   "posted": "",
-   "basis": "2026년 기준",
-   "verified_at": "2026-12-14",
-   "priority": 5,
-   "tags": [
-    "보육",
-    "현금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-parental-leave",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "현금·수당",
-   "title": "육아휴직급여",
-   "summary": "부모가 함께 쓰면 첫 6개월 상한이 250~450만원으로 올라감(자녀 생후 18개월 내)",
-   "amount": "1~3개월 통상임금 100%(상한 250만) · 4~6개월 100%(200만) · 7개월~ 80%(160만), 하한 70만원",
-   "target": "30일 이상 육아휴직을 준 근로자 (피보험 단위기간 180일 이상)",
-   "how": "고용센터 또는 고용24 온라인 신청",
-   "source": "고용노동부·정책브리핑 / 고용보험법 시행령",
-   "source_key": "seed",
-   "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148967119",
-   "apply_url": "https://www.ei.go.kr",
-   "posted": "",
-   "basis": "2026년 기준",
-   "verified_at": "2026-12-14",
-   "priority": 6,
-   "tags": [
-    "일·가정",
-    "현금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-maternity-leave",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "현금·수당",
-   "title": "출산전후휴가급여",
-   "summary": "우선지원대상기업은 90일분을 고용보험에서 지급, 대규모기업은 60일 초과분만",
-   "amount": "통상임금 100% · 90일 상한 660만원 (월 220만원) · 다태아 880만 · 미숙아 733.3만원",
-   "target": "출산전후휴가(유산·사산휴가 포함)를 쓴 근로자, 피보험 단위기간 180일 이상",
-   "how": "고용센터 또는 고용24 신청 (휴가 시작 1개월 후 ~ 종료 12개월 내)",
-   "source": "고용노동부 고시(제2025-124호)",
-   "source_key": "seed",
-   "url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000271634",
-   "apply_url": "https://www.ei.go.kr",
-   "posted": "",
-   "basis": "2026.1.1 시행 고시",
-   "verified_at": "2026-12-14",
-   "priority": 7,
-   "tags": [
-    "출산",
-    "현금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-spouse-leave",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "현금·수당",
-   "title": "배우자 출산전후휴가",
-   "summary": "2026.9.18부터 명칭이 '배우자 출산전후휴가'로 변경, 대규모기업은 회사가 유급 지급",
-   "amount": "20일 유급 · 고용보험 급여 상한 1,684,210원(우선지원대상기업)",
-   "target": "배우자가 출산한 근로자 (출산예정일 50일 전 ~ 출산 후 120일 내, 3회 분할 가능)",
-   "how": "회사에 휴가 신청 후 고용센터에 급여 신청",
-   "source": "고용노동부 고시(제2025-124호)",
-   "source_key": "seed",
-   "url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000271634",
-   "apply_url": "https://www.ei.go.kr",
-   "posted": "",
-   "basis": "2026년 기준",
-   "verified_at": "2026-12-14",
-   "priority": 8,
-   "tags": [
-    "출산",
-    "휴가"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-infertility",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "의료·생활",
-   "title": "난임부부 시술비 지원",
-   "summary": "비급여 일부 항목(유산방지제·착상유도제 20만, 배아동결비 30만)도 한도 내 지원",
-   "amount": "체외수정 신선배아 최대 110만 · 동결배아 50만 · 인공수정 30만원 (본인부담 90% 지원)",
-   "target": "난임 진단을 받은 난임부부 (출산당 체외수정 20회, 인공수정 5회)",
-   "how": "여성 주소지 보건소 방문 · 정부24/e보건소 온라인",
-   "source": "복지로 「2026 나에게 힘이 되는 복지서비스」",
-   "source_key": "seed",
-   "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/common/download/2026%20%EB%82%98%EC%97%90%EA%B2%8C%20%ED%9E%98%EC%9D%B4%20%EB%90%98%EB%8A%94%20%EB%B3%B5%EC%A7%80%EC%84%9C%EB%B9%84%EC%8A%A4_%EB%B6%84%EA%B6%8C(%EC%9E%84%EC%8B%A0%EC%B6%9C%EC%82%B0%EC%98%81%EC%9C%A0%EC%95%84).pdf",
-   "apply_url": "https://www.e-health.go.kr",
-   "posted": "",
-   "basis": "2026년 기준",
-   "verified_at": "2026-12-14",
-   "priority": 9,
-   "tags": [
-    "임신",
-    "의료비"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-idolbom",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "보육·돌봄",
-   "title": "아이돌봄서비스",
-   "summary": "시간제 연 960시간(한부모·장애아동 등 1,080시간), 영아종일제 월 200시간",
-   "amount": "시간당 12,790원 중 소득구간별 15~85% 정부지원 (가형 85% → 본인부담 1,918원)",
-   "target": "생후 3개월~12세 아동이 있는 맞벌이·양육공백 가정 (2026년 중위 250% 이하까지 확대)",
-   "how": "복지로에서 정부지원 신청 → 아이돌봄 누리집에서 서비스 신청",
-   "source": "복지로 「2026 나에게 힘이 되는 복지서비스」",
-   "source_key": "seed",
-   "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/common/download/2026%20%EB%82%98%EC%97%90%EA%B2%8C%20%ED%9E%98%EC%9D%B4%20%EB%90%98%EB%8A%94%20%EB%B3%B5%EC%A7%80%EC%84%9C%EB%B9%84%EC%8A%A4_%ED%91%9C%EC%A7%80%ED%95%A9%EB%B3%B8%20%EC%B5%9C%EC%A2%85.pdf",
-   "apply_url": "https://www.idolbom.go.kr",
-   "posted": "",
-   "basis": "2026년 기준",
-   "verified_at": "2026-12-14",
-   "priority": 10,
-   "tags": [
-    "돌봄",
-    "서비스"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-checkup",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "의료·생활",
-   "title": "영유아 건강검진",
-   "summary": "발달선별검사 '심화평가권고' 시 발달정밀검사비 최대 20만원(기초수급·차상위 40만원) 추가 지원",
-   "amount": "건강검진 8회 + 구강검진 4회 비용 전액",
-   "target": "6세 미만 영유아",
-   "how": "국민건강보험공단 안내문 수령 후 검진기관 방문 (예약 없이 가능한 곳 많음)",
-   "source": "복지로 「2026 나에게 힘이 되는 복지서비스」",
-   "source_key": "seed",
-   "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/common/download/2026%20%EB%82%98%EC%97%90%EA%B2%8C%20%ED%9E%98%EC%9D%B4%20%EB%90%98%EB%8A%94%20%EB%B3%B5%EC%A7%80%EC%84%9C%EB%B9%84%EC%8A%A4_%ED%91%9C%EC%A7%80%ED%95%A9%EB%B3%B8%20%EC%B5%9C%EC%A2%85.pdf",
-   "apply_url": "https://www.nhis.or.kr",
-   "posted": "",
-   "basis": "2026년 기준",
-   "verified_at": "2026-12-14",
-   "priority": 11,
-   "tags": [
-    "건강",
-    "검진"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-vaccine",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "의료·생활",
-   "title": "어린이 국가예방접종",
-   "summary": "2026년 가을부터 14세 청소년 인플루엔자 접종도 지원. 접종기관은 예방접종도우미에서 확인",
-   "amount": "17개 감염병 접종비 전액 지원",
-   "target": "12세 이하 어린이 (2013.1.1 이후 출생)",
-   "how": "위탁의료기관·보건소 방문 (사전 신청 없음)",
-   "source": "복지로 「2026 나에게 힘이 되는 복지서비스」",
-   "source_key": "seed",
-   "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/common/download/2026%20%EB%82%98%EC%97%90%EA%B2%8C%20%ED%9E%98%EC%9D%B4%20%EB%90%98%EB%8A%94%20%EB%B3%B5%EC%A7%80%EC%84%9C%EB%B9%84%EC%8A%A4_%ED%91%9C%EC%A7%80%ED%95%A9%EB%B3%B8%20%EC%B5%9C%EC%A2%85.pdf",
-   "apply_url": "https://nip.kdca.go.kr",
-   "posted": "",
-   "basis": "2026년 기준",
-   "verified_at": "2026-12-14",
-   "priority": 12,
-   "tags": [
-    "건강",
-    "예방접종"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-teen-parent",
-   "category": "benefit",
-   "sub": "전국",
-   "benefit_group": "현금·수당",
-   "title": "청소년부모 아동양육비",
-   "summary": "부·모 모두 24세 이하여야 하며, 2026년 3인 가구 기준 348만 3,373원 이하",
-   "amount": "자녀 1인당 월 25만원",
-   "target": "아동을 양육하는 24세 이하 청소년부모 (소득인정액 중위 65% 이하)",
-   "how": "읍면동 행정복지센터 문의 후 신청 (가족상담전화 1577-4206)",
-   "source": "복지로 「2026 나에게 힘이 되는 복지서비스」",
-   "source_key": "seed",
-   "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/common/download/2026%20%EB%82%98%EC%97%90%EA%B2%8C%20%ED%9E%98%EC%9D%B4%20%EB%90%98%EB%8A%94%20%EB%B3%B5%EC%A7%80%EC%84%9C%EB%B9%84%EC%8A%A4_%ED%91%9C%EC%A7%80%ED%95%A9%EB%B3%B8%20%EC%B5%9C%EC%A2%85.pdf",
-   "apply_url": "https://www.bokjiro.go.kr",
-   "posted": "",
-   "basis": "2026년 기준",
-   "verified_at": "2026-12-14",
-   "priority": 13,
-   "tags": [
-    "청소년부모",
-    "현금"
-   ],
    "image": "",
    "image_url": ""
   },
@@ -2650,6 +2414,331 @@
    "tags": [
     "지자체",
     "출산지원금"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-first-meet",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "현금·수당",
+   "title": "첫만남이용권",
+   "summary": "유흥·사행·레저·면세점 등 목적 외 업종은 사용 제한",
+   "amount": "첫째 200만원 · 둘째 이상 300만원 (국민행복카드 바우처)",
+   "target": "'24.1.1 이후 출생아, 출생일부터 2년 내 사용",
+   "how": "출생신고 시 행복출산 원스톱 신청 · 복지로/정부24",
+   "source": "보건복지부 출산정책",
+   "source_key": "seed",
+   "url": "https://www.mohw.go.kr/menu.es?mid=a10711020100",
+   "apply_url": "https://www.bokjiro.go.kr",
+   "posted": "",
+   "basis": "2026년 기준",
+   "verified_at": "2026-12-14",
+   "priority": 1,
+   "tags": [
+    "출산",
+    "바우처"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-parent-pay",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "현금·수당",
+   "title": "부모급여",
+   "summary": "어린이집 이용 시 보육료를 뺀 차액 지급(26년 0세 41.6만원, 1세 차액 없음). 출생 60일 내 신청 시 출생월부터 소급",
+   "amount": "0세 월 100만원 · 1세 월 50만원 (가정양육 시 현금)",
+   "target": "만 2세 미만(0~23개월) 모든 아동",
+   "how": "읍면동 행정복지센터 방문 · 복지로/정부24 온라인",
+   "source": "보건복지부 아동정책",
+   "source_key": "seed",
+   "url": "https://www.mohw.go.kr/menu.es?mid=a10711030600",
+   "apply_url": "https://www.bokjiro.go.kr",
+   "posted": "",
+   "basis": "2026년 기준",
+   "verified_at": "2026-12-14",
+   "priority": 2,
+   "tags": [
+    "영아",
+    "현금"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-child-allowance",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "현금·수당",
+   "title": "아동수당",
+   "summary": "지역화폐로 받으면 1만원 추가 지급되는 지역 있음. 매월 25일 지급",
+   "amount": "월 10만~13만원 (수도권 10만 · 비수도권 10.5만 · 인구감소지역 11~12만)",
+   "target": "만 9세 미만 모든 아동 (2026년부터 매년 1세씩 확대)",
+   "how": "주민센터 방문 · 복지로/정부24 · 출생신고 시 원스톱 신청",
+   "source": "보건복지부 아동정책",
+   "source_key": "seed",
+   "url": "https://www.mohw.go.kr/menu.es?mid=a10711030100",
+   "apply_url": "https://www.bokjiro.go.kr",
+   "posted": "",
+   "basis": "2026년 기준 (최종수정 2026-03-31)",
+   "verified_at": "2026-12-14",
+   "priority": 3,
+   "tags": [
+    "아동",
+    "현금"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-childcare-fee",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "보육·돌봄",
+   "title": "영유아보육료 (어린이집)",
+   "summary": "2026년 1월 이용분부터 인상 단가 적용. 부모부담금 없이 단가 내 전액 지원",
+   "amount": "만0세 58.4만 · 만1세 51.5만 · 만2세 42.6만 · 만3~5세 28만원/월",
+   "target": "어린이집을 이용하는 만 0~5세 아동 (소득 무관)",
+   "how": "주민센터 또는 복지로 신청 후 국민행복카드로 결제",
+   "source": "아이사랑(한국사회보장정보원) 공지",
+   "source_key": "seed",
+   "url": "https://www.childcare.go.kr/index.html?BVIEWGB=2&bgb=1&bid=1895876&flag=Sl&menuno=325",
+   "apply_url": "https://www.bokjiro.go.kr",
+   "posted": "",
+   "basis": "2026년 단가",
+   "verified_at": "2026-12-14",
+   "priority": 4,
+   "tags": [
+    "보육",
+    "바우처"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-home-care-allowance",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "현금·수당",
+   "title": "가정양육수당",
+   "summary": "농어촌양육수당은 24~35개월 15.6만·36~47개월 12.9만·48개월 이상 10만원",
+   "amount": "월 10만원 (24~86개월 미만)",
+   "target": "어린이집·유치원·종일제 아이돌봄을 이용하지 않는 가정양육 아동",
+   "how": "주민센터 또는 복지로 신청, 출생 60일 내 신청 시 출생일 소급",
+   "source": "지자체 보육안내(교육부 보육사업안내 기준)",
+   "source_key": "seed",
+   "url": "http://www.gimpo.go.kr/portal/contents.do?key=1395",
+   "apply_url": "https://www.bokjiro.go.kr",
+   "posted": "",
+   "basis": "2026년 기준",
+   "verified_at": "2026-12-14",
+   "priority": 5,
+   "tags": [
+    "보육",
+    "현금"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-parental-leave",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "현금·수당",
+   "title": "육아휴직급여",
+   "summary": "부모가 함께 쓰면 첫 6개월 상한이 250~450만원으로 올라감(자녀 생후 18개월 내)",
+   "amount": "1~3개월 통상임금 100%(상한 250만) · 4~6개월 100%(200만) · 7개월~ 80%(160만), 하한 70만원",
+   "target": "30일 이상 육아휴직을 준 근로자 (피보험 단위기간 180일 이상)",
+   "how": "고용센터 또는 고용24 온라인 신청",
+   "source": "고용노동부·정책브리핑 / 고용보험법 시행령",
+   "source_key": "seed",
+   "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148967119",
+   "apply_url": "https://www.ei.go.kr",
+   "posted": "",
+   "basis": "2026년 기준",
+   "verified_at": "2026-12-14",
+   "priority": 6,
+   "tags": [
+    "일·가정",
+    "현금"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-maternity-leave",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "현금·수당",
+   "title": "출산전후휴가급여",
+   "summary": "우선지원대상기업은 90일분을 고용보험에서 지급, 대규모기업은 60일 초과분만",
+   "amount": "통상임금 100% · 90일 상한 660만원 (월 220만원) · 다태아 880만 · 미숙아 733.3만원",
+   "target": "출산전후휴가(유산·사산휴가 포함)를 쓴 근로자, 피보험 단위기간 180일 이상",
+   "how": "고용센터 또는 고용24 신청 (휴가 시작 1개월 후 ~ 종료 12개월 내)",
+   "source": "고용노동부 고시(제2025-124호)",
+   "source_key": "seed",
+   "url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000271634",
+   "apply_url": "https://www.ei.go.kr",
+   "posted": "",
+   "basis": "2026.1.1 시행 고시",
+   "verified_at": "2026-12-14",
+   "priority": 7,
+   "tags": [
+    "출산",
+    "현금"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-spouse-leave",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "현금·수당",
+   "title": "배우자 출산전후휴가",
+   "summary": "2026.9.18부터 명칭이 '배우자 출산전후휴가'로 변경, 대규모기업은 회사가 유급 지급",
+   "amount": "20일 유급 · 고용보험 급여 상한 1,684,210원(우선지원대상기업)",
+   "target": "배우자가 출산한 근로자 (출산예정일 50일 전 ~ 출산 후 120일 내, 3회 분할 가능)",
+   "how": "회사에 휴가 신청 후 고용센터에 급여 신청",
+   "source": "고용노동부 고시(제2025-124호)",
+   "source_key": "seed",
+   "url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000271634",
+   "apply_url": "https://www.ei.go.kr",
+   "posted": "",
+   "basis": "2026년 기준",
+   "verified_at": "2026-12-14",
+   "priority": 8,
+   "tags": [
+    "출산",
+    "휴가"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-infertility",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "의료·생활",
+   "title": "난임부부 시술비 지원",
+   "summary": "비급여 일부 항목(유산방지제·착상유도제 20만, 배아동결비 30만)도 한도 내 지원",
+   "amount": "체외수정 신선배아 최대 110만 · 동결배아 50만 · 인공수정 30만원 (본인부담 90% 지원)",
+   "target": "난임 진단을 받은 난임부부 (출산당 체외수정 20회, 인공수정 5회)",
+   "how": "여성 주소지 보건소 방문 · 정부24/e보건소 온라인",
+   "source": "복지로 「2026 나에게 힘이 되는 복지서비스」",
+   "source_key": "seed",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/common/download/2026%20%EB%82%98%EC%97%90%EA%B2%8C%20%ED%9E%98%EC%9D%B4%20%EB%90%98%EB%8A%94%20%EB%B3%B5%EC%A7%80%EC%84%9C%EB%B9%84%EC%8A%A4_%EB%B6%84%EA%B6%8C(%EC%9E%84%EC%8B%A0%EC%B6%9C%EC%82%B0%EC%98%81%EC%9C%A0%EC%95%84).pdf",
+   "apply_url": "https://www.e-health.go.kr",
+   "posted": "",
+   "basis": "2026년 기준",
+   "verified_at": "2026-12-14",
+   "priority": 9,
+   "tags": [
+    "임신",
+    "의료비"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-idolbom",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "보육·돌봄",
+   "title": "아이돌봄서비스",
+   "summary": "시간제 연 960시간(한부모·장애아동 등 1,080시간), 영아종일제 월 200시간",
+   "amount": "시간당 12,790원 중 소득구간별 15~85% 정부지원 (가형 85% → 본인부담 1,918원)",
+   "target": "생후 3개월~12세 아동이 있는 맞벌이·양육공백 가정 (2026년 중위 250% 이하까지 확대)",
+   "how": "복지로에서 정부지원 신청 → 아이돌봄 누리집에서 서비스 신청",
+   "source": "복지로 「2026 나에게 힘이 되는 복지서비스」",
+   "source_key": "seed",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/common/download/2026%20%EB%82%98%EC%97%90%EA%B2%8C%20%ED%9E%98%EC%9D%B4%20%EB%90%98%EB%8A%94%20%EB%B3%B5%EC%A7%80%EC%84%9C%EB%B9%84%EC%8A%A4_%ED%91%9C%EC%A7%80%ED%95%A9%EB%B3%B8%20%EC%B5%9C%EC%A2%85.pdf",
+   "apply_url": "https://www.idolbom.go.kr",
+   "posted": "",
+   "basis": "2026년 기준",
+   "verified_at": "2026-12-14",
+   "priority": 10,
+   "tags": [
+    "돌봄",
+    "서비스"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-checkup",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "의료·생활",
+   "title": "영유아 건강검진",
+   "summary": "발달선별검사 '심화평가권고' 시 발달정밀검사비 최대 20만원(기초수급·차상위 40만원) 추가 지원",
+   "amount": "건강검진 8회 + 구강검진 4회 비용 전액",
+   "target": "6세 미만 영유아",
+   "how": "국민건강보험공단 안내문 수령 후 검진기관 방문 (예약 없이 가능한 곳 많음)",
+   "source": "복지로 「2026 나에게 힘이 되는 복지서비스」",
+   "source_key": "seed",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/common/download/2026%20%EB%82%98%EC%97%90%EA%B2%8C%20%ED%9E%98%EC%9D%B4%20%EB%90%98%EB%8A%94%20%EB%B3%B5%EC%A7%80%EC%84%9C%EB%B9%84%EC%8A%A4_%ED%91%9C%EC%A7%80%ED%95%A9%EB%B3%B8%20%EC%B5%9C%EC%A2%85.pdf",
+   "apply_url": "https://www.nhis.or.kr",
+   "posted": "",
+   "basis": "2026년 기준",
+   "verified_at": "2026-12-14",
+   "priority": 11,
+   "tags": [
+    "건강",
+    "검진"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-vaccine",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "의료·생활",
+   "title": "어린이 국가예방접종",
+   "summary": "2026년 가을부터 14세 청소년 인플루엔자 접종도 지원. 접종기관은 예방접종도우미에서 확인",
+   "amount": "17개 감염병 접종비 전액 지원",
+   "target": "12세 이하 어린이 (2013.1.1 이후 출생)",
+   "how": "위탁의료기관·보건소 방문 (사전 신청 없음)",
+   "source": "복지로 「2026 나에게 힘이 되는 복지서비스」",
+   "source_key": "seed",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/common/download/2026%20%EB%82%98%EC%97%90%EA%B2%8C%20%ED%9E%98%EC%9D%B4%20%EB%90%98%EB%8A%94%20%EB%B3%B5%EC%A7%80%EC%84%9C%EB%B9%84%EC%8A%A4_%ED%91%9C%EC%A7%80%ED%95%A9%EB%B3%B8%20%EC%B5%9C%EC%A2%85.pdf",
+   "apply_url": "https://nip.kdca.go.kr",
+   "posted": "",
+   "basis": "2026년 기준",
+   "verified_at": "2026-12-14",
+   "priority": 12,
+   "tags": [
+    "건강",
+    "예방접종"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "benefit-teen-parent",
+   "category": "benefit",
+   "sub": "전국",
+   "benefit_group": "현금·수당",
+   "title": "청소년부모 아동양육비",
+   "summary": "부·모 모두 24세 이하여야 하며, 2026년 3인 가구 기준 348만 3,373원 이하",
+   "amount": "자녀 1인당 월 25만원",
+   "target": "아동을 양육하는 24세 이하 청소년부모 (소득인정액 중위 65% 이하)",
+   "how": "읍면동 행정복지센터 문의 후 신청 (가족상담전화 1577-4206)",
+   "source": "복지로 「2026 나에게 힘이 되는 복지서비스」",
+   "source_key": "seed",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/common/download/2026%20%EB%82%98%EC%97%90%EA%B2%8C%20%ED%9E%98%EC%9D%B4%20%EB%90%98%EB%8A%94%20%EB%B3%B5%EC%A7%80%EC%84%9C%EB%B9%84%EC%8A%A4_%ED%91%9C%EC%A7%80%ED%95%A9%EB%B3%B8%20%EC%B5%9C%EC%A2%85.pdf",
+   "apply_url": "https://www.bokjiro.go.kr",
+   "posted": "",
+   "basis": "2026년 기준",
+   "verified_at": "2026-12-14",
+   "priority": 13,
+   "tags": [
+    "청소년부모",
+    "현금"
    ],
    "image": "",
    "image_url": ""
