@@ -5,17 +5,17 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-22T12:55:54+09:00",
- "generated_label": "2026-12-22 12:55",
+ "generated_at": "2026-12-22T13:56:53+09:00",
+ "generated_label": "2026-12-22 13:56",
  "counts": {
-  "total": 105,
-  "benefit": 37,
+  "total": 103,
+  "benefit": 35,
   "hotdeal_baby": 16,
   "hotdeal_living": 41,
   "hotdeal": 57,
   "hotdeal_coupang": 10,
   "hotdeal_image": 49,
-  "hotdeal_preserved": 32,
+  "hotdeal_preserved": 40,
   "hotdeal_malls": {
    "쿠팡": 17,
    "지마켓": 15,
@@ -34,7 +34,7 @@
    "보육·돌봄": 2,
    "의료·생활": 3,
    "지자체 출산지원금": 10,
-   "정책·소식": 14
+   "정책·소식": 12
   },
   "place": 61,
   "place_paid": 20,
@@ -51,9 +51,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 11,
-   "note": "국내·이건어때·해외핫딜 16페이지(최근 14일) · 쇼핑몰 원문 11건 · 원문 링크 없어 제외 0건",
-   "ms": 189369
+   "items": 3,
+   "note": "국내·이건어때·해외핫딜 3페이지(최근 14일) · 쇼핑몰 원문 3건 · 원문 링크 없어 제외 5건",
+   "ms": 152804
   },
   {
    "key": "childcare",
@@ -61,15 +61,15 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2279
+   "ms": 2535
   },
   {
    "key": "childcare_news",
    "label": "아이사랑 정책뉴스",
    "ok": true,
-   "items": 14,
+   "items": 12,
    "note": "정책뉴스",
-   "ms": 2608
+   "ms": 2846
   },
   {
    "key": "childcare_event",
@@ -77,7 +77,7 @@
    "ok": true,
    "items": 8,
    "note": "이벤트 게시판",
-   "ms": 36173
+   "ms": 71596
   },
   {
    "key": "childcare_edu",
@@ -85,7 +85,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 7882
+   "ms": 21776
   },
   {
    "key": "ddalkak",
@@ -93,7 +93,7 @@
    "ok": true,
    "items": 2,
    "note": "agent.md",
-   "ms": 258
+   "ms": 530
   },
   {
    "key": "goldbox",
@@ -115,16 +115,16 @@
    "key": "coupang_api",
    "label": "쿠팡 파트너스 Open API 자동 변환",
    "ok": true,
-   "items": 1,
-   "note": "새 링크 1건 · 최근 거부로 건너뀸 8건",
+   "items": 0,
+   "note": "새로 변환할 쿠팡 상품 없음",
    "ms": 0
   },
   {
    "key": "hotdeal_guard",
    "label": "핫딜 보존 안전장치",
    "ok": true,
-   "items": 32,
-   "note": "새 핫딜 25건 < 기준(27건) → 직전 55건 중 32건 보존",
+   "items": 40,
+   "note": "새 핫딜 17건 < 기준(28건) → 직전 57건 중 40건 보존",
    "ms": 0
   }
  ],
@@ -185,14 +185,14 @@
   ],
   "linked_items": 10,
   "dropped_links": 0,
-  "note": "43건",
+  "note": "44건",
   "auto": {
    "enabled": true,
-   "requested": 1,
-   "converted": 1,
+   "requested": 0,
+   "converted": 0,
    "rejected": 0,
    "error": "",
-   "note": "새 링크 1건 · 최근 거부로 건너뀸 8건"
+   "note": "새로 변환할 쿠팡 상품 없음"
   },
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
@@ -200,8 +200,8 @@
   "hotdeals_total": 57,
   "hotdeals": 57,
   "with_image": 49,
-  "new": 2,
-  "reused": 47,
+  "new": 0,
+  "reused": 49,
   "removed": 0,
   "files": 50,
   "place_files": 11,
@@ -210,10 +210,10 @@
  },
  "hotdeal_guard": {
   "triggered": true,
-  "reason": "새 핫딜 25건 < 기준(27건)",
-  "prev_hotdeal": 55,
-  "new_hotdeal": 25,
-  "preserved": 32,
+  "reason": "새 핫딜 17건 < 기준(28건)",
+  "prev_hotdeal": 57,
+  "new_hotdeal": 17,
+  "preserved": 40,
   "dropped_old": 0
  },
  "items": [
@@ -239,7 +239,8 @@
     "계절가전"
    ],
    "image": "img/hot-feed-573508.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573449",
@@ -757,30 +758,6 @@
    "image_url": ""
   },
   {
-   "id": "hot-feed-573507",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[G마켓] 피부장벽+영양+수분 너리싱크림 50ml 2개 (8,820원/무배)",
-   "summary": "",
-   "price": "8,820원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4617490726",
-   "board": "화장품",
-   "posted": "2026-12-22",
-   "comments": 0,
-   "matched": [
-    "크림"
-   ],
-   "tags": [
-    "보습"
-   ],
-   "image": "img/hot-feed-573507.jpg",
-   "image_url": ""
-  },
-  {
    "id": "hot-feed-573503",
    "category": "hotdeal_living",
    "tier": "living",
@@ -804,6 +781,31 @@
    "image_url": ""
   },
   {
+   "id": "hot-feed-573507",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[G마켓] 피부장벽+영양+수분 너리싱크림 50ml 2개 (8,820원/무배)",
+   "summary": "",
+   "price": "8,820원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4617490726",
+   "board": "화장품",
+   "posted": "2026-12-22",
+   "comments": 0,
+   "matched": [
+    "크림"
+   ],
+   "tags": [
+    "보습"
+   ],
+   "image": "img/hot-feed-573507.jpg",
+   "image_url": "",
+   "preserved": true
+  },
+  {
    "id": "hot-feed-573493",
    "category": "hotdeal_living",
    "tier": "living",
@@ -825,7 +827,8 @@
     "놀이"
    ],
    "image": "img/hot-feed-573493.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573490",
@@ -849,7 +852,8 @@
     "영양제"
    ],
    "image": "img/hot-feed-573490.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573482",
@@ -873,7 +877,8 @@
     "영양제"
    ],
    "image": "img/hot-feed-573482.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573479",
@@ -899,7 +904,8 @@
     "생활"
    ],
    "image": "img/hot-feed-573479.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573467",
@@ -924,7 +930,8 @@
     "목욕"
    ],
    "image": "img/hot-feed-573467.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573456",
@@ -948,7 +955,8 @@
     "구강"
    ],
    "image": "img/hot-feed-573456.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573453",
@@ -1815,7 +1823,7 @@
    "category": "event",
    "title": "아빠들의 육아모임, 100인의 아빠단 같이 알려요! 이벤트(~9.20.)",
    "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "메가커피 상품권 1만원 모바일 쿠폰 (100명)",
+   "prize": "상세 페이지 확인",
    "host": "인구보건복지협회",
    "source": "아이사랑 이벤트",
    "source_key": "childcare_event",
@@ -1838,7 +1846,7 @@
    "host": "인구보건복지협회",
    "source": "아이사랑 이벤트",
    "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%95%84%EC%9D%B4%EC%82%AC%EB%9E%91%EC%97%90",
+   "url": "https://www.childcare.go.kr/?menuno=299",
    "deadline": "",
    "posted": "2026-09-17",
    "tags": [
@@ -1872,7 +1880,7 @@
    "category": "event",
    "title": "임신·출산 모바일 앱 '아이마중' 기능 소문내기 이벤트",
    "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "네이버페이 포인트 쿠폰 5,000원권 (50명)",
+   "prize": "상세 페이지 확인",
    "host": "인구보건복지협회",
    "source": "아이사랑 이벤트",
    "source_key": "childcare_event",
@@ -2161,46 +2169,6 @@
    "url": "https://www.childcare.go.kr/?menuno=327",
    "apply_url": "",
    "posted": "2026-12-07",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261207151028303",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "수원시, 내년 1월부터 임신부 가사지원금 최대 20만원 지원",
-   "summary": "경기 수원시는 시민들이 체감하는 생활비 절감을 위해 임신부 가사지원금 지급과 인터넷 강의 수강권 제공, 무상..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-07",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261204180004721",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "오산시, 출산장려금 첫째 5배, 둘째 4배 확대",
-   "summary": "경기 오산시가 출산장려금을 대폭 인상하고 맞춤형 보육과 가족복지 서비스를 확대하는 등 출산·양육..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-04",
    "tags": [
     "정책",
     "소식"
