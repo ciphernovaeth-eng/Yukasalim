@@ -1,7 +1,7 @@
 {
  "updated_at": "2026-12-23",
- "source": "쿠팡 골드박스 2026-12-23 09:30 · outputs/2026-12-23-hotdeal-notice/notice-0930.md",
- "note": "쿠팡 골드박스는 봇 차단·자바스크립트 렌더링이라 collect.py(표준 라이브러리)가 읽지 못합니다. 사람이 골드박스 카드에서 확인한 값만 여기 수기 등록하고, collect.py 가 핫딜 목록에 병합합니다. 가격은 골드박스 카드의 와우회원가 기준이며, posted 는 확인일·deadline 은 특가 마감일입니다. expires_at(ISO 8601 KST)을 넣으면 그 시각이 지난 항목은 collect.py 가 자동으로 목록에서 제외합니다. image_url 은 쿠팡 상품 썸네일 주소로, 로컬 img/{id}.jpg 가 없으면 collect.py 가 이 주소에서 내려받아 저장합니다. 구매 링크는 data/coupang_links.json 의 같은 id 항목에서 붙습니다(타인 제휴 링크 금지).",
+ "source": "쿠팡 골드박스 2026-12-23 09:30 · 토스쇼핑 2026-12-23 16:30 · outputs/2026-12-23-hotdeal-notice/notice-0930.md · notice-1630.md",
+ "note": "쿠팡 골드박스는 봇 차단·자바스크립트 렌더링이라 collect.py(표준 라이브러리)가 읽지 못합니다. 사람이 골드박스 카드에서 확인한 값만 여기 수기 등록하고, collect.py 가 핫딜 목록에 병합합니다. 가격은 골드박스 카드의 와우회원가 기준이며, posted 는 확인일·deadline 은 특가 마감일입니다. expires_at(ISO 8601 KST)을 넣으면 그 시각이 지난 항목은 collect.py 가 자동으로 목록에서 제외합니다. image_url 은 쿠팡 상품 썸네일 주소로, 로컬 img/{id}.jpg 가 없으면 collect.py 가 이 주소에서 내려받아 저장합니다. 구매 링크는 data/coupang_links.json 의 같은 id 항목에서 붙습니다(타인 제휴 링크 금지). 토스쇼핑 수기 등록 항목(source_key toss)은 구매 링크를 url 에 적습니다(사용자 토스 쉐어링크로 교체 가능).",
  "deals": [
   {
    "id": "goldbox-20261223-1",
@@ -112,6 +112,28 @@
    "tags": ["유아도서", "사운드북", "장난감"],
    "image": "img/goldbox-20261223-5.jpg",
    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2142832977419295-fce8fd0c-9788-483e-8325-d1482d27ffc4.jpg"
+  },
+  {
+   "id": "toss-20261223-1",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "생활용품",
+   "title": "에너자이저 에버레디 골드 알카라인 건전지 AA, 20개입, 1팩",
+   "price": "6,500원",
+   "original_price": "16,000원",
+   "discount": "59%",
+   "price_note": "토스 선착할인가(기본 7,180원)",
+   "summary": "정가 16,000원 → 6,500원(59% 할인) · 기본가 7,180원(55%) · 평점 4.7(리뷰 606) · AA건전지 9위 · 선착·타겟 할인으로 계정마다 금액이 다를 수 있음",
+   "reviews": "606",
+   "source": "토스쇼핑",
+   "source_key": "toss",
+   "url": "https://toss.shopping/i/150058721",
+   "posted": "2026-12-23",
+   "deadline": "2026-12-24",
+   "expires_at": "2026-12-24T16:45:00+09:00",
+   "tags": ["생활", "건전지", "생활용품"],
+   "image_url": "https://shopping.toss.im/live/temp/2026-12-08/f7fd11f0-40ce-4b6a-b603-0664bb45d03e.jpeg"
   }
  ]
 }

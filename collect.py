@@ -2296,7 +2296,9 @@ def load_goldbox_manual() -> tuple[list[dict], str]:
             "checked_at": deal.get("posted", ""),
             "source": deal.get("source", "쿠팡 골드박스"),
             "source_key": deal.get("source_key", "goldbox"),
-            "url": "",  # 구매 동선은 쿠팡 파트너스 링크(coupang_partner_url) 하나로 보냅니다
+            # 골드박스(쿠팡)는 구매 동선을 쿠팡 파트너스 링크(coupang_partner_url) 하나로 보내므로 url 이 비어 있고,
+            # 토스쇼핑 등 다른 몰 항목은 수기 등록 시 적어 둔 원문·쉐어링크(url)를 그대로 씁니다.
+            "url": str(deal.get("url") or "").strip(),
             "posted": deal.get("posted", ""),
             "deadline": deal.get("deadline", ""),
             "expires_at": expires_at,
