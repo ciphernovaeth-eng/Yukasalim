@@ -21,7 +21,7 @@
   10. 쿠팡 파트너스: 등록된 우리 발급 링크만 통과 · 타인 제휴/추천인 링크 차단 · 대가성 고지 표시
   11. 탭 구성 검사: '전체' 탭 없음 · 정해진 탭 순서 · 지원금 탭이 맨 마지막 · 기본 선택 탭
   12. 지원금 하위 분류(benefit_group) 검사: 5개 분류가 빈 틈 없이 나뉨 + 화면에 분류 칩이 있음
-  13. 무료 체험·이벤트 수집 검사(육아·가족 이벤트 소스 살아 있음)
+  13. 무료 체험·이벤트 수집 검사(육아·가족 이벤트 소스 살아 있음) + 마감 지난 이벤트·events_manual.json 검사
 """
 import json
 import re
@@ -50,7 +50,9 @@ MIN_PLACE_FESTIVAL = 2 # 지역축제·행사 최소 수
 # 공식·공공 대표 이미지가 없어 유형 아이콘으로 두는 예외.
 # 2026-12-15 3차에서 뽀로로파크 금천점을 네이버 플레이스 업체 등록 대표 이미지로 채워 예외 목록을 비웠습니다.
 PLACE_IMAGE_EXCEPTIONS = ()
-MIN_EVENTS = 3         # 무료 체험·이벤트 최소 수집 건수
+# 2026-12-23: 아이사랑 이벤트 게시판은 참여기간이 지난 글을 본문 마감일로 거르면 0건이 되는 날이 있어,
+# events_manual.json이 빈 배열이어도 오류가 나지 않도록 자동 수집 최소치를 2건으로 낮춤(2건 미만은 경고).
+MIN_EVENTS = 2         # 무료 체험·이벤트 최소 수집 건수
 PLACE_KINDS = ("테마파크", "아쿠아리움", "체험관", "실내놀이", "박물관", "과학관",
                "식물원", "동물원", "공원", "숲", "축제", "유적", "기타")
 PLACE_TYPES = ("festival", "paid", "free", "indoor", "outdoor")
@@ -591,20 +593,93 @@ def main() -> int:
     events = [i for i in items if i.get("category") == "event"]
     if len(events) < MIN_EVENTS:
         errors.append(f"무료 체험·이벤트가 기준({MIN_EVENTS}건) 미만: {len(events)}건")
+    elif len(events) < 3:
+        warnings.append(f"무료 체험·이벤트가 적음({len(events)}건) — 비수기에는 자동 이벤트가 적을 수 있음")
     if counts.get("event") != len(events):
         errors.append(f"counts.event({counts.get('event')}) 와 실제 이벤트 수({len(events)}) 불일치")
-    event_sources = [s for s in (payload.get("sources") or []) if s.get("key") in ("childcare_event", "childcare_edu", "ddalkak")]
+    event_sources = [s for s in (payload.get("sources") or []) if s.get("key") in ("childcare_event", "childcare_edu", "ddalkak", "events_manual")]
     live_sources = [s for s in event_sources if s.get("ok") and s.get("items", 0) > 0]
     if not live_sources:
         warnings.append("이벤트 소스에서 수집된 항목이 없음(사이트 구조 변경 의심)")
+    now_kst = datetime.now(KST)
     for it in events:
+        iid = it.get("id")
         u = it.get("url") or ""
         if not u.startswith(("http://", "https://")):
-            errors.append(f"이벤트 링크 오류: {it.get('id')} -> {u[:60]}")
+            errors.append(f"이벤트 링크 오류: {iid} -> {u[:60]}")
+        low_u = u.lower()
+        for host in COMMUNITY_DOMAINS:
+            if host in low_u:
+                errors.append(f"이벤트 링크가 커뮤니티 주소임: {iid} -> {u[:70]}")
+                break
         if it.get("deadline"):
             dl = it.get("days_left")
             if isinstance(dl, int) and dl < 0:
-                errors.append(f"마감 지난 이벤트가 남아 있음: {it.get('id')} ({it.get('deadline')})")
+                errors.append(f"마감 지난 이벤트가 남아 있음: {iid} ({it.get('deadline')})")
+        # 만료 시각(expires_at) — 형식과 잔여 검사 (지난 이벤트가 목록에 남아 있으면 오류)
+        exp = str(it.get("expires_at") or "").strip()
+        if exp:
+            if not EXPIRES_AT_RE.match(exp):
+                errors.append(f"이벤트 만료 시각(expires_at) 형식 오류: {iid} -> {exp}")
+            else:
+                try:
+                    dt = datetime.fromisoformat(exp.replace("Z", "+00:00"))
+                    if dt.tzinfo is None:
+                        dt = dt.replace(tzinfo=KST)
+                    if dt.astimezone(KST) <= now_kst:
+                        errors.append(f"만료 시각이 지난 이벤트가 남아 있음: {iid} ({exp})")
+                except ValueError:
+                    errors.append(f"이벤트 만료 시각(expires_at) 형식 오류: {iid} -> {exp}")
+
+    # 13-1) data/events_manual.json — 수기·외부 연동 이벤트 목록 (빈 배열 []도 정상)
+    manual_path = BASE / "data" / "events_manual.json"
+    manual_rows = []
+    if manual_path.exists():
+        try:
+            manual_raw = json.loads(manual_path.read_text(encoding="utf-8"))
+            if isinstance(manual_raw, list):
+                manual_rows = manual_raw
+            elif isinstance(manual_raw, dict):
+                manual_rows = manual_raw.get("events") if isinstance(manual_raw.get("events"), list) else manual_raw.get("items") or []
+            else:
+                errors.append("data/events_manual.json 형식 오류: 배열 또는 {\"events\": [...]} 여야 함")
+        except json.JSONDecodeError as e:
+            errors.append(f"data/events_manual.json 파싱 실패: {e}")
+    seen_manual = set()
+    for row in manual_rows:
+        if not isinstance(row, dict):
+            errors.append("data/events_manual.json 항목이 객체가 아님")
+            continue
+        rid = str(row.get("id") or "")
+        if not rid:
+            errors.append("data/events_manual.json 항목에 id 누락")
+        elif rid in seen_manual:
+            errors.append(f"data/events_manual.json 중복 id: {rid}")
+        seen_manual.add(rid)
+        if not str(row.get("title") or "").strip():
+            errors.append(f"data/events_manual.json 제목 누락: {rid}")
+        muri = str(row.get("url") or "").strip()
+        if not muri.startswith(("http://", "https://")):
+            errors.append(f"data/events_manual.json 원문 URL 누락/오류: {rid} -> {muri[:60]}")
+        elif any(h in muri.lower() for h in COMMUNITY_DOMAINS):
+            errors.append(f"data/events_manual.json 에 커뮤니티 주소: {rid} -> {muri[:70]}")
+        if not str(row.get("deadline") or "").strip() and not str(row.get("expires_at") or "").strip():
+            errors.append(f"data/events_manual.json 마감일(deadline/expires_at) 누락: {rid}")
+        mexp = str(row.get("expires_at") or "").strip()
+        if mexp:
+            if not EXPIRES_AT_RE.match(mexp):
+                errors.append(f"data/events_manual.json expires_at 형식 오류: {rid} -> {mexp}")
+            else:
+                try:
+                    dt = datetime.fromisoformat(mexp.replace("Z", "+00:00"))
+                    if dt.tzinfo is None:
+                        dt = dt.replace(tzinfo=KST)
+                    if dt.astimezone(KST) > now_kst:
+                        # 파일에 미래 마감 이벤트가 있으면 실제로 이벤트 목록에 반영됐는지도 확인
+                        if not any(str(i.get("title") or "") == str(row.get("title") or "") for i in events):
+                            warnings.append(f"events_manual.json 항목이 이벤트 목록에 반영되지 않음: {rid}")
+                except ValueError:
+                    errors.append(f"data/events_manual.json expires_at 형식 오류: {rid} -> {mexp}")
 
     # 9-1) 핫딜 썸네일: 경로·확장자·실제 형식·용량·파일 수
     with_image = [it for it in items if it.get("image")]

@@ -63,6 +63,7 @@ PLACES_SEED = BASE_DIR / "data" / "places_seed.json"
 COUPANG_LINKS = BASE_DIR / "data" / "coupang_links.json"    # 지훈님 쿠팡 파트너스 발급 링크 (딜 id 매칭)
 GOLDBOX_MANUAL = BASE_DIR / "data" / "goldbox_manual.json"  # 골드박스 수기 등록 딜 (자동 수집 불가)
 BABY_PICKS = BASE_DIR / "data" / "baby_picks.json"          # 육아 꿀템·할인 큐레이션 (쿠팡 화면에서 확인한 값만)
+EVENTS_MANUAL = BASE_DIR / "data" / "events_manual.json"    # 무료 체험·이벤트 수기·외부 연동 (경품 루틴에서 찾은 공개 이벤트)
 
 # ---- 쿠팡 파트너스 링크 규칙 ----
 #   우리 계정(lptag=AF6033415)으로 발급한 주소만 게시합니다. 간편 링크(link.coupang.com/a/xxx)는
@@ -406,6 +407,89 @@ def is_expired(value: str, now: datetime | None = None) -> bool:
     if dt is None:
         return False
     return dt <= (now or now_kst())
+
+
+# ------------------------------------------------------------------ 이벤트 마감일 추출
+#   아이사랑 이벤트 게시판은 참여기간 열이 없어 제목·본문에 적힌 마감일을 읽어야 합니다.
+#   '2026.12.31'·'2026-12-31'·'~ 12/31'·'~9.20.'·'12월 31일까지' 같은 표기만 마감일로 보고,
+#   날짜가 없거나 알아보기 어려우면 지어내지 않고 빈 값을 돌려줍니다.
+EVENT_DATE_FULL_RE = re.compile(
+    r"(\d{4})\s*[.\-/]\s*(\d{1,2})\s*[.\-/]\s*(\d{1,2})\s*\.?|(\d{4})\s*년\s*(\d{1,2})\s*월\s*(\d{1,2})\s*일"
+)
+EVENT_DATE_SHORT_RE = re.compile(
+    r"(?:~|∼|〜|부터)\s*(\d{1,2})\s*(?:[.\-/]\s*(\d{1,2})\s*\.?|월\s*(\d{1,2})일)"
+    r"|(\d{1,2})\s*(?:[.\-/]\s*(\d{1,2})\s*\.?|월\s*(\d{1,2})일)\s*(?:까지|마감)"
+    r"|(?:까지|마감)\s*[:：]?\s*(\d{1,2})\s*(?:[.\-/]\s*(\d{1,2})\s*\.?|월\s*(\d{1,2})일)"
+)
+EVENT_DEADLINE_CUES = ("까지", "마감", "~", "∼", "〜", "접수", "응모", "신청", "참여", "기간", "종료")
+
+
+def _event_date(year: int, month: int, day: int) -> str:
+    try:
+        return datetime(year, month, day).strftime("%Y-%m-%d")
+    except ValueError:
+        return ""
+
+
+def _pick_year(month: int, day: int, ref: datetime) -> str:
+    """연도 없는 월·일을 기준일(ref)에 가장 가까운 해로 정합니다(연말~연초 표기 대응)."""
+    candidates: list[datetime] = []
+    for y in (ref.year - 1, ref.year, ref.year + 1):
+        try:
+            candidates.append(datetime(y, month, day, tzinfo=KST))
+        except ValueError:
+            continue
+    if not candidates:
+        return ""
+    near = [d for d in candidates if (d - ref).days >= -30]
+    pool = near or candidates
+    return min(pool, key=lambda d: abs((d - ref).days)).strftime("%Y-%m-%d")
+
+
+def extract_event_deadline(*texts: str, posted: str = "", today: datetime | None = None) -> str:
+    """제목·본문 텍스트에서 이벤트 마감일(YYYY-MM-DD)을 뽑습니다. 못 찾으면 ''."""
+    today = today or now_kst()
+    ref = today
+    posted_day = parse_day(posted, today) if posted else ""
+    if posted_day:
+        try:
+            ref = datetime.strptime(posted_day, "%Y-%m-%d").replace(tzinfo=KST)
+        except ValueError:
+            ref = today
+    found: list[str] = []
+    for raw in texts:
+        text = norm(str(raw or ""))
+        if not text:
+            continue
+        for m in EVENT_DATE_FULL_RE.finditer(text):
+            g = m.groups()
+            year, month, day = (int(g[0]), int(g[1]), int(g[2])) if g[0] else (int(g[3]), int(g[4]), int(g[5]))
+            window = text[max(0, m.start() - 15):m.end() + 15]
+            if not any(cue in window for cue in EVENT_DEADLINE_CUES):
+                continue  # 기간·마감과 무관한 날짜(발표일·등록일 등)는 건너뜀
+            day_s = _event_date(year, month, day)
+            if day_s:
+                found.append(day_s)
+        for m in EVENT_DATE_SHORT_RE.finditer(text):
+            g = m.groups()
+            nums = [int(x) for x in g if x]
+            if len(nums) < 2:
+                continue
+            month, day = nums[0], nums[1]
+            day_s = _pick_year(month, day, ref)
+            if day_s:
+                found.append(day_s)
+    if not found:
+        return ""
+    # 기간(시작~종료)이 여러 개면 가장 늦은 날짜를 마감일로 봅니다.
+    return max(found)
+
+
+def event_expires_at(deadline: str) -> str:
+    """마감일 → 그날 23:59:59 KST 만료 시각(ISO 8601)."""
+    if not deadline:
+        return ""
+    return f"{deadline[:10]}T23:59:59+09:00"
 
 
 def extract_price(title: str) -> str:
@@ -1281,18 +1365,25 @@ def prize_with_count(prize: str, text: str) -> str:
     return prize
 
 
-def childcare_event_prize(bbs: str, seq: str) -> str:
-    """아이사랑 이벤트 상세에서 경품 문구를 가져옵니다(실패하면 빈 값)."""
+def childcare_event_body(bbs: str, seq: str) -> str:
+    """아이사랑 이벤트 상세 본문을 텍스트로 가져옵니다(실패하면 빈 값)."""
     try:
         fields = dict(CHILDCARE_DETAIL_FIELDS, bbsCd=bbs, seq=seq, refSeq=seq)
         body = http_post_form(CHILDCARE_DETAIL_URL, fields)
         m = re.search(r'<div class="content">(.*?)</div>', body, re.S)
         if not m:
             return ""
-        text = html_to_text(m.group(1))
-        return prize_with_count(extract_prize(text), text)
+        return html_to_text(m.group(1))
     except Exception:
         return ""
+
+
+def childcare_event_prize(bbs: str, seq: str) -> str:
+    """아이사랑 이벤트 상세에서 경품 문구를 가져옵니다(실패하면 빈 값)."""
+    text = childcare_event_body(bbs, seq)
+    if not text:
+        return ""
+    return prize_with_count(extract_prize(text), text)
 
 
 def childcare_program_benefit(seq: str) -> str:
@@ -1344,18 +1435,27 @@ def collect_childcare_events() -> tuple[list[dict], str]:
             continue  # 오래된 글은 내림 (보드가 참여기간을 주지 않아 등록일로 판단)
         by_m = re.search(r"<li>\s*by\s*([^<]+)</li>", e)
         seq = seq_m.group(2)
+        body_text = childcare_event_body(seq_m.group(1), seq)
+        prize = prize_with_count(extract_prize(body_text), body_text) if body_text else ""
+        # 제목·본문에 적힌 참여기간 마감일을 읽어 지난 이벤트는 내립니다(없으면 빈 값).
+        deadline = extract_event_deadline(title, body_text, posted=posted, today=today)
+        if deadline:
+            left = days_left(deadline, today)
+            if left is not None and left < 0:
+                continue
         items.append(
             {
                 "id": f"event-childcare-{seq}",
                 "category": "event",
                 "title": title,
                 "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-                "prize": childcare_event_prize(seq_m.group(1), seq) or "상세 페이지 확인",
+                "prize": prize or "상세 페이지 확인",
                 "host": norm(by_m.group(1)) if by_m else "아이사랑",
                 "source": "아이사랑 이벤트",
                 "source_key": "childcare_event",
                 "url": childcare_event_url(title),
-                "deadline": "",
+                "deadline": deadline,
+                "expires_at": event_expires_at(deadline),
                 "posted": posted,
                 "tags": ["이벤트", "아이사랑"],
             }
@@ -1405,6 +1505,7 @@ def collect_childcare_programs() -> tuple[list[dict], str]:
                 "source_key": "childcare_edu",
                 "url": f"https://www.childcare.go.kr/?menuno=328&flag=Sl&EDCEVENTSEQ={seq}",
                 "deadline": end,
+                "expires_at": event_expires_at(end),
                 "posted": start,
                 "tags": ["행사", "부모·가족"],
             }
@@ -1457,6 +1558,7 @@ def collect_ddalkak() -> tuple[list[dict], str]:
                     "source_key": "ddalkak",
                     "url": url,
                     "deadline": deadline,
+                    "expires_at": event_expires_at(deadline),
                     "posted": "",
                     "tags": ["딸깍"],
                     "needs_login": "로그인 불필요" not in fields.get("조건", ""),
@@ -2270,6 +2372,78 @@ def load_baby_picks() -> tuple[list[dict], str]:
     return items, note
 
 
+def load_events_manual() -> tuple[list[dict], str]:
+    """data/events_manual.json → 무료 체험·이벤트 카드.
+
+    매일 11:00 경품·이벤트 루틴에서 찾은 ‘누구나 참여 가능한 공개 이벤트·체험·공모전’을
+    여기에 적으면 자동 수집(childcare_event·childcare_edu·ddalkak)과 합쳐집니다.
+    · 파일이 없거나 빈 배열([])·{"events": []}이어도 오류 없이 0건으로 넘어갑니다.
+    · expires_at(ISO 8601 KST) 또는 deadline(YYYY-MM-DD)이 지난 항목은 자동 제외합니다.
+    · 커뮤니티 게시판 주소·제휴 링크·로그인 필수·개인정보 항목은 버립니다.
+    """
+    try:
+        raw = json.loads(EVENTS_MANUAL.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return [], "data/events_manual.json 없음"
+    except (json.JSONDecodeError, OSError) as err:
+        return [], f"data/events_manual.json 읽기 실패: {err}"
+    if isinstance(raw, list):
+        rows = raw
+    elif isinstance(raw, dict):
+        rows = raw.get("events") if isinstance(raw.get("events"), list) else raw.get("items") or []
+    else:
+        rows = []
+    items: list[dict] = []
+    expired = skipped = 0
+    now = now_kst()
+    for row in rows:
+        if not isinstance(row, dict):
+            skipped += 1
+            continue
+        iid = str(row.get("id") or "").strip()
+        title = norm(str(row.get("title") or ""))
+        url = sanitize_url(str(row.get("url") or "").strip())
+        if not iid or not title or not url:
+            skipped += 1  # id·제목·공식 원문 링크가 없는 행은 게시하지 않음
+            continue
+        if not iid.startswith("event-"):
+            iid = f"event-manual-{iid}"
+        deadline = parse_day(str(row.get("deadline") or ""), now)
+        expires_at = str(row.get("expires_at") or "").strip()
+        if not deadline and expires_at:
+            deadline = expires_at[:10] if parse_expires_at(expires_at) else ""
+        if not expires_at and deadline:
+            expires_at = event_expires_at(deadline)
+        if (expires_at and is_expired(expires_at, now)) or (
+            deadline and (days_left(deadline, now) or 0) < 0
+        ):
+            expired += 1  # 마감 지난 이벤트는 자동 제외
+            continue
+        items.append(
+            {
+                "id": iid,
+                "category": "event",
+                "title": title,
+                "summary": norm(str(row.get("summary") or "")),
+                "prize": norm(str(row.get("prize") or "")) or "상세 페이지 확인",
+                "host": norm(str(row.get("organizer") or row.get("host") or "")),
+                "source": norm(str(row.get("source") or "이벤트 안내")),
+                "source_key": "events_manual",
+                "url": url,
+                "deadline": deadline,
+                "expires_at": expires_at,
+                "posted": parse_day(str(row.get("posted") or ""), now),
+                "tags": [str(t) for t in (row.get("tags") or []) if str(t).strip()][:5],
+            }
+        )
+    note = f"{len(items)}건"
+    if expired:
+        note += f" · 만료 {expired}건 제외"
+    if skipped:
+        note += f" · 부적합 {skipped}건 제외"
+    return items, note
+
+
 def attach_coupang_links(items: list[dict], registry: dict[str, dict]) -> tuple[int, int]:
     """딜 id 가 맞는 항목에 쿠팡 파트너스 링크를 붙입니다. (붙인 수, 버린 수)"""
     attached = dropped = 0
@@ -2362,6 +2536,31 @@ def run(args) -> int:
         "ms": 0,
     })
 
+    # 무료 체험·이벤트 수기·외부 연동 (경품 루틴에서 찾은 공개 이벤트·공모전) — data/events_manual.json
+    manual_events, manual_note = load_events_manual()
+    if manual_events:
+        all_items.extend(manual_events)
+    sources.append({
+        "key": "events_manual",
+        "label": "무료 체험·이벤트 등록(공개 이벤트·공모전)",
+        "ok": True,
+        "items": len(manual_events),
+        "note": manual_note,
+        "ms": 0,
+    })
+
+    # 이벤트 마감일·만료 시각 보강: 마감일이 비어 있으면 제목에서 읽어 보고(YYYY.MM.DD·~ MM/DD),
+    # 마감일만 있으면 그날 23:59:59 KST 만료 시각(expires_at)을 붙입니다.
+    for it in all_items:
+        if it.get("category") != "event":
+            continue
+        if not it.get("deadline"):
+            guessed = extract_event_deadline(str(it.get("title") or ""), posted=str(it.get("posted") or ""), today=now_kst())
+            if guessed:
+                it["deadline"] = guessed
+        if it.get("deadline") and not it.get("expires_at"):
+            it["expires_at"] = event_expires_at(it["deadline"])
+
     # 만료 시각(expires_at)이 지난 항목은 수집 결과에서 제외 — 수기 등록 골드박스·큐레이션 포함 자동 삭제
     now = now_kst()
     all_items = [it for it in all_items if not is_expired(it.get("expires_at"), now)]
@@ -2383,6 +2582,17 @@ def run(args) -> int:
         if not (is_hotdeal(it) and it.get("posted") and it["posted"] < cutoff)
     ]
     all_items = dedupe(all_items)
+    # 같은 이벤트를 두 번(자동 수집 + 수기 등록) 올린 경우 주소가 같은 것도 하나만 남깁니다 — 첫번째가 우선
+    seen_event_url: set[str] = set()
+    deduped_events: list[dict] = []
+    for it in all_items:
+        if it.get("category") == "event" and it.get("url"):
+            u = str(it.get("url"))
+            if u in seen_event_url:
+                continue
+            seen_event_url.add(u)
+        deduped_events.append(it)
+    all_items = deduped_events
     # 같은 상품을 두 번 올린 글은 첫번째(최신)만 남깁니다 — 쇼핑몰 원문 주소가 같은 딜
     seen_url: set[str] = set()
     deduped: list[dict] = []
