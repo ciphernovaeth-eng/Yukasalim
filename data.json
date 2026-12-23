@@ -5,8 +5,8 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-23T12:56:35+09:00",
- "generated_label": "2026-12-23 12:56",
+ "generated_at": "2026-12-23T13:58:19+09:00",
+ "generated_label": "2026-12-23 13:58",
  "counts": {
   "total": 77,
   "benefit": 13,
@@ -17,8 +17,8 @@
   "hotdeal_image": 52,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
-   "지마켓": 15,
-   "네이버 브랜드스토어": 8,
+   "지마켓": 14,
+   "네이버 브랜드스토어": 9,
    "공식몰": 7,
    "쿠팡 골드박스": 5,
    "네이버 스마트스토어": 4,
@@ -53,8 +53,8 @@
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
    "items": 48,
-   "note": "국내·이건어때·해외핫딜 31페이지(최근 14일) · 쇼핑몰 원문 48건 · 원문 링크 없어 제외 2건",
-   "ms": 192384
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 48건 · 원문 링크 없어 제외 2건",
+   "ms": 95287
   },
   {
    "key": "childcare",
@@ -62,7 +62,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error timed out>",
-   "ms": 12382
+   "ms": 12269
   },
   {
    "key": "childcare_news",
@@ -70,7 +70,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error timed out>",
-   "ms": 12005
+   "ms": 12016
   },
   {
    "key": "childcare_event",
@@ -86,7 +86,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error timed out>",
-   "ms": 12016
+   "ms": 12006
   },
   {
    "key": "ddalkak",
@@ -94,7 +94,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 216
+   "ms": 252
   },
   {
    "key": "goldbox",
@@ -201,9 +201,9 @@
   "hotdeals_total": 52,
   "hotdeals": 52,
   "with_image": 52,
-  "new": 4,
-  "reused": 48,
-  "removed": 0,
+  "new": 1,
+  "reused": 51,
+  "removed": 1,
   "files": 53,
   "place_files": 11,
   "thumb_limit": 60,
@@ -212,7 +212,7 @@
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 49,
+  "prev_hotdeal": 52,
   "new_hotdeal": 52,
   "preserved": 0,
   "dropped_old": 0,
@@ -335,6 +335,30 @@
     "물티슈"
    ],
    "image": "img/hot-feed-573449.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573542",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버]여행용 귀편한 촉촉 가습마스크 2매입 5팩 총10매(8,500원/무료)",
+   "summary": "",
+   "price": "8,500원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
+   "source_key": "deal_feed",
+   "url": "https://brand.naver.com/idocommerce/products/13886464776",
+   "board": "",
+   "posted": "2026-12-23",
+   "comments": 0,
+   "matched": [
+    "마스크"
+   ],
+   "tags": [
+    "위생"
+   ],
+   "image": "img/hot-feed-573542.jpg",
    "image_url": ""
   },
   {
@@ -1487,30 +1511,6 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573360.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573358",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 품질보장 정품 부사 사과 3kg 14과내 10710원/무배",
-   "summary": "",
-   "price": "10710원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=3301698712",
-   "board": "식품/건강",
-   "posted": "2026-12-15",
-   "comments": 0,
-   "matched": [
-    "사과"
-   ],
-   "tags": [
-    "과일"
-   ],
-   "image": "img/hot-feed-573358.jpg",
    "image_url": ""
   },
   {
