@@ -554,6 +554,17 @@
    "issued_via": "web",
    "product_id": "1449384786",
    "checked_at": "2026-12-23"
+  },
+  {
+   "deal_id": "hot-feed-573551",
+   "title": "[쿠팡] 포그온 일체형 귀마개 방한 마스크 2개 (6,900원/무료)",
+   "coupang_partner_url": "https://link.coupang.com/a/jIyEminPEa",
+   "coupang_url": "https://www.coupang.com/vp/products/9782016047?vendorItemId=96202038408",
+   "deal_price": "6,900원",
+   "source": "쿠팡",
+   "status": "issued",
+   "issued_via": "openapi",
+   "issued_at": "2026-12-23T22:05:12+09:00"
   }
  ],
  "excluded": [
@@ -647,9 +658,9 @@
   }
  ],
  "api": {
-  "last_run": "2026-12-23T14:56:21+09:00",
+  "last_run": "2026-12-23T22:05:12+09:00",
   "partner_id": "AF8716228",
-  "converted": 0,
+  "converted": 1,
   "rejected": 1,
   "error": ""
  },
