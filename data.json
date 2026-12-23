@@ -5,19 +5,19 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-24T03:57:28+09:00",
- "generated_label": "2026-12-24 03:57",
+ "generated_at": "2026-12-24T04:51:31+09:00",
+ "generated_label": "2026-12-24 04:51",
  "counts": {
-  "total": 86,
+  "total": 88,
   "benefit": 35,
   "hotdeal_baby": 4,
-  "hotdeal_living": 35,
-  "hotdeal": 39,
+  "hotdeal_living": 37,
+  "hotdeal": 41,
   "hotdeal_coupang": 8,
-  "hotdeal_image": 39,
+  "hotdeal_image": 41,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
-   "지마켓": 8,
+   "지마켓": 9,
    "네이버 브랜드스토어": 6,
    "쿠팡 골드박스": 5,
    "공식몰": 5,
@@ -25,10 +25,10 @@
    "네이버 스마트스토어": 3,
    "CJ온스타일": 2,
    "옥션": 2,
+   "카카오톡딜": 2,
    "네이버 쇼핑": 1,
    "토스쇼핑": 1,
-   "11번가": 1,
-   "카카오톡딜": 1
+   "11번가": 1
   },
   "event": 12,
   "benefit_groups": {
@@ -53,9 +53,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 34,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 34건 · 원문 링크 없어 제외 13건",
-   "ms": 43088
+   "items": 36,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 36건 · 원문 링크 없어 제외 11건",
+   "ms": 45718
   },
   {
    "key": "childcare",
@@ -63,7 +63,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2403
+   "ms": 2808
   },
   {
    "key": "childcare_news",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 2626
+   "ms": 3305
   },
   {
    "key": "childcare_event",
@@ -79,7 +79,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 22138
+   "ms": 25554
   },
   {
    "key": "childcare_edu",
@@ -87,7 +87,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 9869
+   "ms": 9846
   },
   {
    "key": "ddalkak",
@@ -95,7 +95,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 349
+   "ms": 305
   },
   {
    "key": "goldbox",
@@ -199,22 +199,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 39,
-  "hotdeals": 39,
-  "with_image": 39,
-  "new": 0,
+  "hotdeals_total": 41,
+  "hotdeals": 41,
+  "with_image": 41,
+  "new": 2,
   "reused": 39,
-  "removed": 2,
-  "files": 40,
+  "removed": 0,
+  "files": 42,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 50
+  "all_files": 52
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 41,
-  "new_hotdeal": 39,
+  "prev_hotdeal": 39,
+  "new_hotdeal": 41,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -1218,6 +1218,53 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573401.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573398",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[카카오] 간장게장 소 1.5kg (27,900원/무료)",
+   "summary": "",
+   "price": "27,900원",
+   "source": "카카오톡딜",
+   "mall": "카카오톡딜",
+   "source_key": "deal_feed",
+   "url": "https://store.kakao.com/leeyoofood/products/313430044",
+   "board": "식품/건강",
+   "posted": "2026-12-17",
+   "comments": 0,
+   "matched": [
+    "간장"
+   ],
+   "tags": [
+    "장류"
+   ],
+   "image": "img/hot-feed-573398.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573395",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 제주 노지감귤 대과 10kg (8,000원/무배)",
+   "summary": "",
+   "price": "8,000원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4566600754",
+   "board": "식품/건강",
+   "posted": "2026-12-17",
+   "comments": 0,
+   "matched": [
+    "귤",
+    "감귤"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573395.jpg",
    "image_url": ""
   },
   {
