@@ -5,21 +5,21 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-23T11:38:43+09:00",
- "generated_label": "2026-12-23 11:38",
+ "generated_at": "2026-12-23T12:56:35+09:00",
+ "generated_label": "2026-12-23 12:56",
  "counts": {
-  "total": 74,
+  "total": 77,
   "benefit": 13,
   "hotdeal_baby": 4,
-  "hotdeal_living": 45,
-  "hotdeal": 49,
+  "hotdeal_living": 48,
+  "hotdeal": 52,
   "hotdeal_coupang": 8,
-  "hotdeal_image": 48,
-  "hotdeal_preserved": 44,
+  "hotdeal_image": 52,
+  "hotdeal_preserved": 0,
   "hotdeal_malls": {
-   "지마켓": 13,
+   "지마켓": 15,
+   "네이버 브랜드스토어": 8,
    "공식몰": 7,
-   "네이버 브랜드스토어": 7,
    "쿠팡 골드박스": 5,
    "네이버 스마트스토어": 4,
    "쿠팡": 3,
@@ -51,10 +51,10 @@
   {
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
-   "ok": false,
-   "items": 0,
-   "note": "TimeoutError: The read operation timed out",
-   "ms": 158903
+   "ok": true,
+   "items": 48,
+   "note": "국내·이건어때·해외핫딜 31페이지(최근 14일) · 쇼핑몰 원문 48건 · 원문 링크 없어 제외 2건",
+   "ms": 192384
   },
   {
    "key": "childcare",
@@ -62,7 +62,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error timed out>",
-   "ms": 12427
+   "ms": 12382
   },
   {
    "key": "childcare_news",
@@ -70,7 +70,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error timed out>",
-   "ms": 12016
+   "ms": 12005
   },
   {
    "key": "childcare_event",
@@ -94,7 +94,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 229
+   "ms": 216
   },
   {
    "key": "goldbox",
@@ -127,18 +127,10 @@
    "items": 0,
    "note": "새로 변환할 쿠팡 상품 없음",
    "ms": 0
-  },
-  {
-   "key": "hotdeal_guard",
-   "label": "핫딜 보존 안전장치",
-   "ok": true,
-   "items": 44,
-   "note": "핫딜 게시판 수집 실패 · 새 핫딜 5건 < 기준(24건) → 직전 49건 중 44건 보존",
-   "ms": 0
   }
  ],
  "sources_ok": 6,
- "sources_total": 11,
+ "sources_total": 10,
  "places_updated": "2026-12-23",
  "place_regions": [
   {
@@ -206,23 +198,23 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 49,
-  "hotdeals": 49,
-  "with_image": 48,
-  "new": 0,
+  "hotdeals_total": 52,
+  "hotdeals": 52,
+  "with_image": 52,
+  "new": 4,
   "reused": 48,
   "removed": 0,
-  "files": 49,
+  "files": 53,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 59
+  "all_files": 63
  },
  "hotdeal_guard": {
-  "triggered": true,
-  "reason": "핫딜 게시판 수집 실패 · 새 핫딜 5건 < 기준(24건)",
+  "triggered": false,
+  "reason": "",
   "prev_hotdeal": 49,
-  "new_hotdeal": 5,
-  "preserved": 44,
+  "new_hotdeal": 52,
+  "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
  },
@@ -319,8 +311,7 @@
     "계절가전"
    ],
    "image": "img/hot-feed-573508.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573449",
@@ -344,8 +335,56 @@
     "물티슈"
    ],
    "image": "img/hot-feed-573449.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573536",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[CJ온스타일] 오브룸 탑미스트 10L 대용량 복합식 가습기 (122,550원/무료)",
+   "summary": "",
+   "price": "122,550원",
+   "source": "CJ온스타일",
+   "mall": "CJ온스타일",
+   "source_key": "deal_feed",
+   "url": "https://item.cjonstyle.com/nfront/mocode/M1244286",
+   "board": "가전",
+   "posted": "2026-12-23",
+   "comments": 0,
+   "matched": [
+    "가습기"
+   ],
+   "tags": [
+    "계절가전"
+   ],
+   "image": "img/hot-feed-573536.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573533",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 맛있는 크라운 크리스마스 간식 과자 선물세트 11230원/무료",
+   "summary": "",
+   "price": "11230원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4600470704",
+   "board": "식품/건강",
+   "posted": "2026-12-23",
+   "comments": 0,
+   "matched": [
+    "과자",
+    "간식"
+   ],
+   "tags": [
+    "간식"
+   ],
+   "image": "img/hot-feed-573533.jpg",
+   "image_url": ""
   },
   {
    "id": "goldbox-20261223-1",
@@ -453,57 +492,6 @@
    "coupang_partner_url": "https://link.coupang.com/a/jHHxFRuhsy"
   },
   {
-   "id": "hot-feed-573536",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[CJ온스타일] 오브룸 탑미스트 10L 대용량 복합식 가습기 (122,550원/무료)",
-   "summary": "",
-   "price": "122,550원",
-   "source": "CJ온스타일",
-   "mall": "CJ온스타일",
-   "source_key": "deal_feed",
-   "url": "https://item.cjonstyle.com/nfront/mocode/M1244286",
-   "board": "가전",
-   "posted": "2026-12-23",
-   "comments": 0,
-   "matched": [
-    "가습기"
-   ],
-   "tags": [
-    "계절가전"
-   ],
-   "image": "img/hot-feed-573536.jpg",
-   "image_url": "",
-   "preserved": true
-  },
-  {
-   "id": "hot-feed-573533",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 맛있는 크라운 크리스마스 간식 과자 선물세트 11230원/무료",
-   "summary": "",
-   "price": "11230원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4600470704",
-   "board": "식품/건강",
-   "posted": "2026-12-23",
-   "comments": 0,
-   "matched": [
-    "과자",
-    "간식"
-   ],
-   "tags": [
-    "간식"
-   ],
-   "image": "img/hot-feed-573533.jpg",
-   "image_url": "",
-   "preserved": true
-  },
-  {
    "id": "hot-feed-573527",
    "category": "hotdeal_living",
    "tier": "living",
@@ -523,8 +511,7 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573527.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573522",
@@ -548,8 +535,7 @@
     "영양제"
    ],
    "image": "img/hot-feed-573522.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573521",
@@ -573,8 +559,7 @@
     "생활"
    ],
    "image": "img/hot-feed-573521.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573517",
@@ -600,8 +585,7 @@
     "주방"
    ],
    "image": "img/hot-feed-573517.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573514",
@@ -625,8 +609,7 @@
     "과일"
    ],
    "image": "img/hot-feed-573514.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573513",
@@ -651,8 +634,7 @@
    ],
    "coupang_partner_url": "https://link.coupang.com/a/jGgMhIQ4J2",
    "image": "img/hot-feed-573513.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573507",
@@ -676,8 +658,7 @@
     "보습"
    ],
    "image": "img/hot-feed-573507.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573503",
@@ -700,8 +681,7 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573503.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573493",
@@ -725,8 +705,7 @@
     "놀이"
    ],
    "image": "img/hot-feed-573493.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573490",
@@ -750,8 +729,7 @@
     "영양제"
    ],
    "image": "img/hot-feed-573490.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573482",
@@ -775,8 +753,7 @@
     "영양제"
    ],
    "image": "img/hot-feed-573482.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573479",
@@ -802,8 +779,7 @@
     "생활"
    ],
    "image": "img/hot-feed-573479.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573467",
@@ -828,8 +804,7 @@
     "목욕"
    ],
    "image": "img/hot-feed-573467.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573456",
@@ -853,8 +828,7 @@
     "구강"
    ],
    "image": "img/hot-feed-573456.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573453",
@@ -878,8 +852,7 @@
     "영양제"
    ],
    "image": "img/hot-feed-573453.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573450",
@@ -903,8 +876,7 @@
     "오일"
    ],
    "image": "img/hot-feed-573450.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573447",
@@ -929,8 +901,7 @@
     "생활"
    ],
    "image": "img/hot-feed-573447.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573442",
@@ -953,9 +924,8 @@
    "tags": [
     "냉동식품"
    ],
-   "image": "",
-   "image_url": "",
-   "preserved": true
+   "image": "img/hot-feed-573442.jpg",
+   "image_url": ""
   },
   {
    "id": "hot-feed-573437",
@@ -980,8 +950,7 @@
    ],
    "coupang_partner_url": "https://link.coupang.com/a/jz6E0IzM6e",
    "image": "img/hot-feed-573437.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573436",
@@ -1003,8 +972,7 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573436.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573431",
@@ -1028,8 +996,7 @@
     "생활"
    ],
    "image": "img/hot-feed-573431.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573421",
@@ -1053,8 +1020,7 @@
     "식품"
    ],
    "image": "img/hot-feed-573421.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573412",
@@ -1078,8 +1044,7 @@
     "위생"
    ],
    "image": "img/hot-feed-573412.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573404",
@@ -1101,8 +1066,7 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573404.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573403",
@@ -1124,8 +1088,7 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573403.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573401",
@@ -1147,8 +1110,7 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573401.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573398",
@@ -1172,8 +1134,7 @@
     "장류"
    ],
    "image": "img/hot-feed-573398.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573395",
@@ -1196,8 +1157,7 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573395.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573388",
@@ -1219,8 +1179,7 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573388.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573387",
@@ -1244,8 +1203,7 @@
     "커피"
    ],
    "image": "img/hot-feed-573387.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573385",
@@ -1269,8 +1227,7 @@
     "보습"
    ],
    "image": "img/hot-feed-573385.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573381",
@@ -1294,8 +1251,31 @@
     "놀이"
    ],
    "image": "img/hot-feed-573381.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573380",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[G마켓] 크라운 김막삼세트 김치콘칲+막쮸+삼겹살칩 총 8봉 (11,850원)",
+   "summary": "",
+   "price": "11,850원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4916301156",
+   "board": "식품/건강",
+   "posted": "2026-12-16",
+   "comments": 0,
+   "matched": [
+    "김치"
+   ],
+   "tags": [
+    "김치"
+   ],
+   "image": "img/hot-feed-573380.jpg",
+   "image_url": ""
   },
   {
    "id": "hot-feed-573376",
@@ -1319,8 +1299,7 @@
     "목욕"
    ],
    "image": "img/hot-feed-573376.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573375",
@@ -1342,8 +1321,7 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573375.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573374",
@@ -1367,8 +1345,7 @@
     "영양제"
    ],
    "image": "img/hot-feed-573374.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573373",
@@ -1393,8 +1370,31 @@
     "생활"
    ],
    "image": "img/hot-feed-573373.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573368",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 얼라이브 원스데일리 포맨 멀티비타민 60정, 3개+멀티비타구미 30개 2개 증정 (59,900원/무료)",
+   "summary": "",
+   "price": "59,900원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
+   "source_key": "deal_feed",
+   "url": "https://brand.naver.com/nlmall/products/10404590163",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "비타민"
+   ],
+   "tags": [
+    "영양제"
+   ],
+   "image": "img/hot-feed-573368.jpg",
+   "image_url": ""
   },
   {
    "id": "hot-feed-573367",
@@ -1418,8 +1418,7 @@
    "tags": [],
    "coupang_partner_url": "https://link.coupang.com/a/jv1obdpmDY",
    "image": "img/hot-feed-573367.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573365",
@@ -1441,8 +1440,7 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573365.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573364",
@@ -1467,8 +1465,7 @@
     "구강"
    ],
    "image": "img/hot-feed-573364.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
   },
   {
    "id": "hot-feed-573360",
@@ -1490,8 +1487,31 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573360.jpg",
-   "image_url": "",
-   "preserved": true
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573358",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 품질보장 정품 부사 사과 3kg 14과내 10710원/무배",
+   "summary": "",
+   "price": "10710원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=3301698712",
+   "board": "식품/건강",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "사과"
+   ],
+   "tags": [
+    "과일"
+   ],
+   "image": "img/hot-feed-573358.jpg",
+   "image_url": ""
   },
   {
    "id": "event-20261223-daekyo-kidstv-merry-awards",
