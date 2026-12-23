@@ -5,32 +5,32 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-23T16:43:31+09:00",
- "generated_label": "2026-12-23 16:43",
+ "generated_at": "2026-12-23T17:02:58+09:00",
+ "generated_label": "2026-12-23 17:02",
  "counts": {
-  "total": 63,
+  "total": 58,
   "benefit": 13,
   "hotdeal_baby": 4,
-  "hotdeal_living": 34,
-  "hotdeal": 38,
+  "hotdeal_living": 28,
+  "hotdeal": 32,
   "hotdeal_coupang": 7,
-  "hotdeal_image": 38,
+  "hotdeal_image": 32,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
-   "지마켓": 8,
    "네이버 브랜드스토어": 6,
    "쿠팡 골드박스": 5,
-   "공식몰": 5,
+   "지마켓": 5,
    "쿠팡": 3,
+   "공식몰": 3,
    "네이버 스마트스토어": 3,
-   "CJ온스타일": 2,
    "옥션": 2,
    "네이버 쇼핑": 1,
+   "CJ온스타일": 1,
    "토스쇼핑": 1,
    "11번가": 1,
    "카카오톡딜": 1
   },
-  "event": 12,
+  "event": 13,
   "benefit_groups": {
    "현금·수당": 8,
    "보육·돌봄": 2,
@@ -53,41 +53,41 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 33,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 33건 · 원문 링크 없어 제외 17건",
-   "ms": 42889
+   "items": 26,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 26건 · 원문 링크 없어 제외 24건",
+   "ms": 30494
   },
   {
    "key": "childcare",
    "label": "아이사랑 지자체 출산지원금",
    "ok": false,
    "items": 0,
-   "note": "URLError: <urlopen error timed out>",
-   "ms": 12305
+   "note": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+   "ms": 457
   },
   {
    "key": "childcare_news",
    "label": "아이사랑 정책뉴스",
    "ok": false,
    "items": 0,
-   "note": "URLError: <urlopen error timed out>",
-   "ms": 12289
+   "note": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+   "ms": 434
   },
   {
    "key": "childcare_event",
    "label": "아이사랑 이벤트",
-   "ok": false,
+   "ok": true,
    "items": 0,
-   "note": "URLError: <urlopen error timed out>",
-   "ms": 12291
+   "note": "이벤트 게시판",
+   "ms": 18133
   },
   {
    "key": "childcare_edu",
    "label": "아이사랑 행사·교육",
-   "ok": false,
-   "items": 0,
-   "note": "URLError: <urlopen error timed out>",
-   "ms": 12295
+   "ok": true,
+   "items": 1,
+   "note": "행사 및 교육(부모·가족)",
+   "ms": 7453
   },
   {
    "key": "ddalkak",
@@ -95,7 +95,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 261
+   "ms": 80
   },
   {
    "key": "goldbox",
@@ -130,7 +130,7 @@
    "ms": 0
   }
  ],
- "sources_ok": 6,
+ "sources_ok": 8,
  "sources_total": 10,
  "places_updated": "2026-12-23",
  "place_regions": [
@@ -199,22 +199,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 38,
-  "hotdeals": 38,
-  "with_image": 38,
+  "hotdeals_total": 32,
+  "hotdeals": 32,
+  "with_image": 32,
   "new": 0,
-  "reused": 38,
-  "removed": 2,
-  "files": 39,
+  "reused": 32,
+  "removed": 6,
+  "files": 33,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 49
+  "all_files": 43
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 40,
-  "new_hotdeal": 38,
+  "prev_hotdeal": 38,
+  "new_hotdeal": 32,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -558,7 +558,7 @@
    "checked_at": "2026-12-23",
    "source": "토스쇼핑",
    "source_key": "toss",
-   "url": "https://toss.shopping/i/150058721",
+   "url": "https://toss.shopping/_m/prQ5iuCh",
    "posted": "2026-12-23",
    "deadline": "2026-12-24",
    "expires_at": "2026-12-24T16:45:00+09:00",
@@ -1058,144 +1058,6 @@
    "image_url": ""
   },
   {
-   "id": "hot-feed-573431",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[KT쇼핑라운지] 깨끗한나라 3겹 프레스티지 호텔 화장지 22M 30롤 3팩 (20,130원/무료)",
-   "summary": "",
-   "price": "20,130원",
-   "source": "공식몰",
-   "mall": "공식몰",
-   "source_key": "deal_feed",
-   "url": "https://ktmembership.page.link/9UzNuT7EnrSK2Ns77",
-   "board": "",
-   "posted": "2026-12-18",
-   "comments": 0,
-   "matched": [
-    "화장지"
-   ],
-   "tags": [
-    "생활"
-   ],
-   "image": "img/hot-feed-573431.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573421",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[CJ온스타일] 햇반 간편죽 8종 16개 방송특가 (39,690원/무료)",
-   "summary": "",
-   "price": "39,690원",
-   "source": "CJ온스타일",
-   "mall": "CJ온스타일",
-   "source_key": "deal_feed",
-   "url": "https://item.cjonstyle.com/nfront/mocode/M1244193",
-   "board": "식품/건강",
-   "posted": "2026-12-18",
-   "comments": 0,
-   "matched": [
-    "햇반"
-   ],
-   "tags": [
-    "식품"
-   ],
-   "image": "img/hot-feed-573421.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573412",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[라엘공식몰] 라엘 팬티라이너 3팩 9,900원 외 패밀리세일",
-   "summary": "",
-   "price": "9,900원",
-   "source": "공식몰",
-   "mall": "공식몰",
-   "source_key": "deal_feed",
-   "url": "https://getrael.co.kr/product/list.html?cate_no=346",
-   "board": "",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "팬티라이너"
-   ],
-   "tags": [
-    "위생"
-   ],
-   "image": "img/hot-feed-573412.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573404",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 레트로 산도161g2개 +하임142g2개+빅파이216g2개+죠리퐁74g2개 +아코티언 멀티백 증정",
-   "summary": "",
-   "price": "",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4720866123",
-   "board": "식품/건강",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "티백"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573404.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573403",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓]크라운 그레이스 애플피넛버터 298g 3개 +아코티언 멀티백 증정",
-   "summary": "",
-   "price": "",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4929425573",
-   "board": "식품/건강",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "티백"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573403.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573401",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 먼지없는 극세사 차렵이불/패드/커버 (SS/Q) (14,430/무료)",
-   "summary": "",
-   "price": "",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4886267340",
-   "board": "",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "이불"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573401.jpg",
-   "image_url": ""
-  },
-  {
    "id": "event-20261223-daekyo-kidstv-merry-awards",
    "category": "event",
    "title": "대교어린이TV 2026 메리 어워즈 댓글 이벤트 (~12.25)",
@@ -1425,6 +1287,29 @@
    ],
    "days_left": 21,
    "dday": "D-21",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-childcare-edu-53384",
+   "category": "event",
+   "title": "[기관부모] 12~1월 초등준비 부모집단신청",
+   "summary": "경기북부 육아종합지원센터 행사 · 2026-12-01 ~ 2027-01-29",
+   "prize": "상세 페이지 확인",
+   "host": "경기북부 육아종합지원센터",
+   "region": "경기북부",
+   "source": "아이사랑 행사·교육",
+   "source_key": "childcare_edu",
+   "url": "https://www.childcare.go.kr/?menuno=328&flag=Sl&EDCEVENTSEQ=53384",
+   "deadline": "2027-01-29",
+   "expires_at": "2027-01-29T23:59:59+09:00",
+   "posted": "2026-12-01",
+   "tags": [
+    "행사",
+    "부모·가족"
+   ],
+   "days_left": 37,
+   "dday": "D-37",
    "image": "",
    "image_url": ""
   },
