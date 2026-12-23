@@ -494,6 +494,66 @@
    "status": "issued",
    "issued_via": "openapi",
    "issued_at": "2026-12-22T12:59:53+09:00"
+  },
+  {
+   "deal_id": "goldbox-20261223-1",
+   "title": "모던하우스 타원볼 + 미니볼 세트, 1세트, 타원볼 4p + 미니볼 2p, 화이트",
+   "coupang_partner_url": "https://link.coupang.com/a/jHHzEcaMYS",
+   "coupang_url": "https://www.coupang.com/vp/products/8466495046?itemId=24496692819&vendorItemId=91509842741",
+   "deal_price": "11,890원",
+   "source": "goldbox_2026-12-23_0930",
+   "status": "issued",
+   "issued_via": "web",
+   "product_id": "8466495046",
+   "checked_at": "2026-12-23"
+  },
+  {
+   "deal_id": "goldbox-20261223-2",
+   "title": "미코우 아동용 접이식 발광 킥보드, 핑크, 1개",
+   "coupang_partner_url": "https://link.coupang.com/a/jHHBxdrXDU",
+   "coupang_url": "https://www.coupang.com/vp/products/24092628?itemId=20053469130&vendorItemId=3165942986",
+   "deal_price": "33,580원",
+   "source": "goldbox_2026-12-23_0930",
+   "status": "issued",
+   "issued_via": "web",
+   "product_id": "24092628",
+   "checked_at": "2026-12-23"
+  },
+  {
+   "deal_id": "goldbox-20261223-3",
+   "title": "아망떼 소울메이트 장모 극세사 차렵이불",
+   "coupang_partner_url": "https://link.coupang.com/a/jHHG4YoDbE",
+   "coupang_url": "https://www.coupang.com/vp/products/7614352984?itemId=20173666059&vendorItemId=87265755957",
+   "deal_price": "30,940원",
+   "source": "goldbox_2026-12-23_0930",
+   "status": "issued",
+   "issued_via": "web",
+   "product_id": "7614352984",
+   "checked_at": "2026-12-23"
+  },
+  {
+   "deal_id": "goldbox-20261223-4",
+   "title": "덴라이프 국내제조 슬라이딩 지퍼백 4종 멀티팩 65매, 혼합, 1세트",
+   "coupang_partner_url": "https://link.coupang.com/a/jHHxFRuhsy",
+   "coupang_url": "https://www.coupang.com/vp/products/7534848748?itemId=19793207229&vendorItemId=86895737917",
+   "deal_price": "11,980원",
+   "source": "goldbox_2026-12-23_0930",
+   "status": "issued",
+   "issued_via": "web",
+   "product_id": "7534848748",
+   "checked_at": "2026-12-23"
+  },
+  {
+   "deal_id": "goldbox-20261223-5",
+   "title": "블루래빗 멍멍 강아지와 친구들: 감각 자극 사운드북, 혼합색상",
+   "coupang_partner_url": "https://link.coupang.com/a/jHHDm2htAa",
+   "coupang_url": "https://www.coupang.com/vp/products/1449384786?itemId=2496342857&vendorItemId=70489496803",
+   "deal_price": "15,100원",
+   "source": "goldbox_2026-12-23_0930",
+   "status": "issued",
+   "issued_via": "web",
+   "product_id": "1449384786",
+   "checked_at": "2026-12-23"
   }
  ],
  "excluded": [

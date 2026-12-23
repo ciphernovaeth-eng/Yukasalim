@@ -12,8 +12,9 @@
   5. 한푼줍줍(hanpun.xyz) 잔여 0건 검사
   5-1. 커뮤니티 게시판 이름·주소(딜바다·클리앙·뽐뿌) 노출 0건 검사
   5-2. 핫딜 구매·원문 링크 검사: 쇼핑몰 원문 주소 또는 우리 쿠팡 파트너스 링크만 허용 (게시판·타인 제휴 링크 차단)
-  6. 육아·생필품 핫딜 확대 기준(건수) 검사 (hotdeal_baby / hotdeal_living 분리, 육아 10건 이상)
+  6. 육아·생필품 핫딜 확대 기준(건수) 검사 (hotdeal_baby / hotdeal_living 분리, 육아 핫딜 최소 1건)
   6-1. 핫딜 가격 표기(원가·할인가·할인율·할인기한) 검사: 할인율↔가격 일치·할인기한 형식·확인일
+       + 만료 시각(expires_at) 형식 검사 및 이미 지난 핫딜 잔여 검사
   7. 「아이와 갈만한 곳」 데이터 정합성(좌표·주소·공식 URL·지역 커버리지)
   8. 상대경로 <a href> 금지(미니앱 링크 유실 방지)
   9. 핫딜 썸네일: img/ 경로·확장자·매직바이트·5MB 이하·파일 수(80개 이하)
@@ -25,6 +26,7 @@
 import json
 import re
 import sys
+from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -37,7 +39,11 @@ REQUIRED_REGIONS = {"seoul", "gyeonggi_south", "gyeonggi_north", "incheon",
                     "gangwon", "chungcheong", "gyeongsang", "jeolla", "jeju"}
 MIN_HOTDEALS = 10      # 육아·생필품 핫딜 최소 수집 건수(총합)
 MIN_LIVING = 10        # 생필품 핫딜 최소 수집 건수
-MIN_BABY = 10          # 육아 핫딜 최소 건수 (2026-12-15 육아 큐레이션 확대 이후)
+# 2026-12-23: 만료일 없는 수기 고정 목록(baby_picks 14건)을 비우고 실제 진행 중인 딜만 게시하므로
+# 육아 핫딜 하한을 1건으로 낮춤(0건은 오류 · 3건 미만은 경고). 생필품·전체 하한은 그대로 둡니다.
+MIN_BABY = 1           # 육아 핫딜 최소 건수
+KST = timezone(timedelta(hours=9))
+EXPIRES_AT_RE = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2})?(?:Z|[+-]\d{2}:\d{2})$")
 MIN_PLACES = 40        # 아이와 갈만한 곳 최소 등록 곳수 (겨울축제가 기간 종료로 빠지면 45곳 안팎)
 MIN_PLACE_PAID = 8     # 유료 명소(입장료 있는 곳) 최소 수
 MIN_PLACE_FESTIVAL = 2 # 지역축제·행사 최소 수
@@ -376,6 +382,8 @@ def main() -> int:
         warnings.append("육아 핫딜(hotdeal_baby)이 0건 — 공개 게시판에 유아용품 딜이 드문 날")
     if len(baby) < MIN_BABY:
         errors.append(f"육아 핫딜이 기준({MIN_BABY}건) 미만: {len(baby)}건")
+    elif len(baby) < 3:
+        warnings.append(f"육아 핫딜이 적음({len(baby)}건) — 공개 게시판에 유아용품 딜이 드문 날")
 
     # 6-1) 핫딜 가격 표기 — 원가·할인가·할인율·할인기한은 지어내지 않고, 있는 값끼리 맞아야 합니다
     for it in hotdeals:
@@ -403,6 +411,20 @@ def main() -> int:
         until = str(it.get("deal_until") or "")
         if until and until != "상시" and not re.match(r"^\d{4}-\d{2}-\d{2}", until):
             errors.append(f"할인기한 표기 형식 오류: {iid} -> {until}")
+        # 만료 시각(expires_at) — ISO 8601 KST · 지난 항목이 목록에 남아 있으면 오류
+        exp = str(it.get("expires_at") or "").strip()
+        if exp:
+            if not EXPIRES_AT_RE.match(exp):
+                errors.append(f"만료 시각(expires_at) 형식 오류: {iid} -> {exp}")
+            else:
+                try:
+                    dt = datetime.fromisoformat(exp.replace("Z", "+00:00"))
+                    if dt.tzinfo is None:
+                        dt = dt.replace(tzinfo=KST)
+                    if dt.astimezone(KST) <= datetime.now(KST):
+                        errors.append(f"만료 시각이 지난 핫딜이 남아 있음: {iid} ({exp})")
+                except ValueError:
+                    errors.append(f"만료 시각(expires_at) 형식 오류: {iid} -> {exp}")
     curated = [i for i in hotdeals if i.get("source_key") == "baby_picks"]
     for it in curated:
         if not it.get("deal_until"):

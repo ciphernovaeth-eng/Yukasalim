@@ -384,6 +384,30 @@ def dday_label(days: int | None) -> str:
     return f"D-{days}"
 
 
+def parse_expires_at(value: str) -> datetime | None:
+    """만료 시각(ISO 8601, 예: 2026-12-24T07:00:00+09:00) → KST aware datetime. 형식이 틀리면 None."""
+    v = str(value or "").strip()
+    if not v:
+        return None
+    try:
+        if v.endswith("Z"):
+            v = v[:-1] + "+00:00"
+        dt = datetime.fromisoformat(v)
+    except ValueError:
+        return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=KST)
+    return dt.astimezone(KST)
+
+
+def is_expired(value: str, now: datetime | None = None) -> bool:
+    """expires_at 이 현재 시각(KST)보다 지났으면 True. 값이 없거나 형식이 틀리면 False(만료로 단정하지 않음)."""
+    dt = parse_expires_at(value)
+    if dt is None:
+        return False
+    return dt <= (now or now_kst())
+
+
 def extract_price(title: str) -> str:
     m = re.search(r"(\d{1,3}(?:,\d{3})+|\d{3,})\s*원", title)
     return f"{m.group(1)}원" if m else ""
@@ -609,6 +633,7 @@ def apply_hotdeal_guard(items: list[dict], sources: list[dict], prev: dict) -> d
       · 이번 핫딜이 직전 핫딜의 절반 미만이거나 HOTDEAL_GUARD_MIN(15)건 미만
     보존한 항목도 HOTDEAL_GUARD_KEEP_DAYS(21일)가 지난 것은 내립니다.
     보존할 때도 게시할 수 없는 주소(게시판·타인 제휴 링크)를 가진 항목은 다시 넣지 않습니다.
+    만료 시각(expires_at)이 지난 항목과 수기 등록(goldbox·baby_picks) 파일에서 빠진 항목도 되살리지 않습니다.
     """
     new_hot = [it for it in items if is_hotdeal(it)]
     prev_items = [it for it in (prev.get("items") or []) if is_hotdeal(it) and is_publishable_deal(it)]
@@ -621,6 +646,7 @@ def apply_hotdeal_guard(items: list[dict], sources: list[dict], prev: dict) -> d
         "new_hotdeal": len(new_hot),
         "preserved": 0,
         "dropped_old": 0,
+        "expired_skipped": 0,
     }
     if not prev_items:
         return info
@@ -637,9 +663,15 @@ def apply_hotdeal_guard(items: list[dict], sources: list[dict], prev: dict) -> d
     have = {it.get("id") for it in items}
     today = now_kst()
     cutoff = (today - timedelta(days=HOTDEAL_GUARD_KEEP_DAYS)).strftime("%Y-%m-%d")
-    added = dropped = 0
+    added = dropped = expired_skipped = 0
     for it in prev_items:
         if it.get("id") in have:
+            continue
+        # 수기 등록 항목은 파일에서 빠지면(만료·교체·비움) 보존으로 되살리지 않습니다
+        if it.get("source_key") in ("goldbox", "baby_picks"):
+            continue
+        if is_expired(it.get("expires_at"), today):
+            expired_skipped += 1
             continue
         posted = it.get("posted") or ""
         if posted and posted < cutoff:
@@ -650,7 +682,13 @@ def apply_hotdeal_guard(items: list[dict], sources: list[dict], prev: dict) -> d
         items.append(keep)
         have.add(keep.get("id"))
         added += 1
-    info.update({"triggered": True, "reason": " · ".join(reasons), "preserved": added, "dropped_old": dropped})
+    info.update({
+        "triggered": True,
+        "reason": " · ".join(reasons),
+        "preserved": added,
+        "dropped_old": dropped,
+        "expired_skipped": expired_skipped,
+    })
     return info
 
 
@@ -706,6 +744,31 @@ def fetch_hotdeal_image(it: dict) -> tuple[str, str]:
     return "", ""
 
 
+def fetch_manual_image(it: dict) -> tuple[str, str]:
+    """수기 등록(골드박스·육아 큐레이션) 항목의 image_url 에서 썸네일을 내려받아 img/{id}.jpg 로 저장.
+
+    골드박스는 상품 페이지(url)가 없고 사람이 확인한 image_url만 있으므로 이 경로를 따로 둡니다.
+    쿠팡 상품 이미지 호스트(thumbnail.coupangcdn.com 등)만 허용하고 제휴·게시판 주소는 쓰지 않습니다.
+    """
+    src = str(it.get("image_url") or "").strip()
+    if not src.lower().startswith(("http://", "https://")):
+        return "", ""
+    if is_blocked_publish_domain(src) or is_forbidden_affiliate(src):
+        return "", ""
+    try:
+        data, _ctype = http_get_bytes(src, referer="https://www.coupang.com/")
+    except Exception:
+        return "", ""
+    ext = sniff_image(data)
+    if ext not in ALLOWED_IMG_EXT or len(data) < IMG_MIN_BYTES:
+        return "", ""
+    try:
+        rel = save_thumbnail(data, ext, it["id"])
+    except Exception:
+        return "", ""
+    return rel, src
+
+
 def collect_images(items: list[dict], quiet: bool = False, limit: int = IMG_THUMB_TARGET) -> dict:
     """핫딜 항목에 썸네일을 붙이고, 목록에서 빠진 옛 이미지 파일을 정리합니다.
 
@@ -743,10 +806,14 @@ def collect_images(items: list[dict], quiet: bool = False, limit: int = IMG_THUM
         )
         if local is not None:
             it["image"] = f"img/{local.name}"
-            it["image_url"] = ""
+            it["image_url"] = it.get("image_url") or ""
             reused += 1
             continue
-        rel, src = fetch_hotdeal_image(it)
+        if str(it.get("image_url") or "").lower().startswith(("http://", "https://")):
+            # 수기 등록 항목은 사람이 확인한 image_url 에서 직접 내려받습니다 (골드박스·큐레이션)
+            rel, src = fetch_manual_image(it)
+        else:
+            rel, src = fetch_hotdeal_image(it)
         if rel:
             it["image"], it["image_url"] = rel, src
             new += 1
@@ -2094,12 +2161,21 @@ def load_goldbox_manual() -> tuple[list[dict], str]:
     except (json.JSONDecodeError, OSError) as err:
         return [], f"data/goldbox_manual.json 읽기 실패: {err}"
     items: list[dict] = []
+    expired = 0
+    now = now_kst()
     for deal in raw.get("deals") or []:
         iid = str(deal.get("id") or "").strip()
         title = str(deal.get("title") or "").strip()
         tier = deal.get("tier") or ("baby" if deal.get("category") == "hotdeal_baby" else "living")
         if not iid or not title or tier not in ("baby", "living"):
             continue
+        expires_at = str(deal.get("expires_at") or "").strip()
+        if expires_at and is_expired(expires_at, now):
+            expired += 1  # 마감 시각이 지난 골드박스 딜은 자동 제외
+            continue
+        img = str(deal.get("image") or "").strip()
+        if img and ("://" in img or ".." in img or not (BASE_DIR / img).exists()):
+            img = ""  # 로컬 파일이 실제로 있을 때만 지정값을 씁니다 (없으면 image_url 로 내려받음)
         items.append({
             "id": iid,
             "category": deal_category(tier),
@@ -2112,7 +2188,7 @@ def load_goldbox_manual() -> tuple[list[dict], str]:
             "original_price": deal.get("original_price", ""),
             "discount": deal.get("discount", ""),
             "price_note": deal.get("price_note", ""),
-            "deal_until": deal.get("deal_until") or deal.get("deadline", ""),
+            "deal_until": deal.get("deal_until") or expires_at or deal.get("deadline", ""),
             "kind": deal.get("kind", "할인" if deal.get("discount") else "꿀템"),
             "reviews": deal.get("reviews", ""),
             "checked_at": deal.get("posted", ""),
@@ -2121,13 +2197,15 @@ def load_goldbox_manual() -> tuple[list[dict], str]:
             "url": "",  # 구매 동선은 쿠팡 파트너스 링크(coupang_partner_url) 하나로 보냅니다
             "posted": deal.get("posted", ""),
             "deadline": deal.get("deadline", ""),
+            "expires_at": expires_at,
             "comments": 0,
             "matched": [],
             "tags": deal.get("tags") or [],
-            "image": "",
-            "image_url": "",
+            "image": img,
+            "image_url": str(deal.get("image_url") or "").strip(),
         })
-    return items, f"{len(items)}건"
+    note = f"{len(items)}건" + (f" · 만료 {expired}건 제외" if expired else "")
+    return items, note
 
 
 def load_baby_picks() -> tuple[list[dict], str]:
@@ -2144,10 +2222,16 @@ def load_baby_picks() -> tuple[list[dict], str]:
     except (json.JSONDecodeError, OSError) as err:
         return [], f"data/baby_picks.json 읽기 실패: {err}"
     items: list[dict] = []
+    expired = 0
+    now = now_kst()
     for p in raw.get("items") or []:
         iid = str(p.get("id") or "").strip()
         title = str(p.get("title") or "").strip()
         if not iid or not title:
+            continue
+        expires_at = str(p.get("expires_at") or "").strip()
+        if expires_at and is_expired(expires_at, now):
+            expired += 1  # 마감 시각이 지난 큐레이션 항목은 자동 제외
             continue
         img = str(p.get("image") or "").strip()
         if img and ("://" in img or ".." in img or not (BASE_DIR / img).exists()):
@@ -2165,7 +2249,7 @@ def load_baby_picks() -> tuple[list[dict], str]:
                 "original_price": p.get("original_price", ""),
                 "discount": p.get("discount", ""),
                 "price_note": p.get("price_note", ""),
-                "deal_until": p.get("deal_until", ""),
+                "deal_until": p.get("deal_until") or expires_at,
                 "kind": p.get("kind") or ("할인" if p.get("discount") else "꿀템"),
                 "reviews": p.get("reviews", ""),
                 "checked_at": p.get("checked_at", ""),
@@ -2173,6 +2257,7 @@ def load_baby_picks() -> tuple[list[dict], str]:
                 "source_key": "baby_picks",
                 "url": p.get("url", ""),
                 "posted": p.get("checked_at", ""),
+                "expires_at": expires_at,
                 "priority": int(p.get("priority", 50)),
                 "comments": 0,
                 "matched": [],
@@ -2181,7 +2266,8 @@ def load_baby_picks() -> tuple[list[dict], str]:
                 "image_url": p.get("image_url", ""),
             }
         )
-    return items, f"{len(items)}건"
+    note = f"{len(items)}건" + (f" · 만료 {expired}건 제외" if expired else "")
+    return items, note
 
 
 def attach_coupang_links(items: list[dict], registry: dict[str, dict]) -> tuple[int, int]:
@@ -2276,11 +2362,16 @@ def run(args) -> int:
         "ms": 0,
     })
 
-    # 마감 지난 이벤트는 내림
-    today = now_kst()
+    # 만료 시각(expires_at)이 지난 항목은 수집 결과에서 제외 — 수기 등록 골드박스·큐레이션 포함 자동 삭제
+    now = now_kst()
+    all_items = [it for it in all_items if not is_expired(it.get("expires_at"), now)]
+
+    # 마감 지난 이벤트·핫딜은 내림 (deadline 날짜, 없으면 expires_at 날짜)
+    today = now
     for it in all_items:
-        if it.get("deadline"):
-            it["days_left"] = days_left(it["deadline"], today)
+        day_value = it.get("deadline") or (str(it.get("expires_at") or "")[:10] if it.get("expires_at") else "")
+        if day_value:
+            it["days_left"] = days_left(day_value, today)
             it["dday"] = dday_label(it["days_left"])
     all_items = [it for it in all_items if it.get("days_left") is None or it["days_left"] >= 0]
 
