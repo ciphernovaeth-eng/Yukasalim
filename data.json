@@ -5,27 +5,27 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-24T07:46:25+09:00",
- "generated_label": "2026-12-24 07:46",
+ "generated_at": "2026-12-24T08:44:33+09:00",
+ "generated_label": "2026-12-24 08:44",
  "counts": {
-  "total": 78,
+  "total": 82,
   "benefit": 35,
   "hotdeal_baby": 2,
-  "hotdeal_living": 29,
-  "hotdeal": 31,
+  "hotdeal_living": 33,
+  "hotdeal": 35,
   "hotdeal_coupang": 3,
-  "hotdeal_image": 31,
+  "hotdeal_image": 35,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
-   "지마켓": 6,
+   "지마켓": 8,
    "네이버 브랜드스토어": 6,
+   "공식몰": 5,
    "쿠팡": 4,
-   "공식몰": 4,
    "네이버 스마트스토어": 3,
+   "CJ온스타일": 2,
    "옥션": 2,
    "카카오톡딜": 2,
    "네이버 쇼핑": 1,
-   "CJ온스타일": 1,
    "토스쇼핑": 1,
    "11번가": 1
   },
@@ -52,9 +52,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 30,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 30건 · 원문 링크 없어 제외 17건",
-   "ms": 41552
+   "items": 35,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 35건 · 원문 링크 없어 제외 12건",
+   "ms": 44678
   },
   {
    "key": "childcare",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2588
+   "ms": 2620
   },
   {
    "key": "childcare_news",
@@ -70,7 +70,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 3034
+   "ms": 2834
   },
   {
    "key": "childcare_event",
@@ -78,7 +78,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 21517
+   "ms": 21129
   },
   {
    "key": "childcare_edu",
@@ -86,7 +86,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 10593
+   "ms": 9485
   },
   {
    "key": "ddalkak",
@@ -94,7 +94,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 963
+   "ms": 321
   },
   {
    "key": "goldbox",
@@ -198,22 +198,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 31,
-  "hotdeals": 31,
-  "with_image": 31,
-  "new": 2,
-  "reused": 29,
-  "removed": 9,
-  "files": 32,
+  "hotdeals_total": 35,
+  "hotdeals": 35,
+  "with_image": 35,
+  "new": 5,
+  "reused": 30,
+  "removed": 1,
+  "files": 36,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 42
+  "all_files": 46
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 38,
-  "new_hotdeal": 31,
+  "prev_hotdeal": 31,
+  "new_hotdeal": 35,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -931,6 +931,120 @@
    "image_url": ""
   },
   {
+   "id": "hot-feed-573421",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[CJ온스타일] 햇반 간편죽 8종 16개 방송특가 (39,690원/무료)",
+   "summary": "",
+   "price": "39,690원",
+   "source": "CJ온스타일",
+   "mall": "CJ온스타일",
+   "source_key": "deal_feed",
+   "url": "https://item.cjonstyle.com/nfront/mocode/M1244193",
+   "board": "식품/건강",
+   "posted": "2026-12-18",
+   "comments": 0,
+   "matched": [
+    "햇반"
+   ],
+   "tags": [
+    "식품"
+   ],
+   "image": "img/hot-feed-573421.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573412",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[라엘공식몰] 라엘 팬티라이너 3팩 9,900원 외 패밀리세일",
+   "summary": "",
+   "price": "9,900원",
+   "source": "공식몰",
+   "mall": "공식몰",
+   "source_key": "deal_feed",
+   "url": "https://getrael.co.kr/product/list.html?cate_no=346",
+   "board": "",
+   "posted": "2026-12-17",
+   "comments": 0,
+   "matched": [
+    "팬티라이너"
+   ],
+   "tags": [
+    "위생"
+   ],
+   "image": "img/hot-feed-573412.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573404",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 레트로 산도161g2개 +하임142g2개+빅파이216g2개+죠리퐁74g2개 +아코티언 멀티백 증정",
+   "summary": "",
+   "price": "",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4720866123",
+   "board": "식품/건강",
+   "posted": "2026-12-17",
+   "comments": 0,
+   "matched": [
+    "티백"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573404.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573403",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓]크라운 그레이스 애플피넛버터 298g 3개 +아코티언 멀티백 증정",
+   "summary": "",
+   "price": "",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4929425573",
+   "board": "식품/건강",
+   "posted": "2026-12-17",
+   "comments": 0,
+   "matched": [
+    "티백"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573403.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573401",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 먼지없는 극세사 차렵이불/패드/커버 (SS/Q) (14,430/무료)",
+   "summary": "",
+   "price": "",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4886267340",
+   "board": "",
+   "posted": "2026-12-17",
+   "comments": 0,
+   "matched": [
+    "이불"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573401.jpg",
+   "image_url": ""
+  },
+  {
    "id": "hot-feed-573398",
    "category": "hotdeal_living",
    "tier": "living",
@@ -952,29 +1066,6 @@
     "장류"
    ],
    "image": "img/hot-feed-573398.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573395",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 제주 노지감귤 대과 10kg (8,000원/무배)",
-   "summary": "",
-   "price": "8,000원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4566600754",
-   "board": "식품/건강",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "귤",
-    "감귤"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573395.jpg",
    "image_url": ""
   },
   {
