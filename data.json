@@ -5,17 +5,17 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-23T11:11:57+09:00",
- "generated_label": "2026-12-23 11:11",
+ "generated_at": "2026-12-23T11:34:30+09:00",
+ "generated_label": "2026-12-23 11:34",
  "counts": {
-  "total": 93,
+  "total": 97,
   "benefit": 35,
   "hotdeal_baby": 4,
   "hotdeal_living": 45,
   "hotdeal": 49,
   "hotdeal_coupang": 8,
   "hotdeal_image": 48,
-  "hotdeal_preserved": 36,
+  "hotdeal_preserved": 43,
   "hotdeal_malls": {
    "지마켓": 13,
    "공식몰": 7,
@@ -29,7 +29,7 @@
    "카카오톡딜": 2,
    "네이버 쇼핑": 1
   },
-  "event": 9,
+  "event": 13,
   "benefit_groups": {
    "현금·수당": 8,
    "보육·돌봄": 2,
@@ -52,9 +52,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 8,
-   "note": "국내·이건어때·해외핫딜 7페이지(최근 14일) · 쇼핑몰 원문 8건 · 원문 링크 없어 제외 5건",
-   "ms": 232218
+   "items": 1,
+   "note": "국내·이건어때·해외핫딜 10페이지(최근 14일) · 쇼핑몰 원문 1건 · 원문 링크 없어 제외 3건",
+   "ms": 171627
   },
   {
    "key": "childcare",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2480
+   "ms": 2098
   },
   {
    "key": "childcare_news",
@@ -70,7 +70,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 3054
+   "ms": 2117
   },
   {
    "key": "childcare_event",
@@ -78,7 +78,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 23012
+   "ms": 18114
   },
   {
    "key": "childcare_edu",
@@ -86,7 +86,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 10403
+   "ms": 8764
   },
   {
    "key": "ddalkak",
@@ -94,7 +94,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 274
+   "ms": 70
   },
   {
    "key": "goldbox",
@@ -116,8 +116,8 @@
    "key": "events_manual",
    "label": "무료 체험·이벤트 등록(공개 이벤트·공모전)",
    "ok": true,
-   "items": 7,
-   "note": "7건",
+   "items": 11,
+   "note": "11건",
    "ms": 0
   },
   {
@@ -132,8 +132,8 @@
    "key": "hotdeal_guard",
    "label": "핫딜 보존 안전장치",
    "ok": true,
-   "items": 36,
-   "note": "새 핫딜 13건 < 기준(24건) → 직전 49건 중 36건 보존",
+   "items": 43,
+   "note": "새 핫딜 6건 < 기준(24건) → 직전 49건 중 43건 보존",
    "ms": 0
   }
  ],
@@ -219,10 +219,10 @@
  },
  "hotdeal_guard": {
   "triggered": true,
-  "reason": "새 핫딜 13건 < 기준(24건)",
+  "reason": "새 핫딜 6건 < 기준(24건)",
   "prev_hotdeal": 49,
-  "new_hotdeal": 13,
-  "preserved": 36,
+  "new_hotdeal": 6,
+  "preserved": 43,
   "dropped_old": 0,
   "expired_skipped": 0
  },
@@ -348,30 +348,6 @@
    "preserved": true
   },
   {
-   "id": "hot-feed-573536",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[CJ온스타일] 오브룸 탑미스트 10L 대용량 복합식 가습기 (122,550원/무료)",
-   "summary": "",
-   "price": "122,550원",
-   "source": "CJ온스타일",
-   "mall": "CJ온스타일",
-   "source_key": "deal_feed",
-   "url": "https://item.cjonstyle.com/nfront/mocode/M1244286",
-   "board": "가전",
-   "posted": "2026-12-23",
-   "comments": 0,
-   "matched": [
-    "가습기"
-   ],
-   "tags": [
-    "계절가전"
-   ],
-   "image": "img/hot-feed-573536.jpg",
-   "image_url": ""
-  },
-  {
    "id": "goldbox-20261223-1",
    "category": "hotdeal_living",
    "tier": "living",
@@ -477,6 +453,31 @@
    "coupang_partner_url": "https://link.coupang.com/a/jHHxFRuhsy"
   },
   {
+   "id": "hot-feed-573536",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[CJ온스타일] 오브룸 탑미스트 10L 대용량 복합식 가습기 (122,550원/무료)",
+   "summary": "",
+   "price": "122,550원",
+   "source": "CJ온스타일",
+   "mall": "CJ온스타일",
+   "source_key": "deal_feed",
+   "url": "https://item.cjonstyle.com/nfront/mocode/M1244286",
+   "board": "가전",
+   "posted": "2026-12-23",
+   "comments": 0,
+   "matched": [
+    "가습기"
+   ],
+   "tags": [
+    "계절가전"
+   ],
+   "image": "img/hot-feed-573536.jpg",
+   "image_url": "",
+   "preserved": true
+  },
+  {
    "id": "hot-feed-573533",
    "category": "hotdeal_living",
    "tier": "living",
@@ -546,7 +547,8 @@
     "영양제"
    ],
    "image": "img/hot-feed-573522.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573521",
@@ -570,103 +572,8 @@
     "생활"
    ],
    "image": "img/hot-feed-573521.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573514",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 영천 미니사과 루비에스 1kg (2,500원/무료)",
-   "summary": "",
-   "price": "2,500원",
-   "source": "네이버 스마트스토어",
-   "mall": "네이버 스마트스토어",
-   "source_key": "deal_feed",
-   "url": "https://smartstore.naver.com/onefarm/products/3585470656",
-   "board": "식품/건강",
-   "posted": "2026-12-22",
-   "comments": 0,
-   "matched": [
-    "사과"
-   ],
-   "tags": [
-    "과일"
-   ],
-   "image": "img/hot-feed-573514.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573513",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[쿠팡] 구강유산균 M18 6박스 88,900원 / 1박스 120정 (17,900원/무료배송)",
-   "summary": "",
-   "price": "88,900원",
-   "source": "쿠팡",
-   "mall": "쿠팡",
-   "source_key": "deal_feed",
-   "url": "https://www.coupang.com/vp/products/9881030417?vendorItemId=96507524479",
-   "board": "식품/건강",
-   "posted": "2026-12-22",
-   "comments": 0,
-   "matched": [
-    "유산균"
-   ],
-   "tags": [
-    "영양제"
-   ],
-   "coupang_partner_url": "https://link.coupang.com/a/jGgMhIQ4J2",
-   "image": "img/hot-feed-573513.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573507",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[G마켓] 피부장벽+영양+수분 너리싱크림 50ml 2개 (8,820원/무배)",
-   "summary": "",
-   "price": "8,820원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4617490726",
-   "board": "화장품",
-   "posted": "2026-12-22",
-   "comments": 0,
-   "matched": [
-    "크림"
-   ],
-   "tags": [
-    "보습"
-   ],
-   "image": "img/hot-feed-573507.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573503",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[옥션] 맛있는 타이벡 감귤 10KG (9,900원/무배)",
-   "summary": "",
-   "price": "9,900원",
-   "source": "옥션",
-   "mall": "옥션",
-   "source_key": "deal_feed",
-   "url": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F728817821",
-   "board": "식품/건강",
-   "posted": "2026-12-22",
-   "comments": 0,
-   "matched": [
-    "귤",
-    "감귤"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573503.jpg",
-   "image_url": ""
+   "image_url": "",
+   "preserved": true
   },
   {
    "id": "hot-feed-573517",
@@ -692,6 +599,106 @@
     "주방"
    ],
    "image": "img/hot-feed-573517.jpg",
+   "image_url": "",
+   "preserved": true
+  },
+  {
+   "id": "hot-feed-573514",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 영천 미니사과 루비에스 1kg (2,500원/무료)",
+   "summary": "",
+   "price": "2,500원",
+   "source": "네이버 스마트스토어",
+   "mall": "네이버 스마트스토어",
+   "source_key": "deal_feed",
+   "url": "https://smartstore.naver.com/onefarm/products/3585470656",
+   "board": "식품/건강",
+   "posted": "2026-12-22",
+   "comments": 0,
+   "matched": [
+    "사과"
+   ],
+   "tags": [
+    "과일"
+   ],
+   "image": "img/hot-feed-573514.jpg",
+   "image_url": "",
+   "preserved": true
+  },
+  {
+   "id": "hot-feed-573513",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[쿠팡] 구강유산균 M18 6박스 88,900원 / 1박스 120정 (17,900원/무료배송)",
+   "summary": "",
+   "price": "88,900원",
+   "source": "쿠팡",
+   "mall": "쿠팡",
+   "source_key": "deal_feed",
+   "url": "https://www.coupang.com/vp/products/9881030417?vendorItemId=96507524479",
+   "board": "식품/건강",
+   "posted": "2026-12-22",
+   "comments": 0,
+   "matched": [
+    "유산균"
+   ],
+   "tags": [
+    "영양제"
+   ],
+   "coupang_partner_url": "https://link.coupang.com/a/jGgMhIQ4J2",
+   "image": "img/hot-feed-573513.jpg",
+   "image_url": "",
+   "preserved": true
+  },
+  {
+   "id": "hot-feed-573507",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[G마켓] 피부장벽+영양+수분 너리싱크림 50ml 2개 (8,820원/무배)",
+   "summary": "",
+   "price": "8,820원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4617490726",
+   "board": "화장품",
+   "posted": "2026-12-22",
+   "comments": 0,
+   "matched": [
+    "크림"
+   ],
+   "tags": [
+    "보습"
+   ],
+   "image": "img/hot-feed-573507.jpg",
+   "image_url": "",
+   "preserved": true
+  },
+  {
+   "id": "hot-feed-573503",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[옥션] 맛있는 타이벡 감귤 10KG (9,900원/무배)",
+   "summary": "",
+   "price": "9,900원",
+   "source": "옥션",
+   "mall": "옥션",
+   "source_key": "deal_feed",
+   "url": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F728817821",
+   "board": "식품/건강",
+   "posted": "2026-12-22",
+   "comments": 0,
+   "matched": [
+    "귤",
+    "감귤"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573503.jpg",
    "image_url": "",
    "preserved": true
   },
@@ -1484,6 +1491,101 @@
    "image": "img/hot-feed-573360.jpg",
    "image_url": "",
    "preserved": true
+  },
+  {
+   "id": "event-20261223-daekyo-kidstv-merry-awards",
+   "category": "event",
+   "title": "대교어린이TV 2026 메리 어워즈 댓글 이벤트 (~12.25)",
+   "summary": "좋아하는 애니메이션 제목과 주고 싶은 특별한 상 이름을 댓글로 남겨요(예: 뚜식이-배꼽 실종상). 대교어린이TV 인스타그램 팔로우 후 댓글 참여 · 12.21~12.25 · 무료.",
+   "prize": "투썸플레이스 떠먹는 스트로베리 초콜릿 생크림 (5명) · 메가MGC커피 HOT 아메리카노 (5명)",
+   "host": "대교어린이TV",
+   "source": "대교어린이TV",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhMI_yAH7g9/",
+   "deadline": "2026-12-25",
+   "expires_at": "2026-12-25T23:59:59+09:00",
+   "posted": "2026-12-21",
+   "tags": [
+    "어린이",
+    "애니메이션",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 2,
+   "dday": "D-2",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261223-kca-choking-prevention",
+   "category": "event",
+   "title": "KCA 글로벌 어린이 삼킴사고 예방 캠페인 공유 이벤트 (~12.25)",
+   "summary": "‘작은 부품은 아이 손이 닿지 않게’ 어린이 삼킴사고 예방 포스터와 필수 해시태그(#CONSCIOUS_CHOKING #어린이삼킴사고예방)를 SNS에 전체공개로 올리고 12.25까지 유지한 뒤, 네이버폼 설문·게시물 캡처·URL을 제출해요. 19세 이상 전국민 무료 · 11.16~12.25.",
+   "prize": "투썸플레이스 커피 모바일 상품권 4,700원권 (200명)",
+   "host": "한국제품안전관리원·한국소비자원",
+   "source": "한국제품안전관리원",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DfoKleTk4ay/",
+   "deadline": "2026-12-25",
+   "expires_at": "2026-12-25T23:59:59+09:00",
+   "posted": "2026-12-20",
+   "tags": [
+    "어린이",
+    "안전캠페인",
+    "무료"
+   ],
+   "days_left": 2,
+   "dday": "D-2",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261223-hansol-nopigom-winter-vacation",
+   "category": "event",
+   "title": "한솔 노피곰 겨울방학 댓글 이벤트 (~12.30)",
+   "summary": "어떤 겨울방학을 보내고 싶은지 댓글로 남겨요. 한솔 노피곰 인스타그램 팔로우·게시물 좋아요 후 댓글 참여 · 12.16~12.30 · 무료 · 블로그·인스타 동시 진행.",
+   "prize": "네이버페이 1만원권 (10명)",
+   "host": "한솔 노피곰",
+   "source": "한솔 노피곰",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/Dg_TKn6BuNF/",
+   "deadline": "2026-12-30",
+   "expires_at": "2026-12-30T23:59:59+09:00",
+   "posted": "2026-12-20",
+   "tags": [
+    "어린이",
+    "겨울방학",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 7,
+   "dday": "D-7",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261223-pampers-santa-baby",
+   "category": "event",
+   "title": "[팸퍼스] 산타의 착한 아기 명단 댓글 이벤트 (~12.23)",
+   "summary": "올해 우리 아기가 보여준 가장 착하고 기특했던 순간을 댓글로 남겨요. 팸퍼스 인스타그램 팔로우·게시물 좋아요 후 댓글 참여 · 누구나 무료 · 12.18~12.23(수).",
+   "prize": "팸퍼스 엔젤브리즈 팬티 체험팩 3~6/7단계 1 PACK (10명)",
+   "host": "팸퍼스 (Pampers)",
+   "source": "팸퍼스",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhEeEmGT8Ko/",
+   "deadline": "2026-12-23",
+   "expires_at": "2026-12-23T23:59:59+09:00",
+   "posted": "2026-12-18",
+   "tags": [
+    "육아",
+    "기저귀",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 0,
+   "dday": "오늘 마감",
+   "image": "",
+   "image_url": ""
   },
   {
    "id": "event-2026-ncsc-christmas",
