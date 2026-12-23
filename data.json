@@ -5,21 +5,21 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-23T17:02:58+09:00",
- "generated_label": "2026-12-23 17:02",
+ "generated_at": "2026-12-23T17:04:29+09:00",
+ "generated_label": "2026-12-23 17:04",
  "counts": {
-  "total": 58,
+  "total": 60,
   "benefit": 13,
   "hotdeal_baby": 4,
-  "hotdeal_living": 28,
-  "hotdeal": 32,
+  "hotdeal_living": 30,
+  "hotdeal": 34,
   "hotdeal_coupang": 7,
-  "hotdeal_image": 32,
+  "hotdeal_image": 34,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
+   "지마켓": 7,
    "네이버 브랜드스토어": 6,
    "쿠팡 골드박스": 5,
-   "지마켓": 5,
    "쿠팡": 3,
    "공식몰": 3,
    "네이버 스마트스토어": 3,
@@ -53,9 +53,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 26,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 26건 · 원문 링크 없어 제외 24건",
-   "ms": 30494
+   "items": 28,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 28건 · 원문 링크 없어 제외 22건",
+   "ms": 28669
   },
   {
    "key": "childcare",
@@ -63,7 +63,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
-   "ms": 457
+   "ms": 548
   },
   {
    "key": "childcare_news",
@@ -71,7 +71,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
-   "ms": 434
+   "ms": 419
   },
   {
    "key": "childcare_event",
@@ -79,7 +79,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 18133
+   "ms": 19771
   },
   {
    "key": "childcare_edu",
@@ -87,7 +87,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 7453
+   "ms": 8097
   },
   {
    "key": "ddalkak",
@@ -95,7 +95,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 80
+   "ms": 238
   },
   {
    "key": "goldbox",
@@ -199,22 +199,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 32,
-  "hotdeals": 32,
-  "with_image": 32,
-  "new": 0,
+  "hotdeals_total": 34,
+  "hotdeals": 34,
+  "with_image": 34,
+  "new": 2,
   "reused": 32,
-  "removed": 6,
-  "files": 33,
+  "removed": 0,
+  "files": 35,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 43
+  "all_files": 45
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 38,
-  "new_hotdeal": 32,
+  "prev_hotdeal": 32,
+  "new_hotdeal": 34,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -1055,6 +1055,55 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573436.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573387",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 크라운제과 쿠크다스 4개 골라담기(화이트/커피/우베/케이크) 15,220원",
+   "summary": "",
+   "price": "15,220원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4589482831",
+   "board": "식품/건강",
+   "posted": "2026-12-16",
+   "comments": 0,
+   "matched": [
+    "커피"
+   ],
+   "tags": [
+    "커피"
+   ],
+   "image": "img/hot-feed-573387.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573364",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓]댄클 치과칫솔 16개입+치약(30,360원/무배)",
+   "summary": "",
+   "price": "30,360원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4387346991",
+   "board": "",
+   "posted": "2026-12-15",
+   "comments": 0,
+   "matched": [
+    "치약",
+    "칫솔"
+   ],
+   "tags": [
+    "구강"
+   ],
+   "image": "img/hot-feed-573364.jpg",
    "image_url": ""
   },
   {
