@@ -5,10 +5,10 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-24T00:54:37+09:00",
- "generated_label": "2026-12-24 00:54",
+ "generated_at": "2026-12-24T01:55:58+09:00",
+ "generated_label": "2026-12-24 01:55",
  "counts": {
-  "total": 83,
+  "total": 84,
   "benefit": 35,
   "hotdeal_baby": 4,
   "hotdeal_living": 33,
@@ -30,7 +30,7 @@
    "11번가": 1,
    "카카오톡딜": 1
   },
-  "event": 11,
+  "event": 12,
   "benefit_groups": {
    "현금·수당": 8,
    "보육·돌봄": 2,
@@ -55,7 +55,7 @@
    "ok": true,
    "items": 31,
    "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 31건 · 원문 링크 없어 제외 16건",
-   "ms": 29168
+   "ms": 40785
   },
   {
    "key": "childcare",
@@ -63,7 +63,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2157
+   "ms": 3389
   },
   {
    "key": "childcare_news",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 2650
+   "ms": 3036
   },
   {
    "key": "childcare_event",
@@ -79,15 +79,15 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 18897
+   "ms": 24606
   },
   {
    "key": "childcare_edu",
    "label": "아이사랑 행사·교육",
-   "ok": false,
-   "items": 0,
-   "note": "URLError: <urlopen error timed out>",
-   "ms": 12028
+   "ok": true,
+   "items": 1,
+   "note": "행사 및 교육(부모·가족)",
+   "ms": 9850
   },
   {
    "key": "ddalkak",
@@ -95,7 +95,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 255
+   "ms": 368
   },
   {
    "key": "goldbox",
@@ -130,7 +130,7 @@
    "ms": 0
   }
  ],
- "sources_ok": 9,
+ "sources_ok": 10,
  "sources_total": 10,
  "places_updated": "2026-12-23",
  "place_regions": [
@@ -204,7 +204,7 @@
   "with_image": 37,
   "new": 0,
   "reused": 37,
-  "removed": 8,
+  "removed": 0,
   "files": 38,
   "place_files": 11,
   "thumb_limit": 60,
@@ -213,7 +213,7 @@
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 45,
+  "prev_hotdeal": 37,
   "new_hotdeal": 37,
   "preserved": 0,
   "dropped_old": 0,
@@ -1382,6 +1382,29 @@
    ],
    "days_left": 20,
    "dday": "D-20",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-childcare-edu-53384",
+   "category": "event",
+   "title": "[기관부모] 12~1월 초등준비 부모집단신청",
+   "summary": "경기북부 육아종합지원센터 행사 · 2026-12-01 ~ 2027-01-29",
+   "prize": "상세 페이지 확인",
+   "host": "경기북부 육아종합지원센터",
+   "region": "경기북부",
+   "source": "아이사랑 행사·교육",
+   "source_key": "childcare_edu",
+   "url": "https://www.childcare.go.kr/?menuno=328&flag=Sl&EDCEVENTSEQ=53384",
+   "deadline": "2027-01-29",
+   "expires_at": "2027-01-29T23:59:59+09:00",
+   "posted": "2026-12-01",
+   "tags": [
+    "행사",
+    "부모·가족"
+   ],
+   "days_left": 36,
+   "dday": "D-36",
    "image": "",
    "image_url": ""
   },
