@@ -5,32 +5,32 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-24T10:07:24+09:00",
- "generated_label": "2026-12-24 10:07",
+ "generated_at": "2026-12-24T11:12:32+09:00",
+ "generated_label": "2026-12-24 11:12",
  "counts": {
-  "total": 80,
+  "total": 91,
   "benefit": 35,
   "hotdeal_baby": 6,
-  "hotdeal_living": 27,
-  "hotdeal": 33,
+  "hotdeal_living": 35,
+  "hotdeal": 41,
   "hotdeal_coupang": 7,
-  "hotdeal_image": 33,
+  "hotdeal_image": 41,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
-   "지마켓": 6,
-   "네이버 브랜드스토어": 6,
+   "지마켓": 10,
+   "네이버 브랜드스토어": 7,
+   "공식몰": 5,
    "쿠팡 골드박스": 4,
    "쿠팡": 4,
-   "공식몰": 3,
    "네이버 스마트스토어": 3,
+   "CJ온스타일": 2,
    "옥션": 2,
    "네이버 쇼핑": 1,
-   "CJ온스타일": 1,
    "토스쇼핑": 1,
    "11번가": 1,
    "카카오톡딜": 1
   },
-  "event": 12,
+  "event": 15,
   "benefit_groups": {
    "현금·수당": 8,
    "보육·돌봄": 2,
@@ -53,9 +53,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 28,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 28건 · 원문 링크 없어 제외 20건",
-   "ms": 39762
+   "items": 36,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 36건 · 원문 링크 없어 제외 12건",
+   "ms": 42693
   },
   {
    "key": "childcare",
@@ -63,7 +63,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2966
+   "ms": 2942
   },
   {
    "key": "childcare_news",
@@ -71,15 +71,15 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 3293
+   "ms": 3169
   },
   {
    "key": "childcare_event",
    "label": "아이사랑 이벤트",
    "ok": true,
-   "items": 0,
+   "items": 3,
    "note": "이벤트 게시판",
-   "ms": 26648
+   "ms": 64499
   },
   {
    "key": "childcare_edu",
@@ -87,7 +87,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 10545
+   "ms": 22584
   },
   {
    "key": "ddalkak",
@@ -95,7 +95,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 1016
+   "ms": 613
   },
   {
    "key": "goldbox",
@@ -199,22 +199,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 33,
-  "hotdeals": 33,
-  "with_image": 33,
-  "new": 0,
+  "hotdeals_total": 41,
+  "hotdeals": 41,
+  "with_image": 41,
+  "new": 8,
   "reused": 33,
-  "removed": 5,
-  "files": 34,
+  "removed": 0,
+  "files": 42,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 44
+  "all_files": 52
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 38,
-  "new_hotdeal": 33,
+  "prev_hotdeal": 33,
+  "new_hotdeal": 41,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -393,6 +393,54 @@
     "물티슈"
    ],
    "image": "img/hot-feed-573449.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573557",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 타이벡귤 로얄과 5kg (9,870원/무배)",
+   "summary": "",
+   "price": "9,870원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4946152430",
+   "board": "식품/건강",
+   "posted": "2026-12-24",
+   "comments": 0,
+   "matched": [
+    "귤"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573557.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573556",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 케라시스 티트리 비듬 두피샴푸 1L (11,900원/바디크림제공/무료배송)",
+   "summary": "",
+   "price": "11,900원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
+   "source_key": "deal_feed",
+   "url": "https://brand.naver.com/akofficial/products/13680169926",
+   "board": "",
+   "posted": "2026-12-24",
+   "comments": 0,
+   "matched": [
+    "샴푸",
+    "크림"
+   ],
+   "tags": [
+    "보습",
+    "목욕"
+   ],
+   "image": "img/hot-feed-573556.jpg",
    "image_url": ""
   },
   {
@@ -760,21 +808,22 @@
    "category": "hotdeal_living",
    "tier": "living",
    "sub": "생필품",
-   "title": "[옥션] 맛있는 타이벡 감귤 10KG (9,900원/무배)",
+   "title": "[옥션] 동원참치 150g 8개 (18,600원/무)",
    "summary": "",
-   "price": "9,900원",
+   "price": "18,600원",
    "source": "옥션",
    "mall": "옥션",
    "source_key": "deal_feed",
-   "url": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F728817821",
+   "url": "https://itempage3.auction.co.kr/detailview.aspx?ItemNo=F501205181",
    "board": "식품/건강",
    "posted": "2026-12-22",
    "comments": 0,
    "matched": [
-    "귤",
-    "감귤"
+    "참치"
    ],
-   "tags": [],
+   "tags": [
+    "통조림"
+   ],
    "image": "img/hot-feed-573503.jpg",
    "image_url": ""
   },
@@ -1070,6 +1119,146 @@
    "image_url": ""
   },
   {
+   "id": "hot-feed-573431",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[KT쇼핑라운지] 깨끗한나라 3겹 프레스티지 호텔 화장지 22M 30롤 3팩 (20,130원/무료)",
+   "summary": "",
+   "price": "20,130원",
+   "source": "공식몰",
+   "mall": "공식몰",
+   "source_key": "deal_feed",
+   "url": "https://ktmembership.page.link/9UzNuT7EnrSK2Ns77",
+   "board": "",
+   "posted": "2026-12-18",
+   "comments": 0,
+   "matched": [
+    "화장지"
+   ],
+   "tags": [
+    "생활"
+   ],
+   "image": "img/hot-feed-573431.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573421",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[CJ온스타일] 햇반 간편죽 8종 16개 방송특가 (39,690원/무료)",
+   "summary": "",
+   "price": "39,690원",
+   "source": "CJ온스타일",
+   "mall": "CJ온스타일",
+   "source_key": "deal_feed",
+   "url": "https://item.cjonstyle.com/nfront/mocode/M1244193",
+   "board": "식품/건강",
+   "posted": "2026-12-18",
+   "comments": 0,
+   "matched": [
+    "햇반"
+   ],
+   "tags": [
+    "식품"
+   ],
+   "image": "img/hot-feed-573421.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573412",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[라엘공식몰] 라엘 팬티라이너 3팩 9,900원 외 패밀리세일",
+   "summary": "",
+   "price": "9,900원",
+   "source": "공식몰",
+   "mall": "공식몰",
+   "source_key": "deal_feed",
+   "url": "https://getrael.co.kr/product/list.html?cate_no=346",
+   "board": "",
+   "posted": "2026-12-17",
+   "comments": 0,
+   "matched": [
+    "팬티라이너"
+   ],
+   "tags": [
+    "위생"
+   ],
+   "image": "img/hot-feed-573412.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573404",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 레트로 산도161g2개 +하임142g2개+빅파이216g2개+죠리퐁74g2개 +아코티언 멀티백 증정",
+   "summary": "",
+   "price": "",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4720866123",
+   "board": "식품/건강",
+   "posted": "2026-12-17",
+   "comments": 0,
+   "matched": [
+    "티백"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573404.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573403",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓]크라운 그레이스 애플피넛버터 298g 3개 +아코티언 멀티백 증정",
+   "summary": "",
+   "price": "",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4929425573",
+   "board": "식품/건강",
+   "posted": "2026-12-17",
+   "comments": 0,
+   "matched": [
+    "티백"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573403.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573387",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 크라운제과 쿠크다스 4개 골라담기(화이트/커피/우베/케이크) 15,220원",
+   "summary": "",
+   "price": "15,220원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4589482831",
+   "board": "식품/건강",
+   "posted": "2026-12-16",
+   "comments": 0,
+   "matched": [
+    "커피"
+   ],
+   "tags": [
+    "커피"
+   ],
+   "image": "img/hot-feed-573387.jpg",
+   "image_url": ""
+  },
+  {
    "id": "event-20261223-daekyo-kidstv-merry-awards",
    "category": "event",
    "title": "대교어린이TV 2026 메리 어워즈 댓글 이벤트 (~12.25)",
@@ -1321,6 +1510,66 @@
    ],
    "days_left": 7,
    "dday": "D-7",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-childcare-20260922094330195",
+   "category": "event",
+   "title": "함께 만드는 육아, 아빠의 이야기를 들려주세요.",
+   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
+   "prize": "상세 페이지 확인",
+   "host": "인구보건복지협회",
+   "source": "아이사랑 이벤트",
+   "source_key": "childcare_event",
+   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EB%93%A4%EB%A0%A4%EC%A3%BC%EC%84%B8%EC%9A%94",
+   "deadline": "",
+   "expires_at": "",
+   "posted": "2026-09-22",
+   "tags": [
+    "이벤트",
+    "아이사랑"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-childcare-20260917092207061",
+   "category": "event",
+   "title": "💬 궁금할 땐, 아이사랑에 톡!",
+   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
+   "prize": "상세 페이지 확인",
+   "host": "인구보건복지협회",
+   "source": "아이사랑 이벤트",
+   "source_key": "childcare_event",
+   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%95%84%EC%9D%B4%EC%82%AC%EB%9E%91%EC%97%90",
+   "deadline": "",
+   "expires_at": "",
+   "posted": "2026-09-17",
+   "tags": [
+    "이벤트",
+    "아이사랑"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-childcare-20260805164930212",
+   "category": "event",
+   "title": "임신·출산 모바일 앱 '아이마중' 기능 소문내기 이벤트",
+   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
+   "prize": "상세 페이지 확인",
+   "host": "인구보건복지협회",
+   "source": "아이사랑 이벤트",
+   "source_key": "childcare_event",
+   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%95%84%EC%9D%B4%EB%A7%88%EC%A4%91",
+   "deadline": "",
+   "expires_at": "",
+   "posted": "2026-08-05",
+   "tags": [
+    "이벤트",
+    "아이사랑"
+   ],
    "image": "",
    "image_url": ""
   },
