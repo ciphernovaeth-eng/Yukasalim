@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23",
- "source": "쿠팡 골드박스 2026-12-23 09:30 · 토스쇼핑 2026-12-23 16:30 · outputs/2026-12-23-hotdeal-notice/notice-0930.md · notice-1630.md",
+ "updated_at": "2026-12-24",
+ "source": "쿠팡 골드박스 2026-12-24 09:30 · outputs/2026-12-24-hotdeal-notice/notice-0930.md",
  "note": "쿠팡 골드박스는 봇 차단·자바스크립트 렌더링이라 collect.py(표준 라이브러리)가 읽지 못합니다. 사람이 골드박스 카드에서 확인한 값만 여기 수기 등록하고, collect.py 가 핫딜 목록에 병합합니다. 가격은 골드박스 카드의 와우회원가 기준이며, posted 는 확인일·deadline 은 특가 마감일입니다. expires_at(ISO 8601 KST)을 넣으면 그 시각이 지난 항목은 collect.py 가 자동으로 목록에서 제외합니다. image_url 은 쿠팡 상품 썸네일 주소로, 로컬 img/{id}.jpg 가 없으면 collect.py 가 이 주소에서 내려받아 저장합니다. 구매 링크는 data/coupang_links.json 의 같은 id 항목에서 붙습니다(타인 제휴 링크 금지). 토스쇼핑 수기 등록 항목(source_key toss)은 구매 링크를 url 에 적습니다(사용자 토스 쉐어링크로 교체 가능).",
  "deals": [
   {
@@ -21,7 +21,11 @@
    "posted": "2026-12-23",
    "deadline": "2026-12-24",
    "expires_at": "2026-12-24T07:00:00+09:00",
-   "tags": ["주방", "식기", "그릇"],
+   "tags": [
+    "주방",
+    "식기",
+    "그릇"
+   ],
    "image": "img/goldbox-20261223-1.jpg",
    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/1751345245339-67eaee0a-bd41-49d3-b8cd-fa023e769237.jpg"
   },
@@ -43,7 +47,11 @@
    "posted": "2026-12-23",
    "deadline": "2026-12-24",
    "expires_at": "2026-12-24T07:00:00+09:00",
-   "tags": ["유아용품", "킥보드", "야외놀이"],
+   "tags": [
+    "유아용품",
+    "킥보드",
+    "야외놀이"
+   ],
    "image": "img/goldbox-20261223-2.jpg",
    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/48725661548201-d6e975d6-7ac3-44c7-a710-5d6c10df9f9e.jpg"
   },
@@ -65,7 +73,11 @@
    "posted": "2026-12-23",
    "deadline": "2026-12-24",
    "expires_at": "2026-12-24T07:00:00+09:00",
-   "tags": ["침구", "이불", "겨울"],
+   "tags": [
+    "침구",
+    "이불",
+    "겨울"
+   ],
    "image": "img/goldbox-20261223-3.jpg",
    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/11852700295664-eed229bb-cbc6-40de-9cca-3c3eee6fb5c6.jpg"
   },
@@ -87,7 +99,11 @@
    "posted": "2026-12-23",
    "deadline": "2026-12-24",
    "expires_at": "2026-12-24T07:00:00+09:00",
-   "tags": ["주방", "지퍼백", "주방용품"],
+   "tags": [
+    "주방",
+    "지퍼백",
+    "주방용품"
+   ],
    "image": "img/goldbox-20261223-4.jpg",
    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/356352948202848-86d56dff-e988-464a-b6d7-0aae59aec417.jpg"
   },
@@ -109,7 +125,11 @@
    "posted": "2026-12-23",
    "deadline": "2026-12-24",
    "expires_at": "2026-12-24T07:00:00+09:00",
-   "tags": ["유아도서", "사운드북", "장난감"],
+   "tags": [
+    "유아도서",
+    "사운드북",
+    "장난감"
+   ],
    "image": "img/goldbox-20261223-5.jpg",
    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2142832977419295-fce8fd0c-9788-483e-8325-d1482d27ffc4.jpg"
   },
@@ -132,8 +152,112 @@
    "posted": "2026-12-23",
    "deadline": "2026-12-24",
    "expires_at": "2026-12-24T16:45:00+09:00",
-   "tags": ["생활", "건전지", "생활용품"],
+   "tags": [
+    "생활",
+    "건전지",
+    "생활용품"
+   ],
    "image_url": "https://shopping.toss.im/live/temp/2026-12-08/f7fd11f0-40ce-4b6a-b603-0664bb45d03e.jpeg"
+  },
+  {
+   "id": "goldbox-20261224-1",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "생활용품",
+   "title": "코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30개입, 2개",
+   "price": "20,770원",
+   "original_price": "39,900원",
+   "discount": "48%",
+   "price_note": "와우회원가",
+   "summary": "정가 39,900원 → 20,770원(48% 할인) · 일반회원 21,770원 · 상품평 9,999+ · 평점 5.0 · 30m×30롤×2개(총 60롤, 10m당 약 115원) · 일반·와우 모두 골드박스 역대 최저",
+   "reviews": "9,999+",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-24",
+   "deadline": "2026-12-25",
+   "expires_at": "2026-12-25T07:00:00+09:00",
+   "tags": [
+    "생활",
+    "화장지",
+    "생활용품"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/101541717288379-1e216573-e4d2-492f-af77-61c51d2f198b.jpg"
+  },
+  {
+   "id": "goldbox-20261224-2",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아용품",
+   "title": "에디슨 아동용 폴리 이지 스텐 수저 케이스 세트 오른손용, 블루, 젓가락 + 스푼 + 케이스, 1세트",
+   "price": "10,310원",
+   "original_price": "24,730원",
+   "discount": "58%",
+   "price_note": "와우회원가",
+   "summary": "정가 24,730원 → 10,310원(58% 할인) · 일반회원 12,910원 · 상품평 2,219 · 평점 5.0 · 골드박스 첫 등장 · 스텐 젓가락+스푼+케이스 오른손용 세트",
+   "reviews": "2,219",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-24",
+   "deadline": "2026-12-25",
+   "expires_at": "2026-12-25T07:00:00+09:00",
+   "tags": [
+    "유아용품",
+    "수저세트",
+    "식기"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/389464497273110-0f26b276-4c8e-4948-b08b-9bab894ce24d.jpg"
+  },
+  {
+   "id": "goldbox-20261224-3",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아완구",
+   "title": "토요요 공룡 3in1 자동차 운반차 캐리어 변신 세트, 1세트, 혼합색상",
+   "price": "19,800원",
+   "original_price": "84,000원",
+   "discount": "76%",
+   "price_note": "와우회원가",
+   "summary": "정가 84,000원 → 19,800원(76% 할인) · 일반회원 22,800원 · 상품평 2,523 · 평점 5.0 · 골드박스 첫 등장 · 공룡 3in1 자동차 운반차 캐리어 변신 세트",
+   "reviews": "2,523",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-24",
+   "deadline": "2026-12-25",
+   "expires_at": "2026-12-25T07:00:00+09:00",
+   "tags": [
+    "유아완구",
+    "장난감",
+    "변신자동차"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2026/10/19/9/8/a65b1c8e-bbfa-42ab-aba1-0a35d1cb02a4.jpg"
+  },
+  {
+   "id": "goldbox-20261224-4",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아스킨케어",
+   "title": "편강율 아토 보습장벽 바디로션, 590ml, 1개",
+   "price": "10,870원",
+   "original_price": "26,000원",
+   "discount": "58%",
+   "price_note": "와우회원가",
+   "summary": "정가 26,000원 → 10,870원(58% 할인) · 일반회원 14,900원 · 상품평 4,872 · 평점 5.0 · 골드박스 첫 등장 · 온 가족이 쓰는 순한 아토 보습 바디로션 590ml",
+   "reviews": "4,872",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-24",
+   "deadline": "2026-12-25",
+   "expires_at": "2026-12-25T07:00:00+09:00",
+   "tags": [
+    "유아스킨케어",
+    "바디로션",
+    "보습"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2024/01/04/11/8/cc6a50ae-d519-4980-ae7a-5e6eff5c0f02.jpg"
   }
  ]
 }

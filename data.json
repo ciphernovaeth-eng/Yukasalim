@@ -5,29 +5,30 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-24T08:44:33+09:00",
- "generated_label": "2026-12-24 08:44",
+ "generated_at": "2026-12-24T09:39:44+09:00",
+ "generated_label": "2026-12-24 09:39",
  "counts": {
-  "total": 82,
+  "total": 86,
   "benefit": 35,
-  "hotdeal_baby": 2,
+  "hotdeal_baby": 6,
   "hotdeal_living": 33,
-  "hotdeal": 35,
-  "hotdeal_coupang": 3,
-  "hotdeal_image": 35,
+  "hotdeal": 39,
+  "hotdeal_coupang": 7,
+  "hotdeal_image": 39,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
-   "지마켓": 8,
+   "지마켓": 9,
    "네이버 브랜드스토어": 6,
    "공식몰": 5,
+   "쿠팡 골드박스": 4,
    "쿠팡": 4,
    "네이버 스마트스토어": 3,
    "CJ온스타일": 2,
    "옥션": 2,
-   "카카오톡딜": 2,
    "네이버 쇼핑": 1,
    "토스쇼핑": 1,
-   "11번가": 1
+   "11번가": 1,
+   "카카오톡딜": 1
   },
   "event": 12,
   "benefit_groups": {
@@ -53,8 +54,8 @@
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
    "items": 35,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 35건 · 원문 링크 없어 제외 12건",
-   "ms": 44678
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 35건 · 원문 링크 없어 제외 13건",
+   "ms": 37063
   },
   {
    "key": "childcare",
@@ -62,7 +63,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2620
+   "ms": 2119
   },
   {
    "key": "childcare_news",
@@ -70,7 +71,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 2834
+   "ms": 2450
   },
   {
    "key": "childcare_event",
@@ -78,7 +79,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 21129
+   "ms": 20623
   },
   {
    "key": "childcare_edu",
@@ -86,7 +87,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 9485
+   "ms": 8209
   },
   {
    "key": "ddalkak",
@@ -94,14 +95,14 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 321
+   "ms": 74
   },
   {
    "key": "goldbox",
    "label": "쿠팡 골드박스(수기 등록)",
    "ok": true,
-   "items": 1,
-   "note": "1건 · 만료 5건 제외",
+   "items": 5,
+   "note": "5건 · 만료 5건 제외",
    "ms": 0
   },
   {
@@ -184,9 +185,9 @@
    "AF6033415",
    "AF8716228"
   ],
-  "linked_items": 3,
+  "linked_items": 7,
   "dropped_links": 0,
-  "note": "50건",
+  "note": "54건",
   "auto": {
    "enabled": true,
    "requested": 0,
@@ -198,27 +199,154 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 35,
-  "hotdeals": 35,
-  "with_image": 35,
+  "hotdeals_total": 39,
+  "hotdeals": 39,
+  "with_image": 39,
   "new": 5,
-  "reused": 30,
+  "reused": 34,
   "removed": 1,
-  "files": 36,
+  "files": 40,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 46
+  "all_files": 50
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 31,
-  "new_hotdeal": 35,
+  "prev_hotdeal": 35,
+  "new_hotdeal": 39,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
  },
  "items": [
+  {
+   "id": "hot-feed-573554",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "title": "[지마켓] 레노마키즈 겨울 점퍼 재킷 맨투맨 모음 (28,000원~/무배)",
+   "summary": "",
+   "price": "28,000원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4867809893",
+   "board": "의류/잡화",
+   "posted": "2026-12-24",
+   "comments": 0,
+   "matched": [
+    "키즈"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573554.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "goldbox-20261224-2",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아용품",
+   "title": "에디슨 아동용 폴리 이지 스텐 수저 케이스 세트 오른손용, 블루, 젓가락 + 스푼 + 케이스, 1세트",
+   "summary": "정가 24,730원 → 10,310원(58% 할인) · 일반회원 12,910원 · 상품평 2,219 · 평점 5.0 · 골드박스 첫 등장 · 스텐 젓가락+스푼+케이스 오른손용 세트",
+   "price": "10,310원",
+   "original_price": "24,730원",
+   "discount": "58%",
+   "price_note": "와우회원가",
+   "deal_until": "2026-12-25T07:00:00+09:00",
+   "kind": "할인",
+   "reviews": "2,219",
+   "checked_at": "2026-12-24",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "url": "",
+   "posted": "2026-12-24",
+   "deadline": "2026-12-25",
+   "expires_at": "2026-12-25T07:00:00+09:00",
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "유아용품",
+    "수저세트",
+    "식기"
+   ],
+   "image": "img/goldbox-20261224-2.jpg",
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/389464497273110-0f26b276-4c8e-4948-b08b-9bab894ce24d.jpg",
+   "days_left": 1,
+   "dday": "D-1",
+   "coupang_partner_url": "https://link.coupang.com/a/jJl0BwoWnk"
+  },
+  {
+   "id": "goldbox-20261224-3",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아완구",
+   "title": "토요요 공룡 3in1 자동차 운반차 캐리어 변신 세트, 1세트, 혼합색상",
+   "summary": "정가 84,000원 → 19,800원(76% 할인) · 일반회원 22,800원 · 상품평 2,523 · 평점 5.0 · 골드박스 첫 등장 · 공룡 3in1 자동차 운반차 캐리어 변신 세트",
+   "price": "19,800원",
+   "original_price": "84,000원",
+   "discount": "76%",
+   "price_note": "와우회원가",
+   "deal_until": "2026-12-25T07:00:00+09:00",
+   "kind": "할인",
+   "reviews": "2,523",
+   "checked_at": "2026-12-24",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "url": "",
+   "posted": "2026-12-24",
+   "deadline": "2026-12-25",
+   "expires_at": "2026-12-25T07:00:00+09:00",
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "유아완구",
+    "장난감",
+    "변신자동차"
+   ],
+   "image": "img/goldbox-20261224-3.jpg",
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2026/10/19/9/8/a65b1c8e-bbfa-42ab-aba1-0a35d1cb02a4.jpg",
+   "days_left": 1,
+   "dday": "D-1",
+   "coupang_partner_url": "https://link.coupang.com/a/jJl0BA5tBY"
+  },
+  {
+   "id": "goldbox-20261224-4",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아스킨케어",
+   "title": "편강율 아토 보습장벽 바디로션, 590ml, 1개",
+   "summary": "정가 26,000원 → 10,870원(58% 할인) · 일반회원 14,900원 · 상품평 4,872 · 평점 5.0 · 골드박스 첫 등장 · 온 가족이 쓰는 순한 아토 보습 바디로션 590ml",
+   "price": "10,870원",
+   "original_price": "26,000원",
+   "discount": "58%",
+   "price_note": "와우회원가",
+   "deal_until": "2026-12-25T07:00:00+09:00",
+   "kind": "할인",
+   "reviews": "4,872",
+   "checked_at": "2026-12-24",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "url": "",
+   "posted": "2026-12-24",
+   "deadline": "2026-12-25",
+   "expires_at": "2026-12-25T07:00:00+09:00",
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "유아스킨케어",
+    "바디로션",
+    "보습"
+   ],
+   "image": "img/goldbox-20261224-4.jpg",
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2024/01/04/11/8/cc6a50ae-d519-4980-ae7a-5e6eff5c0f02.jpg",
+   "days_left": 1,
+   "dday": "D-1",
+   "coupang_partner_url": "https://link.coupang.com/a/jJl0BEYHLw"
+  },
   {
    "id": "hot-feed-573508",
    "category": "hotdeal_baby",
@@ -266,6 +394,41 @@
    ],
    "image": "img/hot-feed-573449.jpg",
    "image_url": ""
+  },
+  {
+   "id": "goldbox-20261224-1",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "생활용품",
+   "title": "코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30개입, 2개",
+   "summary": "정가 39,900원 → 20,770원(48% 할인) · 일반회원 21,770원 · 상품평 9,999+ · 평점 5.0 · 30m×30롤×2개(총 60롤, 10m당 약 115원) · 일반·와우 모두 골드박스 역대 최저",
+   "price": "20,770원",
+   "original_price": "39,900원",
+   "discount": "48%",
+   "price_note": "와우회원가",
+   "deal_until": "2026-12-25T07:00:00+09:00",
+   "kind": "할인",
+   "reviews": "9,999+",
+   "checked_at": "2026-12-24",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "url": "",
+   "posted": "2026-12-24",
+   "deadline": "2026-12-25",
+   "expires_at": "2026-12-25T07:00:00+09:00",
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "생활",
+    "화장지",
+    "생활용품"
+   ],
+   "image": "img/goldbox-20261224-1.jpg",
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/101541717288379-1e216573-e4d2-492f-af77-61c51d2f198b.jpg",
+   "days_left": 1,
+   "dday": "D-1",
+   "coupang_partner_url": "https://link.coupang.com/a/jJl0BqMLgi"
   },
   {
    "id": "hot-feed-573551",
@@ -1042,30 +1205,6 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573401.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573398",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[카카오] 간장게장 소 1.5kg (27,900원/무료)",
-   "summary": "",
-   "price": "27,900원",
-   "source": "카카오톡딜",
-   "mall": "카카오톡딜",
-   "source_key": "deal_feed",
-   "url": "https://store.kakao.com/leeyoofood/products/313430044",
-   "board": "식품/건강",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "간장"
-   ],
-   "tags": [
-    "장류"
-   ],
-   "image": "img/hot-feed-573398.jpg",
    "image_url": ""
   },
   {

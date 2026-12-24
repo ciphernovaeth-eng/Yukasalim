@@ -565,6 +565,54 @@
    "status": "issued",
    "issued_via": "openapi",
    "issued_at": "2026-12-23T22:05:12+09:00"
+  },
+  {
+   "deal_id": "goldbox-20261224-1",
+   "title": "코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30개입, 2개",
+   "coupang_partner_url": "https://link.coupang.com/a/jJl0BqMLgi",
+   "coupang_url": "https://www.coupang.com/vp/products/261192458?itemId=7633145557&vendorItemId=74924265429",
+   "deal_price": "20,770원",
+   "source": "goldbox_2026-12-24_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "261192458",
+   "checked_at": "2026-12-24"
+  },
+  {
+   "deal_id": "goldbox-20261224-2",
+   "title": "에디슨 아동용 폴리 이지 스텐 수저 케이스 세트 오른손용, 블루, 젓가락 + 스푼 + 케이스, 1세트",
+   "coupang_partner_url": "https://link.coupang.com/a/jJl0BwoWnk",
+   "coupang_url": "https://www.coupang.com/vp/products/7016153813?itemId=18851247283&vendorItemId=85980545979",
+   "deal_price": "10,310원",
+   "source": "goldbox_2026-12-24_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "7016153813",
+   "checked_at": "2026-12-24"
+  },
+  {
+   "deal_id": "goldbox-20261224-3",
+   "title": "토요요 공룡 3in1 자동차 운반차 캐리어 변신 세트, 1세트, 혼합색상",
+   "coupang_partner_url": "https://link.coupang.com/a/jJl0BA5tBY",
+   "coupang_url": "https://www.coupang.com/vp/products/8891029918?itemId=25955937062&vendorItemId=96203969809",
+   "deal_price": "19,800원",
+   "source": "goldbox_2026-12-24_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "8891029918",
+   "checked_at": "2026-12-24"
+  },
+  {
+   "deal_id": "goldbox-20261224-4",
+   "title": "편강율 아토 보습장벽 바디로션, 590ml, 1개",
+   "coupang_partner_url": "https://link.coupang.com/a/jJl0BEYHLw",
+   "coupang_url": "https://www.coupang.com/vp/products/7813805080?itemId=21203220197&vendorItemId=88264477819",
+   "deal_price": "10,870원",
+   "source": "goldbox_2026-12-24_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "7813805080",
+   "checked_at": "2026-12-24"
   }
  ],
  "excluded": [
