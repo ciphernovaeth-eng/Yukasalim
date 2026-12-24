@@ -199,5 +199,82 @@
    "댓글이벤트",
    "무료"
   ]
+ },
+ {
+  "id": "event-20261224-hanulim-kids-book-vote",
+  "title": "한울림어린이 2026 올해의 책 투표 (~12.27)",
+  "category": "event",
+  "organizer": "한울림어린이",
+  "summary": "올해 가장 사랑한 한울림어린이 책 번호와 이유를 댓글로 남기고 게시물 하단 링크에서 참여 신청까지 해요. @hanulimkids 팔로우·게시물 좋아요 후 댓글 참여 · 12.21~12.27 · 무료.",
+  "prize": "한울림어린이 책 (20명)",
+  "url": "https://blog.naver.com/hanulimkids/224525076515",
+  "posted": "2026-12-21",
+  "deadline": "2026-12-27",
+  "expires_at": "2026-12-27T23:59:59+09:00",
+  "source": "한울림어린이",
+  "tags": [
+   "어린이",
+   "도서",
+   "투표",
+   "무료"
+  ]
+ },
+ {
+  "id": "event-20261224-coway-santa-kobi-wish",
+  "title": "산타 코비에게 크리스마스 소원을 들려주세요! (~12.25)",
+  "category": "event",
+  "organizer": "코웨이 사회공헌",
+  "summary": "@cowaykr.csr 인스타그램 팔로우·게시물 좋아요 후 나만의 크리스마스 소원을 댓글로 남겨요 · 12.18~12.25 · 무료.",
+  "prize": "네이버페이 포인트 1만원권 (10명)",
+  "url": "https://www.instagram.com/p/DhFCQNOSLqf/",
+  "posted": "2026-12-18",
+  "deadline": "2026-12-25",
+  "expires_at": "2026-12-25T23:59:59+09:00",
+  "source": "코웨이 사회공헌",
+  "tags": [
+   "어린이",
+   "사회공헌",
+   "크리스마스",
+   "댓글이벤트",
+   "무료"
+  ]
+ },
+ {
+  "id": "event-20261224-worldvision-vacation-lunchbox",
+  "title": "월드비전 배민방학도시락 퀴즈 이벤트 (~12.25)",
+  "category": "event",
+  "organizer": "월드비전",
+  "summary": "지난 겨울방학 아이들이 배민식사권으로 가장 많이 시켜 먹은 메뉴를 맞혀요(①치킨 ②피자 ③짜장면 ④마라탕). @worldvisionkorea 팔로우 후 정답 댓글 참여 · 12.18~12.25 · 무료.",
+  "prize": "배달의민족 상품권 5천원권 (10명)",
+  "url": "https://www.instagram.com/p/DhFRieWEf0r/",
+  "posted": "2026-12-18",
+  "deadline": "2026-12-25",
+  "expires_at": "2026-12-25T23:59:59+09:00",
+  "source": "월드비전",
+  "tags": [
+   "어린이",
+   "사회공헌",
+   "퀴즈",
+   "무료"
+  ]
+ },
+ {
+  "id": "event-20261224-englishegg-year-end-settlement",
+  "title": "잉글리시에그 2026 우리 아이 영어 연말정산 (~12.24)",
+  "category": "event",
+  "organizer": "잉글리시에그",
+  "summary": "올해 우리 아이 최애 영어 활동(최대 공제항목) 번호와 이유를 댓글로 남겨요. @englishegg 팔로우·게시물 좋아요 후 댓글 참여 · 12.18~12.24 · 무료.",
+  "prize": "이삭토스트 모바일 금액권 (10명)",
+  "url": "https://www.instagram.com/p/DhFOI4QNtUf/",
+  "posted": "2026-12-18",
+  "deadline": "2026-12-24",
+  "expires_at": "2026-12-24T23:59:59+09:00",
+  "source": "잉글리시에그",
+  "tags": [
+   "육아",
+   "영어교육",
+   "댓글이벤트",
+   "무료"
+  ]
  }
 ]

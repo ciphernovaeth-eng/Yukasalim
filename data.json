@@ -5,19 +5,19 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-24T11:12:32+09:00",
- "generated_label": "2026-12-24 11:12",
+ "generated_at": "2026-12-24T11:34:51+09:00",
+ "generated_label": "2026-12-24 11:34",
  "counts": {
-  "total": 91,
+  "total": 89,
   "benefit": 35,
   "hotdeal_baby": 6,
-  "hotdeal_living": 35,
-  "hotdeal": 41,
+  "hotdeal_living": 32,
+  "hotdeal": 38,
   "hotdeal_coupang": 7,
-  "hotdeal_image": 41,
+  "hotdeal_image": 38,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
-   "지마켓": 10,
+   "지마켓": 7,
    "네이버 브랜드스토어": 7,
    "공식몰": 5,
    "쿠팡 골드박스": 4,
@@ -30,7 +30,7 @@
    "11번가": 1,
    "카카오톡딜": 1
   },
-  "event": 15,
+  "event": 16,
   "benefit_groups": {
    "현금·수당": 8,
    "보육·돌봄": 2,
@@ -53,9 +53,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 36,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 36건 · 원문 링크 없어 제외 12건",
-   "ms": 42693
+   "items": 33,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 33건 · 원문 링크 없어 제외 15건",
+   "ms": 33422
   },
   {
    "key": "childcare",
@@ -63,7 +63,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2942
+   "ms": 1996
   },
   {
    "key": "childcare_news",
@@ -71,15 +71,15 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 3169
+   "ms": 2764
   },
   {
    "key": "childcare_event",
    "label": "아이사랑 이벤트",
    "ok": true,
-   "items": 3,
+   "items": 0,
    "note": "이벤트 게시판",
-   "ms": 64499
+   "ms": 17356
   },
   {
    "key": "childcare_edu",
@@ -87,7 +87,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 22584
+   "ms": 7378
   },
   {
    "key": "ddalkak",
@@ -95,7 +95,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 613
+   "ms": 68
   },
   {
    "key": "goldbox",
@@ -117,8 +117,8 @@
    "key": "events_manual",
    "label": "무료 체험·이벤트 등록(공개 이벤트·공모전)",
    "ok": true,
-   "items": 10,
-   "note": "10건 · 만료 1건 제외",
+   "items": 14,
+   "note": "14건 · 만료 1건 제외",
    "ms": 0
   },
   {
@@ -199,22 +199,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 41,
-  "hotdeals": 41,
-  "with_image": 41,
-  "new": 8,
-  "reused": 33,
+  "hotdeals_total": 38,
+  "hotdeals": 38,
+  "with_image": 38,
+  "new": 13,
+  "reused": 25,
   "removed": 0,
-  "files": 42,
+  "files": 39,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 52
+  "all_files": 49
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 33,
-  "new_hotdeal": 41,
+  "prev_hotdeal": 25,
+  "new_hotdeal": 38,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -1191,74 +1191,6 @@
    "image_url": ""
   },
   {
-   "id": "hot-feed-573404",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 레트로 산도161g2개 +하임142g2개+빅파이216g2개+죠리퐁74g2개 +아코티언 멀티백 증정",
-   "summary": "",
-   "price": "",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4720866123",
-   "board": "식품/건강",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "티백"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573404.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573403",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓]크라운 그레이스 애플피넛버터 298g 3개 +아코티언 멀티백 증정",
-   "summary": "",
-   "price": "",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4929425573",
-   "board": "식품/건강",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "티백"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573403.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573387",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 크라운제과 쿠크다스 4개 골라담기(화이트/커피/우베/케이크) 15,220원",
-   "summary": "",
-   "price": "15,220원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4589482831",
-   "board": "식품/건강",
-   "posted": "2026-12-16",
-   "comments": 0,
-   "matched": [
-    "커피"
-   ],
-   "tags": [
-    "커피"
-   ],
-   "image": "img/hot-feed-573387.jpg",
-   "image_url": ""
-  },
-  {
    "id": "event-20261223-daekyo-kidstv-merry-awards",
    "category": "event",
    "title": "대교어린이TV 2026 메리 어워즈 댓글 이벤트 (~12.25)",
@@ -1279,6 +1211,30 @@
    ],
    "days_left": 1,
    "dday": "D-1",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261224-hanulim-kids-book-vote",
+   "category": "event",
+   "title": "한울림어린이 2026 올해의 책 투표 (~12.27)",
+   "summary": "올해 가장 사랑한 한울림어린이 책 번호와 이유를 댓글로 남기고 게시물 하단 링크에서 참여 신청까지 해요. @hanulimkids 팔로우·게시물 좋아요 후 댓글 참여 · 12.21~12.27 · 무료.",
+   "prize": "한울림어린이 책 (20명)",
+   "host": "한울림어린이",
+   "source": "한울림어린이",
+   "source_key": "events_manual",
+   "url": "https://blog.naver.com/hanulimkids/224525076515",
+   "deadline": "2026-12-27",
+   "expires_at": "2026-12-27T23:59:59+09:00",
+   "posted": "2026-12-21",
+   "tags": [
+    "어린이",
+    "도서",
+    "투표",
+    "무료"
+   ],
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -1326,6 +1282,79 @@
    ],
    "days_left": 6,
    "dday": "D-6",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261224-coway-santa-kobi-wish",
+   "category": "event",
+   "title": "산타 코비에게 크리스마스 소원을 들려주세요! (~12.25)",
+   "summary": "@cowaykr.csr 인스타그램 팔로우·게시물 좋아요 후 나만의 크리스마스 소원을 댓글로 남겨요 · 12.18~12.25 · 무료.",
+   "prize": "네이버페이 포인트 1만원권 (10명)",
+   "host": "코웨이 사회공헌",
+   "source": "코웨이 사회공헌",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhFCQNOSLqf/",
+   "deadline": "2026-12-25",
+   "expires_at": "2026-12-25T23:59:59+09:00",
+   "posted": "2026-12-18",
+   "tags": [
+    "어린이",
+    "사회공헌",
+    "크리스마스",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 1,
+   "dday": "D-1",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261224-worldvision-vacation-lunchbox",
+   "category": "event",
+   "title": "월드비전 배민방학도시락 퀴즈 이벤트 (~12.25)",
+   "summary": "지난 겨울방학 아이들이 배민식사권으로 가장 많이 시켜 먹은 메뉴를 맞혀요(①치킨 ②피자 ③짜장면 ④마라탕). @worldvisionkorea 팔로우 후 정답 댓글 참여 · 12.18~12.25 · 무료.",
+   "prize": "배달의민족 상품권 5천원권 (10명)",
+   "host": "월드비전",
+   "source": "월드비전",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhFRieWEf0r/",
+   "deadline": "2026-12-25",
+   "expires_at": "2026-12-25T23:59:59+09:00",
+   "posted": "2026-12-18",
+   "tags": [
+    "어린이",
+    "사회공헌",
+    "퀴즈",
+    "무료"
+   ],
+   "days_left": 1,
+   "dday": "D-1",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261224-englishegg-year-end-settlement",
+   "category": "event",
+   "title": "잉글리시에그 2026 우리 아이 영어 연말정산 (~12.24)",
+   "summary": "올해 우리 아이 최애 영어 활동(최대 공제항목) 번호와 이유를 댓글로 남겨요. @englishegg 팔로우·게시물 좋아요 후 댓글 참여 · 12.18~12.24 · 무료.",
+   "prize": "이삭토스트 모바일 금액권 (10명)",
+   "host": "잉글리시에그",
+   "source": "잉글리시에그",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhFOI4QNtUf/",
+   "deadline": "2026-12-24",
+   "expires_at": "2026-12-24T23:59:59+09:00",
+   "posted": "2026-12-18",
+   "tags": [
+    "육아",
+    "영어교육",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1510,66 +1539,6 @@
    ],
    "days_left": 7,
    "dday": "D-7",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260922094330195",
-   "category": "event",
-   "title": "함께 만드는 육아, 아빠의 이야기를 들려주세요.",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "상세 페이지 확인",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EB%93%A4%EB%A0%A4%EC%A3%BC%EC%84%B8%EC%9A%94",
-   "deadline": "",
-   "expires_at": "",
-   "posted": "2026-09-22",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260917092207061",
-   "category": "event",
-   "title": "💬 궁금할 땐, 아이사랑에 톡!",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "상세 페이지 확인",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%95%84%EC%9D%B4%EC%82%AC%EB%9E%91%EC%97%90",
-   "deadline": "",
-   "expires_at": "",
-   "posted": "2026-09-17",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260805164930212",
-   "category": "event",
-   "title": "임신·출산 모바일 앱 '아이마중' 기능 소문내기 이벤트",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "상세 페이지 확인",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%95%84%EC%9D%B4%EB%A7%88%EC%A4%91",
-   "deadline": "",
-   "expires_at": "",
-   "posted": "2026-08-05",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
    "image": "",
    "image_url": ""
   },
