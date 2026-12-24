@@ -5,29 +5,29 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-25T03:54:12+09:00",
- "generated_label": "2026-12-25 03:54",
+ "generated_at": "2026-12-25T04:49:24+09:00",
+ "generated_label": "2026-12-25 04:49",
  "counts": {
-  "total": 73,
+  "total": 78,
   "benefit": 35,
   "hotdeal_baby": 5,
-  "hotdeal_living": 18,
-  "hotdeal": 23,
+  "hotdeal_living": 20,
+  "hotdeal": 25,
   "hotdeal_coupang": 6,
-  "hotdeal_image": 23,
+  "hotdeal_image": 25,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
    "지마켓": 6,
    "쿠팡 골드박스": 4,
-   "네이버 브랜드스토어": 3,
+   "네이버 브랜드스토어": 4,
    "쿠팡": 3,
    "공식몰": 2,
    "옥션": 2,
+   "네이버 스마트스토어": 2,
    "네이버 쇼핑": 1,
-   "CJ온스타일": 1,
-   "네이버 스마트스토어": 1
+   "CJ온스타일": 1
   },
-  "event": 15,
+  "event": 18,
   "benefit_groups": {
    "현금·수당": 8,
    "보육·돌봄": 2,
@@ -50,9 +50,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 20,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 20건 · 원문 링크 없어 제외 29건",
-   "ms": 28964
+   "items": 22,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 22건 · 원문 링크 없어 제외 27건",
+   "ms": 33660
   },
   {
    "key": "childcare",
@@ -60,7 +60,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2084
+   "ms": 2535
   },
   {
    "key": "childcare_news",
@@ -68,15 +68,15 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 2435
+   "ms": 2552
   },
   {
    "key": "childcare_event",
    "label": "아이사랑 이벤트",
    "ok": true,
-   "items": 0,
+   "items": 3,
    "note": "이벤트 게시판",
-   "ms": 18027
+   "ms": 60767
   },
   {
    "key": "childcare_edu",
@@ -84,7 +84,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 6018
+   "ms": 21740
   },
   {
    "key": "ddalkak",
@@ -92,7 +92,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 518
+   "ms": 392
   },
   {
    "key": "goldbox",
@@ -196,22 +196,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 23,
-  "hotdeals": 23,
-  "with_image": 23,
-  "new": 0,
+  "hotdeals_total": 25,
+  "hotdeals": 25,
+  "with_image": 25,
+  "new": 2,
   "reused": 23,
-  "removed": 16,
-  "files": 24,
+  "removed": 0,
+  "files": 26,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 34
+  "all_files": 36
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 39,
-  "new_hotdeal": 23,
+  "prev_hotdeal": 23,
+  "new_hotdeal": 25,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -815,6 +815,56 @@
    "image_url": ""
   },
   {
+   "id": "hot-feed-573482",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버]뉴트리션메이트 비타민c 3000 NONGMO 비타민씨 3000mg 60포(4,990원~/1만이상네멤무배)",
+   "summary": "",
+   "price": "4,990원",
+   "source": "네이버 스마트스토어",
+   "mall": "네이버 스마트스토어",
+   "source_key": "deal_feed",
+   "url": "https://smartstore.naver.com/nutritionmate/products/12633505525",
+   "board": "식품/건강",
+   "posted": "2026-12-21",
+   "comments": 0,
+   "matched": [
+    "비타민"
+   ],
+   "tags": [
+    "영양제"
+   ],
+   "image": "img/hot-feed-573482.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573479",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 올챌린지 3겹 뽑아쓰는 키친타올 100매 9개 (7,900원 / 무료)",
+   "summary": "",
+   "price": "7,900원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
+   "source_key": "deal_feed",
+   "url": "https://brand.naver.com/allchallenge/products/6631785129",
+   "board": "",
+   "posted": "2026-12-21",
+   "comments": 0,
+   "matched": [
+    "키친타올",
+    "타올"
+   ],
+   "tags": [
+    "주방",
+    "생활"
+   ],
+   "image": "img/hot-feed-573479.jpg",
+   "image_url": ""
+  },
+  {
    "id": "event-20261223-daekyo-kidstv-merry-awards",
    "category": "event",
    "title": "대교어린이TV 2026 메리 어워즈 댓글 이벤트 (~12.25)",
@@ -1139,6 +1189,66 @@
    ],
    "days_left": 6,
    "dday": "D-6",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-childcare-20260922094330195",
+   "category": "event",
+   "title": "함께 만드는 육아, 아빠의 이야기를 들려주세요.",
+   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
+   "prize": "상세 페이지 확인",
+   "host": "인구보건복지협회",
+   "source": "아이사랑 이벤트",
+   "source_key": "childcare_event",
+   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EB%93%A4%EB%A0%A4%EC%A3%BC%EC%84%B8%EC%9A%94",
+   "deadline": "",
+   "expires_at": "",
+   "posted": "2026-09-22",
+   "tags": [
+    "이벤트",
+    "아이사랑"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-childcare-20260917092207061",
+   "category": "event",
+   "title": "💬 궁금할 땐, 아이사랑에 톡!",
+   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
+   "prize": "상세 페이지 확인",
+   "host": "인구보건복지협회",
+   "source": "아이사랑 이벤트",
+   "source_key": "childcare_event",
+   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%95%84%EC%9D%B4%EC%82%AC%EB%9E%91%EC%97%90",
+   "deadline": "",
+   "expires_at": "",
+   "posted": "2026-09-17",
+   "tags": [
+    "이벤트",
+    "아이사랑"
+   ],
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-childcare-20260805164930212",
+   "category": "event",
+   "title": "임신·출산 모바일 앱 '아이마중' 기능 소문내기 이벤트",
+   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
+   "prize": "상세 페이지 확인",
+   "host": "인구보건복지협회",
+   "source": "아이사랑 이벤트",
+   "source_key": "childcare_event",
+   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%95%84%EC%9D%B4%EB%A7%88%EC%A4%91",
+   "deadline": "",
+   "expires_at": "",
+   "posted": "2026-08-05",
+   "tags": [
+    "이벤트",
+    "아이사랑"
+   ],
    "image": "",
    "image_url": ""
   },
