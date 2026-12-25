@@ -5,31 +5,31 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-25T11:11:54+09:00",
- "generated_label": "2026-12-25 11:11",
+ "generated_at": "2026-12-25T11:25:44+09:00",
+ "generated_label": "2026-12-25 11:25",
  "counts": {
-  "total": 96,
+  "total": 94,
   "benefit": 35,
   "hotdeal_baby": 3,
-  "hotdeal_living": 43,
-  "hotdeal": 46,
+  "hotdeal_living": 32,
+  "hotdeal": 35,
   "hotdeal_coupang": 8,
-  "hotdeal_image": 46,
+  "hotdeal_image": 35,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
-   "지마켓": 12,
-   "네이버 브랜드스토어": 8,
-   "공식몰": 6,
+   "지마켓": 7,
+   "네이버 브랜드스토어": 7,
    "쿠팡 골드박스": 5,
    "쿠팡": 4,
+   "공식몰": 3,
    "네이버 스마트스토어": 3,
-   "CJ온스타일": 2,
    "옥션": 2,
-   "카카오톡딜": 2,
    "네이버 쇼핑": 1,
-   "11번가": 1
+   "CJ온스타일": 1,
+   "11번가": 1,
+   "카카오톡딜": 1
   },
-  "event": 15,
+  "event": 24,
   "benefit_groups": {
    "현금·수당": 8,
    "보육·돌봄": 2,
@@ -52,9 +52,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 43,
-   "note": "국내·이건어때·해외핫딜 28페이지(최근 14일) · 쇼핑몰 원문 43건 · 원문 링크 없어 제외 5건",
-   "ms": 95483
+   "items": 31,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 31건 · 원문 링크 없어 제외 17건",
+   "ms": 34401
   },
   {
    "key": "childcare",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2269
+   "ms": 2107
   },
   {
    "key": "childcare_news",
@@ -70,7 +70,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 2851
+   "ms": 2649
   },
   {
    "key": "childcare_event",
@@ -78,7 +78,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 19308
+   "ms": 18615
   },
   {
    "key": "childcare_edu",
@@ -86,7 +86,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 9041
+   "ms": 7996
   },
   {
    "key": "ddalkak",
@@ -94,7 +94,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 338
+   "ms": 683
   },
   {
    "key": "goldbox",
@@ -116,8 +116,8 @@
    "key": "events_manual",
    "label": "무료 체험·이벤트 등록(공개 이벤트·공모전)",
    "ok": true,
-   "items": 13,
-   "note": "13건 · 만료 2건 제외",
+   "items": 22,
+   "note": "22건 · 만료 2건 제외",
    "ms": 0
   },
   {
@@ -198,22 +198,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 46,
-  "hotdeals": 46,
-  "with_image": 46,
-  "new": 19,
-  "reused": 27,
+  "hotdeals_total": 35,
+  "hotdeals": 35,
+  "with_image": 35,
+  "new": 10,
+  "reused": 25,
   "removed": 0,
-  "files": 47,
+  "files": 36,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 57
+  "all_files": 46
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 27,
-  "new_hotdeal": 46,
+  "prev_hotdeal": 25,
+  "new_hotdeal": 35,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -1119,258 +1119,100 @@
    "image_url": ""
   },
   {
-   "id": "hot-feed-573431",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[KT쇼핑라운지] 깨끗한나라 3겹 프레스티지 호텔 화장지 22M 30롤 3팩 (20,130원/무료)",
-   "summary": "",
-   "price": "20,130원",
-   "source": "공식몰",
-   "mall": "공식몰",
-   "source_key": "deal_feed",
-   "url": "https://ktmembership.page.link/9UzNuT7EnrSK2Ns77",
-   "board": "",
-   "posted": "2026-12-18",
-   "comments": 0,
-   "matched": [
-    "화장지"
-   ],
+   "id": "event-20261225-naturalize-kids-gomi-quiz",
+   "category": "event",
+   "title": "프리미엄 스마트 꾸미 퀴즈 (~12.27)",
+   "summary": "네추럴라이즈 키즈 인스타그램에서 진행하는 프리미엄 스마트 꾸미 퀴즈 이벤트예요. 인스타그램 참여(팔로우·좋아요·퀴즈 정답 댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.24 등록.",
+   "prize": "프리미엄 스마트 꾸미 본품 (3명)",
+   "host": "네추럴라이즈 키즈",
+   "source": "네추럴라이즈 키즈",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhPd4hdCYkG",
+   "deadline": "2026-12-27",
+   "expires_at": "2026-12-27T23:59:59+09:00",
+   "posted": "2026-12-24",
    "tags": [
-    "생활"
+    "유아",
+    "장난감",
+    "퀴즈",
+    "무료"
    ],
-   "image": "img/hot-feed-573431.jpg",
+   "days_left": 2,
+   "dday": "D-2",
+   "image": "",
    "image_url": ""
   },
   {
-   "id": "hot-feed-573421",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[CJ온스타일] 햇반 간편죽 8종 16개 방송특가 (39,690원/무료)",
-   "summary": "",
-   "price": "39,690원",
-   "source": "CJ온스타일",
-   "mall": "CJ온스타일",
-   "source_key": "deal_feed",
-   "url": "https://item.cjonstyle.com/nfront/mocode/M1244193",
-   "board": "식품/건강",
-   "posted": "2026-12-18",
-   "comments": 0,
-   "matched": [
-    "햇반"
-   ],
+   "id": "event-20261225-indigo-kids-calendar",
+   "category": "event",
+   "title": "인디고어린이 크리스마스 달력 선물 이벤트 (~12.27)",
+   "summary": "인디고어린이 인스타그램 크리스마스 달력 선물 이벤트예요. 인스타그램 참여(팔로우·좋아요·댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.23 등록.",
+   "prize": "인디고어린이 2027 달력 1종 (5명)",
+   "host": "인디고어린이",
+   "source": "인디고어린이",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhEg7DHuSr6/",
+   "deadline": "2026-12-27",
+   "expires_at": "2026-12-27T23:59:59+09:00",
+   "posted": "2026-12-23",
    "tags": [
-    "식품"
+    "어린이",
+    "달력",
+    "학용품",
+    "SNS이벤트",
+    "무료"
    ],
-   "image": "img/hot-feed-573421.jpg",
+   "days_left": 2,
+   "dday": "D-2",
+   "image": "",
    "image_url": ""
   },
   {
-   "id": "hot-feed-573412",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[라엘공식몰] 라엘 팬티라이너 3팩 9,900원 외 패밀리세일",
-   "summary": "",
-   "price": "9,900원",
-   "source": "공식몰",
-   "mall": "공식몰",
-   "source_key": "deal_feed",
-   "url": "https://getrael.co.kr/product/list.html?cate_no=346",
-   "board": "",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "팬티라이너"
-   ],
+   "id": "event-20261225-okkitto-baby-bodysuit",
+   "category": "event",
+   "title": "오끼뜨 예비 엄마를 위한 팔로워&댓글 이벤트 (~12.28)",
+   "summary": "오끼뜨 인스타그램에서 진행하는 예비 엄마를 위한 팔로워·댓글 이벤트예요. 인스타그램 참여(팔로우·좋아요·댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.23 등록.",
+   "prize": "(baby)어스프렌즈 바디수트 + 턱받이 세트 아이보리 (3명)",
+   "host": "오끼뜨",
+   "source": "오끼뜨",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhP3z2Oz_FI",
+   "deadline": "2026-12-28",
+   "expires_at": "2026-12-28T23:59:59+09:00",
+   "posted": "2026-12-23",
    "tags": [
-    "위생"
+    "신생아",
+    "출산준비",
+    "댓글이벤트",
+    "무료"
    ],
-   "image": "img/hot-feed-573412.jpg",
+   "days_left": 3,
+   "dday": "D-3",
+   "image": "",
    "image_url": ""
   },
   {
-   "id": "hot-feed-573404",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 레트로 산도161g2개 +하임142g2개+빅파이216g2개+죠리퐁74g2개 +아코티언 멀티백 증정",
-   "summary": "",
-   "price": "",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4720866123",
-   "board": "식품/건강",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "티백"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573404.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573403",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓]크라운 그레이스 애플피넛버터 298g 3개 +아코티언 멀티백 증정",
-   "summary": "",
-   "price": "",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4929425573",
-   "board": "식품/건강",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "티백"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573403.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573401",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 먼지없는 극세사 차렵이불/패드/커버 (SS/Q) (14,430/무료)",
-   "summary": "",
-   "price": "",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4886267340",
-   "board": "",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "이불"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573401.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573398",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[카카오] 간장게장 소 1.5kg (27,900원/무료)",
-   "summary": "",
-   "price": "27,900원",
-   "source": "카카오톡딜",
-   "mall": "카카오톡딜",
-   "source_key": "deal_feed",
-   "url": "https://store.kakao.com/leeyoofood/products/313430044",
-   "board": "식품/건강",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "간장"
-   ],
+   "id": "event-20261225-haegen-bottle-cheer",
+   "category": "event",
+   "title": "헤겐 말띠맘이 양띠맘에게 응원 댓글 이벤트 (~12.29)",
+   "summary": "헤겐코리아 인스타그램에서 진행하는 응원 댓글 이벤트예요. 인스타그램 참여(팔로우·좋아요·응원 댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.23 등록.",
+   "prize": "헤겐 신생아 젖병 150ml와 0단계 젖꼭지 (5명)",
+   "host": "헤겐코리아",
+   "source": "헤겐코리아",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhRdmEYwjoE",
+   "deadline": "2026-12-29",
+   "expires_at": "2026-12-29T23:59:59+09:00",
+   "posted": "2026-12-23",
    "tags": [
-    "장류"
+    "신생아",
+    "젖병",
+    "댓글이벤트",
+    "무료"
    ],
-   "image": "img/hot-feed-573398.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573395",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 제주 노지감귤 대과 10kg (8,000원/무배)",
-   "summary": "",
-   "price": "8,000원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4566600754",
-   "board": "식품/건강",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "귤",
-    "감귤"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573395.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573388",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버]실내 고체 탈취제 코튼브리즈 300g 2개 13,900원/무배",
-   "summary": "",
-   "price": "13,900원",
-   "source": "네이버 브랜드스토어",
-   "mall": "네이버 브랜드스토어",
-   "source_key": "deal_feed",
-   "url": "https://brand.naver.com/allchallenge/products/13754079255",
-   "board": "",
-   "posted": "2026-12-16",
-   "comments": 0,
-   "matched": [
-    "탈취제"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573388.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573387",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 크라운제과 쿠크다스 4개 골라담기(화이트/커피/우베/케이크) 15,220원",
-   "summary": "",
-   "price": "15,220원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4589482831",
-   "board": "식품/건강",
-   "posted": "2026-12-16",
-   "comments": 0,
-   "matched": [
-    "커피"
-   ],
-   "tags": [
-    "커피"
-   ],
-   "image": "img/hot-feed-573387.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573385",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[바노바기공식몰] 밀크씨슬 리페어 크림 4개 (10,000원/93%)",
-   "summary": "",
-   "price": "10,000원",
-   "source": "공식몰",
-   "mall": "공식몰",
-   "source_key": "deal_feed",
-   "url": "https://x.gd/Um2UK",
-   "board": "화장품",
-   "posted": "2026-12-16",
-   "comments": 0,
-   "matched": [
-    "크림"
-   ],
-   "tags": [
-    "보습"
-   ],
-   "image": "img/hot-feed-573385.jpg",
+   "days_left": 4,
+   "dday": "D-4",
+   "image": "",
    "image_url": ""
   },
   {
@@ -1422,6 +1264,30 @@
    "image_url": ""
   },
   {
+   "id": "event-20261225-footmart-santa-parents",
+   "category": "event",
+   "title": "풋마트 그때 우리 집 산타는 엄마 아빠였어요 이벤트 (~12.31)",
+   "summary": "풋마트 인스타그램에서 진행하는 연말 SNS 이벤트예요. 인스타그램 참여(팔로우·좋아요·댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.21 등록.",
+   "prize": "유윤 벨크로 컴포트화 또는 유윤 스토퍼 컴포트화 (2명)",
+   "host": "풋마트",
+   "source": "풋마트",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhEqNZTk5k9/",
+   "deadline": "2026-12-31",
+   "expires_at": "2026-12-31T23:59:59+09:00",
+   "posted": "2026-12-21",
+   "tags": [
+    "아동",
+    "신발",
+    "SNS이벤트",
+    "무료"
+   ],
+   "days_left": 6,
+   "dday": "D-6",
+   "image": "",
+   "image_url": ""
+  },
+  {
    "id": "event-20261223-kca-choking-prevention",
    "category": "event",
    "title": "KCA 글로벌 어린이 삼킴사고 예방 캠페인 공유 이벤트 (~12.25)",
@@ -1469,6 +1335,79 @@
    "image_url": ""
   },
   {
+   "id": "event-20261225-bravo-kids-bread-premiere",
+   "category": "event",
+   "title": "극장판 브레드이발소 시사회 초대 이벤트 (~12.28)",
+   "summary": "브라보키즈 인스타그램에서 진행하는 극장판 브레드이발소 시사회 초대 이벤트예요. 인스타그램 참여(팔로우·좋아요·댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.20 등록.",
+   "prize": "극장판 브레드이발소 시사회 초대 관람권 1인 2매 (5명)",
+   "host": "브라보키즈",
+   "source": "브라보키즈",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhEcsvlCG6A",
+   "deadline": "2026-12-28",
+   "expires_at": "2026-12-28T23:59:59+09:00",
+   "posted": "2026-12-20",
+   "tags": [
+    "어린이",
+    "시사회",
+    "영화",
+    "SNS이벤트",
+    "무료"
+   ],
+   "days_left": 3,
+   "dday": "D-3",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261225-daiichi-red-sheep-2027",
+   "category": "event",
+   "title": "다이치 2027 붉은 양의 해 이벤트 (~12.27)",
+   "summary": "다이치 인스타그램에서 진행하는 2027 붉은 양의 해 새해 이벤트예요. 인스타그램 참여(팔로우·좋아요·댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.20 등록.",
+   "prize": "리우 아기침대 (1명) · 리우 아기침대 시크릿 특가 쿠폰 (20명)",
+   "host": "다이치",
+   "source": "다이치",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhB8T5djPlh/",
+   "deadline": "2026-12-27",
+   "expires_at": "2026-12-27T23:59:59+09:00",
+   "posted": "2026-12-20",
+   "tags": [
+    "유아",
+    "아기침대",
+    "SNS이벤트",
+    "무료"
+   ],
+   "days_left": 2,
+   "dday": "D-2",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261225-rubylak-haddung-playbook",
+   "category": "event",
+   "title": "루비락 골든그램3 퀴즈 시그널 이벤트 (~12.27)",
+   "summary": "루비락 인스타그램에서 진행하는 골든그램3 퀴즈 이벤트예요. 인스타그램 참여(팔로우·좋아요·퀴즈 정답 댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.20 등록.",
+   "prize": "하뚱 세이하우스 아기병풍 (9만원 상당) (5명)",
+   "host": "루비락",
+   "source": "루비락",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhE27W8mW7P/",
+   "deadline": "2026-12-27",
+   "expires_at": "2026-12-27T23:59:59+09:00",
+   "posted": "2026-12-20",
+   "tags": [
+    "유아",
+    "아기병풍",
+    "퀴즈",
+    "무료"
+   ],
+   "days_left": 2,
+   "dday": "D-2",
+   "image": "",
+   "image_url": ""
+  },
+  {
    "id": "event-20261224-coway-santa-kobi-wish",
    "category": "event",
    "title": "산타 코비에게 크리스마스 소원을 들려주세요! (~12.25)",
@@ -1510,6 +1449,30 @@
     "어린이",
     "사회공헌",
     "퀴즈",
+    "무료"
+   ],
+   "days_left": 0,
+   "dday": "오늘 마감",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261225-huggies-baenaet-hair",
+   "category": "event",
+   "title": "[하기스] 배냇머리 스타일 댓글 이벤트 (~12.25)",
+   "summary": "하기스 인스타그램 배냇머리 스타일 댓글 이벤트예요. 게시물에 팔로우·좋아요 후 마음에 드는 배냇머리 스타일 번호를 댓글로 남기면 참여됩니다. 회원가입 없이 무료 · 12.18 등록.",
+   "prize": "하기스 네이처메이드 밤부 1pack (10명)",
+   "host": "하기스",
+   "source": "하기스",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhFfHQ0D4hT/",
+   "deadline": "2026-12-25",
+   "expires_at": "2026-12-25T23:59:59+09:00",
+   "posted": "2026-12-18",
+   "tags": [
+    "영유아",
+    "기저귀",
+    "댓글이벤트",
     "무료"
    ],
    "days_left": 0,
