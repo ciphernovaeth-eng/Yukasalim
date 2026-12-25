@@ -5,28 +5,27 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-26T06:42:42+09:00",
- "generated_label": "2026-12-26 06:42",
+ "generated_at": "2026-12-26T07:44:51+09:00",
+ "generated_label": "2026-12-26 07:44",
  "counts": {
-  "total": 97,
+  "total": 84,
   "benefit": 35,
   "hotdeal_baby": 4,
-  "hotdeal_living": 40,
-  "hotdeal": 44,
-  "hotdeal_coupang": 8,
-  "hotdeal_image": 44,
+  "hotdeal_living": 27,
+  "hotdeal": 31,
+  "hotdeal_coupang": 3,
+  "hotdeal_image": 31,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
-   "지마켓": 11,
+   "지마켓": 7,
    "네이버 브랜드스토어": 7,
-   "쿠팡 골드박스": 5,
-   "공식몰": 5,
    "쿠팡": 4,
-   "카카오톡딜": 3,
+   "공식몰": 3,
    "네이버 스마트스토어": 3,
-   "CJ온스타일": 2,
+   "카카오톡딜": 2,
    "옥션": 2,
    "네이버 쇼핑": 1,
+   "CJ온스타일": 1,
    "11번가": 1
   },
   "event": 18,
@@ -52,9 +51,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 41,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 41건 · 원문 링크 없어 제외 5건",
-   "ms": 46966
+   "items": 32,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 32건 · 원문 링크 없어 제외 14건",
+   "ms": 44789
   },
   {
    "key": "childcare",
@@ -62,7 +61,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2851
+   "ms": 2473
   },
   {
    "key": "childcare_news",
@@ -70,7 +69,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 3138
+   "ms": 2872
   },
   {
    "key": "childcare_event",
@@ -78,7 +77,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 21246
+   "ms": 22723
   },
   {
    "key": "childcare_edu",
@@ -86,7 +85,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 10819
+   "ms": 9847
   },
   {
    "key": "ddalkak",
@@ -94,14 +93,14 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 1037
+   "ms": 803
   },
   {
    "key": "goldbox",
    "label": "쿠팡 골드박스(수기 등록)",
    "ok": true,
-   "items": 5,
-   "note": "5건 · 만료 10건 제외",
+   "items": 0,
+   "note": "0건 · 만료 15건 제외",
    "ms": 0
   },
   {
@@ -184,7 +183,7 @@
    "AF6033415",
    "AF8716228"
   ],
-  "linked_items": 8,
+  "linked_items": 3,
   "dropped_links": 0,
   "note": "59건",
   "auto": {
@@ -198,22 +197,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 44,
-  "hotdeals": 44,
-  "with_image": 44,
+  "hotdeals_total": 31,
+  "hotdeals": 31,
+  "with_image": 31,
   "new": 0,
-  "reused": 44,
-  "removed": 0,
-  "files": 45,
+  "reused": 31,
+  "removed": 13,
+  "files": 32,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 55
+  "all_files": 42
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
   "prev_hotdeal": 44,
-  "new_hotdeal": 44,
+  "new_hotdeal": 31,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -310,181 +309,6 @@
    ],
    "image": "img/hot-feed-573449.jpg",
    "image_url": ""
-  },
-  {
-   "id": "goldbox-20261225-1",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "board": "주방",
-   "title": "모도리 깔끔 304 스텐 도마, 1개",
-   "summary": "정가 76,600원 → 18,400원(76% 할인) · 일반회원 18,700원 · 상품평 1,053 · 평점 4.5 · 스테인리스 304 · 골드박스 역대 최저 · 3개월 만 재등장",
-   "price": "18,400원",
-   "original_price": "76,600원",
-   "discount": "76%",
-   "price_note": "와우회원가",
-   "deal_until": "2026-12-26T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "1,053",
-   "checked_at": "2026-12-25",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "posted": "2026-12-25",
-   "deadline": "2026-12-26",
-   "expires_at": "2026-12-26T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "주방",
-    "도마",
-    "스테인리스"
-   ],
-   "image": "img/goldbox-20261225-1.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/30c4/45dc9b396e6ab5a83ac106de6a2505464fe664cb5a773a07096b2c3e4174.jpg",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jK1IKUD3g4"
-  },
-  {
-   "id": "goldbox-20261225-2",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "board": "생활용품",
-   "title": "르샤트라1802 건조기 시트 섬유유연제 클린코튼향, 140매, 1개",
-   "summary": "정가 33,300원 → 8,760원(74% 할인) · 일반회원 12,700원 · 상품평 6,701 · 평점 5.0 · 140매(1매당 약 63원) · 일반·와우 모두 골드박스 역대 최저 · 37일 만 재등장",
-   "price": "8,760원",
-   "original_price": "33,300원",
-   "discount": "74%",
-   "price_note": "와우회원가",
-   "deal_until": "2026-12-26T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "6,701",
-   "checked_at": "2026-12-25",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "posted": "2026-12-25",
-   "deadline": "2026-12-26",
-   "expires_at": "2026-12-26T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "생활",
-    "섬유유연제",
-    "건조기시트"
-   ],
-   "image": "img/goldbox-20261225-2.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/dca6/e8339989dd84f3e80594fcadc26b64c97d4c9b2564666960357ef943d30c.jpg",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jK1IKJIla0"
-  },
-  {
-   "id": "goldbox-20261225-3",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "board": "생활용품",
-   "title": "코멧 코팅 논슬립 옷걸이, 그레이, 30개",
-   "summary": "정가 21,000원 → 6,090원(71% 할인) · 일반회원 7,890원 · 상품평 9,999+ · 평점 5.0 · 30개(개당 약 203원) · 일반·와우 모두 골드박스 역대 최저 · 50일 만 재등장",
-   "price": "6,090원",
-   "original_price": "21,000원",
-   "discount": "71%",
-   "price_note": "와우회원가",
-   "deal_until": "2026-12-26T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "9,999+",
-   "checked_at": "2026-12-25",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "posted": "2026-12-25",
-   "deadline": "2026-12-26",
-   "expires_at": "2026-12-26T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "생활",
-    "옷걸이",
-    "수납"
-   ],
-   "image": "img/goldbox-20261225-3.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/6159495177099-4a9d32ed-2c24-4d1b-9f9f-36fbbfc7ed3b.jpg",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jK1IKDOyVU"
-  },
-  {
-   "id": "goldbox-20261225-4",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "board": "주방",
-   "title": "프로그 니트릴 장갑 M 흰색, 화이트, 1개 (100매입)",
-   "summary": "정가 27,300원 → 7,700원(72% 할인) · 일반회원 9,900원 · 상품평 8,624 · 평점 5.0 · 100매입(1매당 약 77원) · 일반·와우 모두 골드박스 역대 최저 · 38일 만 재등장",
-   "price": "7,700원",
-   "original_price": "27,300원",
-   "discount": "72%",
-   "price_note": "와우회원가",
-   "deal_until": "2026-12-26T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "8,624",
-   "checked_at": "2026-12-25",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "posted": "2026-12-25",
-   "deadline": "2026-12-26",
-   "expires_at": "2026-12-26T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "주방",
-    "니트릴장갑",
-    "위생"
-   ],
-   "image": "img/goldbox-20261225-4.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/106588554517861-c62b4971-f995-4e00-b8d4-c5b2b15e84ba.jpg",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jK1IK2Y1dI"
-  },
-  {
-   "id": "goldbox-20261225-5",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "board": "생활용품",
-   "title": "유한젠 얼룩제거제, 500ml, 1개",
-   "summary": "정가 12,870원 → 6,870원(47% 할인) · 일반회원 8,700원 · 상품평 5,569 · 평점 4.5 · 골드박스 역대 최저 · 3개월 만 재등장",
-   "price": "6,870원",
-   "original_price": "12,870원",
-   "discount": "47%",
-   "price_note": "와우회원가",
-   "deal_until": "2026-12-26T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "5,569",
-   "checked_at": "2026-12-25",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "posted": "2026-12-25",
-   "deadline": "2026-12-26",
-   "expires_at": "2026-12-26T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "생활",
-    "얼룩제거제",
-    "세탁"
-   ],
-   "image": "img/goldbox-20261225-5.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2024/12/03/15/6/9ed1f49c-a736-4d4b-b041-089deab3412d.jpg",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jK1IKPDR6G"
   },
   {
    "id": "hot-feed-573562",
@@ -1138,191 +962,6 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573436.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573431",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[KT쇼핑라운지] 깨끗한나라 3겹 프레스티지 호텔 화장지 22M 30롤 3팩 (20,130원/무료)",
-   "summary": "",
-   "price": "20,130원",
-   "source": "공식몰",
-   "mall": "공식몰",
-   "source_key": "deal_feed",
-   "url": "https://ktmembership.page.link/9UzNuT7EnrSK2Ns77",
-   "board": "",
-   "posted": "2026-12-18",
-   "comments": 0,
-   "matched": [
-    "화장지"
-   ],
-   "tags": [
-    "생활"
-   ],
-   "image": "img/hot-feed-573431.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573421",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[CJ온스타일] 햇반 간편죽 8종 16개 방송특가 (39,690원/무료)",
-   "summary": "",
-   "price": "39,690원",
-   "source": "CJ온스타일",
-   "mall": "CJ온스타일",
-   "source_key": "deal_feed",
-   "url": "https://item.cjonstyle.com/nfront/mocode/M1244193",
-   "board": "식품/건강",
-   "posted": "2026-12-18",
-   "comments": 0,
-   "matched": [
-    "햇반"
-   ],
-   "tags": [
-    "식품"
-   ],
-   "image": "img/hot-feed-573421.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573412",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[라엘공식몰] 라엘 팬티라이너 3팩 9,900원 외 패밀리세일",
-   "summary": "",
-   "price": "9,900원",
-   "source": "공식몰",
-   "mall": "공식몰",
-   "source_key": "deal_feed",
-   "url": "https://getrael.co.kr/product/list.html?cate_no=346",
-   "board": "",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "팬티라이너"
-   ],
-   "tags": [
-    "위생"
-   ],
-   "image": "img/hot-feed-573412.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573404",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 레트로 산도161g2개 +하임142g2개+빅파이216g2개+죠리퐁74g2개 +아코티언 멀티백 증정",
-   "summary": "",
-   "price": "",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4720866123",
-   "board": "식품/건강",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "티백"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573404.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573403",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓]크라운 그레이스 애플피넛버터 298g 3개 +아코티언 멀티백 증정",
-   "summary": "",
-   "price": "",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4929425573",
-   "board": "식품/건강",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "티백"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573403.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573401",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 먼지없는 극세사 차렵이불/패드/커버 (SS/Q) (14,430/무료)",
-   "summary": "",
-   "price": "",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4886267340",
-   "board": "",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "이불"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573401.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573398",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[카카오] 간장게장 소 1.5kg (27,900원/무료)",
-   "summary": "",
-   "price": "27,900원",
-   "source": "카카오톡딜",
-   "mall": "카카오톡딜",
-   "source_key": "deal_feed",
-   "url": "https://store.kakao.com/leeyoofood/products/313430044",
-   "board": "식품/건강",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "간장"
-   ],
-   "tags": [
-    "장류"
-   ],
-   "image": "img/hot-feed-573398.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573395",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 제주 노지감귤 대과 10kg (8,000원/무배)",
-   "summary": "",
-   "price": "8,000원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4566600754",
-   "board": "식품/건강",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "귤",
-    "감귤"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573395.jpg",
    "image_url": ""
   },
   {
