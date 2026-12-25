@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24",
- "source": "쿠팡 골드박스 2026-12-24 09:30 · outputs/2026-12-24-hotdeal-notice/notice-0930.md",
+ "updated_at": "2026-12-25",
+ "source": "쿠팡 골드박스 2026-12-25 09:30 · outputs/2026-12-25-hotdeal-notice/notice-0930.md",
  "note": "쿠팡 골드박스는 봇 차단·자바스크립트 렌더링이라 collect.py(표준 라이브러리)가 읽지 못합니다. 사람이 골드박스 카드에서 확인한 값만 여기 수기 등록하고, collect.py 가 핫딜 목록에 병합합니다. 가격은 골드박스 카드의 와우회원가 기준이며, posted 는 확인일·deadline 은 특가 마감일입니다. expires_at(ISO 8601 KST)을 넣으면 그 시각이 지난 항목은 collect.py 가 자동으로 목록에서 제외합니다. image_url 은 쿠팡 상품 썸네일 주소로, 로컬 img/{id}.jpg 가 없으면 collect.py 가 이 주소에서 내려받아 저장합니다. 구매 링크는 data/coupang_links.json 의 같은 id 항목에서 붙습니다(타인 제휴 링크 금지). 토스쇼핑 수기 등록 항목(source_key toss)은 구매 링크를 url 에 적습니다(사용자 토스 쉐어링크로 교체 가능).",
  "deals": [
   {
@@ -258,6 +258,131 @@
     "보습"
    ],
    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2024/01/04/11/8/cc6a50ae-d519-4980-ae7a-5e6eff5c0f02.jpg"
+  },
+  {
+   "id": "goldbox-20261225-1",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "주방",
+   "title": "모도리 깔끔 304 스텐 도마, 1개",
+   "price": "18,400원",
+   "original_price": "76,600원",
+   "discount": "76%",
+   "price_note": "와우회원가",
+   "summary": "정가 76,600원 → 18,400원(76% 할인) · 일반회원 18,700원 · 상품평 1,053 · 평점 4.5 · 스테인리스 304 · 골드박스 역대 최저 · 3개월 만 재등장",
+   "reviews": "1,053",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-25",
+   "deadline": "2026-12-26",
+   "expires_at": "2026-12-26T07:00:00+09:00",
+   "tags": [
+    "주방",
+    "도마",
+    "스테인리스"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/30c4/45dc9b396e6ab5a83ac106de6a2505464fe664cb5a773a07096b2c3e4174.jpg"
+  },
+  {
+   "id": "goldbox-20261225-2",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "생활용품",
+   "title": "르샤트라1802 건조기 시트 섬유유연제 클린코튼향, 140매, 1개",
+   "price": "8,760원",
+   "original_price": "33,300원",
+   "discount": "74%",
+   "price_note": "와우회원가",
+   "summary": "정가 33,300원 → 8,760원(74% 할인) · 일반회원 12,700원 · 상품평 6,701 · 평점 5.0 · 140매(1매당 약 63원) · 일반·와우 모두 골드박스 역대 최저 · 37일 만 재등장",
+   "reviews": "6,701",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-25",
+   "deadline": "2026-12-26",
+   "expires_at": "2026-12-26T07:00:00+09:00",
+   "tags": [
+    "생활",
+    "섬유유연제",
+    "건조기시트"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/dca6/e8339989dd84f3e80594fcadc26b64c97d4c9b2564666960357ef943d30c.jpg"
+  },
+  {
+   "id": "goldbox-20261225-3",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "생활용품",
+   "title": "코멧 코팅 논슬립 옷걸이, 그레이, 30개",
+   "price": "6,090원",
+   "original_price": "21,000원",
+   "discount": "71%",
+   "price_note": "와우회원가",
+   "summary": "정가 21,000원 → 6,090원(71% 할인) · 일반회원 7,890원 · 상품평 9,999+ · 평점 5.0 · 30개(개당 약 203원) · 일반·와우 모두 골드박스 역대 최저 · 50일 만 재등장",
+   "reviews": "9,999+",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-25",
+   "deadline": "2026-12-26",
+   "expires_at": "2026-12-26T07:00:00+09:00",
+   "tags": [
+    "생활",
+    "옷걸이",
+    "수납"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/6159495177099-4a9d32ed-2c24-4d1b-9f9f-36fbbfc7ed3b.jpg"
+  },
+  {
+   "id": "goldbox-20261225-4",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "주방",
+   "title": "프로그 니트릴 장갑 M 흰색, 화이트, 1개 (100매입)",
+   "price": "7,700원",
+   "original_price": "27,300원",
+   "discount": "72%",
+   "price_note": "와우회원가",
+   "summary": "정가 27,300원 → 7,700원(72% 할인) · 일반회원 9,900원 · 상품평 8,624 · 평점 5.0 · 100매입(1매당 약 77원) · 일반·와우 모두 골드박스 역대 최저 · 38일 만 재등장",
+   "reviews": "8,624",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-25",
+   "deadline": "2026-12-26",
+   "expires_at": "2026-12-26T07:00:00+09:00",
+   "tags": [
+    "주방",
+    "니트릴장갑",
+    "위생"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/106588554517861-c62b4971-f995-4e00-b8d4-c5b2b15e84ba.jpg"
+  },
+  {
+   "id": "goldbox-20261225-5",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "생활용품",
+   "title": "유한젠 얼룩제거제, 500ml, 1개",
+   "price": "6,870원",
+   "original_price": "12,870원",
+   "discount": "47%",
+   "price_note": "와우회원가",
+   "summary": "정가 12,870원 → 6,870원(47% 할인) · 일반회원 8,700원 · 상품평 5,569 · 평점 4.5 · 골드박스 역대 최저 · 3개월 만 재등장",
+   "reviews": "5,569",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-25",
+   "deadline": "2026-12-26",
+   "expires_at": "2026-12-26T07:00:00+09:00",
+   "tags": [
+    "생활",
+    "얼룩제거제",
+    "세탁"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2024/12/03/15/6/9ed1f49c-a736-4d4b-b041-089deab3412d.jpg"
   }
  ]
 }

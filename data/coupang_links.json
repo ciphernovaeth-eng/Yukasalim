@@ -613,6 +613,66 @@
    "issued_via": "openapi",
    "product_id": "7813805080",
    "checked_at": "2026-12-24"
+  },
+  {
+   "deal_id": "goldbox-20261225-1",
+   "title": "모도리 깔끔 304 스텐 도마, 1개",
+   "coupang_partner_url": "https://link.coupang.com/a/jK1IKUD3g4",
+   "coupang_url": "https://www.coupang.com/vp/products/7774161761?itemId=20996049697&vendorItemId=88375174068",
+   "deal_price": "18,400원",
+   "source": "goldbox_2026-12-25_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "7774161761",
+   "checked_at": "2026-12-25"
+  },
+  {
+   "deal_id": "goldbox-20261225-2",
+   "title": "르샤트라1802 건조기 시트 섬유유연제 클린코튼향 본품, 140매, 1개",
+   "coupang_partner_url": "https://link.coupang.com/a/jK1IKJIla0",
+   "coupang_url": "https://www.coupang.com/vp/products/8379829212?itemId=24214993428&vendorItemId=91232348637",
+   "deal_price": "8,760원",
+   "source": "goldbox_2026-12-25_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "8379829212",
+   "checked_at": "2026-12-25"
+  },
+  {
+   "deal_id": "goldbox-20261225-3",
+   "title": "코멧 코팅 논슬립 옷걸이, 그레이, 30개",
+   "coupang_partner_url": "https://link.coupang.com/a/jK1IKDOyVU",
+   "coupang_url": "https://www.coupang.com/vp/products/256738242?itemId=1073330934&vendorItemId=5565470969",
+   "deal_price": "6,090원",
+   "source": "goldbox_2026-12-25_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "256738242",
+   "checked_at": "2026-12-25"
+  },
+  {
+   "deal_id": "goldbox-20261225-4",
+   "title": "프로그 니트릴 장갑 M 흰색, 화이트, 1개",
+   "coupang_partner_url": "https://link.coupang.com/a/jK1IK2Y1dI",
+   "coupang_url": "https://www.coupang.com/vp/products/6595897960?itemId=14902348490&vendorItemId=72130895881",
+   "deal_price": "7,700원",
+   "source": "goldbox_2026-12-25_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "6595897960",
+   "checked_at": "2026-12-25"
+  },
+  {
+   "deal_id": "goldbox-20261225-5",
+   "title": "유한젠 얼룩제거제, 500ml, 1개",
+   "coupang_partner_url": "https://link.coupang.com/a/jK1IKPDR6G",
+   "coupang_url": "https://www.coupang.com/vp/products/8487641912?itemId=24564781884&vendorItemId=91576903764",
+   "deal_price": "6,870원",
+   "source": "goldbox_2026-12-25_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "8487641912",
+   "checked_at": "2026-12-25"
   }
  ],
  "excluded": [
