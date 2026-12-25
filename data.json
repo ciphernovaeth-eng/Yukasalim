@@ -5,31 +5,31 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-25T23:50:54+09:00",
- "generated_label": "2026-12-25 23:50",
+ "generated_at": "2026-12-26T00:49:50+09:00",
+ "generated_label": "2026-12-26 00:49",
  "counts": {
-  "total": 104,
+  "total": 87,
   "benefit": 35,
   "hotdeal_baby": 4,
-  "hotdeal_living": 41,
-  "hotdeal": 45,
-  "hotdeal_coupang": 8,
-  "hotdeal_image": 45,
+  "hotdeal_living": 30,
+  "hotdeal": 34,
+  "hotdeal_coupang": 7,
+  "hotdeal_image": 34,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
-   "지마켓": 11,
-   "네이버 브랜드스토어": 8,
+   "지마켓": 7,
+   "네이버 브랜드스토어": 6,
    "쿠팡 골드박스": 5,
-   "공식몰": 5,
-   "쿠팡": 4,
-   "카카오톡딜": 3,
+   "쿠팡": 3,
+   "공식몰": 3,
    "네이버 스마트스토어": 3,
-   "CJ온스타일": 2,
+   "카카오톡딜": 2,
    "옥션": 2,
    "네이버 쇼핑": 1,
+   "CJ온스타일": 1,
    "11번가": 1
   },
-  "event": 24,
+  "event": 18,
   "benefit_groups": {
    "현금·수당": 8,
    "보육·돌봄": 2,
@@ -37,14 +37,14 @@
    "지자체 출산지원금": 10,
    "정책·소식": 12
   },
-  "place": 76,
-  "place_paid": 29,
-  "place_festival": 9,
-  "place_ticket": 24,
+  "place": 75,
+  "place_paid": 28,
+  "place_festival": 8,
+  "place_ticket": 23,
   "place_coupang": 23,
   "place_image": 11,
-  "place_image_url": 76,
-  "place_image_any": 76,
+  "place_image_url": 75,
+  "place_image_any": 75,
   "place_image_files": 11
  },
  "sources": [
@@ -52,9 +52,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 42,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 42건 · 원문 링크 없어 제외 5건",
-   "ms": 100873
+   "items": 30,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 30건 · 원문 링크 없어 제외 16건",
+   "ms": 36117
   },
   {
    "key": "childcare",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 3446
+   "ms": 2101
   },
   {
    "key": "childcare_news",
@@ -70,7 +70,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 2820
+   "ms": 2571
   },
   {
    "key": "childcare_event",
@@ -78,7 +78,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 18990
+   "ms": 19007
   },
   {
    "key": "childcare_edu",
@@ -86,7 +86,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 9889
+   "ms": 8213
   },
   {
    "key": "ddalkak",
@@ -94,7 +94,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 1257
+   "ms": 582
   },
   {
    "key": "goldbox",
@@ -116,8 +116,8 @@
    "key": "events_manual",
    "label": "무료 체험·이벤트 등록(공개 이벤트·공모전)",
    "ok": true,
-   "items": 22,
-   "note": "22건 · 만료 2건 제외",
+   "items": 16,
+   "note": "16건 · 만료 8건 제외",
    "ms": 0
   },
   {
@@ -184,7 +184,7 @@
    "AF6033415",
    "AF8716228"
   ],
-  "linked_items": 8,
+  "linked_items": 7,
   "dropped_links": 0,
   "note": "59건",
   "auto": {
@@ -198,22 +198,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 45,
-  "hotdeals": 45,
-  "with_image": 45,
-  "new": 19,
-  "reused": 26,
-  "removed": 0,
-  "files": 46,
+  "hotdeals_total": 34,
+  "hotdeals": 34,
+  "with_image": 34,
+  "new": 0,
+  "reused": 34,
+  "removed": 11,
+  "files": 35,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 56
+  "all_files": 45
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 26,
-  "new_hotdeal": 45,
+  "prev_hotdeal": 45,
+  "new_hotdeal": 34,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -342,8 +342,8 @@
    ],
    "image": "img/goldbox-20261225-1.jpg",
    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/30c4/45dc9b396e6ab5a83ac106de6a2505464fe664cb5a773a07096b2c3e4174.jpg",
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "coupang_partner_url": "https://link.coupang.com/a/jK1IKUD3g4"
   },
   {
@@ -377,8 +377,8 @@
    ],
    "image": "img/goldbox-20261225-2.jpg",
    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/dca6/e8339989dd84f3e80594fcadc26b64c97d4c9b2564666960357ef943d30c.jpg",
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "coupang_partner_url": "https://link.coupang.com/a/jK1IKJIla0"
   },
   {
@@ -412,8 +412,8 @@
    ],
    "image": "img/goldbox-20261225-3.jpg",
    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/6159495177099-4a9d32ed-2c24-4d1b-9f9f-36fbbfc7ed3b.jpg",
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "coupang_partner_url": "https://link.coupang.com/a/jK1IKDOyVU"
   },
   {
@@ -447,8 +447,8 @@
    ],
    "image": "img/goldbox-20261225-4.jpg",
    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/106588554517861-c62b4971-f995-4e00-b8d4-c5b2b15e84ba.jpg",
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "coupang_partner_url": "https://link.coupang.com/a/jK1IK2Y1dI"
   },
   {
@@ -482,8 +482,8 @@
    ],
    "image": "img/goldbox-20261225-5.jpg",
    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2024/12/03/15/6/9ed1f49c-a736-4d4b-b041-089deab3412d.jpg",
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "coupang_partner_url": "https://link.coupang.com/a/jK1IKPDR6G"
   },
   {
@@ -1094,260 +1094,6 @@
    "image_url": ""
   },
   {
-   "id": "hot-feed-573437",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[쿠팡] 동호식품 명태 배추김치 2kg (30,500원/무배)",
-   "summary": "",
-   "price": "30,500원",
-   "source": "쿠팡",
-   "mall": "쿠팡",
-   "source_key": "deal_feed",
-   "url": "https://www.coupang.com/vp/products/9425482608?vendorItemId=94789794242&src=1032001&spec=10305199&addtag=400&ctag=9425482608&itime=20261218121708&pageType=PRODUCT&pageValue=9425482608&wPcid=17647477492333304437001&wRef=cr.shopping.naver.com&wTime=20261218121708&redirect=landing&mcid=0a6ec516d26c465fa4a63c8b9ae175be",
-   "board": "식품/건강",
-   "posted": "2026-12-18",
-   "comments": 0,
-   "matched": [
-    "김치"
-   ],
-   "tags": [
-    "김치"
-   ],
-   "coupang_partner_url": "https://link.coupang.com/a/jz6E0IzM6e",
-   "image": "img/hot-feed-573437.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573436",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 대구 서문시장 빨간어묵 20꼬치 + 매운소스 2봉 (11,900원/무배)",
-   "summary": "",
-   "price": "11,900원",
-   "source": "네이버 브랜드스토어",
-   "mall": "네이버 브랜드스토어",
-   "source_key": "deal_feed",
-   "url": "https://brand.naver.com/lohasmart/products/10268733131",
-   "board": "식품/건강",
-   "posted": "2026-12-18",
-   "comments": 0,
-   "matched": [
-    "어묵"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573436.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573431",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[KT쇼핑라운지] 깨끗한나라 3겹 프레스티지 호텔 화장지 22M 30롤 3팩 (20,130원/무료)",
-   "summary": "",
-   "price": "20,130원",
-   "source": "공식몰",
-   "mall": "공식몰",
-   "source_key": "deal_feed",
-   "url": "https://ktmembership.page.link/9UzNuT7EnrSK2Ns77",
-   "board": "",
-   "posted": "2026-12-18",
-   "comments": 0,
-   "matched": [
-    "화장지"
-   ],
-   "tags": [
-    "생활"
-   ],
-   "image": "img/hot-feed-573431.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573421",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[CJ온스타일] 햇반 간편죽 8종 16개 방송특가 (39,690원/무료)",
-   "summary": "",
-   "price": "39,690원",
-   "source": "CJ온스타일",
-   "mall": "CJ온스타일",
-   "source_key": "deal_feed",
-   "url": "https://item.cjonstyle.com/nfront/mocode/M1244193",
-   "board": "식품/건강",
-   "posted": "2026-12-18",
-   "comments": 0,
-   "matched": [
-    "햇반"
-   ],
-   "tags": [
-    "식품"
-   ],
-   "image": "img/hot-feed-573421.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573412",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[라엘공식몰] 라엘 팬티라이너 3팩 9,900원 외 패밀리세일",
-   "summary": "",
-   "price": "9,900원",
-   "source": "공식몰",
-   "mall": "공식몰",
-   "source_key": "deal_feed",
-   "url": "https://getrael.co.kr/product/list.html?cate_no=346",
-   "board": "",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "팬티라이너"
-   ],
-   "tags": [
-    "위생"
-   ],
-   "image": "img/hot-feed-573412.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573404",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 레트로 산도161g2개 +하임142g2개+빅파이216g2개+죠리퐁74g2개 +아코티언 멀티백 증정",
-   "summary": "",
-   "price": "",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4720866123",
-   "board": "식품/건강",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "티백"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573404.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573403",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓]크라운 그레이스 애플피넛버터 298g 3개 +아코티언 멀티백 증정",
-   "summary": "",
-   "price": "",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4929425573",
-   "board": "식품/건강",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "티백"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573403.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573401",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 먼지없는 극세사 차렵이불/패드/커버 (SS/Q) (14,430/무료)",
-   "summary": "",
-   "price": "",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4886267340",
-   "board": "",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "이불"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573401.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573398",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[카카오] 간장게장 소 1.5kg (27,900원/무료)",
-   "summary": "",
-   "price": "27,900원",
-   "source": "카카오톡딜",
-   "mall": "카카오톡딜",
-   "source_key": "deal_feed",
-   "url": "https://store.kakao.com/leeyoofood/products/313430044",
-   "board": "식품/건강",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "간장"
-   ],
-   "tags": [
-    "장류"
-   ],
-   "image": "img/hot-feed-573398.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573395",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 제주 노지감귤 대과 10kg (8,000원/무배)",
-   "summary": "",
-   "price": "8,000원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4566600754",
-   "board": "식품/건강",
-   "posted": "2026-12-17",
-   "comments": 0,
-   "matched": [
-    "귤",
-    "감귤"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573395.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573388",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버]실내 고체 탈취제 코튼브리즈 300g 2개 13,900원/무배",
-   "summary": "",
-   "price": "13,900원",
-   "source": "네이버 브랜드스토어",
-   "mall": "네이버 브랜드스토어",
-   "source_key": "deal_feed",
-   "url": "https://brand.naver.com/allchallenge/products/13754079255",
-   "board": "",
-   "posted": "2026-12-16",
-   "comments": 0,
-   "matched": [
-    "탈취제"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573388.jpg",
-   "image_url": ""
-  },
-  {
    "id": "event-20261225-naturalize-kids-gomi-quiz",
    "category": "event",
    "title": "프리미엄 스마트 꾸미 퀴즈 (~12.27)",
@@ -1366,8 +1112,8 @@
     "퀴즈",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -1391,8 +1137,8 @@
     "SNS이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -1415,8 +1161,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1439,32 +1185,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261223-daekyo-kidstv-merry-awards",
-   "category": "event",
-   "title": "대교어린이TV 2026 메리 어워즈 댓글 이벤트 (~12.25)",
-   "summary": "좋아하는 애니메이션 제목과 주고 싶은 특별한 상 이름을 댓글로 남겨요(예: 뚜식이-배꼽 실종상). 대교어린이TV 인스타그램 팔로우 후 댓글 참여 · 12.21~12.25 · 무료.",
-   "prize": "투썸플레이스 떠먹는 스트로베리 초콜릿 생크림 (5명) · 메가MGC커피 HOT 아메리카노 (5명)",
-   "host": "대교어린이TV",
-   "source": "대교어린이TV",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/DhMI_yAH7g9/",
-   "deadline": "2026-12-25",
-   "expires_at": "2026-12-25T23:59:59+09:00",
-   "posted": "2026-12-21",
-   "tags": [
-    "어린이",
-    "애니메이션",
-    "댓글이벤트",
-    "무료"
-   ],
-   "days_left": 0,
-   "dday": "오늘 마감",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -1487,8 +1209,8 @@
     "투표",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -1511,31 +1233,8 @@
     "SNS이벤트",
     "무료"
    ],
-   "days_left": 6,
-   "dday": "D-6",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261223-kca-choking-prevention",
-   "category": "event",
-   "title": "KCA 글로벌 어린이 삼킴사고 예방 캠페인 공유 이벤트 (~12.25)",
-   "summary": "‘작은 부품은 아이 손이 닿지 않게’ 어린이 삼킴사고 예방 포스터와 필수 해시태그(#CONSCIOUS_CHOKING #어린이삼킴사고예방)를 SNS에 전체공개로 올리고 12.25까지 유지한 뒤, 네이버폼 설문·게시물 캡처·URL을 제출해요. 19세 이상 전국민 무료 · 11.16~12.25.",
-   "prize": "투썸플레이스 커피 모바일 상품권 4,700원권 (200명)",
-   "host": "한국제품안전관리원·한국소비자원",
-   "source": "한국제품안전관리원",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/DfoKleTk4ay/",
-   "deadline": "2026-12-25",
-   "expires_at": "2026-12-25T23:59:59+09:00",
-   "posted": "2026-12-20",
-   "tags": [
-    "어린이",
-    "안전캠페인",
-    "무료"
-   ],
-   "days_left": 0,
-   "dday": "오늘 마감",
+   "days_left": 5,
+   "dday": "D-5",
    "image": "",
    "image_url": ""
   },
@@ -1558,8 +1257,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "image": "",
    "image_url": ""
   },
@@ -1583,8 +1282,8 @@
     "SNS이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1607,8 +1306,8 @@
     "SNS이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -1631,104 +1330,8 @@
     "퀴즈",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261224-coway-santa-kobi-wish",
-   "category": "event",
-   "title": "산타 코비에게 크리스마스 소원을 들려주세요! (~12.25)",
-   "summary": "@cowaykr.csr 인스타그램 팔로우·게시물 좋아요 후 나만의 크리스마스 소원을 댓글로 남겨요 · 12.18~12.25 · 무료.",
-   "prize": "네이버페이 포인트 1만원권 (10명)",
-   "host": "코웨이 사회공헌",
-   "source": "코웨이 사회공헌",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/DhFCQNOSLqf/",
-   "deadline": "2026-12-25",
-   "expires_at": "2026-12-25T23:59:59+09:00",
-   "posted": "2026-12-18",
-   "tags": [
-    "어린이",
-    "사회공헌",
-    "크리스마스",
-    "댓글이벤트",
-    "무료"
-   ],
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261224-worldvision-vacation-lunchbox",
-   "category": "event",
-   "title": "월드비전 배민방학도시락 퀴즈 이벤트 (~12.25)",
-   "summary": "지난 겨울방학 아이들이 배민식사권으로 가장 많이 시켜 먹은 메뉴를 맞혀요(①치킨 ②피자 ③짜장면 ④마라탕). @worldvisionkorea 팔로우 후 정답 댓글 참여 · 12.18~12.25 · 무료.",
-   "prize": "배달의민족 상품권 5천원권 (10명)",
-   "host": "월드비전",
-   "source": "월드비전",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/DhFRieWEf0r/",
-   "deadline": "2026-12-25",
-   "expires_at": "2026-12-25T23:59:59+09:00",
-   "posted": "2026-12-18",
-   "tags": [
-    "어린이",
-    "사회공헌",
-    "퀴즈",
-    "무료"
-   ],
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261225-huggies-baenaet-hair",
-   "category": "event",
-   "title": "[하기스] 배냇머리 스타일 댓글 이벤트 (~12.25)",
-   "summary": "하기스 인스타그램 배냇머리 스타일 댓글 이벤트예요. 게시물에 팔로우·좋아요 후 마음에 드는 배냇머리 스타일 번호를 댓글로 남기면 참여됩니다. 회원가입 없이 무료 · 12.18 등록.",
-   "prize": "하기스 네이처메이드 밤부 1pack (10명)",
-   "host": "하기스",
-   "source": "하기스",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/DhFfHQ0D4hT/",
-   "deadline": "2026-12-25",
-   "expires_at": "2026-12-25T23:59:59+09:00",
-   "posted": "2026-12-18",
-   "tags": [
-    "영유아",
-    "기저귀",
-    "댓글이벤트",
-    "무료"
-   ],
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-2026-ncsc-christmas",
-   "category": "event",
-   "title": "2026 국립어린이과학관 크리스마스 행사 (12.25)",
-   "summary": "크리스마스 당일 하루 열리는 무료 행사예요. 오너먼트 만들기·선물 뽑기·산타 코스튬 체험·산타에게 편지 쓰기 등 현장 선착순·예약 없음(09:30~17:00). 서울 종로구 창경궁로 215.",
-   "prize": "무료 체험 (현장 선착순 · 오너먼트 시간당 25명·선물 뽑기 400명)",
-   "host": "국립어린이과학관",
-   "source": "국립어린이과학관",
-   "source_key": "events_manual",
-   "url": "https://www.sciencecenter.go.kr/csc/cultural-event/event",
-   "deadline": "2026-12-25",
-   "expires_at": "2026-12-25T23:59:59+09:00",
-   "posted": "2026-12-15",
-   "tags": [
-    "어린이",
-    "크리스마스",
-    "무료"
-   ],
-   "days_left": 0,
-   "dday": "오늘 마감",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -1750,8 +1353,8 @@
     "체험",
     "크리스마스"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -1773,8 +1376,8 @@
     "그림공모전",
     "무료"
    ],
-   "days_left": 6,
-   "dday": "D-6",
+   "days_left": 5,
+   "dday": "D-5",
    "image": "",
    "image_url": ""
   },
@@ -1796,8 +1399,8 @@
     "독후감",
     "무료"
    ],
-   "days_left": 26,
-   "dday": "D-26",
+   "days_left": 25,
+   "dday": "D-25",
    "image": "",
    "image_url": ""
   },
@@ -1819,8 +1422,8 @@
     "그림공모전",
     "무료"
    ],
-   "days_left": 16,
-   "dday": "D-16",
+   "days_left": 15,
+   "dday": "D-15",
    "image": "",
    "image_url": ""
   },
@@ -1842,8 +1445,8 @@
     "그림공모전",
     "무료"
    ],
-   "days_left": 19,
-   "dday": "D-19",
+   "days_left": 18,
+   "dday": "D-18",
    "image": "",
    "image_url": ""
   },
@@ -1865,8 +1468,8 @@
     "행사",
     "부모·가족"
    ],
-   "days_left": 35,
-   "dday": "D-35",
+   "days_left": 34,
+   "dday": "D-34",
    "image": "",
    "image_url": ""
   },
@@ -1888,8 +1491,8 @@
     "그림공모전",
     "무료"
    ],
-   "days_left": 6,
-   "dday": "D-6",
+   "days_left": 5,
+   "dday": "D-5",
    "image": "",
    "image_url": ""
   },
@@ -1910,8 +1513,8 @@
     "딸깍"
    ],
    "needs_login": false,
-   "days_left": 35,
-   "dday": "D-35",
+   "days_left": 34,
+   "dday": "D-34",
    "image": "",
    "image_url": ""
   },
@@ -4728,8 +4331,8 @@
    "period_start": "2026-12-11",
    "period_end": "2027-01-31",
    "period": "26.12.11~27.1.31",
-   "days_left": 37,
-   "dday": "D-37",
+   "days_left": 36,
+   "dday": "D-36",
    "note": "",
    "image": "img/places/festival-cheonggye.jpg",
    "image_credit": "사진: Striker9498 / Wikimedia Commons (CC0)",
@@ -4774,8 +4377,8 @@
    "period_start": "2026-12-11",
    "period_end": "2026-12-31",
    "period": "12.11~12.31",
-   "days_left": 6,
-   "dday": "D-6",
+   "days_left": 5,
+   "dday": "D-5",
    "note": "",
    "image": "",
    "image_credit": "",
@@ -4821,8 +4424,8 @@
    "period_start": "2026-12-11",
    "period_end": "2027-01-10",
    "period": "26.12.11~27.1.10",
-   "days_left": 16,
-   "dday": "D-16",
+   "days_left": 15,
+   "dday": "D-15",
    "note": "",
    "image": "img/places/festival-gwanghwamun.jpg",
    "image_credit": "사진: 서울관광재단 / Wikimedia Commons (KOGL 제1유형)",
@@ -4868,8 +4471,8 @@
    "period_start": "2026-12-04",
    "period_end": "2027-03-14",
    "period": "26.12.4~27.3.14",
-   "days_left": 79,
-   "dday": "D-79",
+   "days_left": 78,
+   "dday": "D-78",
    "note": "",
    "image": "",
    "image_credit": "",
@@ -4915,8 +4518,8 @@
    "period_start": "2026-11-21",
    "period_end": "2026-12-31",
    "period": "11.21~12.31",
-   "days_left": 6,
-   "dday": "D-6",
+   "days_left": 5,
+   "dday": "D-5",
    "note": "포토존 등 일부 시설은 2027-01-17까지 연장 운영",
    "image": "",
    "image_credit": "",
@@ -4962,8 +4565,8 @@
    "period_start": "2026-10-30",
    "period_end": "2026-12-27",
    "period": "10.30~12.27",
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "note": "12월 매주 토요일 15:00 일루미네이션 콘서트(무료, 선착순)도 함께 운영",
    "image": "",
    "image_credit": "",
@@ -5009,60 +4612,13 @@
    "period_start": "2026-11-28",
    "period_end": "2027-01-10",
    "period": "26.11.28~27.1.10",
-   "days_left": 16,
-   "dday": "D-16",
+   "days_left": 15,
+   "dday": "D-15",
    "note": "",
    "image": "img/places/festival-haeundae.jpg",
    "image_credit": "사진: 해운대구청 / Wikimedia Commons (CC BY 4.0)",
    "image_url": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/b3b7a23c-c7f6-45db-930a-b139e4d8cd9f_75.jpg",
    "image_source": "한국관광공사 대한민국 구석구석(KOGL 제1유형)",
-   "verified_at": "2026-12-15"
-  },
-  {
-   "id": "place-festival-christmas-village-busan",
-   "category": "place",
-   "name": "크리스마스 빌리지 부산 2026",
-   "title": "크리스마스 빌리지 부산 2026",
-   "region": "gyeongsang",
-   "region_label": "경상",
-   "city": "부산 해운대구",
-   "address": "부산광역시 해운대구 수영강변대로 120 (영화의전당 야외광장)",
-   "lat": 35.1710365,
-   "lng": 129.1270845,
-   "hours": "목·금 16:00~22:00 · 토·일 11:00~22:00 · 12/21~25 매일 11:00~22:00",
-   "closed": "월~수 휴장 (12/21~25는 매일 운영)",
-   "fee": "온라인 입장권 평일·주말 주간 5,900원 · 야간 7,900원 · 12/24~25 14,900원 · 36개월 미만 무료",
-   "age": "전 연령 (산타 퍼레이드·스노잉타임·마켓)",
-   "indoor": false,
-   "kind": "축제",
-   "paid": true,
-   "types": [
-    "festival",
-    "paid",
-    "outdoor"
-   ],
-   "tags": [
-    "축제",
-    "크리스마스",
-    "마켓",
-    "야외",
-    "부산"
-   ],
-   "url": "https://www.marketchango.com",
-   "ticket_url": "https://www.marketchango.com",
-   "ticket_provider": "예스24 단독 판매",
-   "ticket_coupang": false,
-   "price_info": "국내는 예스24에서만 판매(해외는 투어스토리) · 평일 입장권이 가장 저렴",
-   "period_start": "2026-11-26",
-   "period_end": "2026-12-25",
-   "period": "11.26~12.25",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "note": "",
-   "image": "",
-   "image_credit": "",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Centum_City%2C_Busan%2C_2014-12-28.jpg/1280px-Centum_City%2C_Busan%2C_2014-12-28.jpg",
-   "image_source": "사진: Prime number / Wikimedia Commons (CC BY 4.0)",
    "verified_at": "2026-12-15"
   },
   {
@@ -5103,8 +4659,8 @@
    "period_start": "2026-12-18",
    "period_end": "2026-12-31",
    "period": "12.18~12.31",
-   "days_left": 6,
-   "dday": "D-6",
+   "days_left": 5,
+   "dday": "D-5",
    "note": "",
    "image": "",
    "image_credit": "",
