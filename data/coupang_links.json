@@ -673,6 +673,66 @@
    "issued_via": "openapi",
    "product_id": "8487641912",
    "checked_at": "2026-12-25"
+  },
+  {
+   "deal_id": "goldbox-20261226-1",
+   "title": "두리 3.0 트리플 유아변기커버, 퓨어화이트",
+   "coupang_partner_url": "https://link.coupang.com/a/jMGvVTz09c",
+   "coupang_url": "https://www.coupang.com/vp/products/306309449?itemId=965815627&vendorItemId=84182205327",
+   "deal_price": "36,720원",
+   "source": "goldbox_2026-12-26_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "306309449",
+   "checked_at": "2026-12-26"
+  },
+  {
+   "deal_id": "goldbox-20261226-2",
+   "title": "페이퍼플레인키즈 방한 보온 패딩 부츠",
+   "coupang_partner_url": "https://link.coupang.com/a/jMGvV1JefI",
+   "coupang_url": "https://www.coupang.com/vp/products/9158609518?itemId=26976160610&vendorItemId=93944958875",
+   "deal_price": "22,900원",
+   "source": "goldbox_2026-12-26_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "9158609518",
+   "checked_at": "2026-12-26"
+  },
+  {
+   "deal_id": "goldbox-20261226-3",
+   "title": "락앤락 데일리 슬림핏 원터치 텀블러, 블루, 400ml, 1개",
+   "coupang_partner_url": "https://link.coupang.com/a/jMGvV4KYou",
+   "coupang_url": "https://www.coupang.com/vp/products/7704497949?itemId=20636652489&vendorItemId=74642242929",
+   "deal_price": "11,550원",
+   "source": "goldbox_2026-12-26_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "7704497949",
+   "checked_at": "2026-12-26"
+  },
+  {
+   "deal_id": "goldbox-20261226-4",
+   "title": "롯데이라이프 롯데 착한 업소용 랩, 1개, 500m",
+   "coupang_partner_url": "https://link.coupang.com/a/jMGvWbBFmK",
+   "coupang_url": "https://www.coupang.com/vp/products/6211330429?itemId=11964073843&vendorItemId=74001813644",
+   "deal_price": "9,900원",
+   "source": "goldbox_2026-12-26_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "6211330429",
+   "checked_at": "2026-12-26"
+  },
+  {
+   "deal_id": "goldbox-20261226-5",
+   "title": "이지엔 EZn 프리미엄 더블지퍼백, 중(M), 80개입, 1개",
+   "coupang_partner_url": "https://link.coupang.com/a/jMGvWeGVWK",
+   "coupang_url": "https://www.coupang.com/vp/products/8082354412?itemId=22829375255&vendorItemId=89864160872",
+   "deal_price": "7,490원",
+   "source": "goldbox_2026-12-26_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "8082354412",
+   "checked_at": "2026-12-26"
   }
  ],
  "excluded": [

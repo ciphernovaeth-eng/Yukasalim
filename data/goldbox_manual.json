@@ -1,6 +1,6 @@
 {
  "updated_at": "2026-12-26",
- "source": "쿠팡 골드박스 2026-12-25 09:30 · 토스쇼핑 2026-12-26 09:00 (딜바다 573571 · 사용자 쉐어링크 반영) · outputs/2026-12-25-hotdeal-notice/notice-0930.md",
+ "source": "쿠팡 골드박스 2026-12-26 09:30 · 토스쇼핑 2026-12-26 09:30 (알구몬) · outputs/2026-12-26-hotdeal-notice/notice-0930.md",
  "note": "쿠팡 골드박스는 봇 차단·자바스크립트 렌더링이라 collect.py(표준 라이브러리)가 읽지 못합니다. 사람이 골드박스 카드에서 확인한 값만 여기 수기 등록하고, collect.py 가 핫딜 목록에 병합합니다. 가격은 골드박스 카드의 와우회원가 기준이며, posted 는 확인일·deadline 은 특가 마감일입니다. expires_at(ISO 8601 KST)을 넣으면 그 시각이 지난 항목은 collect.py 가 자동으로 목록에서 제외합니다. image_url 은 쿠팡 상품 썸네일 주소로, 로컬 img/{id}.jpg 가 없으면 collect.py 가 이 주소에서 내려받아 저장합니다. 구매 링크는 data/coupang_links.json 의 같은 id 항목에서 붙습니다(타인 제휴 링크 금지). 토스쇼핑 수기 등록 항목(source_key toss)은 구매 링크를 url 에 적습니다(사용자 토스 쉐어링크로 교체 가능).",
  "deals": [
   {
@@ -410,6 +410,183 @@
     "떡갈비"
    ],
    "image_url": "https://shopping.toss.im/live/taca/ai/ZTVkMDdk/WXVPR3dtV1h4Y2NPenJqcnNhMWVqUERaYnp6WFB2UHlUMUs0TVRqajBCST0.png"
+  },
+  {
+   "id": "goldbox-20261226-1",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아용품",
+   "title": "두리 3.0 트리플 유아변기커버, 퓨어화이트",
+   "price": "36,720원",
+   "original_price": "60,000원",
+   "discount": "39%",
+   "price_note": "와우회원가",
+   "summary": "정가 60,000원 → 36,720원(39% 할인) · 일반회원 45,900원 · 상품평 1,503 · 평점 4.5 · 일반·와우 모두 골드박스 역대 최저 · 5개월 만 재등장(4회 등장)",
+   "reviews": "1,503",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-26",
+   "deadline": "2026-12-27",
+   "expires_at": "2026-12-27T07:00:00+09:00",
+   "tags": [
+    "육아",
+    "유아변기",
+    "배변훈련"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/348203184572101-792ad09d-b48b-4346-9d6e-1292ec7c7ade.jpg"
+  },
+  {
+   "id": "goldbox-20261226-2",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아용품",
+   "title": "페이퍼플레인키즈 방한 보온 패딩 부츠",
+   "price": "22,900원",
+   "original_price": "49,000원",
+   "discount": "53%",
+   "price_note": "와우회원가",
+   "summary": "정가 49,000원 → 22,900원(53% 할인) · 일반회원 26,790원 · 상품평 328 · 평점 5.0 · 골드박스 첫 등장 · 겨울철 방한 보온 패딩 부츠",
+   "reviews": "328",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-26",
+   "deadline": "2026-12-27",
+   "expires_at": "2026-12-27T07:00:00+09:00",
+   "tags": [
+    "육아",
+    "아동신발",
+    "방한부츠"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2025/10/30/18/8/8c1158f3-5635-498c-a2db-58c48656fef5.jpg"
+  },
+  {
+   "id": "goldbox-20261226-3",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "주방",
+   "title": "락앤락 데일리 슬림핏 원터치 텀블러, 블루, 400ml, 1개",
+   "price": "11,550원",
+   "original_price": "34,070원",
+   "discount": "66%",
+   "price_note": "와우회원가",
+   "summary": "정가 34,070원 → 11,550원(66% 할인) · 일반회원 15,400원 · 상품평 9,999+ · 평점 5.0 · 5개월 만 재등장(6회 등장) · 와우회원가 역대 최저",
+   "reviews": "9,999+",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-26",
+   "deadline": "2026-12-27",
+   "expires_at": "2026-12-27T07:00:00+09:00",
+   "tags": [
+    "주방",
+    "텀블러",
+    "보온보냉"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/ce0a/6901f0374571d4530244a635779c6fd6e99b98235bd42b93efa11cadcae8.jpg"
+  },
+  {
+   "id": "goldbox-20261226-4",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "주방",
+   "title": "롯데이라이프 롯데 착한 업소용 랩, 1개, 500m",
+   "price": "9,900원",
+   "original_price": "19,900원",
+   "discount": "50%",
+   "price_note": "와우회원가",
+   "summary": "정가 19,900원 → 9,900원(50% 할인) · 일반회원 11,900원 · 상품평 6,593 · 평점 5.0 · 일반·와우 모두 골드박스 역대 최저 · 41일 만 재등장(3회 등장) · 500m 대용량",
+   "reviews": "6,593",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-26",
+   "deadline": "2026-12-27",
+   "expires_at": "2026-12-27T07:00:00+09:00",
+   "tags": [
+    "주방",
+    "랩",
+    "주방용품"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/1615624589108987-f56e182e-81f2-4021-8f30-ae4bf9ec9ef9.jpg"
+  },
+  {
+   "id": "goldbox-20261226-5",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "주방",
+   "title": "이지엔 EZn 프리미엄 더블지퍼백, 중(M), 80개입, 1개",
+   "price": "7,490원",
+   "original_price": "19,110원",
+   "discount": "61%",
+   "price_note": "와우회원가",
+   "summary": "정가 19,110원 → 7,490원(61% 할인) · 일반회원 10,090원 · 상품평 9,999+ · 평점 5.0 · 일반가 기준 골드박스 역대 최저 · 32일 만 재등장(8회 등장) · 1매당 약 94원",
+   "reviews": "9,999+",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-26",
+   "deadline": "2026-12-27",
+   "expires_at": "2026-12-27T07:00:00+09:00",
+   "tags": [
+    "주방",
+    "지퍼백",
+    "주방용품"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/67498303642682-5b3d997d-b1e1-4679-986b-b8bad2db494d.jpg"
+  },
+  {
+   "id": "toss-20261226-2",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아용품",
+   "title": "블라우풍트 아동 청력보호 LED 블루투스 6.0 키즈 헤드폰, BLP-BH551, 아이보리, 1개",
+   "price": "18,140원",
+   "original_price": "29,900원",
+   "discount": "39%",
+   "kind": "할인",
+   "price_note": "커뮤니티 핫딜가(토스 하루특가 19,800원)",
+   "summary": "소비자가 29,900원 → 18,140원(39% 할인) · 토스 하루특가 19,800원 · 평점 5.0(리뷰 7) · 85dB 청력보호 · LED 라이트 · 블루투스 5.3 · 최대 18시간 재생 · 175g 접이식 · 쿠팡 로켓 24,800원·다나와 최저 23,900원보다 저렴 · 쿠폰·타겟 여부에 따라 금액이 다를 수 있음",
+   "reviews": "7",
+   "source": "토스쇼핑",
+   "source_key": "toss",
+   "url": "https://toss.shopping/t/486850325",
+   "posted": "2026-12-26",
+   "deadline": "2026-12-27",
+   "expires_at": "2026-12-27T09:30:00+09:00",
+   "tags": [
+    "육아",
+    "키즈헤드폰",
+    "청력보호"
+   ],
+   "image_url": "https://shopping.toss.im/live/taca/ai/MDg4NGVk/VFFmK1d5NlgyMm4wV3ZlbDRLMnUwd0RZMVdxLzRmdTArZ1ovOWdGZXYwaz0.png"
+  },
+  {
+   "id": "toss-20261226-3",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아식품",
+   "title": "못난이 모짜렐라치즈, 1kg, 1개",
+   "price": "7,870원",
+   "kind": "할인",
+   "price_note": "토스 타겟가(비타겟 15,741원)",
+   "summary": "1kg 7,870원(1kg당 7,870원) · 토스 타겟 쿠폰가로 비타겟가 15,741원(39% 표기) · 평점 4.7(리뷰 2,272) · 프레시치즈 1위 · 사이다마트(베스트판매자) · 모레 도착 예정 · 11번가 동급 1kg 17,000원보다 저렴 · 타겟 쿠폰으로 계정마다 금액이 다를 수 있음",
+   "reviews": "2,272",
+   "source": "토스쇼핑",
+   "source_key": "toss",
+   "url": "https://toss.shopping/t/456950263",
+   "posted": "2026-12-26",
+   "deadline": "2026-12-27",
+   "expires_at": "2026-12-27T09:30:00+09:00",
+   "tags": [
+    "육아",
+    "치즈",
+    "유아식품"
+   ],
+   "image_url": "https://shopping.toss.im/live/taca/ai/MWRhMzcw/QUtTenNzMlUyY0tFZ0tsZlNZY0FPeGtlZEJ1YWZIUDFUS3JUUitjdFR4dzg.png"
   }
  ]
 }
