@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-25",
- "source": "쿠팡 골드박스 2026-12-25 09:30 · outputs/2026-12-25-hotdeal-notice/notice-0930.md",
+ "updated_at": "2026-12-26",
+ "source": "쿠팡 골드박스 2026-12-25 09:30 · 토스쇼핑 2026-12-26 09:00 (딜바다 573571 · 사용자 쉐어링크 반영) · outputs/2026-12-25-hotdeal-notice/notice-0930.md",
  "note": "쿠팡 골드박스는 봇 차단·자바스크립트 렌더링이라 collect.py(표준 라이브러리)가 읽지 못합니다. 사람이 골드박스 카드에서 확인한 값만 여기 수기 등록하고, collect.py 가 핫딜 목록에 병합합니다. 가격은 골드박스 카드의 와우회원가 기준이며, posted 는 확인일·deadline 은 특가 마감일입니다. expires_at(ISO 8601 KST)을 넣으면 그 시각이 지난 항목은 collect.py 가 자동으로 목록에서 제외합니다. image_url 은 쿠팡 상품 썸네일 주소로, 로컬 img/{id}.jpg 가 없으면 collect.py 가 이 주소에서 내려받아 저장합니다. 구매 링크는 data/coupang_links.json 의 같은 id 항목에서 붙습니다(타인 제휴 링크 금지). 토스쇼핑 수기 등록 항목(source_key toss)은 구매 링크를 url 에 적습니다(사용자 토스 쉐어링크로 교체 가능).",
  "deals": [
   {
@@ -383,6 +383,33 @@
     "세탁"
    ],
    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2024/12/03/15/6/9ed1f49c-a736-4d4b-b041-089deab3412d.jpg"
+  },
+  {
+   "id": "toss-20261226-1",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "아이 반찬",
+   "title": "프리미엄 한돈 스테이크 600g (1팩)",
+   "price": "7,010원",
+   "original_price": "20,900원",
+   "discount": "66%",
+   "kind": "할인",
+   "price_note": "토스 선착할인가(기본 7,500원)",
+   "summary": "정가 20,900원 → 7,010원(66% 할인) · 기본가 7,500원(64%) · 평점 4.4(리뷰 199) · 떡갈비 9위 · 에어프라이어·팬으로 간편하게 굽는 아이 밥반찬용 · 100g당 약 1,168원 · 선착·타겟 할인으로 계정마다 금액이 다를 수 있음",
+   "reviews": "199",
+   "source": "토스쇼핑",
+   "source_key": "toss",
+   "url": "https://toss.shopping/_m/RU33Al5k",
+   "posted": "2026-12-26",
+   "deadline": "2026-12-27",
+   "expires_at": "2026-12-27T09:00:00+09:00",
+   "tags": [
+    "육아",
+    "아이밥반찬",
+    "떡갈비"
+   ],
+   "image_url": "https://shopping.toss.im/live/taca/ai/ZTVkMDdk/WXVPR3dtV1h4Y2NPenJqcnNhMWVqUERaYnp6WFB2UHlUMUs0TVRqajBCST0.png"
   }
  ]
 }
