@@ -5,22 +5,22 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-26T23:40:51+09:00",
- "generated_label": "2026-12-26 23:40",
+ "generated_at": "2026-12-27T00:39:51+09:00",
+ "generated_label": "2026-12-27 00:39",
  "counts": {
-  "total": 100,
+  "total": 98,
   "benefit": 35,
   "hotdeal_baby": 9,
-  "hotdeal_living": 27,
-  "hotdeal": 36,
+  "hotdeal_living": 29,
+  "hotdeal": 38,
   "hotdeal_coupang": 7,
-  "hotdeal_image": 36,
+  "hotdeal_image": 38,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
    "지마켓": 7,
+   "네이버 브랜드스토어": 6,
    "쿠팡 골드박스": 5,
-   "네이버 브랜드스토어": 5,
-   "토스쇼핑": 3,
+   "토스쇼핑": 4,
    "쿠팡": 3,
    "공식몰": 3,
    "네이버 스마트스토어": 3,
@@ -30,7 +30,7 @@
    "CJ온스타일": 1,
    "11번가": 1
   },
-  "event": 29,
+  "event": 25,
   "benefit_groups": {
    "현금·수당": 8,
    "보육·돌봄": 2,
@@ -53,9 +53,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 29,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 29건 · 원문 링크 없어 제외 15건",
-   "ms": 38515
+   "items": 31,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 31건 · 원문 링크 없어 제외 14건",
+   "ms": 44126
   },
   {
    "key": "childcare",
@@ -63,7 +63,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 3060
+   "ms": 2415
   },
   {
    "key": "childcare_news",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 2976
+   "ms": 2850
   },
   {
    "key": "childcare_event",
@@ -79,7 +79,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 21097
+   "ms": 21493
   },
   {
    "key": "childcare_edu",
@@ -87,7 +87,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 8706
+   "ms": 8800
   },
   {
    "key": "ddalkak",
@@ -95,7 +95,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 485
+   "ms": 329
   },
   {
    "key": "goldbox",
@@ -117,8 +117,8 @@
    "key": "events_manual",
    "label": "무료 체험·이벤트 등록(공개 이벤트·공모전)",
    "ok": true,
-   "items": 27,
-   "note": "27건 · 만료 8건 제외",
+   "items": 23,
+   "note": "23건 · 만료 12건 제외",
    "ms": 0
   },
   {
@@ -199,22 +199,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 36,
-  "hotdeals": 36,
-  "with_image": 36,
-  "new": 6,
-  "reused": 30,
+  "hotdeals_total": 38,
+  "hotdeals": 38,
+  "with_image": 38,
+  "new": 2,
+  "reused": 36,
   "removed": 0,
-  "files": 37,
+  "files": 39,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 47
+  "all_files": 49
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 30,
-  "new_hotdeal": 36,
+  "prev_hotdeal": 36,
+  "new_hotdeal": 38,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -251,8 +251,8 @@
    ],
    "image": "img/toss-20261226-1.jpg",
    "image_url": "https://shopping.toss.im/live/taca/ai/ZTVkMDdk/WXVPR3dtV1h4Y2NPenJqcnNhMWVqUERaYnp6WFB2UHlUMUs0TVRqajBCST0.png",
-   "days_left": 1,
-   "dday": "D-1"
+   "days_left": 0,
+   "dday": "오늘 마감"
   },
   {
    "id": "goldbox-20261226-1",
@@ -285,8 +285,8 @@
    ],
    "image": "img/goldbox-20261226-1.jpg",
    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/348203184572101-792ad09d-b48b-4346-9d6e-1292ec7c7ade.jpg",
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "coupang_partner_url": "https://link.coupang.com/a/jMGvVTz09c"
   },
   {
@@ -320,8 +320,8 @@
    ],
    "image": "img/goldbox-20261226-2.jpg",
    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2025/10/30/18/8/8c1158f3-5635-498c-a2db-58c48656fef5.jpg",
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "coupang_partner_url": "https://link.coupang.com/a/jMGvV1JefI"
   },
   {
@@ -355,8 +355,8 @@
    ],
    "image": "img/toss-20261226-2.jpg",
    "image_url": "https://shopping.toss.im/live/taca/ai/MDg4NGVk/VFFmK1d5NlgyMm4wV3ZlbDRLMnUwd0RZMVdxLzRmdTArZ1ovOWdGZXYwaz0.png",
-   "days_left": 1,
-   "dday": "D-1"
+   "days_left": 0,
+   "dday": "오늘 마감"
   },
   {
    "id": "toss-20261226-3",
@@ -389,8 +389,8 @@
    ],
    "image": "img/toss-20261226-3.jpg",
    "image_url": "https://shopping.toss.im/live/taca/ai/MWRhMzcw/QUtTenNzMlUyY0tFZ0tsZlNZY0FPeGtlZEJ1YWZIUDFUS3JUUitjdFR4dzg.png",
-   "days_left": 1,
-   "dday": "D-1"
+   "days_left": 0,
+   "dday": "오늘 마감"
   },
   {
    "id": "hot-feed-573568",
@@ -485,6 +485,30 @@
    "image_url": ""
   },
   {
+   "id": "hot-feed-573581",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[토스] 서해안 우와한 간장게장 2kg x 2개 (총4kg) (29,230원/무료)",
+   "summary": "",
+   "price": "29,230원",
+   "source": "토스쇼핑",
+   "mall": "토스쇼핑",
+   "source_key": "deal_feed",
+   "url": "https://toss.shopping/t/2708451119",
+   "board": "식품/건강",
+   "posted": "2026-12-27",
+   "comments": 0,
+   "matched": [
+    "간장"
+   ],
+   "tags": [
+    "장류"
+   ],
+   "image": "img/hot-feed-573581.jpg",
+   "image_url": ""
+  },
+  {
    "id": "goldbox-20261226-3",
    "category": "hotdeal_living",
    "tier": "living",
@@ -515,8 +539,8 @@
    ],
    "image": "img/goldbox-20261226-3.jpg",
    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/ce0a/6901f0374571d4530244a635779c6fd6e99b98235bd42b93efa11cadcae8.jpg",
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "coupang_partner_url": "https://link.coupang.com/a/jMGvV4KYou"
   },
   {
@@ -550,8 +574,8 @@
    ],
    "image": "img/goldbox-20261226-4.jpg",
    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/1615624589108987-f56e182e-81f2-4021-8f30-ae4bf9ec9ef9.jpg",
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "coupang_partner_url": "https://link.coupang.com/a/jMGvWbBFmK"
   },
   {
@@ -585,8 +609,8 @@
    ],
    "image": "img/goldbox-20261226-5.jpg",
    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/67498303642682-5b3d997d-b1e1-4679-986b-b8bad2db494d.jpg",
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "coupang_partner_url": "https://link.coupang.com/a/jMGvWeGVWK"
   },
   {
@@ -1173,6 +1197,30 @@
    "image_url": ""
   },
   {
+   "id": "hot-feed-573442",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 동원 개성 왕만두 1.2kg 2봉 6종 택2 (14,150원/무료)",
+   "summary": "",
+   "price": "14,150원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
+   "source_key": "deal_feed",
+   "url": "https://brand.naver.com/dongwon/products/10873815391",
+   "board": "식품/건강",
+   "posted": "2026-12-19",
+   "comments": 0,
+   "matched": [
+    "만두"
+   ],
+   "tags": [
+    "냉동식품"
+   ],
+   "image": "img/hot-feed-573442.jpg",
+   "image_url": ""
+  },
+  {
    "id": "event-20261226-singihan-nara-christmas-wish",
    "category": "event",
    "title": "신기한나라 크리스마스 소원 댓글 이벤트 (~12.27)",
@@ -1189,55 +1237,6 @@
     "유아",
     "교육",
     "크리스마스",
-    "댓글이벤트",
-    "무료"
-   ],
-   "days_left": 1,
-   "dday": "D-1",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261226-binggrae-babamba-simona-50th",
-   "category": "event",
-   "title": "빙그레 바밤바·시모나 50주년 삼행시 이벤트 (~12.26)",
-   "summary": "빙그레 아이스크림 인스타그램에서 진행하는 바밤바·시모나 50주년 삼행시 이벤트예요. 인스타그램 참여(팔로우·삼행시 댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.25 등록.",
-   "prize": "시모나 크런치킹 2개 + 시모나 꿀호떡 2개 + 바밤바 10개 (50명)",
-   "host": "빙그레",
-   "source": "빙그레",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/DhRrKpyNEwV/",
-   "deadline": "2026-12-26",
-   "expires_at": "2026-12-26T23:59:59+09:00",
-   "posted": "2026-12-25",
-   "tags": [
-    "어린이",
-    "간식",
-    "아이스크림",
-    "댓글이벤트",
-    "무료"
-   ],
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261226-maxwell-house-coffee",
-   "category": "event",
-   "title": "맥스웰하우스 연말 커피 선물 댓글 이벤트 (~12.26)",
-   "summary": "맥스웰하우스 인스타그램에서 진행하는 연말 커피 선물 댓글 이벤트예요. 인스타그램 참여(좋아요·댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.25 등록.",
-   "prize": "맥스웰하우스 커피 (10명)",
-   "host": "맥스웰하우스",
-   "source": "맥스웰하우스",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/DhNR7TBNZ9H",
-   "deadline": "2026-12-26",
-   "expires_at": "2026-12-26T23:59:59+09:00",
-   "posted": "2026-12-25",
-   "tags": [
-    "생활",
-    "커피",
     "댓글이벤트",
     "무료"
    ],
@@ -1266,8 +1265,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1290,8 +1289,8 @@
     "퀴즈",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1315,8 +1314,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1340,8 +1339,8 @@
     "SNS이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1364,8 +1363,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -1388,8 +1387,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1413,8 +1412,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1438,8 +1437,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1463,8 +1462,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1487,8 +1486,8 @@
     "투표",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1511,8 +1510,8 @@
     "SNS이벤트",
     "무료"
    ],
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "image": "",
    "image_url": ""
   },
@@ -1535,8 +1534,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -1560,8 +1559,8 @@
     "SNS이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -1584,8 +1583,8 @@
     "SNS이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1608,8 +1607,8 @@
     "퀴즈",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1630,56 +1629,6 @@
     "유아",
     "이유식",
     "주방용품",
-    "댓글이벤트",
-    "무료"
-   ],
-   "days_left": 1,
-   "dday": "D-1",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261226-baeksansoo-humidifier",
-   "category": "event",
-   "title": "백산수데이 배르르 가습기 댓글 이벤트 (~12.26)",
-   "summary": "백산수 인스타그램에서 진행하는 배르르 미니 가습기 댓글 이벤트예요. 인스타그램 참여(팔로우·좋아요·댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.20 등록.",
-   "prize": "백산수 500mL 1box(20ea) + 배르르 미니 무드등 가습기 1ea · 백산수 앱 마일리지 10,000점 (10명)",
-   "host": "백산수",
-   "source": "백산수",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/DhJx7ihoG_X/",
-   "deadline": "2026-12-26",
-   "expires_at": "2026-12-26T23:59:59+09:00",
-   "posted": "2026-12-20",
-   "tags": [
-    "생활",
-    "생수",
-    "가습기",
-    "댓글이벤트",
-    "무료"
-   ],
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261226-crispifresh-low-sugar-bowl",
-   "category": "event",
-   "title": "크리스피프레시 저당덮밥 네 글자 기대평 이벤트 (~12.26)",
-   "summary": "크리스피프레시 인스타그램에서 진행하는 저당덮밥 네 글자 기대평 이벤트예요. 인스타그램 참여(팔로우·댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.20 등록.",
-   "prize": "1만원권 (5명)",
-   "host": "크리스피프레시",
-   "source": "크리스피프레시",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/Dg_7dPuyIjB/",
-   "deadline": "2026-12-26",
-   "expires_at": "2026-12-26T23:59:59+09:00",
-   "posted": "2026-12-20",
-   "tags": [
-    "생활",
-    "간편식",
-    "덮밥",
     "댓글이벤트",
     "무료"
    ],
@@ -1706,8 +1655,8 @@
     "체험",
     "크리스마스"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1729,8 +1678,8 @@
     "그림공모전",
     "무료"
    ],
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "image": "",
    "image_url": ""
   },
@@ -1752,8 +1701,8 @@
     "독후감",
     "무료"
    ],
-   "days_left": 25,
-   "dday": "D-25",
+   "days_left": 24,
+   "dday": "D-24",
    "image": "",
    "image_url": ""
   },
@@ -1775,8 +1724,8 @@
     "그림공모전",
     "무료"
    ],
-   "days_left": 15,
-   "dday": "D-15",
+   "days_left": 14,
+   "dday": "D-14",
    "image": "",
    "image_url": ""
   },
@@ -1798,8 +1747,8 @@
     "그림공모전",
     "무료"
    ],
-   "days_left": 18,
-   "dday": "D-18",
+   "days_left": 17,
+   "dday": "D-17",
    "image": "",
    "image_url": ""
   },
@@ -1821,8 +1770,8 @@
     "행사",
     "부모·가족"
    ],
-   "days_left": 34,
-   "dday": "D-34",
+   "days_left": 33,
+   "dday": "D-33",
    "image": "",
    "image_url": ""
   },
@@ -1844,8 +1793,8 @@
     "그림공모전",
     "무료"
    ],
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "image": "",
    "image_url": ""
   },
@@ -1866,8 +1815,8 @@
     "딸깍"
    ],
    "needs_login": false,
-   "days_left": 34,
-   "dday": "D-34",
+   "days_left": 33,
+   "dday": "D-33",
    "image": "",
    "image_url": ""
   },
@@ -4684,8 +4633,8 @@
    "period_start": "2026-12-11",
    "period_end": "2027-01-31",
    "period": "26.12.11~27.1.31",
-   "days_left": 36,
-   "dday": "D-36",
+   "days_left": 35,
+   "dday": "D-35",
    "note": "",
    "image": "img/places/festival-cheonggye.jpg",
    "image_credit": "사진: Striker9498 / Wikimedia Commons (CC0)",
@@ -4730,8 +4679,8 @@
    "period_start": "2026-12-11",
    "period_end": "2026-12-31",
    "period": "12.11~12.31",
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "note": "",
    "image": "",
    "image_credit": "",
@@ -4777,8 +4726,8 @@
    "period_start": "2026-12-11",
    "period_end": "2027-01-10",
    "period": "26.12.11~27.1.10",
-   "days_left": 15,
-   "dday": "D-15",
+   "days_left": 14,
+   "dday": "D-14",
    "note": "",
    "image": "img/places/festival-gwanghwamun.jpg",
    "image_credit": "사진: 서울관광재단 / Wikimedia Commons (KOGL 제1유형)",
@@ -4824,8 +4773,8 @@
    "period_start": "2026-12-04",
    "period_end": "2027-03-14",
    "period": "26.12.4~27.3.14",
-   "days_left": 78,
-   "dday": "D-78",
+   "days_left": 77,
+   "dday": "D-77",
    "note": "",
    "image": "",
    "image_credit": "",
@@ -4871,8 +4820,8 @@
    "period_start": "2026-11-21",
    "period_end": "2026-12-31",
    "period": "11.21~12.31",
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "note": "포토존 등 일부 시설은 2027-01-17까지 연장 운영",
    "image": "",
    "image_credit": "",
@@ -4918,8 +4867,8 @@
    "period_start": "2026-10-30",
    "period_end": "2026-12-27",
    "period": "10.30~12.27",
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "note": "12월 매주 토요일 15:00 일루미네이션 콘서트(무료, 선착순)도 함께 운영",
    "image": "",
    "image_credit": "",
@@ -4965,8 +4914,8 @@
    "period_start": "2026-11-28",
    "period_end": "2027-01-10",
    "period": "26.11.28~27.1.10",
-   "days_left": 15,
-   "dday": "D-15",
+   "days_left": 14,
+   "dday": "D-14",
    "note": "",
    "image": "img/places/festival-haeundae.jpg",
    "image_credit": "사진: 해운대구청 / Wikimedia Commons (CC BY 4.0)",
@@ -5012,8 +4961,8 @@
    "period_start": "2026-12-18",
    "period_end": "2026-12-31",
    "period": "12.18~12.31",
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "note": "",
    "image": "",
    "image_credit": "",
