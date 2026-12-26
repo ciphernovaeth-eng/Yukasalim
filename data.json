@@ -5,30 +5,29 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-26T09:49:44+09:00",
- "generated_label": "2026-12-26 09:49",
+ "generated_at": "2026-12-26T09:51:15+09:00",
+ "generated_label": "2026-12-26 09:51",
  "counts": {
-  "total": 85,
+  "total": 82,
   "benefit": 35,
   "hotdeal_baby": 8,
-  "hotdeal_living": 24,
-  "hotdeal": 32,
+  "hotdeal_living": 21,
+  "hotdeal": 29,
   "hotdeal_coupang": 7,
-  "hotdeal_image": 32,
+  "hotdeal_image": 29,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
    "지마켓": 6,
    "쿠팡 골드박스": 5,
-   "네이버 브랜드스토어": 5,
    "토스쇼핑": 3,
+   "네이버 브랜드스토어": 3,
    "쿠팡": 3,
    "공식몰": 2,
    "옥션": 2,
    "네이버 스마트스토어": 2,
    "카카오톡딜": 1,
    "네이버 쇼핑": 1,
-   "CJ온스타일": 1,
-   "11번가": 1
+   "CJ온스타일": 1
   },
   "event": 18,
   "benefit_groups": {
@@ -53,9 +52,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 25,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 25건 · 원문 링크 없어 제외 21건",
-   "ms": 31334
+   "items": 22,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 22건 · 원문 링크 없어 제외 24건",
+   "ms": 35302
   },
   {
    "key": "childcare",
@@ -63,7 +62,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 1958
+   "ms": 2292
   },
   {
    "key": "childcare_news",
@@ -71,7 +70,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 2215
+   "ms": 2414
   },
   {
    "key": "childcare_event",
@@ -79,7 +78,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 17636
+   "ms": 19436
   },
   {
    "key": "childcare_edu",
@@ -87,7 +86,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 8224
+   "ms": 8718
   },
   {
    "key": "ddalkak",
@@ -95,7 +94,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 66
+   "ms": 948
   },
   {
    "key": "goldbox",
@@ -199,22 +198,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 32,
-  "hotdeals": 32,
-  "with_image": 32,
-  "new": 1,
-  "reused": 31,
-  "removed": 0,
-  "files": 33,
+  "hotdeals_total": 29,
+  "hotdeals": 29,
+  "with_image": 29,
+  "new": 0,
+  "reused": 29,
+  "removed": 3,
+  "files": 30,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 43
+  "all_files": 40
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 31,
-  "new_hotdeal": 32,
+  "prev_hotdeal": 32,
+  "new_hotdeal": 29,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -998,81 +997,6 @@
     "영양제"
    ],
    "image": "img/hot-feed-573482.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573479",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 올챌린지 3겹 뽑아쓰는 키친타올 100매 9개 (7,900원 / 무료)",
-   "summary": "",
-   "price": "7,900원",
-   "source": "네이버 브랜드스토어",
-   "mall": "네이버 브랜드스토어",
-   "source_key": "deal_feed",
-   "url": "https://brand.naver.com/allchallenge/products/6631785129",
-   "board": "",
-   "posted": "2026-12-21",
-   "comments": 0,
-   "matched": [
-    "키친타올",
-    "타올"
-   ],
-   "tags": [
-    "주방",
-    "생활"
-   ],
-   "image": "img/hot-feed-573479.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573467",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 그래비티샴푸 (퀵드라이) + 노워시 트리트먼트 세트 (31,900원/무료배송)",
-   "summary": "",
-   "price": "31,900원",
-   "source": "네이버 브랜드스토어",
-   "mall": "네이버 브랜드스토어",
-   "source_key": "deal_feed",
-   "url": "https://brand.naver.com/grabity/products/13885986620",
-   "board": "의류/잡화",
-   "posted": "2026-12-20",
-   "comments": 0,
-   "matched": [
-    "샴푸",
-    "트리트먼트"
-   ],
-   "tags": [
-    "목욕"
-   ],
-   "image": "img/hot-feed-573467.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573456",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[11번가] 뷰카 고불소 구취제거치약 5개 (9,900원/무배)",
-   "summary": "",
-   "price": "9,900원",
-   "source": "11번가",
-   "mall": "11번가",
-   "source_key": "deal_feed",
-   "url": "https://www.11st.co.kr/products/6657165948",
-   "board": "의류/잡화",
-   "posted": "2026-12-20",
-   "comments": 0,
-   "matched": [
-    "치약"
-   ],
-   "tags": [
-    "구강"
-   ],
-   "image": "img/hot-feed-573456.jpg",
    "image_url": ""
   },
   {
