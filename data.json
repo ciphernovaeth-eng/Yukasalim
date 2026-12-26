@@ -5,29 +5,29 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-26T20:39:35+09:00",
- "generated_label": "2026-12-26 20:39",
+ "generated_at": "2026-12-26T21:53:40+09:00",
+ "generated_label": "2026-12-26 21:53",
  "counts": {
-  "total": 99,
+  "total": 105,
   "benefit": 35,
   "hotdeal_baby": 9,
-  "hotdeal_living": 26,
-  "hotdeal": 35,
-  "hotdeal_coupang": 7,
-  "hotdeal_image": 35,
+  "hotdeal_living": 32,
+  "hotdeal": 41,
+  "hotdeal_coupang": 8,
+  "hotdeal_image": 41,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
    "지마켓": 7,
+   "네이버 브랜드스토어": 7,
    "쿠팡 골드박스": 5,
-   "네이버 브랜드스토어": 5,
+   "쿠팡": 4,
+   "공식몰": 4,
    "토스쇼핑": 3,
-   "쿠팡": 3,
    "네이버 스마트스토어": 3,
    "카카오톡딜": 2,
-   "공식몰": 2,
+   "CJ온스타일": 2,
    "옥션": 2,
    "네이버 쇼핑": 1,
-   "CJ온스타일": 1,
    "11번가": 1
   },
   "event": 29,
@@ -53,9 +53,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 28,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 28건 · 원문 링크 없어 제외 16건",
-   "ms": 30727
+   "items": 34,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 34건 · 원문 링크 없어 제외 10건",
+   "ms": 44681
   },
   {
    "key": "childcare",
@@ -63,7 +63,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2120
+   "ms": 2972
   },
   {
    "key": "childcare_news",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 2418
+   "ms": 2797
   },
   {
    "key": "childcare_event",
@@ -79,7 +79,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 17619
+   "ms": 21943
   },
   {
    "key": "childcare_edu",
@@ -87,7 +87,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 7550
+   "ms": 10715
   },
   {
    "key": "ddalkak",
@@ -95,7 +95,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 225
+   "ms": 267
   },
   {
    "key": "goldbox",
@@ -185,7 +185,7 @@
    "AF6033415",
    "AF8716228"
   ],
-  "linked_items": 7,
+  "linked_items": 8,
   "dropped_links": 0,
   "note": "64건",
   "auto": {
@@ -199,22 +199,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 35,
-  "hotdeals": 35,
-  "with_image": 35,
-  "new": 0,
+  "hotdeals_total": 41,
+  "hotdeals": 41,
+  "with_image": 41,
+  "new": 6,
   "reused": 35,
-  "removed": 6,
-  "files": 36,
+  "removed": 0,
+  "files": 42,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 46
+  "all_files": 52
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 41,
-  "new_hotdeal": 35,
+  "prev_hotdeal": 35,
+  "new_hotdeal": 41,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -1145,6 +1145,150 @@
     "오일"
    ],
    "image": "img/hot-feed-573450.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573447",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[29CM] 프로쉬 독일 비건 식기세척기세제 미니 50개입 2개 (28,900원/무료)",
+   "summary": "",
+   "price": "28,900원",
+   "source": "공식몰",
+   "mall": "공식몰",
+   "source_key": "deal_feed",
+   "url": "https://www.29cm.co.kr/products/2800971",
+   "board": "",
+   "posted": "2026-12-19",
+   "comments": 0,
+   "matched": [
+    "세제",
+    "식기세척기"
+   ],
+   "tags": [
+    "생활"
+   ],
+   "image": "img/hot-feed-573447.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573442",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 동원 개성 왕만두 1.2kg 2봉 6종 택2 (14,150원/무료)",
+   "summary": "",
+   "price": "14,150원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
+   "source_key": "deal_feed",
+   "url": "https://brand.naver.com/dongwon/products/10873815391",
+   "board": "식품/건강",
+   "posted": "2026-12-19",
+   "comments": 0,
+   "matched": [
+    "만두"
+   ],
+   "tags": [
+    "냉동식품"
+   ],
+   "image": "img/hot-feed-573442.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573437",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[쿠팡] 동호식품 명태 배추김치 2kg (30,500원/무배)",
+   "summary": "",
+   "price": "30,500원",
+   "source": "쿠팡",
+   "mall": "쿠팡",
+   "source_key": "deal_feed",
+   "url": "https://www.coupang.com/vp/products/9425482608?vendorItemId=94789794242&src=1032001&spec=10305199&addtag=400&ctag=9425482608&itime=20261218121708&pageType=PRODUCT&pageValue=9425482608&wPcid=17647477492333304437001&wRef=cr.shopping.naver.com&wTime=20261218121708&redirect=landing&mcid=0a6ec516d26c465fa4a63c8b9ae175be",
+   "board": "식품/건강",
+   "posted": "2026-12-18",
+   "comments": 0,
+   "matched": [
+    "김치"
+   ],
+   "tags": [
+    "김치"
+   ],
+   "coupang_partner_url": "https://link.coupang.com/a/jz6E0IzM6e",
+   "image": "img/hot-feed-573437.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573436",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 대구 서문시장 빨간어묵 20꼬치 + 매운소스 2봉 (11,900원/무배)",
+   "summary": "",
+   "price": "11,900원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
+   "source_key": "deal_feed",
+   "url": "https://brand.naver.com/lohasmart/products/10268733131",
+   "board": "식품/건강",
+   "posted": "2026-12-18",
+   "comments": 0,
+   "matched": [
+    "어묵"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573436.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573431",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[KT쇼핑라운지] 깨끗한나라 3겹 프레스티지 호텔 화장지 22M 30롤 3팩 (20,130원/무료)",
+   "summary": "",
+   "price": "20,130원",
+   "source": "공식몰",
+   "mall": "공식몰",
+   "source_key": "deal_feed",
+   "url": "https://ktmembership.page.link/9UzNuT7EnrSK2Ns77",
+   "board": "",
+   "posted": "2026-12-18",
+   "comments": 0,
+   "matched": [
+    "화장지"
+   ],
+   "tags": [
+    "생활"
+   ],
+   "image": "img/hot-feed-573431.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573421",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[CJ온스타일] 햇반 간편죽 8종 16개 방송특가 (39,690원/무료)",
+   "summary": "",
+   "price": "39,690원",
+   "source": "CJ온스타일",
+   "mall": "CJ온스타일",
+   "source_key": "deal_feed",
+   "url": "https://item.cjonstyle.com/nfront/mocode/M1244193",
+   "board": "식품/건강",
+   "posted": "2026-12-18",
+   "comments": 0,
+   "matched": [
+    "햇반"
+   ],
+   "tags": [
+    "식품"
+   ],
+   "image": "img/hot-feed-573421.jpg",
    "image_url": ""
   },
   {
