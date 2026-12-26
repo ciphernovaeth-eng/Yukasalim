@@ -5,10 +5,10 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-26T11:01:50+09:00",
- "generated_label": "2026-12-26 11:01",
+ "generated_at": "2026-12-26T11:39:51+09:00",
+ "generated_label": "2026-12-26 11:39",
  "counts": {
-  "total": 65,
+  "total": 76,
   "benefit": 13,
   "hotdeal_baby": 9,
   "hotdeal_living": 26,
@@ -30,7 +30,7 @@
    "CJ온스타일": 1,
    "11번가": 1
   },
-  "event": 17,
+  "event": 28,
   "benefit_groups": {
    "현금·수당": 8,
    "보육·돌봄": 2,
@@ -55,7 +55,7 @@
    "ok": true,
    "items": 28,
    "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 28건 · 원문 링크 없어 제외 17건",
-   "ms": 39015
+   "ms": 40108
   },
   {
    "key": "childcare",
@@ -63,7 +63,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error timed out>",
-   "ms": 12311
+   "ms": 12529
   },
   {
    "key": "childcare_news",
@@ -71,7 +71,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error timed out>",
-   "ms": 12307
+   "ms": 12016
   },
   {
    "key": "childcare_event",
@@ -79,7 +79,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error timed out>",
-   "ms": 12311
+   "ms": 12016
   },
   {
    "key": "childcare_edu",
@@ -87,7 +87,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error timed out>",
-   "ms": 12020
+   "ms": 12016
   },
   {
    "key": "ddalkak",
@@ -95,7 +95,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 608
+   "ms": 219
   },
   {
    "key": "goldbox",
@@ -117,8 +117,8 @@
    "key": "events_manual",
    "label": "무료 체험·이벤트 등록(공개 이벤트·공모전)",
    "ok": true,
-   "items": 16,
-   "note": "16건 · 만료 8건 제외",
+   "items": 27,
+   "note": "27건 · 만료 8건 제외",
    "ms": 0
   },
   {
@@ -202,9 +202,9 @@
   "hotdeals_total": 35,
   "hotdeals": 35,
   "with_image": 35,
-  "new": 4,
-  "reused": 31,
-  "removed": 0,
+  "new": 0,
+  "reused": 35,
+  "removed": 1,
   "files": 36,
   "place_files": 11,
   "thumb_limit": 60,
@@ -213,7 +213,7 @@
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 31,
+  "prev_hotdeal": 36,
   "new_hotdeal": 35,
   "preserved": 0,
   "dropped_old": 0,
@@ -1148,6 +1148,105 @@
    "image_url": ""
   },
   {
+   "id": "event-20261226-singihan-nara-christmas-wish",
+   "category": "event",
+   "title": "신기한나라 크리스마스 소원 댓글 이벤트 (~12.27)",
+   "summary": "신기한나라(한솔교육) 인스타그램에서 진행하는 크리스마스 소원 댓글 이벤트예요. 인스타그램 참여(팔로우·댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.25 등록.",
+   "prize": "멕시카나치킨 반반+콜라 (3명) · 맥도날드 맥치킨 세트 (5명) · 바나나우유 240ml (15명)",
+   "host": "신기한나라(한솔교육)",
+   "source": "신기한나라(한솔교육)",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhRZmyFILpt/",
+   "deadline": "2026-12-27",
+   "expires_at": "2026-12-27T23:59:59+09:00",
+   "posted": "2026-12-25",
+   "tags": [
+    "유아",
+    "교육",
+    "크리스마스",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 1,
+   "dday": "D-1",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261226-binggrae-babamba-simona-50th",
+   "category": "event",
+   "title": "빙그레 바밤바·시모나 50주년 삼행시 이벤트 (~12.26)",
+   "summary": "빙그레 아이스크림 인스타그램에서 진행하는 바밤바·시모나 50주년 삼행시 이벤트예요. 인스타그램 참여(팔로우·삼행시 댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.25 등록.",
+   "prize": "시모나 크런치킹 2개 + 시모나 꿀호떡 2개 + 바밤바 10개 (50명)",
+   "host": "빙그레",
+   "source": "빙그레",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhRrKpyNEwV/",
+   "deadline": "2026-12-26",
+   "expires_at": "2026-12-26T23:59:59+09:00",
+   "posted": "2026-12-25",
+   "tags": [
+    "어린이",
+    "간식",
+    "아이스크림",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 0,
+   "dday": "오늘 마감",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261226-maxwell-house-coffee",
+   "category": "event",
+   "title": "맥스웰하우스 연말 커피 선물 댓글 이벤트 (~12.26)",
+   "summary": "맥스웰하우스 인스타그램에서 진행하는 연말 커피 선물 댓글 이벤트예요. 인스타그램 참여(좋아요·댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.25 등록.",
+   "prize": "맥스웰하우스 커피 (10명)",
+   "host": "맥스웰하우스",
+   "source": "맥스웰하우스",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhNR7TBNZ9H",
+   "deadline": "2026-12-26",
+   "expires_at": "2026-12-26T23:59:59+09:00",
+   "posted": "2026-12-25",
+   "tags": [
+    "생활",
+    "커피",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 0,
+   "dday": "오늘 마감",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261226-nobrand-burger-christmas-menu",
+   "category": "event",
+   "title": "노브랜드 버거 크리스마스 메뉴 댓글 이벤트 (~12.27)",
+   "summary": "노브랜드 버거 인스타그램에서 진행하는 크리스마스 메뉴 댓글 이벤트예요. 인스타그램 참여(팔로우·댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.25 등록.",
+   "prize": "트리플 맥앤치즈 2종 세트 쿠폰 + 레몬 카스 제로 1박스 (5명)",
+   "host": "노브랜드 버거",
+   "source": "노브랜드 버거",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhRnLzrEicD/",
+   "deadline": "2026-12-27",
+   "expires_at": "2026-12-27T23:59:59+09:00",
+   "posted": "2026-12-25",
+   "tags": [
+    "생활",
+    "외식",
+    "버거",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 1,
+   "dday": "D-1",
+   "image": "",
+   "image_url": ""
+  },
+  {
    "id": "event-20261225-naturalize-kids-gomi-quiz",
    "category": "event",
    "title": "프리미엄 스마트 꾸미 퀴즈 (~12.27)",
@@ -1164,6 +1263,31 @@
     "유아",
     "장난감",
     "퀴즈",
+    "무료"
+   ],
+   "days_left": 1,
+   "dday": "D-1",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261226-hanssem-kids-bedtime",
+   "category": "event",
+   "title": "한샘 우리 아이 잠자리 필수템 댓글 이벤트 (~12.27)",
+   "summary": "한샘 인스타그램에서 진행하는 우리 아이 잠자리 필수템 댓글 이벤트예요. 인스타그램 참여(팔로우·댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.24 등록.",
+   "prize": "하겐다즈 미니컵 기프티콘 (20명)",
+   "host": "한샘",
+   "source": "한샘",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhSSVMEGA0G/",
+   "deadline": "2026-12-27",
+   "expires_at": "2026-12-27T23:59:59+09:00",
+   "posted": "2026-12-24",
+   "tags": [
+    "유아",
+    "아동",
+    "침구",
+    "댓글이벤트",
     "무료"
    ],
    "days_left": 1,
@@ -1241,6 +1365,81 @@
    ],
    "days_left": 3,
    "dday": "D-3",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261226-franklin-merry-frankchristmas",
+   "category": "event",
+   "title": "프랭클린 메리 프랭크리스마스 댓글 이벤트 (~12.27)",
+   "summary": "프랭클린 인스타그램에서 진행하는 연말 댓글 이벤트예요. 인스타그램 참여(팔로우·좋아요·댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.23 등록.",
+   "prize": "프랭클린 물티슈 3박스 (5명) · 프랭클린 × 프랑브아즈 주방세제 (10명) · 커피 기프티콘 (20명)",
+   "host": "프랭클린",
+   "source": "프랭클린",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhPpWERqDzL/",
+   "deadline": "2026-12-27",
+   "expires_at": "2026-12-27T23:59:59+09:00",
+   "posted": "2026-12-23",
+   "tags": [
+    "유아",
+    "생활",
+    "물티슈",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 1,
+   "dday": "D-1",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261226-froebel-cubi-korean-history",
+   "category": "event",
+   "title": "프뢰벨 큐비 한국사 기대평 댓글 이벤트 (~12.27)",
+   "summary": "프뢰벨 인스타그램에서 진행하는 큐비 한국사 기대평 댓글 이벤트예요. 인스타그램 참여(팔로우·좋아요·댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.23 등록.",
+   "prize": "이삭토스트 1만원권 (10명)",
+   "host": "프뢰벨",
+   "source": "프뢰벨",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/Dg82pS-DTop/",
+   "deadline": "2026-12-27",
+   "expires_at": "2026-12-27T23:59:59+09:00",
+   "posted": "2026-12-23",
+   "tags": [
+    "유아",
+    "교육",
+    "한국사",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 1,
+   "dday": "D-1",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261226-cracker-bbangdoduk-story",
+   "category": "event",
+   "title": "우리 아이가 만드는 빵도둑의 다음 이야기 EVENT (~12.27)",
+   "summary": "크래커 출판사 인스타그램에서 진행하는 어린이 책 《빵도둑》 굿즈 이벤트예요. 인스타그램 참여(팔로우·댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.23 등록.",
+   "prize": "빵도둑 굿즈 (5명)",
+   "host": "크래커 출판사",
+   "source": "크래커 출판사",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhNbb-AkieM",
+   "deadline": "2026-12-27",
+   "expires_at": "2026-12-27T23:59:59+09:00",
+   "posted": "2026-12-23",
+   "tags": [
+    "어린이",
+    "그림책",
+    "출판",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -1386,6 +1585,81 @@
    ],
    "days_left": 1,
    "dday": "D-1",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261226-petitnoube-christmas-greeting",
+   "category": "event",
+   "title": "쁘띠누베 크리스마스 인사 댓글 이벤트 (~12.27)",
+   "summary": "쁘띠누베 인스타그램에서 진행하는 크리스마스 인사 댓글 이벤트예요. 인스타그램 참여(팔로우·댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.20 등록.",
+   "prize": "쁘띠누베 실리콘 멀티 찜기 + 실리콘 하트 큐브 + 실리콘 자기주도 스푼포크 3종 (5명)",
+   "host": "쁘띠누베",
+   "source": "쁘띠누베",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhB954WgQ8W",
+   "deadline": "2026-12-27",
+   "expires_at": "2026-12-27T23:59:59+09:00",
+   "posted": "2026-12-20",
+   "tags": [
+    "유아",
+    "이유식",
+    "주방용품",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 1,
+   "dday": "D-1",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261226-baeksansoo-humidifier",
+   "category": "event",
+   "title": "백산수데이 배르르 가습기 댓글 이벤트 (~12.26)",
+   "summary": "백산수 인스타그램에서 진행하는 배르르 미니 가습기 댓글 이벤트예요. 인스타그램 참여(팔로우·좋아요·댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.20 등록.",
+   "prize": "백산수 500mL 1box(20ea) + 배르르 미니 무드등 가습기 1ea · 백산수 앱 마일리지 10,000점 (10명)",
+   "host": "백산수",
+   "source": "백산수",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhJx7ihoG_X/",
+   "deadline": "2026-12-26",
+   "expires_at": "2026-12-26T23:59:59+09:00",
+   "posted": "2026-12-20",
+   "tags": [
+    "생활",
+    "생수",
+    "가습기",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 0,
+   "dday": "오늘 마감",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261226-crispifresh-low-sugar-bowl",
+   "category": "event",
+   "title": "크리스피프레시 저당덮밥 네 글자 기대평 이벤트 (~12.26)",
+   "summary": "크리스피프레시 인스타그램에서 진행하는 저당덮밥 네 글자 기대평 이벤트예요. 인스타그램 참여(팔로우·댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.20 등록.",
+   "prize": "1만원권 (5명)",
+   "host": "크리스피프레시",
+   "source": "크리스피프레시",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/Dg_7dPuyIjB/",
+   "deadline": "2026-12-26",
+   "expires_at": "2026-12-26T23:59:59+09:00",
+   "posted": "2026-12-20",
+   "tags": [
+    "생활",
+    "간편식",
+    "덮밥",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
