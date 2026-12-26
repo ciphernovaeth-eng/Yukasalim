@@ -5,8 +5,8 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-26T16:00:25+09:00",
- "generated_label": "2026-12-26 16:00",
+ "generated_at": "2026-12-26T16:58:26+09:00",
+ "generated_label": "2026-12-26 16:58",
  "counts": {
   "total": 71,
   "benefit": 13,
@@ -53,8 +53,8 @@
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
    "items": 23,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 23건 · 원문 링크 없어 제외 22건",
-   "ms": 35685
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 23건 · 원문 링크 없어 제외 21건",
+   "ms": 35033
   },
   {
    "key": "childcare",
@@ -62,7 +62,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error timed out>",
-   "ms": 12522
+   "ms": 12371
   },
   {
    "key": "childcare_news",
@@ -70,7 +70,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error timed out>",
-   "ms": 12352
+   "ms": 12349
   },
   {
    "key": "childcare_event",
@@ -78,7 +78,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error timed out>",
-   "ms": 12328
+   "ms": 12351
   },
   {
    "key": "childcare_edu",
@@ -86,7 +86,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error timed out>",
-   "ms": 12355
+   "ms": 12360
   },
   {
    "key": "ddalkak",
@@ -94,7 +94,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 1100
+   "ms": 271
   },
   {
    "key": "goldbox",
@@ -203,7 +203,7 @@
   "with_image": 30,
   "new": 0,
   "reused": 30,
-  "removed": 8,
+  "removed": 0,
   "files": 31,
   "place_files": 11,
   "thumb_limit": 60,
@@ -212,7 +212,7 @@
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 38,
+  "prev_hotdeal": 30,
   "new_hotdeal": 30,
   "preserved": 0,
   "dropped_old": 0,
