@@ -2299,6 +2299,8 @@ def load_goldbox_manual() -> tuple[list[dict], str]:
             # 골드박스(쿠팡)는 구매 동선을 쿠팡 파트너스 링크(coupang_partner_url) 하나로 보내므로 url 이 비어 있고,
             # 토스쇼핑 등 다른 몰 항목은 수기 등록 시 적어 둔 원문·쉐어링크(url)를 그대로 씁니다.
             "url": str(deal.get("url") or "").strip(),
+            # 토스쇼핑 원문 상품 주소(쉐어링크로 등록한 토스 딜과 같은 상품을 게시판에서 자동 수집한 항목을 거를 때 씁니다)
+            "product_url": str(deal.get("product_url") or "").strip(),
             "posted": deal.get("posted", ""),
             "deadline": deal.get("deadline", ""),
             "expires_at": expires_at,
@@ -2476,6 +2478,12 @@ def dedupe(items: list[dict]) -> list[dict]:
     return out
 
 
+def toss_product_key(url: str) -> str:
+    """토스쇼핑 상품 주소(.../t/{상품번호}, .../i/{상품번호})에서 상품 식별자를 꺼냅니다."""
+    m = re.search(r"toss\.shopping/(?:t|i)/(\d+)", str(url or ""))
+    return f"toss:{m.group(1)}" if m else ""
+
+
 def run(args) -> int:
     started = now_kst()
     sources: list[dict] = []
@@ -2606,6 +2614,25 @@ def run(args) -> int:
             seen_url.add(u)
         deduped.append(it)
     all_items = deduped
+    # 수기 등록한 토스 딜(쉐어링크)과 같은 토스 상품을 게시판에서 자동 수집해 온 경우 — 수기 딜만 남깁니다
+    # (원문 URL 로 먼저 올라온 같은 상품 카드를 사용자 쉐어링크 카드로 교체하는 효과)
+    manual_toss_keys = {
+        k
+        for it in all_items
+        if is_hotdeal(it) and it.get("source_key") == "toss"
+        for k in (toss_product_key(it.get("url")), toss_product_key(it.get("product_url")))
+        if k
+    }
+    if manual_toss_keys:
+        all_items = [
+            it
+            for it in all_items
+            if not (
+                is_hotdeal(it)
+                and it.get("source_key") != "toss"
+                and toss_product_key(it.get("url")) in manual_toss_keys
+            )
+        ]
     # 게시하면 안 되는 링크(게시판·타인 제휴)를 가진 핫딜은 내립니다
     all_items = [it for it in all_items if not is_hotdeal(it) or is_publishable_deal(it)]
 

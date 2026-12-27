@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26",
- "source": "쿠팡 골드박스 2026-12-26 09:30 · 토스쇼핑 2026-12-26 09:30 (알구몬) · outputs/2026-12-26-hotdeal-notice/notice-0930.md",
+ "updated_at": "2026-12-27",
+ "source": "토스쇼핑 2026-12-27 09:00 (서해안 우와한 간장게장 · 사용자 쉐어링크 반영) · outputs/2026-12-26-hotdeal-notice/notice-0930.md",
  "note": "쿠팡 골드박스는 봇 차단·자바스크립트 렌더링이라 collect.py(표준 라이브러리)가 읽지 못합니다. 사람이 골드박스 카드에서 확인한 값만 여기 수기 등록하고, collect.py 가 핫딜 목록에 병합합니다. 가격은 골드박스 카드의 와우회원가 기준이며, posted 는 확인일·deadline 은 특가 마감일입니다. expires_at(ISO 8601 KST)을 넣으면 그 시각이 지난 항목은 collect.py 가 자동으로 목록에서 제외합니다. image_url 은 쿠팡 상품 썸네일 주소로, 로컬 img/{id}.jpg 가 없으면 collect.py 가 이 주소에서 내려받아 저장합니다. 구매 링크는 data/coupang_links.json 의 같은 id 항목에서 붙습니다(타인 제휴 링크 금지). 토스쇼핑 수기 등록 항목(source_key toss)은 구매 링크를 url 에 적습니다(사용자 토스 쉐어링크로 교체 가능).",
  "deals": [
   {
@@ -587,6 +587,34 @@
     "유아식품"
    ],
    "image_url": "https://shopping.toss.im/live/taca/ai/MWRhMzcw/QUtTenNzMlUyY0tFZ0tsZlNZY0FPeGtlZEJ1YWZIUDFUS3JUUitjdFR4dzg.png"
+  },
+  {
+   "id": "toss-20261227-1",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "반찬/간편식",
+   "title": "서해안 우와한 간장게장 2kg x 2개 (총 4kg)",
+   "price": "29,230원",
+   "original_price": "78,000원",
+   "discount": "63%",
+   "kind": "할인",
+   "price_note": "토스 선착할인가(기본 31,250원)",
+   "summary": "정가 78,000원 → 29,230원(63% 할인) · 기본가 31,250원(59%) · 평점 4.5(리뷰 59) · 간장게장 3위 · 국내산 꽃게 급냉 · 2kg×2개(총 4kg) · 100g당 약 731원 · 쿠팡 인기 간장게장 평균보다 100g당 약 45% 저렴 · 선착순 할인이라 시점·계정에 따라 금액이 다를 수 있음",
+   "reviews": "59",
+   "source": "토스쇼핑",
+   "source_key": "toss",
+   "url": "https://toss.shopping/_m/1iFS6vKc",
+   "product_url": "https://toss.shopping/t/2708451119",
+   "posted": "2026-12-27",
+   "deadline": "2026-12-28",
+   "expires_at": "2026-12-28T09:00:00+09:00",
+   "tags": [
+    "생활",
+    "간장게장",
+    "반찬"
+   ],
+   "image_url": "https://shopping.toss.im/live/temp/2026-11-05/fda0cdfd-2325-4d73-91f7-d348178f0c89.jpeg"
   }
  ]
 }
