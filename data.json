@@ -5,21 +5,21 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-27T08:38:37+09:00",
- "generated_label": "2026-12-27 08:38",
+ "generated_at": "2026-12-27T09:20:37+09:00",
+ "generated_label": "2026-12-27 09:20",
  "counts": {
   "total": 92,
   "benefit": 35,
-  "hotdeal_baby": 7,
-  "hotdeal_living": 25,
+  "hotdeal_baby": 6,
+  "hotdeal_living": 26,
   "hotdeal": 32,
   "hotdeal_coupang": 2,
   "hotdeal_image": 32,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
    "지마켓": 7,
-   "네이버 브랜드스토어": 5,
-   "토스쇼핑": 4,
+   "네이버 브랜드스토어": 6,
+   "토스쇼핑": 3,
    "쿠팡": 3,
    "공식몰": 3,
    "네이버 스마트스토어": 3,
@@ -52,9 +52,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 30,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 30건 · 원문 링크 없어 제외 14건",
-   "ms": 37741
+   "items": 31,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 31건 · 원문 링크 없어 제외 13건",
+   "ms": 38936
   },
   {
    "key": "childcare",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2751
+   "ms": 2564
   },
   {
    "key": "childcare_news",
@@ -70,7 +70,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 2821
+   "ms": 2941
   },
   {
    "key": "childcare_event",
@@ -78,7 +78,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 20466
+   "ms": 21283
   },
   {
    "key": "childcare_edu",
@@ -86,7 +86,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 9762
+   "ms": 9468
   },
   {
    "key": "ddalkak",
@@ -94,14 +94,14 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 608
+   "ms": 276
   },
   {
    "key": "goldbox",
    "label": "쿠팡 골드박스(수기 등록)",
    "ok": true,
    "items": 3,
-   "note": "3건 · 만료 20건 제외",
+   "note": "3건 · 만료 21건 제외",
    "ms": 0
   },
   {
@@ -201,8 +201,8 @@
   "hotdeals_total": 32,
   "hotdeals": 32,
   "with_image": 32,
-  "new": 4,
-  "reused": 28,
+  "new": 9,
+  "reused": 23,
   "removed": 0,
   "files": 33,
   "place_files": 11,
@@ -212,47 +212,13 @@
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 28,
+  "prev_hotdeal": 23,
   "new_hotdeal": 32,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
  },
  "items": [
-  {
-   "id": "toss-20261226-1",
-   "category": "hotdeal_baby",
-   "tier": "baby",
-   "sub": "육아",
-   "board": "아이 반찬",
-   "title": "프리미엄 한돈 스테이크 600g (1팩)",
-   "summary": "정가 20,900원 → 7,010원(66% 할인) · 기본가 7,500원(64%) · 평점 4.4(리뷰 199) · 떡갈비 9위 · 에어프라이어·팬으로 간편하게 굽는 아이 밥반찬용 · 100g당 약 1,168원 · 선착·타겟 할인으로 계정마다 금액이 다를 수 있음",
-   "price": "7,010원",
-   "original_price": "20,900원",
-   "discount": "66%",
-   "price_note": "토스 선착할인가(기본 7,500원)",
-   "deal_until": "2026-12-27T09:00:00+09:00",
-   "kind": "할인",
-   "reviews": "199",
-   "checked_at": "2026-12-26",
-   "source": "토스쇼핑",
-   "source_key": "toss",
-   "url": "https://toss.shopping/_m/RU33Al5k",
-   "posted": "2026-12-26",
-   "deadline": "2026-12-27",
-   "expires_at": "2026-12-27T09:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "육아",
-    "아이밥반찬",
-    "떡갈비"
-   ],
-   "image": "img/toss-20261226-1.jpg",
-   "image_url": "https://shopping.toss.im/live/taca/ai/ZTVkMDdk/WXVPR3dtV1h4Y2NPenJqcnNhMWVqUERaYnp6WFB2UHlUMUs0TVRqajBCST0.png",
-   "days_left": 0,
-   "dday": "오늘 마감"
-  },
   {
    "id": "toss-20261226-2",
    "category": "hotdeal_baby",
@@ -272,6 +238,7 @@
    "source": "토스쇼핑",
    "source_key": "toss",
    "url": "https://toss.shopping/_m/xXp4DCg",
+   "product_url": "",
    "posted": "2026-12-26",
    "deadline": "2026-12-27",
    "expires_at": "2026-12-27T09:30:00+09:00",
@@ -306,6 +273,7 @@
    "source": "토스쇼핑",
    "source_key": "toss",
    "url": "https://toss.shopping/_m/T1D91rdu",
+   "product_url": "",
    "posted": "2026-12-26",
    "deadline": "2026-12-27",
    "expires_at": "2026-12-27T09:30:00+09:00",
@@ -414,28 +382,39 @@
    "image_url": ""
   },
   {
-   "id": "hot-feed-573581",
+   "id": "toss-20261227-1",
    "category": "hotdeal_living",
    "tier": "living",
    "sub": "생필품",
-   "title": "[토스] 서해안 우와한 간장게장 2kg x 2개 (총4kg) (29,230원/무료)",
-   "summary": "",
+   "board": "반찬/간편식",
+   "title": "서해안 우와한 간장게장 2kg x 2개 (총 4kg)",
+   "summary": "정가 78,000원 → 29,230원(63% 할인) · 기본가 31,250원(59%) · 평점 4.5(리뷰 59) · 간장게장 3위 · 국내산 꽃게 급냉 · 2kg×2개(총 4kg) · 100g당 약 731원 · 쿠팡 인기 간장게장 평균보다 100g당 약 45% 저렴 · 선착순 할인이라 시점·계정에 따라 금액이 다를 수 있음",
    "price": "29,230원",
+   "original_price": "78,000원",
+   "discount": "63%",
+   "price_note": "토스 선착할인가(기본 31,250원)",
+   "deal_until": "2026-12-28T09:00:00+09:00",
+   "kind": "할인",
+   "reviews": "59",
+   "checked_at": "2026-12-27",
    "source": "토스쇼핑",
-   "mall": "토스쇼핑",
-   "source_key": "deal_feed",
-   "url": "https://toss.shopping/t/2708451119",
-   "board": "식품/건강",
+   "source_key": "toss",
+   "url": "https://toss.shopping/_m/1iFS6vKc",
+   "product_url": "https://toss.shopping/t/2708451119",
    "posted": "2026-12-27",
+   "deadline": "2026-12-28",
+   "expires_at": "2026-12-28T09:00:00+09:00",
    "comments": 0,
-   "matched": [
-    "간장"
-   ],
+   "matched": [],
    "tags": [
-    "장류"
+    "생활",
+    "간장게장",
+    "반찬"
    ],
-   "image": "img/hot-feed-573581.jpg",
-   "image_url": ""
+   "image": "img/toss-20261227-1.jpg",
+   "image_url": "https://shopping.toss.im/live/temp/2026-11-05/fda0cdfd-2325-4d73-91f7-d348178f0c89.jpeg",
+   "days_left": 1,
+   "dday": "D-1"
   },
   {
    "id": "hot-feed-573562",
@@ -1018,6 +997,30 @@
     "생활"
    ],
    "image": "img/hot-feed-573447.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573442",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 동원 개성 왕만두 1.2kg 2봉 6종 택2 (14,150원/무료)",
+   "summary": "",
+   "price": "14,150원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
+   "source_key": "deal_feed",
+   "url": "https://brand.naver.com/dongwon/products/10873815391",
+   "board": "식품/건강",
+   "posted": "2026-12-19",
+   "comments": 0,
+   "matched": [
+    "만두"
+   ],
+   "tags": [
+    "냉동식품"
+   ],
+   "image": "img/hot-feed-573442.jpg",
    "image_url": ""
   },
   {
