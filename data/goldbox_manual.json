@@ -1,6 +1,6 @@
 {
  "updated_at": "2026-12-27",
- "source": "쿠팡 골드박스 2026-12-27 09:30 · 토스쇼핑 2026-12-27 09:00 (딜바다 573581 · 사용자 쉐어링크 반영) · outputs/2026-12-27-hotdeal-notice/notice-0930.md",
+ "source": "쿠팡 골드박스 2026-12-27 09:30 · 토스쇼핑 2026-12-27 09:00 (딜바다 573581 · 사용자 쉐어링크 반영) + 16:30 (가쯔 전자레인지 찜기) · outputs/2026-12-27-hotdeal-notice/notice-1630.md",
  "note": "쿠팡 골드박스는 봇 차단·자바스크립트 렌더링이라 collect.py(표준 라이브러리)가 읽지 못합니다. 사람이 골드박스 카드에서 확인한 값만 여기 수기 등록하고, collect.py 가 핫딜 목록에 병합합니다. 가격은 골드박스 카드의 와우회원가 기준이며, posted 는 확인일·deadline 은 특가 마감일입니다. expires_at(ISO 8601 KST)을 넣으면 그 시각이 지난 항목은 collect.py 가 자동으로 목록에서 제외합니다. image_url 은 쿠팡 상품 썸네일 주소로, 로컬 img/{id}.jpg 가 없으면 collect.py 가 이 주소에서 내려받아 저장합니다. 구매 링크는 data/coupang_links.json 의 같은 id 항목에서 붙습니다(타인 제휴 링크 금지). 토스쇼핑 수기 등록 항목(source_key toss)은 구매 링크를 url 에 적습니다(사용자 토스 쉐어링크로 교체 가능).",
  "deals": [
   {
@@ -740,6 +740,34 @@
     "거름망"
    ],
    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/716370355245778-e40c118e-469c-4c00-a15c-703ea3fb8e52.jpg"
+  },
+  {
+   "id": "toss-20261227-2",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "주방",
+   "title": "가쯔 쿡스 전자레인지 찜기, 다크그레이, 1L, 2개",
+   "price": "6,600원",
+   "original_price": "15,900원",
+   "discount": "58%",
+   "kind": "할인",
+   "price_note": "토스쇼핑 오늘의 특가(쿠폰 적용 시 6,060원)",
+   "summary": "정가 15,900원 → 6,600원(58% 할인) · 개당 3,300원 · 평점 4.6(리뷰 1,570) · 가쯔 공식 판매자 · 1L×2개 · 전자레인지·식기세척기 사용 가능 · 쿠폰 적용 시 6,060원(계정마다 다를 수 있음) · 내일 도착 예정",
+   "reviews": "1,570",
+   "source": "토스쇼핑",
+   "source_key": "toss",
+   "url": "https://toss.shopping/t/34676433",
+   "product_url": "https://toss.shopping/t/34676433",
+   "posted": "2026-12-27",
+   "deadline": "2026-12-27",
+   "expires_at": "2026-12-28T00:00:00+09:00",
+   "tags": [
+    "생활",
+    "찜기",
+    "주방"
+   ],
+   "image_url": "https://shopping.toss.im/live/taca/ai/NzA5ZTg4/RTIydFFxelpHYVNUWm5KYk1tbXBKcG1Na25sTFZwenZiM2hVTDVld2FGMD0.png"
   }
  ]
 }
