@@ -1,6 +1,6 @@
 {
  "updated_at": "2026-12-27",
- "source": "토스쇼핑 2026-12-27 09:00 (서해안 우와한 간장게장 · 사용자 쉐어링크 반영) · outputs/2026-12-26-hotdeal-notice/notice-0930.md",
+ "source": "쿠팡 골드박스 2026-12-27 09:30 · 토스쇼핑 2026-12-27 09:00 (딜바다 573581 · 사용자 쉐어링크 반영) · outputs/2026-12-27-hotdeal-notice/notice-0930.md",
  "note": "쿠팡 골드박스는 봇 차단·자바스크립트 렌더링이라 collect.py(표준 라이브러리)가 읽지 못합니다. 사람이 골드박스 카드에서 확인한 값만 여기 수기 등록하고, collect.py 가 핫딜 목록에 병합합니다. 가격은 골드박스 카드의 와우회원가 기준이며, posted 는 확인일·deadline 은 특가 마감일입니다. expires_at(ISO 8601 KST)을 넣으면 그 시각이 지난 항목은 collect.py 가 자동으로 목록에서 제외합니다. image_url 은 쿠팡 상품 썸네일 주소로, 로컬 img/{id}.jpg 가 없으면 collect.py 가 이 주소에서 내려받아 저장합니다. 구매 링크는 data/coupang_links.json 의 같은 id 항목에서 붙습니다(타인 제휴 링크 금지). 토스쇼핑 수기 등록 항목(source_key toss)은 구매 링크를 url 에 적습니다(사용자 토스 쉐어링크로 교체 가능).",
  "deals": [
   {
@@ -615,6 +615,131 @@
     "반찬"
    ],
    "image_url": "https://shopping.toss.im/live/temp/2026-11-05/fda0cdfd-2325-4d73-91f7-d348178f0c89.jpeg"
+  },
+  {
+   "id": "goldbox-20261227-1",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아완구",
+   "title": "베비몽 빅 말랑 소프트 블럭 101p, 혼합색상, 1개",
+   "price": "24,920원",
+   "original_price": "49,900원",
+   "discount": "50%",
+   "price_note": "와우회원가",
+   "summary": "정가 49,900원 → 24,920원(50% 할인) · 일반회원 25,900원 · 상품평 146 · 평점 4.5 · 일반회원가 기준 골드박스 역대 최저 · 39일 만 재등장(3회 등장) · 101피스",
+   "reviews": "146",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-27",
+   "deadline": "2026-12-28",
+   "expires_at": "2026-12-28T07:00:00+09:00",
+   "tags": [
+    "육아",
+    "블럭",
+    "유아완구"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/123213545784751-a65b6f16-bf2e-4f3c-9d6d-bb4e9240bc11.jpg"
+  },
+  {
+   "id": "goldbox-20261227-2",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아용품",
+   "title": "아웃도어프로덕츠 아동용 립밴드 워터프루프 스키장갑",
+   "price": "11,020원",
+   "original_price": "22,900원",
+   "discount": "52%",
+   "price_note": "와우회원가",
+   "summary": "정가 22,900원 → 11,020원(52% 할인) · 일반회원 20,150원 · 상품평 479 · 평점 4.5 · 일반회원가 기준 골드박스 역대 최저 · 12개월 만 재등장(3회 등장) · 아동용(S 4~5세·M 6~8세 옵션)",
+   "reviews": "479",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-27",
+   "deadline": "2026-12-28",
+   "expires_at": "2026-12-28T07:00:00+09:00",
+   "tags": [
+    "육아",
+    "스키장갑",
+    "겨울"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/61766397765714-7a154c9f-b73f-41d1-8d97-5816caae0216.jpg"
+  },
+  {
+   "id": "goldbox-20261227-3",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "욕실",
+   "title": "마더스홈 메모리폼 발매트, 민트그레이",
+   "price": "7,930원",
+   "original_price": "30,200원",
+   "discount": "74%",
+   "price_note": "와우회원가",
+   "summary": "정가 30,200원 → 7,930원(74% 할인) · 일반회원 8,400원 · 상품평 9,999+ · 평점 5.0 · 일반회원가 기준 골드박스 역대 최저 · 37일 만 재등장(5회 등장)",
+   "reviews": "9,999+",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-27",
+   "deadline": "2026-12-28",
+   "expires_at": "2026-12-28T07:00:00+09:00",
+   "tags": [
+    "생활",
+    "발매트",
+    "욕실"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/0900/7cc4e099b05890e65b30bf2ccfe06ae399acb3a3161e089699198dea9099.jpg"
+  },
+  {
+   "id": "goldbox-20261227-4",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "생활용품",
+   "title": "덴티본조르노 딥다이브 듀얼 액션 이중미세모 칫솔, 16개입, 1세트",
+   "price": "7,870원",
+   "original_price": "25,000원",
+   "discount": "69%",
+   "price_note": "와우회원가",
+   "summary": "정가 25,000원 → 7,870원(69% 할인) · 일반회원 10,500원 · 상품평 2,510 · 평점 5.0 · 일반회원가 기준 골드박스 역대 최저 · 1개당 약 492원 · 5회 등장",
+   "reviews": "2,510",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-27",
+   "deadline": "2026-12-28",
+   "expires_at": "2026-12-28T07:00:00+09:00",
+   "tags": [
+    "생활",
+    "칫솔",
+    "구강"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/114121792148230-c4393b80-9e61-4456-86d2-bb6349eb0a3f.jpg"
+  },
+  {
+   "id": "goldbox-20261227-5",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "주방",
+   "title": "상쾌한집 싱크대 탈수기 배수구 거름망 + 올스텐 커버 세트, 1세트",
+   "price": "13,170원",
+   "original_price": "21,900원",
+   "discount": "40%",
+   "price_note": "와우회원가",
+   "summary": "정가 21,900원 → 13,170원(40% 할인) · 일반회원 15,500원 · 상품평 1,976 · 평점 4.5 · 일반·와우 모두 골드박스 역대 최저 · 5개월 만 재등장(8회 등장)",
+   "reviews": "1,976",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-27",
+   "deadline": "2026-12-28",
+   "expires_at": "2026-12-28T07:00:00+09:00",
+   "tags": [
+    "주방",
+    "싱크대",
+    "거름망"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/716370355245778-e40c118e-469c-4c00-a15c-703ea3fb8e52.jpg"
   }
  ]
 }

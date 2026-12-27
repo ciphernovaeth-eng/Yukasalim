@@ -733,6 +733,66 @@
    "issued_via": "openapi",
    "product_id": "8082354412",
    "checked_at": "2026-12-26"
+  },
+  {
+   "deal_id": "goldbox-20261227-1",
+   "title": "베비몽 빅 말랑 소프트 블럭 101p, 혼합색상, 1개",
+   "coupang_partner_url": "https://link.coupang.com/a/jOlisWKCwC",
+   "coupang_url": "https://www.coupang.com/vp/products/9185594552?itemId=27095966268&vendorItemId=95876667558",
+   "deal_price": "24,920원",
+   "source": "goldbox_2026-12-27_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "9185594552",
+   "checked_at": "2026-12-27"
+  },
+  {
+   "deal_id": "goldbox-20261227-2",
+   "title": "아웃도어프로덕츠 아동용 립밴드 워터프루프 스키장갑",
+   "coupang_partner_url": "https://link.coupang.com/a/jOlis0VrOe",
+   "coupang_url": "https://www.coupang.com/vp/products/7634953511?itemId=20271934530&vendorItemId=87358977339",
+   "deal_price": "11,020원",
+   "source": "goldbox_2026-12-27_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "7634953511",
+   "checked_at": "2026-12-27"
+  },
+  {
+   "deal_id": "goldbox-20261227-3",
+   "title": "마더스홈 메모리폼 발매트, 민트그레이",
+   "coupang_partner_url": "https://link.coupang.com/a/jOlis3ZvNI",
+   "coupang_url": "https://www.coupang.com/vp/products/1826522566?itemId=3107660480&vendorItemId=71095416634",
+   "deal_price": "7,930원",
+   "source": "goldbox_2026-12-27_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "1826522566",
+   "checked_at": "2026-12-27"
+  },
+  {
+   "deal_id": "goldbox-20261227-4",
+   "title": "덴티본조르노 딥다이브 듀얼 액션 이중미세모 칫솔, 16개입, 1세트",
+   "coupang_partner_url": "https://link.coupang.com/a/jOlis8FLZk",
+   "coupang_url": "https://www.coupang.com/vp/products/9594052538?itemId=28640257688&vendorItemId=95583003917",
+   "deal_price": "7,870원",
+   "source": "goldbox_2026-12-27_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "9594052538",
+   "checked_at": "2026-12-27"
+  },
+  {
+   "deal_id": "goldbox-20261227-5",
+   "title": "상쾌한집 싱크대 탈수기 배수구 거름망 + 올스텐 커버 세트, 1세트",
+   "coupang_partner_url": "https://link.coupang.com/a/jOli0lneJU",
+   "coupang_url": "https://www.coupang.com/vp/products/8427549048?itemId=24378564750&vendorItemId=91817527803",
+   "deal_price": "13,170원",
+   "source": "goldbox_2026-12-27_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "8427549048",
+   "checked_at": "2026-12-27"
   }
  ],
  "excluded": [
