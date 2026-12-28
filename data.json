@@ -5,16 +5,16 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-29T02:52:10+09:00",
- "generated_label": "2026-12-29 02:52",
+ "generated_at": "2026-12-29T03:56:39+09:00",
+ "generated_label": "2026-12-29 03:56",
  "counts": {
-  "total": 116,
+  "total": 114,
   "benefit": 35,
   "hotdeal_baby": 5,
-  "hotdeal_living": 24,
-  "hotdeal": 29,
-  "hotdeal_coupang": 2,
-  "hotdeal_image": 29,
+  "hotdeal_living": 22,
+  "hotdeal": 27,
+  "hotdeal_coupang": 1,
+  "hotdeal_image": 27,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
    "지마켓": 5,
@@ -22,13 +22,12 @@
    "네이버 브랜드스토어": 4,
    "옥션": 3,
    "네이버 스마트스토어": 3,
-   "쿠팡": 3,
    "카카오톡딜": 2,
+   "쿠팡": 2,
    "아이허브": 1,
    "네이버 쇼핑": 1,
    "토스쇼핑": 1,
-   "CJ온스타일": 1,
-   "11번가": 1
+   "CJ온스타일": 1
   },
   "event": 52,
   "benefit_groups": {
@@ -53,9 +52,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 31,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 31건 · 원문 링크 없어 제외 19건",
-   "ms": 44920
+   "items": 29,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 29건 · 원문 링크 없어 제외 21건",
+   "ms": 34268
   },
   {
    "key": "childcare",
@@ -63,7 +62,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2735
+   "ms": 2196
   },
   {
    "key": "childcare_news",
@@ -71,7 +70,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 2982
+   "ms": 3228
   },
   {
    "key": "childcare_event",
@@ -79,7 +78,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 23069
+   "ms": 17430
   },
   {
    "key": "childcare_edu",
@@ -87,7 +86,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 9882
+   "ms": 8473
   },
   {
    "key": "ddalkak",
@@ -95,7 +94,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 259
+   "ms": 138
   },
   {
    "key": "goldbox",
@@ -185,7 +184,7 @@
    "AF6033415",
    "AF8716228"
   ],
-  "linked_items": 2,
+  "linked_items": 1,
   "dropped_links": 0,
   "note": "74건",
   "auto": {
@@ -199,22 +198,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 29,
-  "hotdeals": 29,
-  "with_image": 29,
-  "new": 5,
-  "reused": 24,
-  "removed": 0,
-  "files": 30,
+  "hotdeals_total": 27,
+  "hotdeals": 27,
+  "with_image": 27,
+  "new": 0,
+  "reused": 27,
+  "removed": 2,
+  "files": 28,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 40
+  "all_files": 38
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 24,
-  "new_hotdeal": 29,
+  "prev_hotdeal": 29,
+  "new_hotdeal": 27,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -860,55 +859,6 @@
     "과일"
    ],
    "image": "img/hot-feed-573514.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573513",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[쿠팡] 구강유산균 M18 6박스 88,900원 / 1박스 120정 (17,900원/무료배송)",
-   "summary": "",
-   "price": "88,900원",
-   "source": "쿠팡",
-   "mall": "쿠팡",
-   "source_key": "deal_feed",
-   "url": "https://www.coupang.com/vp/products/9881030417?vendorItemId=96507524479",
-   "board": "식품/건강",
-   "posted": "2026-12-22",
-   "comments": 0,
-   "matched": [
-    "유산균"
-   ],
-   "tags": [
-    "영양제"
-   ],
-   "coupang_partner_url": "https://link.coupang.com/a/jGgMhIQ4J2",
-   "image": "img/hot-feed-573513.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573456",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[11번가] 뷰카 고불소 구취제거치약 5개 (9,900원/무배)",
-   "summary": "",
-   "price": "9,900원",
-   "source": "11번가",
-   "mall": "11번가",
-   "source_key": "deal_feed",
-   "url": "https://www.11st.co.kr/products/6657165948",
-   "board": "의류/잡화",
-   "posted": "2026-12-20",
-   "comments": 0,
-   "matched": [
-    "치약"
-   ],
-   "tags": [
-    "구강"
-   ],
-   "image": "img/hot-feed-573456.jpg",
    "image_url": ""
   },
   {
