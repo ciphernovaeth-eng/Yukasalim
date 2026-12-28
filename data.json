@@ -5,30 +5,29 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-28T09:38:51+09:00",
- "generated_label": "2026-12-28 09:38",
+ "generated_at": "2026-12-28T09:41:21+09:00",
+ "generated_label": "2026-12-28 09:41",
  "counts": {
-  "total": 112,
+  "total": 102,
   "benefit": 35,
   "hotdeal_baby": 4,
-  "hotdeal_living": 29,
-  "hotdeal": 33,
-  "hotdeal_coupang": 7,
-  "hotdeal_image": 33,
+  "hotdeal_living": 19,
+  "hotdeal": 23,
+  "hotdeal_coupang": 6,
+  "hotdeal_image": 23,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
-   "지마켓": 6,
    "쿠팡 골드박스": 5,
-   "네이버 브랜드스토어": 5,
-   "공식몰": 4,
-   "쿠팡": 3,
-   "네이버 스마트스토어": 3,
-   "옥션": 2,
+   "지마켓": 4,
+   "공식몰": 3,
+   "네이버 브랜드스토어": 3,
+   "쿠팡": 2,
    "카카오톡딜": 1,
+   "네이버 스마트스토어": 1,
+   "옥션": 1,
    "네이버 쇼핑": 1,
    "토스쇼핑": 1,
-   "CJ온스타일": 1,
-   "11번가": 1
+   "CJ온스타일": 1
   },
   "event": 44,
   "benefit_groups": {
@@ -53,9 +52,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 30,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 30건 · 원문 링크 없어 제외 13건",
-   "ms": 35275
+   "items": 20,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 20건 · 원문 링크 없어 제외 24건",
+   "ms": 32293
   },
   {
    "key": "childcare",
@@ -63,7 +62,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 1894
+   "ms": 2392
   },
   {
    "key": "childcare_news",
@@ -71,7 +70,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 2455
+   "ms": 3294
   },
   {
    "key": "childcare_event",
@@ -79,7 +78,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 18678
+   "ms": 20646
   },
   {
    "key": "childcare_edu",
@@ -87,7 +86,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 8924
+   "ms": 9251
   },
   {
    "key": "ddalkak",
@@ -95,7 +94,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 56
+   "ms": 269
   },
   {
    "key": "goldbox",
@@ -185,7 +184,7 @@
    "AF6033415",
    "AF8716228"
   ],
-  "linked_items": 7,
+  "linked_items": 6,
   "dropped_links": 0,
   "note": "74건",
   "auto": {
@@ -199,22 +198,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 33,
-  "hotdeals": 33,
-  "with_image": 33,
-  "new": 15,
-  "reused": 18,
-  "removed": 2,
-  "files": 34,
+  "hotdeals_total": 23,
+  "hotdeals": 23,
+  "with_image": 23,
+  "new": 2,
+  "reused": 21,
+  "removed": 4,
+  "files": 24,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 44
+  "all_files": 34
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 20,
-  "new_hotdeal": 33,
+  "prev_hotdeal": 33,
+  "new_hotdeal": 23,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -320,6 +319,30 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573554.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573593",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 팝핑 비타민C 20포 (3,480원/1만이상무료)",
+   "summary": "",
+   "price": "3,480원",
+   "source": "네이버 스마트스토어",
+   "mall": "네이버 스마트스토어",
+   "source_key": "deal_feed",
+   "url": "https://smartstore.naver.com/nutritionmate/products/12761744110",
+   "board": "식품/건강",
+   "posted": "2026-12-28",
+   "comments": 0,
+   "matched": [
+    "비타민"
+   ],
+   "tags": [
+    "영양제"
+   ],
+   "image": "img/hot-feed-573593.jpg",
    "image_url": ""
   },
   {
@@ -800,274 +823,6 @@
     "주방"
    ],
    "image": "img/hot-feed-573517.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573514",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 영천 미니사과 루비에스 1kg (2,500원/무료)",
-   "summary": "",
-   "price": "2,500원",
-   "source": "네이버 스마트스토어",
-   "mall": "네이버 스마트스토어",
-   "source_key": "deal_feed",
-   "url": "https://smartstore.naver.com/onefarm/products/3585470656",
-   "board": "식품/건강",
-   "posted": "2026-12-22",
-   "comments": 0,
-   "matched": [
-    "사과"
-   ],
-   "tags": [
-    "과일"
-   ],
-   "image": "img/hot-feed-573514.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573513",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[쿠팡] 구강유산균 M18 6박스 88,900원 / 1박스 120정 (17,900원/무료배송)",
-   "summary": "",
-   "price": "88,900원",
-   "source": "쿠팡",
-   "mall": "쿠팡",
-   "source_key": "deal_feed",
-   "url": "https://www.coupang.com/vp/products/9881030417?vendorItemId=96507524479",
-   "board": "식품/건강",
-   "posted": "2026-12-22",
-   "comments": 0,
-   "matched": [
-    "유산균"
-   ],
-   "tags": [
-    "영양제"
-   ],
-   "coupang_partner_url": "https://link.coupang.com/a/jGgMhIQ4J2",
-   "image": "img/hot-feed-573513.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573507",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[G마켓] 피부장벽+영양+수분 너리싱크림 50ml 2개 (8,820원/무배)",
-   "summary": "",
-   "price": "8,820원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4617490726",
-   "board": "화장품",
-   "posted": "2026-12-22",
-   "comments": 0,
-   "matched": [
-    "크림"
-   ],
-   "tags": [
-    "보습"
-   ],
-   "image": "img/hot-feed-573507.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573503",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[옥션] 동원참치 150g 8개 (18,600원/무)",
-   "summary": "",
-   "price": "18,600원",
-   "source": "옥션",
-   "mall": "옥션",
-   "source_key": "deal_feed",
-   "url": "https://itempage3.auction.co.kr/detailview.aspx?ItemNo=F501205181",
-   "board": "식품/건강",
-   "posted": "2026-12-22",
-   "comments": 0,
-   "matched": [
-    "참치"
-   ],
-   "tags": [
-    "통조림"
-   ],
-   "image": "img/hot-feed-573503.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573493",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[오늘의집] 일월 국내생산 프리미엄 리오셀 카본매트(19,900원/무배)",
-   "summary": "",
-   "price": "19,900원",
-   "source": "공식몰",
-   "mall": "공식몰",
-   "source_key": "deal_feed",
-   "url": "https://store.ohou.se/goods/3167709",
-   "board": "",
-   "posted": "2026-12-22",
-   "comments": 0,
-   "matched": [
-    "매트"
-   ],
-   "tags": [
-    "놀이"
-   ],
-   "image": "img/hot-feed-573493.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573490",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓]락토바이오틱스 맥스 프로바이오틱스 유산균 4개월분 (22,910원/무료)",
-   "summary": "",
-   "price": "22,910원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=1164625471",
-   "board": "식품/건강",
-   "posted": "2026-12-21",
-   "comments": 0,
-   "matched": [
-    "유산균"
-   ],
-   "tags": [
-    "영양제"
-   ],
-   "image": "img/hot-feed-573490.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573482",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버]뉴트리션메이트 비타민c 3000 NONGMO 비타민씨 3000mg 60포(4,990원~/1만이상네멤무배)",
-   "summary": "",
-   "price": "4,990원",
-   "source": "네이버 스마트스토어",
-   "mall": "네이버 스마트스토어",
-   "source_key": "deal_feed",
-   "url": "https://smartstore.naver.com/nutritionmate/products/12633505525",
-   "board": "식품/건강",
-   "posted": "2026-12-21",
-   "comments": 0,
-   "matched": [
-    "비타민"
-   ],
-   "tags": [
-    "영양제"
-   ],
-   "image": "img/hot-feed-573482.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573479",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 올챌린지 3겹 뽑아쓰는 키친타올 100매 9개 (7,900원 / 무료)",
-   "summary": "",
-   "price": "7,900원",
-   "source": "네이버 브랜드스토어",
-   "mall": "네이버 브랜드스토어",
-   "source_key": "deal_feed",
-   "url": "https://brand.naver.com/allchallenge/products/6631785129",
-   "board": "",
-   "posted": "2026-12-21",
-   "comments": 0,
-   "matched": [
-    "키친타올",
-    "타올"
-   ],
-   "tags": [
-    "주방",
-    "생활"
-   ],
-   "image": "img/hot-feed-573479.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573467",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 그래비티샴푸 (퀵드라이) + 노워시 트리트먼트 세트 (31,900원/무료배송)",
-   "summary": "",
-   "price": "31,900원",
-   "source": "네이버 브랜드스토어",
-   "mall": "네이버 브랜드스토어",
-   "source_key": "deal_feed",
-   "url": "https://brand.naver.com/grabity/products/13885986620",
-   "board": "의류/잡화",
-   "posted": "2026-12-20",
-   "comments": 0,
-   "matched": [
-    "샴푸",
-    "트리트먼트"
-   ],
-   "tags": [
-    "목욕"
-   ],
-   "image": "img/hot-feed-573467.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573456",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[11번가] 뷰카 고불소 구취제거치약 5개 (9,900원/무배)",
-   "summary": "",
-   "price": "9,900원",
-   "source": "11번가",
-   "mall": "11번가",
-   "source_key": "deal_feed",
-   "url": "https://www.11st.co.kr/products/6657165948",
-   "board": "의류/잡화",
-   "posted": "2026-12-20",
-   "comments": 0,
-   "matched": [
-    "치약"
-   ],
-   "tags": [
-    "구강"
-   ],
-   "image": "img/hot-feed-573456.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573453",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 비타민C 1000mg 100정 (4,000원/1만이상네멤무배)",
-   "summary": "",
-   "price": "4,000원",
-   "source": "네이버 스마트스토어",
-   "mall": "네이버 스마트스토어",
-   "source_key": "deal_feed",
-   "url": "https://smartstore.naver.com/nutritionmate/products/7120901712",
-   "board": "식품/건강",
-   "posted": "2026-12-19",
-   "comments": 0,
-   "matched": [
-    "비타민"
-   ],
-   "tags": [
-    "영양제"
-   ],
-   "image": "img/hot-feed-573453.jpg",
    "image_url": ""
   },
   {
