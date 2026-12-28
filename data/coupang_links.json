@@ -793,6 +793,66 @@
    "issued_via": "openapi",
    "product_id": "8427549048",
    "checked_at": "2026-12-27"
+  },
+  {
+   "deal_id": "goldbox-20261228-1",
+   "title": "리빙메이트 국산 젖병소재 트라이탄 식판세트, 투명, 1세트, 식판 + 볼",
+   "coupang_partner_url": "https://link.coupang.com/a/jPZMzKyEYm",
+   "coupang_url": "https://www.coupang.com/vp/products/9127118279?itemId=26852433064&vendorItemId=93822173526",
+   "deal_price": "14,540원",
+   "source": "goldbox_2026-12-28_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "9127118279",
+   "checked_at": "2026-12-28"
+  },
+  {
+   "deal_id": "goldbox-20261228-2",
+   "title": "락앤락 비스프리 모듈러 직사각 밀폐용기, 4개입, 1세트",
+   "coupang_partner_url": "https://link.coupang.com/a/jPZMzPTv0m",
+   "coupang_url": "https://www.coupang.com/vp/products/8631361860?itemId=739885038&vendorItemId=4868385819",
+   "deal_price": "9,900원",
+   "source": "goldbox_2026-12-28_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "8631361860",
+   "checked_at": "2026-12-28"
+  },
+  {
+   "deal_id": "goldbox-20261228-3",
+   "title": "부케가르니 젠틀 클리어 중성 울 세제 본품, 3L, 1개",
+   "coupang_partner_url": "https://link.coupang.com/a/jPZMzV6m04",
+   "coupang_url": "https://www.coupang.com/vp/products/7691590430?itemId=28480993871&vendorItemId=87645469411",
+   "deal_price": "7,920원",
+   "source": "goldbox_2026-12-28_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "7691590430",
+   "checked_at": "2026-12-28"
+  },
+  {
+   "deal_id": "goldbox-20261228-4",
+   "title": "코멧 홈 심플한 리빙박스 팬트리 정리함 L, 화이트, 4개",
+   "coupang_partner_url": "https://link.coupang.com/a/jPZMz1FKrA",
+   "coupang_url": "https://www.coupang.com/vp/products/7252359878?itemId=18451001721&vendorItemId=85591775347",
+   "deal_price": "11,990원",
+   "source": "goldbox_2026-12-28_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "7252359878",
+   "checked_at": "2026-12-28"
+  },
+  {
+   "deal_id": "goldbox-20261228-5",
+   "title": "탐사 해달별 종이컵 185ml, 1,000개입",
+   "coupang_partner_url": "https://link.coupang.com/a/jPZMz6pLZk",
+   "coupang_url": "https://www.coupang.com/vp/products/320322651?itemId=1025005985&vendorItemId=5467636541",
+   "deal_price": "10,990원",
+   "source": "goldbox_2026-12-28_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "320322651",
+   "checked_at": "2026-12-28"
   }
  ],
  "excluded": [

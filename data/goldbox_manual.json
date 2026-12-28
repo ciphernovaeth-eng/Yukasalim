@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27",
- "source": "쿠팡 골드박스 2026-12-27 09:30 · 토스쇼핑 2026-12-27 09:00 (딜바다 573581 · 사용자 쉐어링크 반영) + 16:30 (가쯔 전자레인지 찜기) · outputs/2026-12-27-hotdeal-notice/notice-1630.md",
+ "updated_at": "2026-12-28",
+ "source": "쿠팡 골드박스 2026-12-28 09:30 · outputs/2026-12-28-hotdeal-notice/notice-0930.md",
  "note": "쿠팡 골드박스는 봇 차단·자바스크립트 렌더링이라 collect.py(표준 라이브러리)가 읽지 못합니다. 사람이 골드박스 카드에서 확인한 값만 여기 수기 등록하고, collect.py 가 핫딜 목록에 병합합니다. 가격은 골드박스 카드의 와우회원가 기준이며, posted 는 확인일·deadline 은 특가 마감일입니다. expires_at(ISO 8601 KST)을 넣으면 그 시각이 지난 항목은 collect.py 가 자동으로 목록에서 제외합니다. image_url 은 쿠팡 상품 썸네일 주소로, 로컬 img/{id}.jpg 가 없으면 collect.py 가 이 주소에서 내려받아 저장합니다. 구매 링크는 data/coupang_links.json 의 같은 id 항목에서 붙습니다(타인 제휴 링크 금지). 토스쇼핑 수기 등록 항목(source_key toss)은 구매 링크를 url 에 적습니다(사용자 토스 쉐어링크로 교체 가능).",
  "deals": [
   {
@@ -768,6 +768,131 @@
     "주방"
    ],
    "image_url": "https://shopping.toss.im/live/taca/ai/NzA5ZTg4/RTIydFFxelpHYVNUWm5KYk1tbXBKcG1Na25sTFZwenZiM2hVTDVld2FGMD0.png"
+  },
+  {
+   "id": "goldbox-20261228-1",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아용품",
+   "title": "리빙메이트 국산 젖병소재 트라이탄 식판세트, 투명, 1세트, 식판 + 볼",
+   "price": "14,540원",
+   "original_price": "52,470원",
+   "discount": "72%",
+   "price_note": "와우회원가",
+   "summary": "정가 52,470원 → 14,540원(72% 할인) · 일반회원 20,000원 · 상품평 626 · 평점 5.0 · 일반·와우 모두 골드박스 역대 최저 · 24일 만 재등장(5회 등장) · 식판+볼 세트",
+   "reviews": "626",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-28",
+   "deadline": "2026-12-28",
+   "expires_at": "2026-12-29T07:00:00+09:00",
+   "tags": [
+    "육아",
+    "식판",
+    "유아식기"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2025/10/15/18/3/13a6600e-83cf-4047-90c6-fd02ac01d2f5.png"
+  },
+  {
+   "id": "goldbox-20261228-2",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "주방",
+   "title": "락앤락 비스프리 모듈러 직사각 밀폐용기, 4개입, 1세트",
+   "price": "9,900원",
+   "original_price": "33,730원",
+   "discount": "71%",
+   "price_note": "와우회원가",
+   "summary": "정가 33,730원 → 9,900원(71% 할인) · 일반회원 13,200원 · 상품평 6,902 · 평점 5.0 · 일반·와우 모두 골드박스 역대 최저 · 10개월 만 재등장(3회 등장) · 4개입(개당 2,475원)",
+   "reviews": "6,902",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-28",
+   "deadline": "2026-12-28",
+   "expires_at": "2026-12-29T07:00:00+09:00",
+   "tags": [
+    "생활",
+    "밀폐용기",
+    "주방"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/37293551957287-a2a5f1de-337d-4afc-9b3a-68133d6d70ba.jpg"
+  },
+  {
+   "id": "goldbox-20261228-3",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "생활용품",
+   "title": "부케가르니 젠틀 클리어 중성 울 세제 본품, 3L, 1개",
+   "price": "7,920원",
+   "original_price": "18,000원",
+   "discount": "56%",
+   "price_note": "와우회원가",
+   "summary": "정가 18,000원 → 7,920원(56% 할인) · 일반회원 9,900원 · 상품평 6,436 · 평점 4.5 · 일반·와우 모두 역대 최저가 · 48일 만 재등장(4회 등장) · 100ml당 264원",
+   "reviews": "6,436",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-28",
+   "deadline": "2026-12-28",
+   "expires_at": "2026-12-29T07:00:00+09:00",
+   "tags": [
+    "생활",
+    "울세제",
+    "세제"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/175745419444871-d2f7f938-1c54-441a-a323-24d554460407.jpg"
+  },
+  {
+   "id": "goldbox-20261228-4",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "생활용품",
+   "title": "코멧 홈 심플한 리빙박스 팬트리 정리함 L, 화이트, 4개",
+   "price": "11,990원",
+   "original_price": "24,000원",
+   "discount": "50%",
+   "price_note": "와우회원가",
+   "summary": "정가 24,000원 → 11,990원(50% 할인) · 일반회원 13,890원 · 상품평 9,999+ · 평점 5.0 · 일반·와우 모두 골드박스 역대 최저 · 4개월 만 재등장(2회 등장) · 4개(개당 2,998원)",
+   "reviews": "9,999+",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-28",
+   "deadline": "2026-12-28",
+   "expires_at": "2026-12-29T07:00:00+09:00",
+   "tags": [
+    "생활",
+    "리빙박스",
+    "정리함"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/7358154504414035-e7df52a4-a9e5-41d8-acf3-e902f4d8a376.jpg"
+  },
+  {
+   "id": "goldbox-20261228-5",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "주방",
+   "title": "탐사 해달별 종이컵 185ml, 1,000개입",
+   "price": "10,990원",
+   "original_price": "18,900원",
+   "discount": "42%",
+   "price_note": "와우회원가",
+   "summary": "정가 18,900원 → 10,990원(42% 할인) · 일반회원 11,980원 · 상품평 9,999+ · 평점 5.0 · 일반·와우 모두 역대 최저가 · 49일 만 재등장(4회 등장) · 개당 약 11원",
+   "reviews": "9,999+",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-28",
+   "deadline": "2026-12-28",
+   "expires_at": "2026-12-29T07:00:00+09:00",
+   "tags": [
+    "주방",
+    "종이컵",
+    "일회용"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/1025_amir_coupang_oct_80k/f7b6/4aa098afb2e7d3bc8f02de8f6384772771cab4e73f975f50f0d62df2234e.jpg"
   }
  ]
 }
