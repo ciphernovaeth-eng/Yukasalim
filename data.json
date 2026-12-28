@@ -5,23 +5,22 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-28T23:18:15+09:00",
- "generated_label": "2026-12-28 23:18",
+ "generated_at": "2026-12-29T00:55:29+09:00",
+ "generated_label": "2026-12-29 00:55",
  "counts": {
-  "total": 123,
-  "benefit": 35,
+  "total": 88,
+  "benefit": 13,
   "hotdeal_baby": 5,
-  "hotdeal_living": 21,
-  "hotdeal": 26,
-  "hotdeal_coupang": 6,
-  "hotdeal_image": 26,
+  "hotdeal_living": 19,
+  "hotdeal": 24,
+  "hotdeal_coupang": 1,
+  "hotdeal_image": 24,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
-   "쿠팡 골드박스": 5,
+   "공식몰": 4,
+   "지마켓": 4,
    "옥션": 3,
-   "지마켓": 3,
    "네이버 브랜드스토어": 3,
-   "공식몰": 2,
    "카카오톡딜": 2,
    "네이버 스마트스토어": 2,
    "쿠팡": 2,
@@ -30,13 +29,13 @@
    "토스쇼핑": 1,
    "CJ온스타일": 1
   },
-  "event": 62,
+  "event": 51,
   "benefit_groups": {
    "현금·수당": 8,
    "보육·돌봄": 2,
    "의료·생활": 3,
-   "지자체 출산지원금": 10,
-   "정책·소식": 12
+   "지자체 출산지원금": 0,
+   "정책·소식": 0
   },
   "place": 74,
   "place_paid": 28,
@@ -53,41 +52,41 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 22,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 22건 · 원문 링크 없어 제외 27건",
-   "ms": 28795
+   "items": 26,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 26건 · 원문 링크 없어 제외 24건",
+   "ms": 36912
   },
   {
    "key": "childcare",
    "label": "아이사랑 지자체 출산지원금",
-   "ok": true,
-   "items": 10,
-   "note": "지자체 출산지원금 게시판",
-   "ms": 2132
+   "ok": false,
+   "items": 0,
+   "note": "URLError: <urlopen error timed out>",
+   "ms": 12408
   },
   {
    "key": "childcare_news",
    "label": "아이사랑 정책뉴스",
-   "ok": true,
-   "items": 12,
-   "note": "정책뉴스",
-   "ms": 2652
+   "ok": false,
+   "items": 0,
+   "note": "URLError: <urlopen error timed out>",
+   "ms": 12326
   },
   {
    "key": "childcare_event",
    "label": "아이사랑 이벤트",
-   "ok": true,
+   "ok": false,
    "items": 0,
-   "note": "이벤트 게시판",
-   "ms": 20293
+   "note": "URLError: <urlopen error timed out>",
+   "ms": 12299
   },
   {
    "key": "childcare_edu",
    "label": "아이사랑 행사·교육",
-   "ok": true,
-   "items": 1,
-   "note": "행사 및 교육(부모·가족)",
-   "ms": 8892
+   "ok": false,
+   "items": 0,
+   "note": "URLError: <urlopen error timed out>",
+   "ms": 12285
   },
   {
    "key": "ddalkak",
@@ -95,7 +94,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 2169
+   "ms": 485
   },
   {
    "key": "goldbox",
@@ -117,8 +116,8 @@
    "key": "events_manual",
    "label": "무료 체험·이벤트 등록(공개 이벤트·공모전)",
    "ok": true,
-   "items": 60,
-   "note": "60건 · 만료 30건 제외",
+   "items": 50,
+   "note": "50건 · 만료 40건 제외",
    "ms": 0
   },
   {
@@ -130,7 +129,7 @@
    "ms": 0
   }
  ],
- "sources_ok": 10,
+ "sources_ok": 6,
  "sources_total": 10,
  "places_updated": "2026-12-23",
  "place_regions": [
@@ -185,7 +184,7 @@
    "AF6033415",
    "AF8716228"
   ],
-  "linked_items": 6,
+  "linked_items": 1,
   "dropped_links": 0,
   "note": "74건",
   "auto": {
@@ -199,27 +198,51 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 26,
-  "hotdeals": 26,
-  "with_image": 26,
-  "new": 0,
-  "reused": 26,
-  "removed": 10,
-  "files": 27,
+  "hotdeals_total": 24,
+  "hotdeals": 24,
+  "with_image": 24,
+  "new": 3,
+  "reused": 21,
+  "removed": 5,
+  "files": 25,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 37
+  "all_files": 35
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 36,
-  "new_hotdeal": 26,
+  "prev_hotdeal": 26,
+  "new_hotdeal": 24,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
  },
  "items": [
+  {
+   "id": "hot-feed-573609",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "title": "[오늘의집] 아이러브베베 시그니앙 오로즈 77매 10팩 캡형 75평량 물티슈 (13,500원/무료)",
+   "summary": "",
+   "price": "13,500원",
+   "source": "공식몰",
+   "mall": "공식몰",
+   "source_key": "deal_feed",
+   "url": "https://store.ohou.se/goods/2271162",
+   "board": "",
+   "posted": "2026-12-29",
+   "comments": 0,
+   "matched": [
+    "베베"
+   ],
+   "tags": [
+    "물티슈"
+   ],
+   "image": "img/hot-feed-573609.jpg",
+   "image_url": ""
+  },
   {
    "id": "hot-feed-573596",
    "category": "hotdeal_baby",
@@ -241,42 +264,6 @@
    "tags": [],
    "image": "img/hot-feed-573596.jpg",
    "image_url": ""
-  },
-  {
-   "id": "goldbox-20261228-1",
-   "category": "hotdeal_baby",
-   "tier": "baby",
-   "sub": "육아",
-   "board": "유아용품",
-   "title": "리빙메이트 국산 젖병소재 트라이탄 식판세트, 투명, 1세트, 식판 + 볼",
-   "summary": "정가 52,470원 → 14,540원(72% 할인) · 일반회원 20,000원 · 상품평 626 · 평점 5.0 · 일반·와우 모두 골드박스 역대 최저 · 24일 만 재등장(5회 등장) · 식판+볼 세트",
-   "price": "14,540원",
-   "original_price": "52,470원",
-   "discount": "72%",
-   "price_note": "와우회원가",
-   "deal_until": "2026-12-29T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "626",
-   "checked_at": "2026-12-28",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "product_url": "",
-   "posted": "2026-12-28",
-   "deadline": "2026-12-28",
-   "expires_at": "2026-12-29T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "육아",
-    "식판",
-    "유아식기"
-   ],
-   "image": "img/goldbox-20261228-1.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2025/10/15/18/3/13a6600e-83cf-4047-90c6-fd02ac01d2f5.png",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jPZMzKyEYm"
   },
   {
    "id": "hot-feed-573591",
@@ -537,150 +524,6 @@
    "image_url": ""
   },
   {
-   "id": "goldbox-20261228-2",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "board": "주방",
-   "title": "락앤락 비스프리 모듈러 직사각 밀폐용기, 4개입, 1세트",
-   "summary": "정가 33,730원 → 9,900원(71% 할인) · 일반회원 13,200원 · 상품평 6,902 · 평점 5.0 · 일반·와우 모두 골드박스 역대 최저 · 10개월 만 재등장(3회 등장) · 4개입(개당 2,475원)",
-   "price": "9,900원",
-   "original_price": "33,730원",
-   "discount": "71%",
-   "price_note": "와우회원가",
-   "deal_until": "2026-12-29T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "6,902",
-   "checked_at": "2026-12-28",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "product_url": "",
-   "posted": "2026-12-28",
-   "deadline": "2026-12-28",
-   "expires_at": "2026-12-29T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "생활",
-    "밀폐용기",
-    "주방"
-   ],
-   "image": "img/goldbox-20261228-2.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/37293551957287-a2a5f1de-337d-4afc-9b3a-68133d6d70ba.jpg",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jPZMzPTv0m"
-  },
-  {
-   "id": "goldbox-20261228-3",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "board": "생활용품",
-   "title": "부케가르니 젠틀 클리어 중성 울 세제 본품, 3L, 1개",
-   "summary": "정가 18,000원 → 7,920원(56% 할인) · 일반회원 9,900원 · 상품평 6,436 · 평점 4.5 · 일반·와우 모두 역대 최저가 · 48일 만 재등장(4회 등장) · 100ml당 264원",
-   "price": "7,920원",
-   "original_price": "18,000원",
-   "discount": "56%",
-   "price_note": "와우회원가",
-   "deal_until": "2026-12-29T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "6,436",
-   "checked_at": "2026-12-28",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "product_url": "",
-   "posted": "2026-12-28",
-   "deadline": "2026-12-28",
-   "expires_at": "2026-12-29T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "생활",
-    "울세제",
-    "세제"
-   ],
-   "image": "img/goldbox-20261228-3.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/175745419444871-d2f7f938-1c54-441a-a323-24d554460407.jpg",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jPZMzV6m04"
-  },
-  {
-   "id": "goldbox-20261228-4",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "board": "생활용품",
-   "title": "코멧 홈 심플한 리빙박스 팬트리 정리함 L, 화이트, 4개",
-   "summary": "정가 24,000원 → 11,990원(50% 할인) · 일반회원 13,890원 · 상품평 9,999+ · 평점 5.0 · 일반·와우 모두 골드박스 역대 최저 · 4개월 만 재등장(2회 등장) · 4개(개당 2,998원)",
-   "price": "11,990원",
-   "original_price": "24,000원",
-   "discount": "50%",
-   "price_note": "와우회원가",
-   "deal_until": "2026-12-29T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "9,999+",
-   "checked_at": "2026-12-28",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "product_url": "",
-   "posted": "2026-12-28",
-   "deadline": "2026-12-28",
-   "expires_at": "2026-12-29T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "생활",
-    "리빙박스",
-    "정리함"
-   ],
-   "image": "img/goldbox-20261228-4.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/7358154504414035-e7df52a4-a9e5-41d8-acf3-e902f4d8a376.jpg",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jPZMz1FKrA"
-  },
-  {
-   "id": "goldbox-20261228-5",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "board": "주방",
-   "title": "탐사 해달별 종이컵 185ml, 1,000개입",
-   "summary": "정가 18,900원 → 10,990원(42% 할인) · 일반회원 11,980원 · 상품평 9,999+ · 평점 5.0 · 일반·와우 모두 역대 최저가 · 49일 만 재등장(4회 등장) · 개당 약 11원",
-   "price": "10,990원",
-   "original_price": "18,900원",
-   "discount": "42%",
-   "price_note": "와우회원가",
-   "deal_until": "2026-12-29T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "9,999+",
-   "checked_at": "2026-12-28",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "product_url": "",
-   "posted": "2026-12-28",
-   "deadline": "2026-12-28",
-   "expires_at": "2026-12-29T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "주방",
-    "종이컵",
-    "일회용"
-   ],
-   "image": "img/goldbox-20261228-5.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/1025_amir_coupang_oct_80k/f7b6/4aa098afb2e7d3bc8f02de8f6384772771cab4e73f975f50f0d62df2234e.jpg",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jPZMz6pLZk"
-  },
-  {
    "id": "hot-feed-573585",
    "category": "hotdeal_living",
    "tier": "living",
@@ -898,6 +741,53 @@
    "image_url": ""
   },
   {
+   "id": "hot-feed-573533",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 맛있는 크라운 크리스마스 간식 과자 선물세트 11230원/무료",
+   "summary": "",
+   "price": "11230원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4600470704",
+   "board": "식품/건강",
+   "posted": "2026-12-23",
+   "comments": 0,
+   "matched": [
+    "과자",
+    "간식"
+   ],
+   "tags": [
+    "간식"
+   ],
+   "image": "img/hot-feed-573533.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573527",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[29CM] 마지언타이틀 소티백(레더 블랙) (168,770원/무료)",
+   "summary": "",
+   "price": "168,770원",
+   "source": "공식몰",
+   "mall": "공식몰",
+   "source_key": "deal_feed",
+   "url": "https://www.29cm.co.kr/products/4222855",
+   "board": "",
+   "posted": "2026-12-22",
+   "comments": 0,
+   "matched": [
+    "티백"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573527.jpg",
+   "image_url": ""
+  },
+  {
    "id": "event-20261228-nangman-parenting-season2",
    "category": "event",
    "title": "낭만육아 신다은 시즌2 오픈 기념 구독자 이벤트 (~12.30)",
@@ -916,32 +806,8 @@
     "구독이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261228-andong-chajeonnori-quiz",
-   "category": "event",
-   "title": "차전놀이 퀴즈 도전 이벤트 (~12.28)",
-   "summary": "안동문화원 인스타그램 퀴즈로 진행하며, 차전놀이 퀴즈 도전 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
-   "prize": "맘스터치 싸이버거 세트 (15명)",
-   "host": "안동문화원",
-   "source": "안동문화원",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/DhMjcbxEcUl",
-   "deadline": "2026-12-28",
-   "expires_at": "2026-12-28T23:59:59+09:00",
-   "posted": "2026-12-28",
-   "tags": [
-    "어린이",
-    "전통문화",
-    "퀴즈",
-    "무료"
-   ],
-   "days_left": 0,
-   "dday": "오늘 마감",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -965,8 +831,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -987,30 +853,6 @@
     "생활",
     "주방",
     "퀴즈",
-    "무료"
-   ],
-   "days_left": 1,
-   "dday": "D-1",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261228-ibk-heating-tip-comment",
-   "category": "event",
-   "title": "IBK기업은행 머니터링 난방비 절약 꿀팁 댓글 이벤트 (~12.28)",
-   "summary": "IBK기업은행 인스타그램 댓글로 진행하며, IBK기업은행 머니터링 난방비 절약 꿀팁 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
-   "prize": "메가커피 아이스 아메리카노 (5명)",
-   "host": "IBK기업은행",
-   "source": "IBK기업은행",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/DhO_D1nB1pg",
-   "deadline": "2026-12-28",
-   "expires_at": "2026-12-28T23:59:59+09:00",
-   "posted": "2026-12-28",
-   "tags": [
-    "생활",
-    "난방비",
-    "댓글이벤트",
     "무료"
    ],
    "days_left": 0,
@@ -1037,8 +879,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1061,8 +903,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1085,8 +927,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1109,8 +951,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1133,8 +975,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -1157,8 +999,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1181,8 +1023,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1205,8 +1047,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1229,8 +1071,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1253,56 +1095,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 17,
-   "dday": "D-17",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261228-keco-safe-goods-idea",
-   "category": "event",
-   "title": "한국환경보전원 연말 EVENT 03 안심둥이 굿즈 아이디어 댓글 이벤트 (~12.28)",
-   "summary": "한국환경보전원 인스타그램 댓글로 진행하며, 한국환경보전원 연말 EVENT 03 안심둥이 굿즈 아이디어 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
-   "prize": "안심둥이 굿즈 9종 (90명), 메가커피 아메리카노(ICE) 기프티콘 (10명)",
-   "host": "한국환경보전원",
-   "source": "한국환경보전원",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/DhNH1tWk0va/",
-   "deadline": "2026-12-28",
-   "expires_at": "2026-12-28T23:59:59+09:00",
-   "posted": "2026-12-28",
-   "tags": [
-    "생활",
-    "환경",
-    "댓글이벤트",
-    "무료"
-   ],
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261228-brian-aicent-clean-comment",
-   "category": "event",
-   "title": "청소광 브라이언 X 에이센트 데오드릭스 구독자 댓글 이벤트 (~12.28)",
-   "summary": "청소광 브라이언 X 에이센트 유튜브 댓글로 진행하며, 청소광 브라이언 X 에이센트 데오드릭스 구독자 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
-   "prize": "에이센트 고체 탈취제 350g(로즈제라늄) (10명)",
-   "host": "청소광 브라이언 X 에이센트",
-   "source": "청소광 브라이언 X 에이센트",
-   "source_key": "events_manual",
-   "url": "https://www.youtube.com/watch?v=jjFCU6K3tHY",
-   "deadline": "2026-12-28",
-   "expires_at": "2026-12-28T23:59:59+09:00",
-   "posted": "2026-12-28",
-   "tags": [
-    "생활",
-    "청소",
-    "댓글이벤트",
-    "무료"
-   ],
-   "days_left": 0,
-   "dday": "오늘 마감",
+   "days_left": 16,
+   "dday": "D-16",
    "image": "",
    "image_url": ""
   },
@@ -1325,104 +1119,8 @@
     "팔로우이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261227-sangha-kids-gift",
-   "category": "event",
-   "title": "상하목장 아이 선물 댓글 이벤트 (~12.28)",
-   "summary": "상하목장 인스타그램 댓글 참여로 진행하며, 아이 간식 선물 댓글 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.27 등록.",
-   "prize": "상하목장 유기농 우유 딸기맛 또는 유기농주스 사과딸기케일 랜덤 (10명)",
-   "host": "상하목장",
-   "source": "상하목장",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/DhPd2DCE5W0/",
-   "deadline": "2026-12-28",
-   "expires_at": "2026-12-28T23:59:59+09:00",
-   "posted": "2026-12-27",
-   "tags": [
-    "육아",
-    "유기농",
-    "댓글이벤트",
-    "무료"
-   ],
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261227-alzipmat-balance",
-   "category": "event",
-   "title": "알집매트 밸런스 게임 댓글 이벤트 (~12.28)",
-   "summary": "알집매트 인스타그램 댓글 참여로 진행하며, 밸런스 게임 댓글 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.27 등록.",
-   "prize": "1만원 상품권 (10명)",
-   "host": "알집매트",
-   "source": "알집매트",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/DhO7OzQSU7y/",
-   "deadline": "2026-12-28",
-   "expires_at": "2026-12-28T23:59:59+09:00",
-   "posted": "2026-12-27",
-   "tags": [
-    "육아",
-    "매트",
-    "댓글이벤트",
-    "무료"
-   ],
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261227-minsim-bayb-vest",
-   "category": "event",
-   "title": "[돈버는예측] 아이 겨울 조끼, BAY-B 누빔 패딩조끼 무료 퀴즈 (~12.28)",
-   "summary": "민심마켓 민심마켓 무료 퀴즈 참여로 진행하며, 아이 겨울 누빔 패딩조끼를 거는 무료 퀴즈 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.27 등록.",
-   "prize": "BAY-B 아동 누빔 패딩조끼 (제공 옵션은 원문 확인) (10명)",
-   "host": "민심마켓",
-   "source": "민심마켓",
-   "source_key": "events_manual",
-   "url": "https://minsim.io/sponsored-quizzes/cmwa5ojvv001d5f01tuq8oeeo",
-   "deadline": "2026-12-28",
-   "expires_at": "2026-12-28T23:59:59+09:00",
-   "posted": "2026-12-27",
-   "tags": [
-    "아동",
-    "의류",
-    "퀴즈",
-    "무료"
-   ],
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261227-montessori-ihim-quiz",
-   "category": "event",
-   "title": "아이힘국어 (가)단계 크리스마스 퀴즈 (~12.28)",
-   "summary": "한국몬테소리 인스타그램 댓글 참여로 진행하며, 아이힘국어 (가)단계 크리스마스 퀴즈 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.27 등록.",
-   "prize": "모바일 커피 쿠폰 (20명)",
-   "host": "한국몬테소리",
-   "source": "한국몬테소리",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/Dg_NpYpAVXn",
-   "deadline": "2026-12-28",
-   "expires_at": "2026-12-28T23:59:59+09:00",
-   "posted": "2026-12-27",
-   "tags": [
-    "어린이",
-    "교육",
-    "퀴즈",
-    "무료"
-   ],
-   "days_left": 0,
-   "dday": "오늘 마감",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1445,8 +1143,8 @@
     "카카오채널",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1469,8 +1167,8 @@
     "앱설치",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1493,8 +1191,8 @@
     "퀴즈",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1518,8 +1216,8 @@
     "설문",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1542,8 +1240,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -1566,8 +1264,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -1590,8 +1288,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1614,8 +1312,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1638,8 +1336,8 @@
     "소문내기",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1663,8 +1361,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1687,8 +1385,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1712,8 +1410,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1736,8 +1434,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1760,8 +1458,8 @@
     "물티슈",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1784,8 +1482,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1808,8 +1506,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1832,8 +1530,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1856,8 +1554,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1880,8 +1578,8 @@
     "사진",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1904,8 +1602,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1928,8 +1626,8 @@
     "퀴즈",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1952,8 +1650,8 @@
     "후기",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1976,8 +1674,8 @@
     "퀴즈",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -2000,8 +1698,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 6,
-   "dday": "D-6",
+   "days_left": 5,
+   "dday": "D-5",
    "image": "",
    "image_url": ""
   },
@@ -2024,8 +1722,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 16,
-   "dday": "D-16",
+   "days_left": 15,
+   "dday": "D-15",
    "image": "",
    "image_url": ""
   },
@@ -2048,8 +1746,8 @@
     "알림신청",
     "무료"
    ],
-   "days_left": 14,
-   "dday": "D-14",
+   "days_left": 13,
+   "dday": "D-13",
    "image": "",
    "image_url": ""
   },
@@ -2072,8 +1770,8 @@
     "퀴즈",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -2096,32 +1794,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261225-okkitto-baby-bodysuit",
-   "category": "event",
-   "title": "오끼뜨 예비 엄마를 위한 팔로워&댓글 이벤트 (~12.28)",
-   "summary": "오끼뜨 인스타그램에서 진행하는 예비 엄마를 위한 팔로워·댓글 이벤트예요. 인스타그램 참여(팔로우·좋아요·댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.23 등록.",
-   "prize": "(baby)어스프렌즈 바디수트 + 턱받이 세트 아이보리 (3명)",
-   "host": "오끼뜨",
-   "source": "오끼뜨",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/DhP3z2Oz_FI",
-   "deadline": "2026-12-28",
-   "expires_at": "2026-12-28T23:59:59+09:00",
-   "posted": "2026-12-23",
-   "tags": [
-    "신생아",
-    "출산준비",
-    "댓글이벤트",
-    "무료"
-   ],
-   "days_left": 0,
-   "dday": "오늘 마감",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -2144,8 +1818,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2168,8 +1842,8 @@
     "SNS이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -2192,33 +1866,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261225-bravo-kids-bread-premiere",
-   "category": "event",
-   "title": "극장판 브레드이발소 시사회 초대 이벤트 (~12.28)",
-   "summary": "브라보키즈 인스타그램에서 진행하는 극장판 브레드이발소 시사회 초대 이벤트예요. 인스타그램 참여(팔로우·좋아요·댓글 등)로 진행하며, 자세한 참여 방법은 게시물 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.20 등록.",
-   "prize": "극장판 브레드이발소 시사회 초대 관람권 1인 2매 (5명)",
-   "host": "브라보키즈",
-   "source": "브라보키즈",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/DhEcsvlCG6A",
-   "deadline": "2026-12-28",
-   "expires_at": "2026-12-28T23:59:59+09:00",
-   "posted": "2026-12-20",
-   "tags": [
-    "어린이",
-    "시사회",
-    "영화",
-    "SNS이벤트",
-    "무료"
-   ],
-   "days_left": 0,
-   "dday": "오늘 마감",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -2240,8 +1889,8 @@
     "그림공모전",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -2263,8 +1912,8 @@
     "독후감",
     "무료"
    ],
-   "days_left": 23,
-   "dday": "D-23",
+   "days_left": 22,
+   "dday": "D-22",
    "image": "",
    "image_url": ""
   },
@@ -2286,8 +1935,8 @@
     "그림공모전",
     "무료"
    ],
-   "days_left": 13,
-   "dday": "D-13",
+   "days_left": 12,
+   "dday": "D-12",
    "image": "",
    "image_url": ""
   },
@@ -2309,31 +1958,8 @@
     "그림공모전",
     "무료"
    ],
-   "days_left": 16,
-   "dday": "D-16",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-edu-53384",
-   "category": "event",
-   "title": "[기관부모] 12~1월 초등준비 부모집단신청",
-   "summary": "경기북부 육아종합지원센터 행사 · 2026-12-01 ~ 2027-01-29",
-   "prize": "상세 페이지 확인",
-   "host": "경기북부 육아종합지원센터",
-   "region": "경기북부",
-   "source": "아이사랑 행사·교육",
-   "source_key": "childcare_edu",
-   "url": "https://www.childcare.go.kr/?menuno=328&flag=Sl&EDCEVENTSEQ=53384",
-   "deadline": "2027-01-29",
-   "expires_at": "2027-01-29T23:59:59+09:00",
-   "posted": "2026-12-01",
-   "tags": [
-    "행사",
-    "부모·가족"
-   ],
-   "days_left": 32,
-   "dday": "D-32",
+   "days_left": 15,
+   "dday": "D-15",
    "image": "",
    "image_url": ""
   },
@@ -2355,8 +1981,8 @@
     "그림공모전",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -2377,8 +2003,8 @@
     "딸깍"
    ],
    "needs_login": false,
-   "days_left": 32,
-   "dday": "D-32",
+   "days_left": 31,
+   "dday": "D-31",
    "image": "",
    "image_url": ""
   },
@@ -2703,456 +2329,6 @@
    "tags": [
     "청소년부모",
     "현금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261216162234748",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "임산부 10명 중 7명 \"임신기간 배려 받아\"…모성보호제도 사용은 여전히 '어려움'",
-   "summary": "임신기간 중 배려를 받았다는 임산부의 응답이 67.7%로 나타난 가운데, 임산부와 일반인이 인식하는 임산부 ..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-16",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261216162119618",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "맘카페 문턱 못넘는 아빠들…육아 동지 찾는다",
-   "summary": "육아휴직을 하고 18개월 아들을 키우는 최정우 씨(35)는 올해 초 지역 기반 플랫폼 당근에서 '25..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-16",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261216161930369",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "LH, 지역 유휴공간을 아이들 놀이시설로…육아부담 완화 지원",
-   "summary": "한국토지주택공사(LH)가 지역 내 유휴공간을 아동과 보호자가 함께 이용할 수 있는 공공 실내 놀이시설로 조성..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-16",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261216161844811",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "영유아 공공 육아공간 '부산형 키즈카페' 강서구 명지점 개소",
-   "summary": "부산시는 16일 오후 강서구에 영유아 전용 공공 놀이·육아 공간인 부산형 키즈카페 강서구 명지점..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-16",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261216161453309",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "내년 진도에서 결혼해 출산하면 3600만원… 충북 음성의 2배",
-   "summary": "내년 전남광주 진도에서 결혼해 아이를 낳으면 첫 돌까지 받는 지원금이 3600만원에 이를 것으로 보인다. 전..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-16",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261216161140199",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "양산시, 출산장려금·산후조리비 지원 확대",
-   "summary": "양산시가 출산가정에게 실질적인 지원을 확대해 경제적 부담을 덜어주고 지역상품권을 활용해 지역경제 활성화에 이..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-16",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261216161010755",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "권익위, 다문화가족 결혼·출산 지원 제도 개선 권고",
-   "summary": "국민권익위원회는 다문화가족이 출입국 절차나 언어 문제 등으로 각종 지원에서 소외되지 않도록 법무부와 지방정부..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-16",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261216160908954",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "충주시, 임신-출산-산후관리 촘촘한 지원체계 구축",
-   "summary": "충주시가 임신 준비부터 출산, 산후관리까지 이어지는 촘촘한 지원체계를 구축하고, 지역 여건을 반영한 자체 출..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-16",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261215135718978",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "국세청) 하숙집·놀이방도 10만 원 이상 현금 거래 때 현금영수증 의무 발급",
-   "summary": "기타 숙박업·보육시설 운영업 추가…의무발행업종 144개로 확대 계좌이체 대금도 발..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-15",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261214093421104",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "국무조정실) 둘째 출산 가구, 비수도권 특공 기회 확대…청년적금·학자금도 개선",
-   "summary": "한 총리, 제4차 청년정책 관계장관회의 겸 제20차 청년정책조정위원회 주재 비수도권 비규제지역 특공 기회 ..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-14",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261207151835083",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "의왕시 출산장려금 최대 1000만원으로 확대",
-   "summary": "의왕시의회 김은영 의원이 발의한 '의왕시 출산장려 지원에 관한 조례' 전부개정조례안이 7일 열..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-07",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-news-20261207151711883",
-   "category": "benefit",
-   "sub": "정책·소식",
-   "benefit_group": "정책·소식",
-   "title": "프리랜서·배달기사라면 챙기세요…고용보험료·출산급여 지원",
-   "summary": "프리랜서 예술인과 배달기사 등도 일정 요건을 충족하면 고용보험료를 지원받고 구직급여와 출산급여 등을 받을 수..",
-   "amount": "",
-   "source": "아이사랑 정책뉴스",
-   "source_key": "childcare_news",
-   "url": "https://www.childcare.go.kr/?menuno=327",
-   "apply_url": "",
-   "posted": "2026-12-07",
-   "tags": [
-    "정책",
-    "소식"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260812173535307",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "충북 괴산 출산장려금",
-   "region": "충북 괴산",
-   "summary": "첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(202..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EC%B6%A9%EB%B6%81%20%EA%B4%B4%EC%82%B0",
-   "apply_url": "",
-   "posted": "2026-08-12",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260812173027535",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경기 광주시 출산장려금",
-   "region": "경기 광주시",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(주민등록..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EA%B8%B0%20%EA%B4%91%EC%A3%BC%EC%8B%9C",
-   "apply_url": "",
-   "posted": "2026-08-12",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260812170757025",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경기 안양시 출산지원금",
-   "region": "경기 안양시",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(주민등록..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EA%B8%B0%20%EC%95%88%EC%96%91%EC%8B%9C",
-   "apply_url": "",
-   "posted": "2026-08-12",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260317163331629",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "제주도 출산지원금",
-   "region": "제주도",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(20..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EC%A0%9C%EC%A3%BC%EB%8F%84",
-   "apply_url": "",
-   "posted": "2026-03-17",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260317162917002",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경남 합천군 출산지원금",
-   "region": "경남 합천군",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(20..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EB%82%A8%20%ED%95%A9%EC%B2%9C%EA%B5%B0",
-   "apply_url": "",
-   "posted": "2026-03-17",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260317161621625",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경남 함안군 출산지원금",
-   "region": "경남 함안군",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(20..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EB%82%A8%20%ED%95%A8%EC%95%88%EA%B5%B0",
-   "apply_url": "",
-   "posted": "2026-03-17",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260317161408328",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경남 하동군 출산지원금",
-   "region": "경남 하동군",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(20..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EB%82%A8%20%ED%95%98%EB%8F%99%EA%B5%B0",
-   "apply_url": "",
-   "posted": "2026-03-17",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260317160954369",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경남 통영시 출산지원금",
-   "region": "경남 통영시",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(20..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EB%82%A8%20%ED%86%B5%EC%98%81%EC%8B%9C",
-   "apply_url": "",
-   "posted": "2026-03-17",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260317160740064",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경남 창원시 출산지원금",
-   "region": "경남 창원시",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(20..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EB%82%A8%20%EC%B0%BD%EC%9B%90%EC%8B%9C",
-   "apply_url": "",
-   "posted": "2026-03-17",
-   "tags": [
-    "지자체",
-    "출산지원금"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "benefit-local-20260317160454853",
-   "category": "benefit",
-   "sub": "지자체",
-   "benefit_group": "지자체 출산지원금",
-   "title": "경남 창녕군 출산지원금",
-   "region": "경남 창녕군",
-   "summary": "[첫만남 이용권] 1. 지원대상: 출생아로서 출생신고 되어 정상적으로 주민등록번호를 부여받은 아동(20..",
-   "amount": "",
-   "source": "아이사랑(보건복지부)",
-   "source_key": "childcare",
-   "url": "https://www.childcare.go.kr/?menuno=279&q_searchKey=TITLE___1002&q_searchVal=%EA%B2%BD%EB%82%A8%20%EC%B0%BD%EB%85%95%EA%B5%B0",
-   "apply_url": "",
-   "posted": "2026-03-17",
-   "tags": [
-    "지자체",
-    "출산지원금"
    ],
    "image": "",
    "image_url": ""
@@ -5195,8 +4371,8 @@
    "period_start": "2026-12-11",
    "period_end": "2027-01-31",
    "period": "26.12.11~27.1.31",
-   "days_left": 34,
-   "dday": "D-34",
+   "days_left": 33,
+   "dday": "D-33",
    "note": "",
    "image": "img/places/festival-cheonggye.jpg",
    "image_credit": "사진: Striker9498 / Wikimedia Commons (CC0)",
@@ -5241,8 +4417,8 @@
    "period_start": "2026-12-11",
    "period_end": "2026-12-31",
    "period": "12.11~12.31",
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "note": "",
    "image": "",
    "image_credit": "",
@@ -5288,8 +4464,8 @@
    "period_start": "2026-12-11",
    "period_end": "2027-01-10",
    "period": "26.12.11~27.1.10",
-   "days_left": 13,
-   "dday": "D-13",
+   "days_left": 12,
+   "dday": "D-12",
    "note": "",
    "image": "img/places/festival-gwanghwamun.jpg",
    "image_credit": "사진: 서울관광재단 / Wikimedia Commons (KOGL 제1유형)",
@@ -5335,8 +4511,8 @@
    "period_start": "2026-12-04",
    "period_end": "2027-03-14",
    "period": "26.12.4~27.3.14",
-   "days_left": 76,
-   "dday": "D-76",
+   "days_left": 75,
+   "dday": "D-75",
    "note": "",
    "image": "",
    "image_credit": "",
@@ -5382,8 +4558,8 @@
    "period_start": "2026-11-21",
    "period_end": "2026-12-31",
    "period": "11.21~12.31",
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "note": "포토존 등 일부 시설은 2027-01-17까지 연장 운영",
    "image": "",
    "image_credit": "",
@@ -5429,8 +4605,8 @@
    "period_start": "2026-11-28",
    "period_end": "2027-01-10",
    "period": "26.11.28~27.1.10",
-   "days_left": 13,
-   "dday": "D-13",
+   "days_left": 12,
+   "dday": "D-12",
    "note": "",
    "image": "img/places/festival-haeundae.jpg",
    "image_credit": "사진: 해운대구청 / Wikimedia Commons (CC BY 4.0)",
@@ -5476,8 +4652,8 @@
    "period_start": "2026-12-18",
    "period_end": "2026-12-31",
    "period": "12.18~12.31",
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "note": "",
    "image": "",
    "image_credit": "",
