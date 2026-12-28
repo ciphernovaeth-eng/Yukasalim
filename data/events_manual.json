@@ -1375,5 +1375,348 @@
    "댓글이벤트",
    "무료"
   ]
+ },
+ {
+  "id": "event-20261228-nangman-parenting-season2",
+  "title": "낭만육아 신다은 시즌2 오픈 기념 구독자 이벤트 (~12.30)",
+  "category": "event",
+  "organizer": "낭만육아 신다은 (유튜브)",
+  "summary": "낭만육아 신다은 (유튜브) 유튜브 구독·댓글로 진행하며, 낭만육아 신다은 시즌2 오픈 기념 구독자 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
+  "prize": "스타벅스 아메리카노 기프티콘 (10명)",
+  "url": "https://www.youtube.com/watch?v=mUTWGK_atxY",
+  "posted": "2026-12-28",
+  "deadline": "2026-12-30",
+  "expires_at": "2026-12-30T23:59:59+09:00",
+  "source": "낭만육아 신다은 (유튜브)",
+  "tags": [
+   "육아",
+   "유튜브",
+   "구독이벤트",
+   "무료"
+  ]
+ },
+ {
+  "id": "event-20261228-andong-chajeonnori-quiz",
+  "title": "차전놀이 퀴즈 도전 이벤트 (~12.28)",
+  "category": "event",
+  "organizer": "안동문화원",
+  "summary": "안동문화원 인스타그램 퀴즈로 진행하며, 차전놀이 퀴즈 도전 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
+  "prize": "맘스터치 싸이버거 세트 (15명)",
+  "url": "https://www.instagram.com/p/DhMjcbxEcUl",
+  "posted": "2026-12-28",
+  "deadline": "2026-12-28",
+  "expires_at": "2026-12-28T23:59:59+09:00",
+  "source": "안동문화원",
+  "tags": [
+   "어린이",
+   "전통문화",
+   "퀴즈",
+   "무료"
+  ]
+ },
+ {
+  "id": "event-20261228-aviation-museum-reopen-cheer",
+  "title": "국립항공박물관 홈페이지 오픈 응원 이벤트 (~12.31)",
+  "category": "event",
+  "organizer": "국립항공박물관",
+  "summary": "국립항공박물관 인스타그램 응원 댓글로 진행하며, 국립항공박물관 홈페이지 오픈 응원 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
+  "prize": "투썸플레이스 아메리카노 기프티콘 (100명)",
+  "url": "https://www.instagram.com/p/DhNE0lpkkQT/",
+  "posted": "2026-12-28",
+  "deadline": "2026-12-31",
+  "expires_at": "2026-12-31T23:59:59+09:00",
+  "source": "국립항공박물관",
+  "tags": [
+   "가족",
+   "어린이",
+   "박물관",
+   "댓글이벤트",
+   "무료"
+  ]
+ },
+ {
+  "id": "event-20261228-yoon-ceramics-renewal-quiz",
+  "title": "공식몰 리뉴얼 오픈 기념 퀴즈 이벤트 (~12.29)",
+  "category": "event",
+  "organizer": "윤도자기",
+  "summary": "윤도자기 인스타그램 퀴즈로 진행하며, 공식몰 리뉴얼 오픈 기념 퀴즈 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
+  "prize": "메가커피 아이스 아메리카노 TALL (5명)",
+  "url": "https://www.instagram.com/p/DhRLttNicUC",
+  "posted": "2026-12-28",
+  "deadline": "2026-12-29",
+  "expires_at": "2026-12-29T23:59:59+09:00",
+  "source": "윤도자기",
+  "tags": [
+   "생활",
+   "주방",
+   "퀴즈",
+   "무료"
+  ]
+ },
+ {
+  "id": "event-20261228-ibk-heating-tip-comment",
+  "title": "IBK기업은행 머니터링 난방비 절약 꿀팁 댓글 이벤트 (~12.28)",
+  "category": "event",
+  "organizer": "IBK기업은행",
+  "summary": "IBK기업은행 인스타그램 댓글로 진행하며, IBK기업은행 머니터링 난방비 절약 꿀팁 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
+  "prize": "메가커피 아이스 아메리카노 (5명)",
+  "url": "https://www.instagram.com/p/DhO_D1nB1pg",
+  "posted": "2026-12-28",
+  "deadline": "2026-12-28",
+  "expires_at": "2026-12-28T23:59:59+09:00",
+  "source": "IBK기업은행",
+  "tags": [
+   "생활",
+   "난방비",
+   "댓글이벤트",
+   "무료"
+  ]
+ },
+ {
+  "id": "event-20261228-shinil-appliance-awards",
+  "title": "신일전자 최애가전 어워즈 댓글 이벤트 (~12.29)",
+  "category": "event",
+  "organizer": "신일전자",
+  "summary": "신일전자 인스타그램 댓글로 진행하며, 신일전자 최애가전 어워즈 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
+  "prize": "메가커피 아메리카노 기프티콘 (20명)",
+  "url": "https://www.instagram.com/p/DhPtBoMIDuw",
+  "posted": "2026-12-28",
+  "deadline": "2026-12-29",
+  "expires_at": "2026-12-29T23:59:59+09:00",
+  "source": "신일전자",
+  "tags": [
+   "생활",
+   "가전",
+   "댓글이벤트",
+   "무료"
+  ]
+ },
+ {
+  "id": "event-20261228-pureal-year-awards",
+  "title": "퓨리얼 2026 기특한 일상 어워드 댓글 이벤트 (~12.31)",
+  "category": "event",
+  "organizer": "퓨리얼",
+  "summary": "퓨리얼 인스타그램 댓글로 진행하며, 퓨리얼 2026 기특한 일상 어워드 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
+  "prize": "신세계상품권 3만원권 (1명), 네이버포인트 1만원권 (3명), 메가MGC커피 아이스 아메리카노 (10명)",
+  "url": "https://www.instagram.com/p/DhUGRzvn14T/",
+  "posted": "2026-12-28",
+  "deadline": "2026-12-31",
+  "expires_at": "2026-12-31T23:59:59+09:00",
+  "source": "퓨리얼",
+  "tags": [
+   "생활",
+   "주방",
+   "댓글이벤트",
+   "무료"
+  ]
+ },
+ {
+  "id": "event-20261228-rissang-patbun-comment",
+  "title": "팥붕 vs 슈붕 연말 댓글 이벤트 (~12.31)",
+  "category": "event",
+  "organizer": "리쌍훼이",
+  "summary": "리쌍훼이 유튜브 댓글로 진행하며, 팥붕 vs 슈붕 연말 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
+  "prize": "스타벅스 아이스 아메리카노 T 기프티콘 (50명)",
+  "url": "https://www.youtube.com/watch?v=RZGMD76Vd9c",
+  "posted": "2026-12-28",
+  "deadline": "2026-12-31",
+  "expires_at": "2026-12-31T23:59:59+09:00",
+  "source": "리쌍훼이",
+  "tags": [
+   "생활",
+   "먹거리",
+   "댓글이벤트",
+   "무료"
+  ]
+ },
+ {
+  "id": "event-20261228-ak-korea-thanks-comment",
+  "title": "[AK KOREA] 따뜻한 연말 감사 댓글 이벤트 (~12.31)",
+  "category": "event",
+  "organizer": "AK KOREA",
+  "summary": "AK KOREA 인스타그램 댓글로 진행하며, [AK KOREA] 따뜻한 연말 감사 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
+  "prize": "실리콘 수세미(2입) (10명) · 메가커피 아이스 아메리카노 기프티콘 (5명)",
+  "url": "https://www.instagram.com/p/DhFYozKN3J6/",
+  "posted": "2026-12-28",
+  "deadline": "2026-12-31",
+  "expires_at": "2026-12-31T23:59:59+09:00",
+  "source": "AK KOREA",
+  "tags": [
+   "생활",
+   "주방",
+   "댓글이벤트",
+   "무료"
+  ]
+ },
+ {
+  "id": "event-20261228-changbi-pineapple-book",
+  "title": "창비 『파인애플 고춧가루 레시피』 도서 증정 댓글 이벤트 (~12.30)",
+  "category": "event",
+  "organizer": "창비",
+  "summary": "창비 댓글 도서 증정로 진행하며, 창비 『파인애플 고춧가루 레시피』 도서 증정 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
+  "prize": "『파인애플 고춧가루 레시피』 (3명)",
+  "url": "https://blog.naver.com/changbi_book/224527557368",
+  "posted": "2026-12-28",
+  "deadline": "2026-12-30",
+  "expires_at": "2026-12-30T23:59:59+09:00",
+  "source": "창비",
+  "tags": [
+   "생활",
+   "도서",
+   "댓글이벤트",
+   "무료"
+  ]
+ },
+ {
+  "id": "event-20261228-hyechi-relationship-book",
+  "title": "혜치 《관계 근력》 도서 증정 댓글 이벤트 (~12.31)",
+  "category": "event",
+  "organizer": "혜치 @hyechichi",
+  "summary": "혜치 @hyechichi 유튜브 댓글로 진행하며, 혜치 《관계 근력》 도서 증정 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
+  "prize": "《관계 근력》 도서 (10명)",
+  "url": "https://www.youtube.com/watch?v=qEfq7OG_q1s",
+  "posted": "2026-12-28",
+  "deadline": "2026-12-31",
+  "expires_at": "2026-12-31T23:59:59+09:00",
+  "source": "혜치 @hyechichi",
+  "tags": [
+   "생활",
+   "도서",
+   "댓글이벤트",
+   "무료"
+  ]
+ },
+ {
+  "id": "event-20261228-kimhoyoung-warm-moment-book",
+  "title": "김호영 따뜻한 순간 댓글 이벤트 - 김하종 신부 자서전 증정 (~12.31)",
+  "category": "event",
+  "organizer": "김호영 유튜브",
+  "summary": "김호영 유튜브 유튜브 댓글로 진행하며, 김호영 따뜻한 순간 댓글 이벤트 - 김하종 신부 자서전 증정 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
+  "prize": "김하종 신부 자서전 '모든 순간을 사랑할 결심' 도서 (20명)",
+  "url": "https://www.youtube.com/watch?v=UxN0SaKBVjg",
+  "posted": "2026-12-28",
+  "deadline": "2026-12-31",
+  "expires_at": "2026-12-31T23:59:59+09:00",
+  "source": "김호영 유튜브",
+  "tags": [
+   "생활",
+   "도서",
+   "댓글이벤트",
+   "무료"
+  ]
+ },
+ {
+  "id": "event-20261228-mikyungtv-unhaeryeok-book",
+  "title": "김미경TV 신기율 작가 『운해력』 도서 증정 댓글 이벤트 (~12.29)",
+  "category": "event",
+  "organizer": "김미경TV @mktv",
+  "summary": "김미경TV @mktv 유튜브 댓글로 진행하며, 김미경TV 신기율 작가 『운해력』 도서 증정 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
+  "prize": "신기율 작가 도서 『운해력』 (10명)",
+  "url": "https://www.youtube.com/watch?v=zALq0uXbcEQ",
+  "posted": "2026-12-28",
+  "deadline": "2026-12-29",
+  "expires_at": "2026-12-29T23:59:59+09:00",
+  "source": "김미경TV @mktv",
+  "tags": [
+   "생활",
+   "도서",
+   "댓글이벤트",
+   "무료"
+  ]
+ },
+ {
+  "id": "event-20261228-stonehenge-christmas-book",
+  "title": "스톤헨지 크리스마스 도서 선물 댓글 이벤트 (~12.31)",
+  "category": "event",
+  "organizer": "스톤헨지",
+  "summary": "스톤헨지 인스타그램 댓글로 진행하며, 스톤헨지 크리스마스 도서 선물 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
+  "prize": "도서 《크리스마스 캐럴》 (20명), 스톤헨지 벨라 14K 랩그로운 다이아몬드 목걸이 (5명)",
+  "url": "https://www.instagram.com/p/DhFOqNISxo0",
+  "posted": "2026-12-28",
+  "deadline": "2026-12-31",
+  "expires_at": "2026-12-31T23:59:59+09:00",
+  "source": "스톤헨지",
+  "tags": [
+   "생활",
+   "도서",
+   "댓글이벤트",
+   "무료"
+  ]
+ },
+ {
+  "id": "event-20261228-hollife-health-routine",
+  "title": "홀라이프 2027 첫 건강 루틴 댓글 이벤트 (~1.14)",
+  "category": "event",
+  "organizer": "홀라이프",
+  "summary": "홀라이프 인스타그램 댓글로 진행하며, 홀라이프 2027 첫 건강 루틴 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
+  "prize": "선택한 제품 1박스 (5명)",
+  "url": "https://www.instagram.com/p/DhNMCEVyYuA/",
+  "posted": "2026-12-28",
+  "deadline": "2027-01-14",
+  "expires_at": "2027-01-14T23:59:59+09:00",
+  "source": "홀라이프",
+  "tags": [
+   "생활",
+   "건강",
+   "댓글이벤트",
+   "무료"
+  ]
+ },
+ {
+  "id": "event-20261228-keco-safe-goods-idea",
+  "title": "한국환경보전원 연말 EVENT 03 안심둥이 굿즈 아이디어 댓글 이벤트 (~12.28)",
+  "category": "event",
+  "organizer": "한국환경보전원",
+  "summary": "한국환경보전원 인스타그램 댓글로 진행하며, 한국환경보전원 연말 EVENT 03 안심둥이 굿즈 아이디어 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
+  "prize": "안심둥이 굿즈 9종 (90명), 메가커피 아메리카노(ICE) 기프티콘 (10명)",
+  "url": "https://www.instagram.com/p/DhNH1tWk0va/",
+  "posted": "2026-12-28",
+  "deadline": "2026-12-28",
+  "expires_at": "2026-12-28T23:59:59+09:00",
+  "source": "한국환경보전원",
+  "tags": [
+   "생활",
+   "환경",
+   "댓글이벤트",
+   "무료"
+  ]
+ },
+ {
+  "id": "event-20261228-brian-aicent-clean-comment",
+  "title": "청소광 브라이언 X 에이센트 데오드릭스 구독자 댓글 이벤트 (~12.28)",
+  "category": "event",
+  "organizer": "청소광 브라이언 X 에이센트",
+  "summary": "청소광 브라이언 X 에이센트 유튜브 댓글로 진행하며, 청소광 브라이언 X 에이센트 데오드릭스 구독자 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
+  "prize": "에이센트 고체 탈취제 350g(로즈제라늄) (10명)",
+  "url": "https://www.youtube.com/watch?v=jjFCU6K3tHY",
+  "posted": "2026-12-28",
+  "deadline": "2026-12-28",
+  "expires_at": "2026-12-28T23:59:59+09:00",
+  "source": "청소광 브라이언 X 에이센트",
+  "tags": [
+   "생활",
+   "청소",
+   "댓글이벤트",
+   "무료"
+  ]
+ },
+ {
+  "id": "event-20261228-wannabe-homecare-follow",
+  "title": "워너비홈케어 연말 팔로우 이벤트 (~12.31)",
+  "category": "event",
+  "organizer": "워너비홈케어",
+  "summary": "워너비홈케어 인스타그램 팔로우·댓글로 진행하며, 워너비홈케어 연말 팔로우 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
+  "prize": "신세계상품권 10만 원권 · 올리브영 상품권 3만 원권 (17명)",
+  "url": "https://www.instagram.com/p/Dgr9mQutTLm/",
+  "posted": "2026-12-28",
+  "deadline": "2026-12-31",
+  "expires_at": "2026-12-31T23:59:59+09:00",
+  "source": "워너비홈케어",
+  "tags": [
+   "생활",
+   "홈케어",
+   "팔로우이벤트",
+   "무료"
+  ]
  }
 ]
