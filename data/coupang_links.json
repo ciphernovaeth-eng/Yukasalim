@@ -853,6 +853,66 @@
    "issued_via": "openapi",
    "product_id": "320322651",
    "checked_at": "2026-12-28"
+  },
+  {
+   "deal_id": "goldbox-20261229-1",
+   "title": "도블레 칼집나지 않는 항균도마, 차콜, 1개",
+   "coupang_partner_url": "https://link.coupang.com/a/jRFE6Com84",
+   "coupang_url": "https://www.coupang.com/vp/products/127817014?itemId=792057645&vendorItemId=5010013900",
+   "deal_price": "9,950원",
+   "source": "goldbox_2026-12-29_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "127817014",
+   "checked_at": "2026-12-29"
+  },
+  {
+   "deal_id": "goldbox-20261229-2",
+   "title": "순샘 베이킹소다 피톤치드향 주방세제 리필, 1.4L, 3개",
+   "coupang_partner_url": "https://link.coupang.com/a/jRFE6GdPWu",
+   "coupang_url": "https://www.coupang.com/vp/products/59120556?itemId=18039384112&vendorItemId=85193735854",
+   "deal_price": "6,280원",
+   "source": "goldbox_2026-12-29_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "59120556",
+   "checked_at": "2026-12-29"
+  },
+  {
+   "deal_id": "goldbox-20261229-3",
+   "title": "나우에듀 홈스쿨 워크북 만3세 전 10권 세트, 나우에듀, 한글",
+   "coupang_partner_url": "https://link.coupang.com/a/jRFE6KoFd6",
+   "coupang_url": "https://www.coupang.com/vp/products/4667145209?itemId=89607628&vendorItemId=3155196441",
+   "deal_price": "12,660원",
+   "source": "goldbox_2026-12-29_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "4667145209",
+   "checked_at": "2026-12-29"
+  },
+  {
+   "deal_id": "goldbox-20261229-4",
+   "title": "베이스알파에센셜 아동용 보들보들 바라클라바",
+   "coupang_partner_url": "https://link.coupang.com/a/jRFE6QiIwe",
+   "coupang_url": "https://www.coupang.com/vp/products/7525258853?itemId=19745729207&vendorItemId=86849334462",
+   "deal_price": "9,890원",
+   "source": "goldbox_2026-12-29_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "7525258853",
+   "checked_at": "2026-12-29"
+  },
+  {
+   "deal_id": "goldbox-20261229-5",
+   "title": "뽁순이 물없이 붙이는 6중 단열 뽁뽁이 민무늬, 1개",
+   "coupang_partner_url": "https://link.coupang.com/a/jRFE6WdYoS",
+   "coupang_url": "https://www.coupang.com/vp/products/8528634399?itemId=931666080&vendorItemId=5310232335",
+   "deal_price": "24,930원",
+   "source": "goldbox_2026-12-29_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "8528634399",
+   "checked_at": "2026-12-29"
   }
  ],
  "excluded": [

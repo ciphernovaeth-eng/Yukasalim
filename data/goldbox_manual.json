@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28",
- "source": "쿠팡 골드박스 2026-12-28 09:30 · outputs/2026-12-28-hotdeal-notice/notice-0930.md",
+ "updated_at": "2026-12-29",
+ "source": "쿠팡 골드박스 2026-12-29 09:30 · outputs/2026-12-29-hotdeal-notice/notice-0930.md",
  "note": "쿠팡 골드박스는 봇 차단·자바스크립트 렌더링이라 collect.py(표준 라이브러리)가 읽지 못합니다. 사람이 골드박스 카드에서 확인한 값만 여기 수기 등록하고, collect.py 가 핫딜 목록에 병합합니다. 가격은 골드박스 카드의 와우회원가 기준이며, posted 는 확인일·deadline 은 특가 마감일입니다. expires_at(ISO 8601 KST)을 넣으면 그 시각이 지난 항목은 collect.py 가 자동으로 목록에서 제외합니다. image_url 은 쿠팡 상품 썸네일 주소로, 로컬 img/{id}.jpg 가 없으면 collect.py 가 이 주소에서 내려받아 저장합니다. 구매 링크는 data/coupang_links.json 의 같은 id 항목에서 붙습니다(타인 제휴 링크 금지). 토스쇼핑 수기 등록 항목(source_key toss)은 구매 링크를 url 에 적습니다(사용자 토스 쉐어링크로 교체 가능).",
  "deals": [
   {
@@ -893,6 +893,131 @@
     "일회용"
    ],
    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/1025_amir_coupang_oct_80k/f7b6/4aa098afb2e7d3bc8f02de8f6384772771cab4e73f975f50f0d62df2234e.jpg"
+  },
+  {
+   "id": "goldbox-20261229-1",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "주방",
+   "title": "도블레 칼집나지 않는 항균도마, 차콜, 1개",
+   "price": "9,950원",
+   "original_price": "41,000원",
+   "discount": "76%",
+   "price_note": "와우회원가",
+   "summary": "정가 41,000원 → 9,950원(76% 할인) · 일반회원 14,900원 · 상품평 9,999+ · 평점 4.5 · 일반·와우 모두 골드박스 역대 최저 · 13회 등장 · 직전 12/9 와우 14,850원보다 4,900원 저렴",
+   "reviews": "9,999+",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-29",
+   "deadline": "2026-12-29",
+   "expires_at": "2026-12-30T07:00:00+09:00",
+   "tags": [
+    "주방",
+    "도마",
+    "조리"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/272043379793492-c75b63b8-4747-4487-afe4-a0b3a0d665de.jpg"
+  },
+  {
+   "id": "goldbox-20261229-2",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "주방",
+   "title": "순샘 베이킹소다 피톤치드향 주방세제 리필, 1.4L, 3개",
+   "price": "6,280원",
+   "original_price": "20,700원",
+   "discount": "70%",
+   "price_note": "와우회원가",
+   "summary": "정가 20,700원 → 6,280원(70% 할인) · 일반회원 8,850원 · 상품평 9,999+ · 평점 5.0 · 일반·와우 모두 골드박스 역대 최저 · 5개월 만 재등장(3회 등장) · 100ml당 약 150원",
+   "reviews": "9,999+",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-29",
+   "deadline": "2026-12-29",
+   "expires_at": "2026-12-30T07:00:00+09:00",
+   "tags": [
+    "주방",
+    "주방세제",
+    "세제"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/10783557956875-f8039036-e925-4519-9750-7d8e99f36100.png"
+  },
+  {
+   "id": "goldbox-20261229-3",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아도서",
+   "title": "나우에듀 홈스쿨 워크북 만3세 전 10권 세트, 나우에듀, 한글",
+   "price": "12,660원",
+   "original_price": "40,000원",
+   "discount": "68%",
+   "price_note": "와우회원가",
+   "summary": "정가 40,000원 → 12,660원(68% 할인) · 일반회원 14,900원 · 상품평 9,999+ · 평점 4.5 · 일반가 기준 역대 최저(14,900원) · 와우 최저 12,660원 · 3개월 만 재등장(6회 등장)",
+   "reviews": "9,999+",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-29",
+   "deadline": "2026-12-29",
+   "expires_at": "2026-12-30T07:00:00+09:00",
+   "tags": [
+    "육아",
+    "워크북",
+    "유아학습"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/65d2/1b0b8966b17d5d818bbf2a1027d0b6d6fd80301498c8eecb87456133081c.jpg"
+  },
+  {
+   "id": "goldbox-20261229-4",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아용품",
+   "title": "베이스알파에센셜 아동용 보들보들 바라클라바",
+   "price": "9,890원",
+   "original_price": "29,900원",
+   "discount": "67%",
+   "price_note": "와우회원가",
+   "summary": "정가 29,900원 → 9,890원(67% 할인) · 일반회원 10,900원 · 상품평 728 · 평점 5.0 · 골드박스 첫 등장",
+   "reviews": "728",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-29",
+   "deadline": "2026-12-29",
+   "expires_at": "2026-12-30T07:00:00+09:00",
+   "tags": [
+    "육아",
+    "바라클라바",
+    "겨울"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/102718258216865-ae8c1e7d-68ce-4d07-98f6-c928590e05ea.jpg"
+  },
+  {
+   "id": "goldbox-20261229-5",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "생활용품",
+   "title": "뽁순이 물없이 붙이는 6중 단열 뽁뽁이 민무늬, 1개",
+   "price": "24,930원",
+   "original_price": "59,190원",
+   "discount": "58%",
+   "price_note": "와우회원가",
+   "summary": "정가 59,190원 → 24,930원(58% 할인) · 일반회원 29,680원 · 상품평 7,767 · 평점 4.5 · 와우회원가 기준 역대 최저 · 5회 등장(12/10·11/6 동일 가격)",
+   "reviews": "7,767",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-29",
+   "deadline": "2026-12-29",
+   "expires_at": "2026-12-30T07:00:00+09:00",
+   "tags": [
+    "생활",
+    "뽁뽁이",
+    "단열"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/1710346289263-2742a2e2-da6e-495c-9294-6f37656cc4e4.jpg"
   }
  ]
 }
