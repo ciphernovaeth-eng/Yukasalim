@@ -5,26 +5,26 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-29T13:06:02+09:00",
- "generated_label": "2026-12-29 13:06",
+ "generated_at": "2026-12-29T14:56:22+09:00",
+ "generated_label": "2026-12-29 14:56",
  "counts": {
-  "total": 133,
+  "total": 135,
   "benefit": 35,
   "hotdeal_baby": 7,
-  "hotdeal_living": 20,
-  "hotdeal": 27,
-  "hotdeal_coupang": 6,
-  "hotdeal_image": 27,
+  "hotdeal_living": 22,
+  "hotdeal": 29,
+  "hotdeal_coupang": 7,
+  "hotdeal_image": 29,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
    "쿠팡 골드박스": 5,
+   "네이버 브랜드스토어": 4,
    "공식몰": 3,
    "옥션": 3,
    "카카오톡딜": 3,
    "지마켓": 3,
-   "네이버 브랜드스토어": 3,
+   "쿠팡": 3,
    "네이버 스마트스토어": 2,
-   "쿠팡": 2,
    "아이허브": 1,
    "네이버 쇼핑": 1,
    "토스쇼핑": 1
@@ -52,9 +52,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 23,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 23건 · 원문 링크 없어 제외 27건",
-   "ms": 40060
+   "items": 25,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 25건 · 원문 링크 없어 제외 24건",
+   "ms": 39645
   },
   {
    "key": "childcare",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2890
+   "ms": 2699
   },
   {
    "key": "childcare_news",
@@ -70,7 +70,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 3179
+   "ms": 3147
   },
   {
    "key": "childcare_event",
@@ -78,7 +78,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 22499
+   "ms": 24038
   },
   {
    "key": "childcare_edu",
@@ -86,7 +86,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 10706
+   "ms": 10895
   },
   {
    "key": "ddalkak",
@@ -94,7 +94,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 166
+   "ms": 256
   },
   {
    "key": "goldbox",
@@ -184,7 +184,7 @@
    "AF6033415",
    "AF8716228"
   ],
-  "linked_items": 6,
+  "linked_items": 7,
   "dropped_links": 0,
   "note": "79건",
   "auto": {
@@ -198,22 +198,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 27,
-  "hotdeals": 27,
-  "with_image": 27,
-  "new": 1,
-  "reused": 26,
-  "removed": 6,
-  "files": 28,
+  "hotdeals_total": 29,
+  "hotdeals": 29,
+  "with_image": 29,
+  "new": 2,
+  "reused": 27,
+  "removed": 0,
+  "files": 30,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 38
+  "all_files": 40
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 32,
-  "new_hotdeal": 27,
+  "prev_hotdeal": 27,
+  "new_hotdeal": 29,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -919,6 +919,53 @@
     "위생"
    ],
    "image": "img/hot-feed-573542.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573437",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[쿠팡] 동호식품 명태 배추김치 2kg (30,500원/무배)",
+   "summary": "",
+   "price": "30,500원",
+   "source": "쿠팡",
+   "mall": "쿠팡",
+   "source_key": "deal_feed",
+   "url": "https://www.coupang.com/vp/products/9425482608?vendorItemId=94789794242&src=1032001&spec=10305199&addtag=400&ctag=9425482608&itime=20261218121708&pageType=PRODUCT&pageValue=9425482608&wPcid=17647477492333304437001&wRef=cr.shopping.naver.com&wTime=20261218121708&redirect=landing&mcid=0a6ec516d26c465fa4a63c8b9ae175be",
+   "board": "식품/건강",
+   "posted": "2026-12-18",
+   "comments": 0,
+   "matched": [
+    "김치"
+   ],
+   "tags": [
+    "김치"
+   ],
+   "coupang_partner_url": "https://link.coupang.com/a/jz6E0IzM6e",
+   "image": "img/hot-feed-573437.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573436",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 대구 서문시장 빨간어묵 20꼬치 + 매운소스 2봉 (11,900원/무배)",
+   "summary": "",
+   "price": "11,900원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
+   "source_key": "deal_feed",
+   "url": "https://brand.naver.com/lohasmart/products/10268733131",
+   "board": "식품/건강",
+   "posted": "2026-12-18",
+   "comments": 0,
+   "matched": [
+    "어묵"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573436.jpg",
    "image_url": ""
   },
   {
