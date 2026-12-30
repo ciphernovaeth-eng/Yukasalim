@@ -5,29 +5,29 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-30T09:24:46+09:00",
- "generated_label": "2026-12-30 09:24",
+ "generated_at": "2026-12-30T09:46:25+09:00",
+ "generated_label": "2026-12-30 09:46",
  "counts": {
-  "total": 128,
+  "total": 125,
   "benefit": 35,
-  "hotdeal_baby": 5,
-  "hotdeal_living": 27,
-  "hotdeal": 32,
-  "hotdeal_coupang": 2,
-  "hotdeal_image": 32,
+  "hotdeal_baby": 6,
+  "hotdeal_living": 23,
+  "hotdeal": 29,
+  "hotdeal_coupang": 6,
+  "hotdeal_image": 29,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
-   "지마켓": 6,
-   "공식몰": 4,
-   "네이버 스마트스토어": 4,
-   "네이버 브랜드스토어": 4,
+   "쿠팡 골드박스": 5,
+   "공식몰": 3,
    "옥션": 3,
    "카카오톡딜": 3,
-   "쿠팡": 3,
+   "지마켓": 3,
+   "네이버 스마트스토어": 3,
+   "네이버 브랜드스토어": 3,
    "토스쇼핑": 2,
+   "쿠팡": 2,
    "아이허브": 1,
-   "네이버 쇼핑": 1,
-   "CJ온스타일": 1
+   "네이버 쇼핑": 1
   },
   "event": 61,
   "benefit_groups": {
@@ -52,9 +52,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 33,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 33건 · 원문 링크 없어 제외 14건",
-   "ms": 44720
+   "items": 24,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 24건 · 원문 링크 없어 제외 23건",
+   "ms": 33035
   },
   {
    "key": "childcare",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2717
+   "ms": 1949
   },
   {
    "key": "childcare_news",
@@ -70,7 +70,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 3218
+   "ms": 2842
   },
   {
    "key": "childcare_event",
@@ -78,7 +78,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 25715
+   "ms": 21344
   },
   {
    "key": "childcare_edu",
@@ -86,7 +86,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 11080
+   "ms": 9717
   },
   {
    "key": "ddalkak",
@@ -94,14 +94,14 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 290
+   "ms": 333
   },
   {
    "key": "goldbox",
    "label": "쿠팡 골드박스(수기 등록)",
    "ok": true,
-   "items": 1,
-   "note": "1건 · 만료 40건 제외",
+   "items": 6,
+   "note": "6건 · 만료 40건 제외",
    "ms": 0
   },
   {
@@ -184,9 +184,9 @@
    "AF6033415",
    "AF8716228"
   ],
-  "linked_items": 2,
+  "linked_items": 6,
   "dropped_links": 0,
-  "note": "79건",
+  "note": "84건",
   "auto": {
    "enabled": true,
    "requested": 0,
@@ -198,27 +198,63 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 32,
-  "hotdeals": 32,
-  "with_image": 32,
-  "new": 10,
-  "reused": 22,
-  "removed": 0,
-  "files": 33,
+  "hotdeals_total": 29,
+  "hotdeals": 29,
+  "with_image": 29,
+  "new": 0,
+  "reused": 29,
+  "removed": 7,
+  "files": 30,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 43
+  "all_files": 40
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 22,
-  "new_hotdeal": 32,
+  "prev_hotdeal": 36,
+  "new_hotdeal": 29,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
  },
  "items": [
+  {
+   "id": "goldbox-20261230-4",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아용품",
+   "title": "갭 아동용 CH 일라 패딩부츠",
+   "summary": "정가 59,900원 → 32,000원(47% 할인) · 일반회원 47,900원 · 상품평 214 · 평점 5.0 · 골드박스 첫 등장",
+   "price": "32,000원",
+   "original_price": "59,900원",
+   "discount": "47%",
+   "price_note": "와우회원가",
+   "deal_until": "2026-12-31T07:00:00+09:00",
+   "kind": "할인",
+   "reviews": "214",
+   "checked_at": "2026-12-30",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "url": "",
+   "product_url": "",
+   "posted": "2026-12-30",
+   "deadline": "2026-12-30",
+   "expires_at": "2026-12-31T07:00:00+09:00",
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "육아",
+    "패딩부츠",
+    "겨울"
+   ],
+   "image": "img/goldbox-20261230-4.jpg",
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/85932476981589-cb17bff0-aa4b-40ab-8607-89d148652ed4.jpg",
+   "days_left": 0,
+   "dday": "오늘 마감",
+   "coupang_partner_url": "https://link.coupang.com/a/jTjUY6swKG"
+  },
   {
    "id": "hot-feed-573609",
    "category": "hotdeal_baby",
@@ -365,6 +401,150 @@
    "image_url": "https://shopping.toss.im/live/taca/ai/N2ZlNzUz/UFljclMrM0pubVB6bE5qS0U0K2hiajhkUjhkc0hHSWV3SEdnSHJkdzJmZz0.png",
    "days_left": 0,
    "dday": "오늘 마감"
+  },
+  {
+   "id": "goldbox-20261230-1",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "주방",
+   "title": "피니시 파워큐브 식기세척기용 세제 52p, 260g, 2개",
+   "summary": "정가 23,800원 → 10,980원(54% 할인) · 일반회원 13,900원 · 상품평 1,693 · 평점 5.0 · 8개월 만 재등장 · 52개입×2개(104개) 개당 약 106원",
+   "price": "10,980원",
+   "original_price": "23,800원",
+   "discount": "54%",
+   "price_note": "와우회원가",
+   "deal_until": "2026-12-31T07:00:00+09:00",
+   "kind": "할인",
+   "reviews": "1,693",
+   "checked_at": "2026-12-30",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "url": "",
+   "product_url": "",
+   "posted": "2026-12-30",
+   "deadline": "2026-12-30",
+   "expires_at": "2026-12-31T07:00:00+09:00",
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "주방",
+    "식기세척기",
+    "세제"
+   ],
+   "image": "img/goldbox-20261230-1.jpg",
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/1039f466-db69-46f7-b7e9-7f77d5564fc06191580196172293086.png",
+   "days_left": 0,
+   "dday": "오늘 마감",
+   "coupang_partner_url": "https://link.coupang.com/a/jTjUYTfhNk"
+  },
+  {
+   "id": "goldbox-20261230-2",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "주방",
+   "title": "스탠리 퀜처 H2.0 플로우스테이트 텀블러, 로즈쿼츠 2.0, 1.18L, 1개",
+   "summary": "정가 64,000원 → 29,510원(54% 할인) · 일반회원 46,110원 · 상품평 9,999+ · 평점 5.0 · 12개월 만 재등장(2026.1.10 63,490원)",
+   "price": "29,510원",
+   "original_price": "64,000원",
+   "discount": "54%",
+   "price_note": "와우회원가",
+   "deal_until": "2026-12-31T07:00:00+09:00",
+   "kind": "할인",
+   "reviews": "9,999+",
+   "checked_at": "2026-12-30",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "url": "",
+   "product_url": "",
+   "posted": "2026-12-30",
+   "deadline": "2026-12-30",
+   "expires_at": "2026-12-31T07:00:00+09:00",
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "주방",
+    "텀블러",
+    "스탠리"
+   ],
+   "image": "img/goldbox-20261230-2.jpg",
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/1313749542593253-637196bf-376d-418d-a004-0793e9a2ddbd.jpg",
+   "days_left": 0,
+   "dday": "오늘 마감",
+   "coupang_partner_url": "https://link.coupang.com/a/jTjUYVXmWi"
+  },
+  {
+   "id": "goldbox-20261230-3",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "생활용품",
+   "title": "기본에 바로톡 밀대걸레 + 물걸레청소포 30매 x 3p + 털복숭이 청소포 20매 세트, 1세트",
+   "summary": "정가 34,900원 → 15,980원(54% 할인) · 일반회원 21,900원 · 상품평 674 · 평점 4.5 · 3개월 만 재등장 · 직전 9/26 17,950원보다 1,970원 저렴",
+   "price": "15,980원",
+   "original_price": "34,900원",
+   "discount": "54%",
+   "price_note": "와우회원가",
+   "deal_until": "2026-12-31T07:00:00+09:00",
+   "kind": "할인",
+   "reviews": "674",
+   "checked_at": "2026-12-30",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "url": "",
+   "product_url": "",
+   "posted": "2026-12-30",
+   "deadline": "2026-12-30",
+   "expires_at": "2026-12-31T07:00:00+09:00",
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "생활",
+    "밀대걸레",
+    "청소"
+   ],
+   "image": "img/goldbox-20261230-3.jpg",
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/455877377342081-bac0392e-565a-4c24-8670-41fe11ff5d6c.jpg",
+   "days_left": 0,
+   "dday": "오늘 마감",
+   "coupang_partner_url": "https://link.coupang.com/a/jTjUY0Usi4"
+  },
+  {
+   "id": "goldbox-20261230-5",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "주방",
+   "title": "아띠홈 밀프렙 1단 도시락, 크림 + 버터, 8개",
+   "summary": "정가 19,900원 → 11,900원(40% 할인) · 일반회원 14,500원 · 상품평 3,843 · 평점 5.0 · 10/5 등장가와 동일한 역대 최저가(7회 등장)",
+   "price": "11,900원",
+   "original_price": "19,900원",
+   "discount": "40%",
+   "price_note": "와우회원가",
+   "deal_until": "2026-12-31T07:00:00+09:00",
+   "kind": "할인",
+   "reviews": "3,843",
+   "checked_at": "2026-12-30",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "url": "",
+   "product_url": "",
+   "posted": "2026-12-30",
+   "deadline": "2026-12-30",
+   "expires_at": "2026-12-31T07:00:00+09:00",
+   "comments": 0,
+   "matched": [],
+   "tags": [
+    "주방",
+    "도시락",
+    "밀프렙"
+   ],
+   "image": "img/goldbox-20261230-5.jpg",
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2024/10/11/16/7/0ce27104-37ff-4ad5-a128-ca0721199226.jpg",
+   "days_left": 0,
+   "dday": "오늘 마감",
+   "coupang_partner_url": "https://link.coupang.com/a/jTjXBc7om4"
   },
   {
    "id": "hot-feed-573624",
@@ -799,200 +979,6 @@
     "위생"
    ],
    "image": "img/hot-feed-573542.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573536",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[CJ온스타일] 오브룸 탑미스트 10L 대용량 복합식 가습기 (122,550원/무료)",
-   "summary": "",
-   "price": "122,550원",
-   "source": "CJ온스타일",
-   "mall": "CJ온스타일",
-   "source_key": "deal_feed",
-   "url": "https://item.cjonstyle.com/nfront/mocode/M1244286",
-   "board": "가전",
-   "posted": "2026-12-23",
-   "comments": 0,
-   "matched": [
-    "가습기"
-   ],
-   "tags": [
-    "계절가전"
-   ],
-   "image": "img/hot-feed-573536.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573533",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 맛있는 크라운 크리스마스 간식 과자 선물세트 11230원/무료",
-   "summary": "",
-   "price": "11230원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4600470704",
-   "board": "식품/건강",
-   "posted": "2026-12-23",
-   "comments": 0,
-   "matched": [
-    "과자",
-    "간식"
-   ],
-   "tags": [
-    "간식"
-   ],
-   "image": "img/hot-feed-573533.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573527",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[29CM] 마지언타이틀 소티백(레더 블랙) (168,770원/무료)",
-   "summary": "",
-   "price": "168,770원",
-   "source": "공식몰",
-   "mall": "공식몰",
-   "source_key": "deal_feed",
-   "url": "https://www.29cm.co.kr/products/4222855",
-   "board": "",
-   "posted": "2026-12-22",
-   "comments": 0,
-   "matched": [
-    "티백"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573527.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573521",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 코마사면 100% 호텔수건 200g 10장 (29,800원/무배)",
-   "summary": "",
-   "price": "29,800원",
-   "source": "네이버 브랜드스토어",
-   "mall": "네이버 브랜드스토어",
-   "source_key": "deal_feed",
-   "url": "https://brand.naver.com/pradera/products/13467456242",
-   "board": "",
-   "posted": "2026-12-22",
-   "comments": 0,
-   "matched": [
-    "수건"
-   ],
-   "tags": [
-    "생활"
-   ],
-   "image": "img/hot-feed-573521.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573517",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 지오클린 레몬 주방세제 4L x 2개 (8,900원/무료)",
-   "summary": "",
-   "price": "8,900원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4810230461",
-   "board": "",
-   "posted": "2026-12-22",
-   "comments": 0,
-   "matched": [
-    "세제",
-    "주방세제"
-   ],
-   "tags": [
-    "생활",
-    "주방"
-   ],
-   "image": "img/hot-feed-573517.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573514",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 영천 미니사과 루비에스 1kg (2,500원/무료)",
-   "summary": "",
-   "price": "2,500원",
-   "source": "네이버 스마트스토어",
-   "mall": "네이버 스마트스토어",
-   "source_key": "deal_feed",
-   "url": "https://smartstore.naver.com/onefarm/products/3585470656",
-   "board": "식품/건강",
-   "posted": "2026-12-22",
-   "comments": 0,
-   "matched": [
-    "사과"
-   ],
-   "tags": [
-    "과일"
-   ],
-   "image": "img/hot-feed-573514.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573513",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[쿠팡] 구강유산균 M18 6박스 88,900원 / 1박스 120정 (17,900원/무료배송)",
-   "summary": "",
-   "price": "88,900원",
-   "source": "쿠팡",
-   "mall": "쿠팡",
-   "source_key": "deal_feed",
-   "url": "https://www.coupang.com/vp/products/9881030417?vendorItemId=96507524479",
-   "board": "식품/건강",
-   "posted": "2026-12-22",
-   "comments": 0,
-   "matched": [
-    "유산균"
-   ],
-   "tags": [
-    "영양제"
-   ],
-   "coupang_partner_url": "https://link.coupang.com/a/jGgMhIQ4J2",
-   "image": "img/hot-feed-573513.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573507",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[G마켓] 피부장벽+영양+수분 너리싱크림 50ml 2개 (8,820원/무배)",
-   "summary": "",
-   "price": "8,820원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4617490726",
-   "board": "화장품",
-   "posted": "2026-12-22",
-   "comments": 0,
-   "matched": [
-    "크림"
-   ],
-   "tags": [
-    "보습"
-   ],
-   "image": "img/hot-feed-573507.jpg",
    "image_url": ""
   },
   {
