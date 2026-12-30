@@ -973,6 +973,17 @@
    "issued_via": "openapi",
    "product_id": "8106610010",
    "checked_at": "2026-12-30"
+  },
+  {
+   "deal_id": "hot-feed-573642",
+   "title": "[쿠팡] 베지밤 호박고구마 경북 산지직송 비세척 2kg (6,500원/무배)",
+   "coupang_partner_url": "https://link.coupang.com/a/jUaIhKXzvU",
+   "coupang_url": "https://www.coupang.com/vp/products/9891382310?itemId=29635077979&vendorItemId=96535735938",
+   "deal_price": "6,500원",
+   "source": "쿠팡",
+   "status": "issued",
+   "issued_via": "openapi",
+   "issued_at": "2026-12-30T22:01:30+09:00"
   }
  ],
  "excluded": [
@@ -1066,10 +1077,10 @@
   }
  ],
  "api": {
-  "last_run": "2026-12-23T22:05:12+09:00",
+  "last_run": "2026-12-30T22:01:30+09:00",
   "partner_id": "AF8716228",
   "converted": 1,
-  "rejected": 1,
+  "rejected": 0,
   "error": ""
  },
  "partner_ids": [
