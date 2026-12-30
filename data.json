@@ -5,32 +5,31 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-30T23:57:46+09:00",
- "generated_label": "2026-12-30 23:57",
+ "generated_at": "2026-12-31T00:55:29+09:00",
+ "generated_label": "2026-12-31 00:55",
  "counts": {
-  "total": 145,
+  "total": 127,
   "benefit": 35,
-  "hotdeal_baby": 6,
-  "hotdeal_living": 31,
-  "hotdeal": 37,
-  "hotdeal_coupang": 7,
-  "hotdeal_image": 37,
+  "hotdeal_baby": 5,
+  "hotdeal_living": 22,
+  "hotdeal": 27,
+  "hotdeal_coupang": 2,
+  "hotdeal_image": 27,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
-   "쿠팡 골드박스": 5,
-   "지마켓": 5,
-   "네이버 브랜드스토어": 5,
-   "공식몰": 4,
    "카카오톡딜": 4,
+   "네이버 브랜드스토어": 4,
+   "공식몰": 3,
    "옥션": 3,
+   "지마켓": 3,
    "쿠팡": 3,
    "네이버 스마트스토어": 3,
-   "토스쇼핑": 2,
    "아이허브": 1,
    "네이버 쇼핑": 1,
+   "토스쇼핑": 1,
    "CJ온스타일": 1
   },
-  "event": 73,
+  "event": 65,
   "benefit_groups": {
    "현금·수당": 8,
    "보육·돌봄": 2,
@@ -53,9 +52,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 33,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 33건 · 원문 링크 없어 제외 13건",
-   "ms": 49385
+   "items": 28,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 28건 · 원문 링크 없어 제외 18건",
+   "ms": 39198
   },
   {
    "key": "childcare",
@@ -63,7 +62,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2675
+   "ms": 2773
   },
   {
    "key": "childcare_news",
@@ -71,7 +70,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 3090
+   "ms": 3026
   },
   {
    "key": "childcare_event",
@@ -79,7 +78,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 28174
+   "ms": 22139
   },
   {
    "key": "childcare_edu",
@@ -87,7 +86,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 11410
+   "ms": 8453
   },
   {
    "key": "ddalkak",
@@ -95,14 +94,14 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 494
+   "ms": 327
   },
   {
    "key": "goldbox",
    "label": "쿠팡 골드박스(수기 등록)",
    "ok": true,
-   "items": 6,
-   "note": "6건 · 만료 40건 제외",
+   "items": 5,
+   "note": "5건 · 만료 41건 제외",
    "ms": 0
   },
   {
@@ -117,8 +116,8 @@
    "key": "events_manual",
    "label": "무료 체험·이벤트 등록(공개 이벤트·공모전)",
    "ok": true,
-   "items": 71,
-   "note": "71건 · 만료 50건 제외",
+   "items": 63,
+   "note": "63건 · 만료 58건 제외",
    "ms": 0
   },
   {
@@ -126,7 +125,7 @@
    "label": "쿠팡 파트너스 Open API 자동 변환",
    "ok": true,
    "items": 0,
-   "note": "새로 변환할 쿠팡 상품 없음",
+   "note": "새 링크 0건 · 쿠팡 거부 1건(원문 주소 유지)",
    "ms": 0
   }
  ],
@@ -185,77 +184,41 @@
    "AF6033415",
    "AF8716228"
   ],
-  "linked_items": 7,
+  "linked_items": 2,
   "dropped_links": 0,
   "note": "85건",
   "auto": {
    "enabled": true,
-   "requested": 0,
+   "requested": 1,
    "converted": 0,
-   "rejected": 0,
+   "rejected": 1,
    "error": "",
-   "note": "새로 변환할 쿠팡 상품 없음"
+   "note": "새 링크 0건 · 쿠팡 거부 1건(원문 주소 유지)"
   },
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 37,
-  "hotdeals": 37,
-  "with_image": 37,
-  "new": 4,
-  "reused": 33,
-  "removed": 0,
-  "files": 38,
+  "hotdeals_total": 27,
+  "hotdeals": 27,
+  "with_image": 27,
+  "new": 0,
+  "reused": 27,
+  "removed": 10,
+  "files": 28,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 48
+  "all_files": 38
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 33,
-  "new_hotdeal": 37,
+  "prev_hotdeal": 37,
+  "new_hotdeal": 27,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
  },
  "items": [
-  {
-   "id": "goldbox-20261230-4",
-   "category": "hotdeal_baby",
-   "tier": "baby",
-   "sub": "육아",
-   "board": "유아용품",
-   "title": "갭 아동용 CH 일라 패딩부츠",
-   "summary": "정가 59,900원 → 32,000원(47% 할인) · 일반회원 47,900원 · 상품평 214 · 평점 5.0 · 골드박스 첫 등장",
-   "price": "32,000원",
-   "original_price": "59,900원",
-   "discount": "47%",
-   "price_note": "와우회원가",
-   "deal_until": "2026-12-31T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "214",
-   "checked_at": "2026-12-30",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "product_url": "",
-   "posted": "2026-12-30",
-   "deadline": "2026-12-30",
-   "expires_at": "2026-12-31T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "육아",
-    "패딩부츠",
-    "겨울"
-   ],
-   "image": "img/goldbox-20261230-4.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/85932476981589-cb17bff0-aa4b-40ab-8607-89d148652ed4.jpg",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jTjUY6swKG"
-  },
   {
    "id": "hot-feed-573609",
    "category": "hotdeal_baby",
@@ -436,185 +399,6 @@
    ],
    "image": "img/hot-feed-573634.jpg",
    "image_url": ""
-  },
-  {
-   "id": "toss-20261230-1",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "board": "식품/건강",
-   "title": "소소락 오색 수라상 떡국떡, 600g, 3개",
-   "summary": "600g×3개(총 1.8kg) 8,500원 무료배송 · 봉당 약 2,833원꼴 · 평점 4.5(리뷰 1,529) · 떡국떡 6위 · 주식회사 두드림(공식·베스트판매자) · 내일 도착 예정 · 12/30(수) 하루 한정 토스 선착순 특가 · 1인 1세트 구매 제한 · 원가 미표기로 할인율 없음",
-   "price": "8,500원",
-   "original_price": "",
-   "discount": "",
-   "price_note": "토스 선착순 특가(12/30 하루 한정 · 원가 미표기)",
-   "deal_until": "2026-12-30T23:59:59+09:00",
-   "kind": "할인",
-   "reviews": "1,529",
-   "checked_at": "2026-12-30",
-   "source": "토스쇼핑",
-   "source_key": "toss",
-   "url": "https://toss.shopping/_m/pKv2PcWw",
-   "product_url": "https://toss.shopping/t/81725935",
-   "posted": "2026-12-30",
-   "deadline": "2026-12-30",
-   "expires_at": "2026-12-30T23:59:59+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "생활",
-    "떡국떡",
-    "식품"
-   ],
-   "image": "img/toss-20261230-1.jpg",
-   "image_url": "https://shopping.toss.im/live/taca/ai/N2ZlNzUz/UFljclMrM0pubVB6bE5qS0U0K2hiajhkUjhkc0hHSWV3SEdnSHJkdzJmZz0.png",
-   "days_left": 0,
-   "dday": "오늘 마감"
-  },
-  {
-   "id": "goldbox-20261230-1",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "board": "주방",
-   "title": "피니시 파워큐브 식기세척기용 세제 52p, 260g, 2개",
-   "summary": "정가 23,800원 → 10,980원(54% 할인) · 일반회원 13,900원 · 상품평 1,693 · 평점 5.0 · 8개월 만 재등장 · 52개입×2개(104개) 개당 약 106원",
-   "price": "10,980원",
-   "original_price": "23,800원",
-   "discount": "54%",
-   "price_note": "와우회원가",
-   "deal_until": "2026-12-31T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "1,693",
-   "checked_at": "2026-12-30",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "product_url": "",
-   "posted": "2026-12-30",
-   "deadline": "2026-12-30",
-   "expires_at": "2026-12-31T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "주방",
-    "식기세척기",
-    "세제"
-   ],
-   "image": "img/goldbox-20261230-1.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/1039f466-db69-46f7-b7e9-7f77d5564fc06191580196172293086.png",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jTjUYTfhNk"
-  },
-  {
-   "id": "goldbox-20261230-2",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "board": "주방",
-   "title": "스탠리 퀜처 H2.0 플로우스테이트 텀블러, 로즈쿼츠 2.0, 1.18L, 1개",
-   "summary": "정가 64,000원 → 29,510원(54% 할인) · 일반회원 46,110원 · 상품평 9,999+ · 평점 5.0 · 12개월 만 재등장(2026.1.10 63,490원)",
-   "price": "29,510원",
-   "original_price": "64,000원",
-   "discount": "54%",
-   "price_note": "와우회원가",
-   "deal_until": "2026-12-31T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "9,999+",
-   "checked_at": "2026-12-30",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "product_url": "",
-   "posted": "2026-12-30",
-   "deadline": "2026-12-30",
-   "expires_at": "2026-12-31T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "주방",
-    "텀블러",
-    "스탠리"
-   ],
-   "image": "img/goldbox-20261230-2.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/1313749542593253-637196bf-376d-418d-a004-0793e9a2ddbd.jpg",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jTjUYVXmWi"
-  },
-  {
-   "id": "goldbox-20261230-3",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "board": "생활용품",
-   "title": "기본에 바로톡 밀대걸레 + 물걸레청소포 30매 x 3p + 털복숭이 청소포 20매 세트, 1세트",
-   "summary": "정가 34,900원 → 15,980원(54% 할인) · 일반회원 21,900원 · 상품평 674 · 평점 4.5 · 3개월 만 재등장 · 직전 9/26 17,950원보다 1,970원 저렴",
-   "price": "15,980원",
-   "original_price": "34,900원",
-   "discount": "54%",
-   "price_note": "와우회원가",
-   "deal_until": "2026-12-31T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "674",
-   "checked_at": "2026-12-30",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "product_url": "",
-   "posted": "2026-12-30",
-   "deadline": "2026-12-30",
-   "expires_at": "2026-12-31T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "생활",
-    "밀대걸레",
-    "청소"
-   ],
-   "image": "img/goldbox-20261230-3.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/455877377342081-bac0392e-565a-4c24-8670-41fe11ff5d6c.jpg",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jTjUY0Usi4"
-  },
-  {
-   "id": "goldbox-20261230-5",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "board": "주방",
-   "title": "아띠홈 밀프렙 1단 도시락, 크림 + 버터, 8개",
-   "summary": "정가 19,900원 → 11,900원(40% 할인) · 일반회원 14,500원 · 상품평 3,843 · 평점 5.0 · 10/5 등장가와 동일한 역대 최저가(7회 등장)",
-   "price": "11,900원",
-   "original_price": "19,900원",
-   "discount": "40%",
-   "price_note": "와우회원가",
-   "deal_until": "2026-12-31T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "3,843",
-   "checked_at": "2026-12-30",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "product_url": "",
-   "posted": "2026-12-30",
-   "deadline": "2026-12-30",
-   "expires_at": "2026-12-31T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "주방",
-    "도시락",
-    "밀프렙"
-   ],
-   "image": "img/goldbox-20261230-5.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2024/10/11/16/7/0ce27104-37ff-4ad5-a128-ca0721199226.jpg",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jTjXBc7om4"
   },
   {
    "id": "hot-feed-573624",
@@ -1076,103 +860,6 @@
    "image_url": ""
   },
   {
-   "id": "hot-feed-573533",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 맛있는 크라운 크리스마스 간식 과자 선물세트 11230원/무료",
-   "summary": "",
-   "price": "11230원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4600470704",
-   "board": "식품/건강",
-   "posted": "2026-12-23",
-   "comments": 0,
-   "matched": [
-    "과자",
-    "간식"
-   ],
-   "tags": [
-    "간식"
-   ],
-   "image": "img/hot-feed-573533.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573527",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[29CM] 마지언타이틀 소티백(레더 블랙) (168,770원/무료)",
-   "summary": "",
-   "price": "168,770원",
-   "source": "공식몰",
-   "mall": "공식몰",
-   "source_key": "deal_feed",
-   "url": "https://www.29cm.co.kr/products/4222855",
-   "board": "",
-   "posted": "2026-12-22",
-   "comments": 0,
-   "matched": [
-    "티백"
-   ],
-   "tags": [],
-   "image": "img/hot-feed-573527.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573521",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[네이버] 코마사면 100% 호텔수건 200g 10장 (29,800원/무배)",
-   "summary": "",
-   "price": "29,800원",
-   "source": "네이버 브랜드스토어",
-   "mall": "네이버 브랜드스토어",
-   "source_key": "deal_feed",
-   "url": "https://brand.naver.com/pradera/products/13467456242",
-   "board": "",
-   "posted": "2026-12-22",
-   "comments": 0,
-   "matched": [
-    "수건"
-   ],
-   "tags": [
-    "생활"
-   ],
-   "image": "img/hot-feed-573521.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-573517",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[지마켓] 지오클린 레몬 주방세제 4L x 2개 (8,900원/무료)",
-   "summary": "",
-   "price": "8,900원",
-   "source": "지마켓",
-   "mall": "지마켓",
-   "source_key": "deal_feed",
-   "url": "https://item.gmarket.co.kr/Item?goodscode=4810230461",
-   "board": "",
-   "posted": "2026-12-22",
-   "comments": 0,
-   "matched": [
-    "세제",
-    "주방세제"
-   ],
-   "tags": [
-    "생활",
-    "주방"
-   ],
-   "image": "img/hot-feed-573517.jpg",
-   "image_url": ""
-  },
-  {
    "id": "event-20261230-maeil-milk-wooyuanbu",
    "category": "event",
    "title": "매일유업 우유안부 따뜻한 안부 댓글 이벤트 (~12.31)",
@@ -1191,8 +878,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1215,8 +902,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -1239,8 +926,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "image": "",
    "image_url": ""
   },
@@ -1263,8 +950,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "image": "",
    "image_url": ""
   },
@@ -1280,30 +967,6 @@
    "url": "https://www.instagram.com/p/DhhmMNNBZJP/",
    "deadline": "2026-12-31",
    "expires_at": "2026-12-31T23:59:59+09:00",
-   "posted": "2026-12-30",
-   "tags": [
-    "생활",
-    "먹거리",
-    "댓글이벤트",
-    "무료"
-   ],
-   "days_left": 1,
-   "dday": "D-1",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261230-momstouch-year-achievement",
-   "category": "event",
-   "title": "맘스터치 올해의 성취 댓글 이벤트 (~12.30)",
-   "summary": "맘스터치 인스타그램 댓글로 진행하며, 맘스터치 올해의 성취 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.30 등록.",
-   "prize": "맘스터치 모바일 금액권 5천원권 (5명)",
-   "host": "맘스터치",
-   "source": "맘스터치",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/DhFXVlixVvM",
-   "deadline": "2026-12-30",
-   "expires_at": "2026-12-30T23:59:59+09:00",
    "posted": "2026-12-30",
    "tags": [
     "생활",
@@ -1335,8 +998,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1359,8 +1022,8 @@
     "퀴즈",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1383,8 +1046,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1407,32 +1070,8 @@
     "팔로우이벤트",
     "무료"
    ],
-   "days_left": 11,
-   "dday": "D-11",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261230-hyundai-outlet-violet-moment",
-   "category": "event",
-   "title": "한 해의 마지막을 보랏빛으로 채울 고객님을 찾습니다 현대아울렛에서 보낸 일상이 여행이 되는 순간들을 인스타그램에 기록하고… (~12.30)",
-   "summary": "현대프리미엄아울렛 인스타그램 팔로우로 진행하며, 한 해의 마지막을 보랏빛으로 채울 고객님을 찾습니다 현대아울렛에서 보낸 일상이 여행이 되는 순간들을 인스타그램에 기록하고… 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.30 등록.",
-   "prize": "현대백화점 H.Point 모바일 상품권 1만P (3명)",
-   "host": "현대프리미엄아울렛",
-   "source": "현대프리미엄아울렛",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/DgYv9CNjH8A/",
-   "deadline": "2026-12-30",
-   "expires_at": "2026-12-30T23:59:59+09:00",
-   "posted": "2026-12-30",
-   "tags": [
-    "생활",
-    "패션",
-    "팔로우이벤트",
-    "무료"
-   ],
-   "days_left": 0,
-   "dday": "오늘 마감",
+   "days_left": 10,
+   "dday": "D-10",
    "image": "",
    "image_url": ""
   },
@@ -1455,8 +1094,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1479,8 +1118,8 @@
     "팔로우이벤트",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -1503,8 +1142,8 @@
     "아쿠아리움",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1527,8 +1166,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -1551,8 +1190,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "image": "",
    "image_url": ""
   },
@@ -1575,8 +1214,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "image": "",
    "image_url": ""
   },
@@ -1599,8 +1238,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -1623,8 +1262,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1647,8 +1286,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 12,
-   "dday": "D-12",
+   "days_left": 11,
+   "dday": "D-11",
    "image": "",
    "image_url": ""
   },
@@ -1671,8 +1310,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "image": "",
    "image_url": ""
   },
@@ -1695,8 +1334,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 7,
-   "dday": "D-7",
+   "days_left": 6,
+   "dday": "D-6",
    "image": "",
    "image_url": ""
   },
@@ -1718,8 +1357,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 11,
-   "dday": "D-11",
+   "days_left": 10,
+   "dday": "D-10",
    "image": "",
    "image_url": ""
   },
@@ -1742,8 +1381,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -1766,8 +1405,8 @@
     "게임이벤트",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -1787,30 +1426,6 @@
    "tags": [
     "생활",
     "쇼핑",
-    "댓글이벤트",
-    "무료"
-   ],
-   "days_left": 1,
-   "dday": "D-1",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261229-modernhanyang-tunnel",
-   "category": "event",
-   "title": "모던하냥 리뉴얼 터널 무료 증정 이벤트 2주차 (~12.30)",
-   "summary": "모던하냥 인스타그램 리그램·댓글로 진행하며, 모던하냥 리뉴얼 터널 무료 증정 이벤트 2주차 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.29 등록.",
-   "prize": "모던하냥 리뉴얼 터널 특대형 (1명) · 모던하냥 리뉴얼 터널 대형 (1명) · 모던하냥 리뉴얼 터널 중형 (2명)",
-   "host": "모던하냥",
-   "source": "모던하냥",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/DhT-jMJHV-9/",
-   "deadline": "2026-12-30",
-   "expires_at": "2026-12-30T23:59:59+09:00",
-   "posted": "2026-12-29",
-   "tags": [
-    "생활",
-    "반려동물",
     "댓글이벤트",
     "무료"
    ],
@@ -1838,8 +1453,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1860,30 +1475,6 @@
     "가족",
     "교육",
     "캠페인",
-    "무료"
-   ],
-   "days_left": 1,
-   "dday": "D-1",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261228-nangman-parenting-season2",
-   "category": "event",
-   "title": "낭만육아 신다은 시즌2 오픈 기념 구독자 이벤트 (~12.30)",
-   "summary": "낭만육아 신다은 (유튜브) 유튜브 구독·댓글로 진행하며, 낭만육아 신다은 시즌2 오픈 기념 구독자 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
-   "prize": "스타벅스 아메리카노 기프티콘 (10명)",
-   "host": "낭만육아 신다은 (유튜브)",
-   "source": "낭만육아 신다은 (유튜브)",
-   "source_key": "events_manual",
-   "url": "https://www.youtube.com/watch?v=mUTWGK_atxY",
-   "deadline": "2026-12-30",
-   "expires_at": "2026-12-30T23:59:59+09:00",
-   "posted": "2026-12-28",
-   "tags": [
-    "육아",
-    "유튜브",
-    "구독이벤트",
     "무료"
    ],
    "days_left": 0,
@@ -1911,8 +1502,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1935,8 +1526,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1959,8 +1550,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1980,30 +1571,6 @@
    "tags": [
     "생활",
     "주방",
-    "댓글이벤트",
-    "무료"
-   ],
-   "days_left": 1,
-   "dday": "D-1",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261228-changbi-pineapple-book",
-   "category": "event",
-   "title": "창비 『파인애플 고춧가루 레시피』 도서 증정 댓글 이벤트 (~12.30)",
-   "summary": "창비 댓글 도서 증정로 진행하며, 창비 『파인애플 고춧가루 레시피』 도서 증정 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.28 등록.",
-   "prize": "『파인애플 고춧가루 레시피』 (3명)",
-   "host": "창비",
-   "source": "창비",
-   "source_key": "events_manual",
-   "url": "https://blog.naver.com/changbi_book/224527557368",
-   "deadline": "2026-12-30",
-   "expires_at": "2026-12-30T23:59:59+09:00",
-   "posted": "2026-12-28",
-   "tags": [
-    "생활",
-    "도서",
     "댓글이벤트",
     "무료"
    ],
@@ -2031,8 +1598,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2055,8 +1622,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2079,8 +1646,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2103,8 +1670,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 15,
-   "dday": "D-15",
+   "days_left": 14,
+   "dday": "D-14",
    "image": "",
    "image_url": ""
   },
@@ -2125,54 +1692,6 @@
     "생활",
     "홈케어",
     "팔로우이벤트",
-    "무료"
-   ],
-   "days_left": 1,
-   "dday": "D-1",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261227-ncrw-youtube-cheer",
-   "category": "event",
-   "title": "유튜브 응원 댓글 이벤트 (~12.30)",
-   "summary": "국가아동권리보장원 인스타그램 댓글 참여로 진행하며, 아동 권리 응원 댓글 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.27 등록.",
-   "prize": "올리브영 상품권 1만원 (20명), 네이버페이 포인트 3천원 (100명)",
-   "host": "국가아동권리보장원",
-   "source": "국가아동권리보장원",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/DgucpVFPPg3/",
-   "deadline": "2026-12-30",
-   "expires_at": "2026-12-30T23:59:59+09:00",
-   "posted": "2026-12-27",
-   "tags": [
-    "아동",
-    "권리",
-    "댓글이벤트",
-    "무료"
-   ],
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261227-popoz-winter-give",
-   "category": "event",
-   "title": "포포즈 따뜻한 발자국 겨울 기부 댓글 이벤트 (~12.30)",
-   "summary": "포포즈 인스타그램 댓글 참여로 진행하며, 따뜻한 발자국 겨울 기부 댓글 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.27 등록.",
-   "prize": "CU 모바일 상품권 5천원 쿠폰 (100명), 아이의 사진을 꽂을 수 있는 액자 달력 (15명)",
-   "host": "포포즈",
-   "source": "포포즈",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/Dg-TPzHoAVv/",
-   "deadline": "2026-12-30",
-   "expires_at": "2026-12-30T23:59:59+09:00",
-   "posted": "2026-12-27",
-   "tags": [
-    "아동",
-    "기부",
-    "댓글이벤트",
     "무료"
    ],
    "days_left": 0,
@@ -2199,8 +1718,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2223,8 +1742,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2247,8 +1766,8 @@
     "소문내기",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2272,8 +1791,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2296,8 +1815,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2321,8 +1840,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2345,8 +1864,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2369,8 +1888,8 @@
     "물티슈",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2393,8 +1912,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2417,8 +1936,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2441,8 +1960,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2465,8 +1984,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2489,8 +2008,8 @@
     "사진",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2513,8 +2032,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2537,8 +2056,8 @@
     "퀴즈",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2561,8 +2080,8 @@
     "후기",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2585,8 +2104,8 @@
     "퀴즈",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2609,8 +2128,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -2633,8 +2152,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 14,
-   "dday": "D-14",
+   "days_left": 13,
+   "dday": "D-13",
    "image": "",
    "image_url": ""
   },
@@ -2657,8 +2176,8 @@
     "알림신청",
     "무료"
    ],
-   "days_left": 12,
-   "dday": "D-12",
+   "days_left": 11,
+   "dday": "D-11",
    "image": "",
    "image_url": ""
   },
@@ -2681,8 +2200,8 @@
     "퀴즈",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -2705,8 +2224,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -2727,30 +2246,6 @@
     "아동",
     "신발",
     "SNS이벤트",
-    "무료"
-   ],
-   "days_left": 1,
-   "dday": "D-1",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261223-hansol-nopigom-winter-vacation",
-   "category": "event",
-   "title": "한솔 노피곰 겨울방학 댓글 이벤트 (~12.30)",
-   "summary": "어떤 겨울방학을 보내고 싶은지 댓글로 남겨요. 한솔 노피곰 인스타그램 팔로우·게시물 좋아요 후 댓글 참여 · 12.16~12.30 · 무료 · 블로그·인스타 동시 진행.",
-   "prize": "네이버페이 1만원권 (10명)",
-   "host": "한솔 노피곰",
-   "source": "한솔 노피곰",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/Dg_TKn6BuNF/",
-   "deadline": "2026-12-30",
-   "expires_at": "2026-12-30T23:59:59+09:00",
-   "posted": "2026-12-20",
-   "tags": [
-    "어린이",
-    "겨울방학",
-    "댓글이벤트",
     "무료"
    ],
    "days_left": 0,
@@ -2776,8 +2271,8 @@
     "그림공모전",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2799,8 +2294,8 @@
     "독후감",
     "무료"
    ],
-   "days_left": 21,
-   "dday": "D-21",
+   "days_left": 20,
+   "dday": "D-20",
    "image": "",
    "image_url": ""
   },
@@ -2822,8 +2317,8 @@
     "그림공모전",
     "무료"
    ],
-   "days_left": 11,
-   "dday": "D-11",
+   "days_left": 10,
+   "dday": "D-10",
    "image": "",
    "image_url": ""
   },
@@ -2845,8 +2340,8 @@
     "그림공모전",
     "무료"
    ],
-   "days_left": 14,
-   "dday": "D-14",
+   "days_left": 13,
+   "dday": "D-13",
    "image": "",
    "image_url": ""
   },
@@ -2868,8 +2363,8 @@
     "행사",
     "부모·가족"
    ],
-   "days_left": 30,
-   "dday": "D-30",
+   "days_left": 29,
+   "dday": "D-29",
    "image": "",
    "image_url": ""
   },
@@ -2891,8 +2386,8 @@
     "그림공모전",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2913,8 +2408,8 @@
     "딸깍"
    ],
    "needs_login": false,
-   "days_left": 30,
-   "dday": "D-30",
+   "days_left": 29,
+   "dday": "D-29",
    "image": "",
    "image_url": ""
   },
@@ -5731,8 +5226,8 @@
    "period_start": "2026-12-11",
    "period_end": "2027-01-31",
    "period": "26.12.11~27.1.31",
-   "days_left": 32,
-   "dday": "D-32",
+   "days_left": 31,
+   "dday": "D-31",
    "note": "",
    "image": "img/places/festival-cheonggye.jpg",
    "image_credit": "사진: Striker9498 / Wikimedia Commons (CC0)",
@@ -5777,8 +5272,8 @@
    "period_start": "2026-12-11",
    "period_end": "2026-12-31",
    "period": "12.11~12.31",
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "note": "",
    "image": "",
    "image_credit": "",
@@ -5824,8 +5319,8 @@
    "period_start": "2026-12-11",
    "period_end": "2027-01-10",
    "period": "26.12.11~27.1.10",
-   "days_left": 11,
-   "dday": "D-11",
+   "days_left": 10,
+   "dday": "D-10",
    "note": "",
    "image": "img/places/festival-gwanghwamun.jpg",
    "image_credit": "사진: 서울관광재단 / Wikimedia Commons (KOGL 제1유형)",
@@ -5871,8 +5366,8 @@
    "period_start": "2026-12-04",
    "period_end": "2027-03-14",
    "period": "26.12.4~27.3.14",
-   "days_left": 74,
-   "dday": "D-74",
+   "days_left": 73,
+   "dday": "D-73",
    "note": "",
    "image": "",
    "image_credit": "",
@@ -5918,8 +5413,8 @@
    "period_start": "2026-11-21",
    "period_end": "2026-12-31",
    "period": "11.21~12.31",
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "note": "포토존 등 일부 시설은 2027-01-17까지 연장 운영",
    "image": "",
    "image_credit": "",
@@ -5965,8 +5460,8 @@
    "period_start": "2026-11-28",
    "period_end": "2027-01-10",
    "period": "26.11.28~27.1.10",
-   "days_left": 11,
-   "dday": "D-11",
+   "days_left": 10,
+   "dday": "D-10",
    "note": "",
    "image": "img/places/festival-haeundae.jpg",
    "image_credit": "사진: 해운대구청 / Wikimedia Commons (CC BY 4.0)",
@@ -6012,8 +5507,8 @@
    "period_start": "2026-12-18",
    "period_end": "2026-12-31",
    "period": "12.18~12.31",
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "note": "",
    "image": "",
    "image_credit": "",
