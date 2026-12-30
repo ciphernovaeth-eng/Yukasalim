@@ -5,29 +5,30 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-30T17:57:25+09:00",
- "generated_label": "2026-12-30 17:57",
+ "generated_at": "2026-12-30T18:54:38+09:00",
+ "generated_label": "2026-12-30 18:54",
  "counts": {
-  "total": 140,
+  "total": 145,
   "benefit": 35,
   "hotdeal_baby": 6,
-  "hotdeal_living": 26,
-  "hotdeal": 32,
-  "hotdeal_coupang": 7,
-  "hotdeal_image": 32,
+  "hotdeal_living": 31,
+  "hotdeal": 37,
+  "hotdeal_coupang": 6,
+  "hotdeal_image": 37,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
    "쿠팡 골드박스": 5,
+   "지마켓": 5,
+   "네이버 브랜드스토어": 5,
+   "공식몰": 4,
    "카카오톡딜": 4,
-   "네이버 브랜드스토어": 4,
-   "공식몰": 3,
+   "네이버 스마트스토어": 4,
    "옥션": 3,
-   "지마켓": 3,
-   "네이버 스마트스토어": 3,
-   "쿠팡": 3,
    "토스쇼핑": 2,
+   "쿠팡": 2,
    "아이허브": 1,
-   "네이버 쇼핑": 1
+   "네이버 쇼핑": 1,
+   "CJ온스타일": 1
   },
   "event": 73,
   "benefit_groups": {
@@ -52,9 +53,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 27,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 27건 · 원문 링크 없어 제외 19건",
-   "ms": 29611
+   "items": 33,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 33건 · 원문 링크 없어 제외 13건",
+   "ms": 41933
   },
   {
    "key": "childcare",
@@ -62,7 +63,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2091
+   "ms": 2553
   },
   {
    "key": "childcare_news",
@@ -70,7 +71,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 2154
+   "ms": 2978
   },
   {
    "key": "childcare_event",
@@ -78,7 +79,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 18818
+   "ms": 20545
   },
   {
    "key": "childcare_edu",
@@ -86,7 +87,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 7802
+   "ms": 9421
   },
   {
    "key": "ddalkak",
@@ -94,7 +95,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 271
+   "ms": 333
   },
   {
    "key": "goldbox",
@@ -184,7 +185,7 @@
    "AF6033415",
    "AF8716228"
   ],
-  "linked_items": 7,
+  "linked_items": 6,
   "dropped_links": 0,
   "note": "84건",
   "auto": {
@@ -198,22 +199,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 32,
-  "hotdeals": 32,
-  "with_image": 32,
-  "new": 3,
-  "reused": 29,
-  "removed": 0,
-  "files": 33,
+  "hotdeals_total": 37,
+  "hotdeals": 37,
+  "with_image": 37,
+  "new": 6,
+  "reused": 31,
+  "removed": 1,
+  "files": 38,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 43
+  "all_files": 48
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 29,
-  "new_hotdeal": 32,
+  "prev_hotdeal": 32,
+  "new_hotdeal": 37,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -1028,28 +1029,148 @@
    "image_url": ""
   },
   {
-   "id": "hot-feed-573513",
+   "id": "hot-feed-573536",
    "category": "hotdeal_living",
    "tier": "living",
    "sub": "생필품",
-   "title": "[쿠팡] 구강유산균 M18 6박스 88,900원 / 1박스 120정 (17,900원/무료배송)",
+   "title": "[CJ온스타일] 오브룸 탑미스트 10L 대용량 복합식 가습기 (122,550원/무료)",
    "summary": "",
-   "price": "88,900원",
-   "source": "쿠팡",
-   "mall": "쿠팡",
+   "price": "122,550원",
+   "source": "CJ온스타일",
+   "mall": "CJ온스타일",
    "source_key": "deal_feed",
-   "url": "https://www.coupang.com/vp/products/9881030417?vendorItemId=96507524479",
+   "url": "https://item.cjonstyle.com/nfront/mocode/M1244286",
+   "board": "가전",
+   "posted": "2026-12-23",
+   "comments": 0,
+   "matched": [
+    "가습기"
+   ],
+   "tags": [
+    "계절가전"
+   ],
+   "image": "img/hot-feed-573536.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573533",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 맛있는 크라운 크리스마스 간식 과자 선물세트 11230원/무료",
+   "summary": "",
+   "price": "11230원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4600470704",
+   "board": "식품/건강",
+   "posted": "2026-12-23",
+   "comments": 0,
+   "matched": [
+    "과자",
+    "간식"
+   ],
+   "tags": [
+    "간식"
+   ],
+   "image": "img/hot-feed-573533.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573527",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[29CM] 마지언타이틀 소티백(레더 블랙) (168,770원/무료)",
+   "summary": "",
+   "price": "168,770원",
+   "source": "공식몰",
+   "mall": "공식몰",
+   "source_key": "deal_feed",
+   "url": "https://www.29cm.co.kr/products/4222855",
+   "board": "",
+   "posted": "2026-12-22",
+   "comments": 0,
+   "matched": [
+    "티백"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573527.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573521",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 코마사면 100% 호텔수건 200g 10장 (29,800원/무배)",
+   "summary": "",
+   "price": "29,800원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
+   "source_key": "deal_feed",
+   "url": "https://brand.naver.com/pradera/products/13467456242",
+   "board": "",
+   "posted": "2026-12-22",
+   "comments": 0,
+   "matched": [
+    "수건"
+   ],
+   "tags": [
+    "생활"
+   ],
+   "image": "img/hot-feed-573521.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573517",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 지오클린 레몬 주방세제 4L x 2개 (8,900원/무료)",
+   "summary": "",
+   "price": "8,900원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4810230461",
+   "board": "",
+   "posted": "2026-12-22",
+   "comments": 0,
+   "matched": [
+    "세제",
+    "주방세제"
+   ],
+   "tags": [
+    "생활",
+    "주방"
+   ],
+   "image": "img/hot-feed-573517.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573514",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 영천 미니사과 루비에스 1kg (2,500원/무료)",
+   "summary": "",
+   "price": "2,500원",
+   "source": "네이버 스마트스토어",
+   "mall": "네이버 스마트스토어",
+   "source_key": "deal_feed",
+   "url": "https://smartstore.naver.com/onefarm/products/3585470656",
    "board": "식품/건강",
    "posted": "2026-12-22",
    "comments": 0,
    "matched": [
-    "유산균"
+    "사과"
    ],
    "tags": [
-    "영양제"
+    "과일"
    ],
-   "coupang_partner_url": "https://link.coupang.com/a/jGgMhIQ4J2",
-   "image": "img/hot-feed-573513.jpg",
+   "image": "img/hot-feed-573514.jpg",
    "image_url": ""
   },
   {
