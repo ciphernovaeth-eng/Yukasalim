@@ -1,6 +1,6 @@
 {
  "updated_at": "2026-12-30",
- "source": "토스쇼핑 2026-12-30 09:19 (소소락 오색 수라상 떡국떡 · 사용자 쉐어링크 반영) · 쿠팡 골드박스 2026-12-29 09:30 · outputs/2026-12-29-hotdeal-notice/notice-0930.md",
+ "source": "토스쇼핑 2026-12-30 09:19 (소소락 오색 수라상 떡국떡 · 사용자 쉐어링크 반영) · 쿠팡 골드박스 2026-12-30 09:30 · outputs/2026-12-30-hotdeal-notice/notice-0930.md",
  "note": "쿠팡 골드박스는 봇 차단·자바스크립트 렌더링이라 collect.py(표준 라이브러리)가 읽지 못합니다. 사람이 골드박스 카드에서 확인한 값만 여기 수기 등록하고, collect.py 가 핫딜 목록에 병합합니다. 가격은 골드박스 카드의 와우회원가 기준이며, posted 는 확인일·deadline 은 특가 마감일입니다. expires_at(ISO 8601 KST)을 넣으면 그 시각이 지난 항목은 collect.py 가 자동으로 목록에서 제외합니다. image_url 은 쿠팡 상품 썸네일 주소로, 로컬 img/{id}.jpg 가 없으면 collect.py 가 이 주소에서 내려받아 저장합니다. 구매 링크는 data/coupang_links.json 의 같은 id 항목에서 붙습니다(타인 제휴 링크 금지). 토스쇼핑 수기 등록 항목(source_key toss)은 구매 링크를 url 에 적습니다(사용자 토스 쉐어링크로 교체 가능).",
  "deals": [
   {
@@ -1044,6 +1044,131 @@
     "식품"
    ],
    "image_url": "https://shopping.toss.im/live/taca/ai/N2ZlNzUz/UFljclMrM0pubVB6bE5qS0U0K2hiajhkUjhkc0hHSWV3SEdnSHJkdzJmZz0.png"
+  },
+  {
+   "id": "goldbox-20261230-1",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "주방",
+   "title": "피니시 파워큐브 식기세척기용 세제 52p, 260g, 2개",
+   "price": "10,980원",
+   "original_price": "23,800원",
+   "discount": "54%",
+   "price_note": "와우회원가",
+   "summary": "정가 23,800원 → 10,980원(54% 할인) · 일반회원 13,900원 · 상품평 1,693 · 평점 5.0 · 8개월 만 재등장 · 52개입×2개(104개) 개당 약 106원",
+   "reviews": "1,693",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-30",
+   "deadline": "2026-12-30",
+   "expires_at": "2026-12-31T07:00:00+09:00",
+   "tags": [
+    "주방",
+    "식기세척기",
+    "세제"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/1039f466-db69-46f7-b7e9-7f77d5564fc06191580196172293086.png"
+  },
+  {
+   "id": "goldbox-20261230-2",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "주방",
+   "title": "스탠리 퀜처 H2.0 플로우스테이트 텀블러, 로즈쿼츠 2.0, 1.18L, 1개",
+   "price": "29,510원",
+   "original_price": "64,000원",
+   "discount": "54%",
+   "price_note": "와우회원가",
+   "summary": "정가 64,000원 → 29,510원(54% 할인) · 일반회원 46,110원 · 상품평 9,999+ · 평점 5.0 · 12개월 만 재등장(2026.1.10 63,490원)",
+   "reviews": "9,999+",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-30",
+   "deadline": "2026-12-30",
+   "expires_at": "2026-12-31T07:00:00+09:00",
+   "tags": [
+    "주방",
+    "텀블러",
+    "스탠리"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/1313749542593253-637196bf-376d-418d-a004-0793e9a2ddbd.jpg"
+  },
+  {
+   "id": "goldbox-20261230-3",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "생활용품",
+   "title": "기본에 바로톡 밀대걸레 + 물걸레청소포 30매 x 3p + 털복숭이 청소포 20매 세트, 1세트",
+   "price": "15,980원",
+   "original_price": "34,900원",
+   "discount": "54%",
+   "price_note": "와우회원가",
+   "summary": "정가 34,900원 → 15,980원(54% 할인) · 일반회원 21,900원 · 상품평 674 · 평점 4.5 · 3개월 만 재등장 · 직전 9/26 17,950원보다 1,970원 저렴",
+   "reviews": "674",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-30",
+   "deadline": "2026-12-30",
+   "expires_at": "2026-12-31T07:00:00+09:00",
+   "tags": [
+    "생활",
+    "밀대걸레",
+    "청소"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/455877377342081-bac0392e-565a-4c24-8670-41fe11ff5d6c.jpg"
+  },
+  {
+   "id": "goldbox-20261230-4",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아용품",
+   "title": "갭 아동용 CH 일라 패딩부츠",
+   "price": "32,000원",
+   "original_price": "59,900원",
+   "discount": "47%",
+   "price_note": "와우회원가",
+   "summary": "정가 59,900원 → 32,000원(47% 할인) · 일반회원 47,900원 · 상품평 214 · 평점 5.0 · 골드박스 첫 등장",
+   "reviews": "214",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-30",
+   "deadline": "2026-12-30",
+   "expires_at": "2026-12-31T07:00:00+09:00",
+   "tags": [
+    "육아",
+    "패딩부츠",
+    "겨울"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/85932476981589-cb17bff0-aa4b-40ab-8607-89d148652ed4.jpg"
+  },
+  {
+   "id": "goldbox-20261230-5",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "주방",
+   "title": "아띠홈 밀프렙 1단 도시락, 크림 + 버터, 8개",
+   "price": "11,900원",
+   "original_price": "19,900원",
+   "discount": "40%",
+   "price_note": "와우회원가",
+   "summary": "정가 19,900원 → 11,900원(40% 할인) · 일반회원 14,500원 · 상품평 3,843 · 평점 5.0 · 10/5 등장가와 동일한 역대 최저가(7회 등장)",
+   "reviews": "3,843",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-30",
+   "deadline": "2026-12-30",
+   "expires_at": "2026-12-31T07:00:00+09:00",
+   "tags": [
+    "주방",
+    "도시락",
+    "밀프렙"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2024/10/11/16/7/0ce27104-37ff-4ad5-a128-ca0721199226.jpg"
   }
  ]
 }

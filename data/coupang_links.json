@@ -913,6 +913,66 @@
    "issued_via": "openapi",
    "product_id": "8528634399",
    "checked_at": "2026-12-29"
+  },
+  {
+   "deal_id": "goldbox-20261230-1",
+   "title": "피니시 파워큐브 식기세척기용 세제 52p, 260g, 2개",
+   "coupang_partner_url": "https://link.coupang.com/a/jTjUYTfhNk",
+   "coupang_url": "https://www.coupang.com/vp/products/8554879510?itemId=26129235062&vendorItemId=94268014854",
+   "deal_price": "10,980원",
+   "source": "goldbox_2026-12-30_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "8554879510",
+   "checked_at": "2026-12-30"
+  },
+  {
+   "deal_id": "goldbox-20261230-2",
+   "title": "스탠리 퀜처 H2.0 플로우스테이트 텀블러, 로즈쿼츠 2.0, 1.18L, 1개",
+   "coupang_partner_url": "https://link.coupang.com/a/jTjUYVXmWi",
+   "coupang_url": "https://www.coupang.com/vp/products/6792297030?itemId=23359240728&vendorItemId=89360448032",
+   "deal_price": "29,510원",
+   "source": "goldbox_2026-12-30_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "6792297030",
+   "checked_at": "2026-12-30"
+  },
+  {
+   "deal_id": "goldbox-20261230-3",
+   "title": "기본에 바로톡 밀대걸레 + 물걸레청소포 30매 x 3p + 털복숭이 청소포 20매 세트, 1세트",
+   "coupang_partner_url": "https://link.coupang.com/a/jTjUY0Usi4",
+   "coupang_url": "https://www.coupang.com/vp/products/9357269889?itemId=27762086182&vendorItemId=94722745946",
+   "deal_price": "15,980원",
+   "source": "goldbox_2026-12-30_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "9357269889",
+   "checked_at": "2026-12-30"
+  },
+  {
+   "deal_id": "goldbox-20261230-4",
+   "title": "갭 아동용 CH 일라 패딩부츠",
+   "coupang_partner_url": "https://link.coupang.com/a/jTjUY6swKG",
+   "coupang_url": "https://www.coupang.com/vp/products/8370868762?itemId=24189557402&vendorItemId=91207314283",
+   "deal_price": "32,000원",
+   "source": "goldbox_2026-12-30_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "8370868762",
+   "checked_at": "2026-12-30"
+  },
+  {
+   "deal_id": "goldbox-20261230-5",
+   "title": "아띠홈 밀프렙 1단 도시락, 크림 + 버터, 8개",
+   "coupang_partner_url": "https://link.coupang.com/a/jTjXBc7om4",
+   "coupang_url": "https://www.coupang.com/vp/products/8106610010?itemId=24258328882&vendorItemId=91275067815",
+   "deal_price": "11,900원",
+   "source": "goldbox_2026-12-30_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "8106610010",
+   "checked_at": "2026-12-30"
   }
  ],
  "excluded": [
