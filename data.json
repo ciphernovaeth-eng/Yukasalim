@@ -5,16 +5,16 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-30T11:05:30+09:00",
- "generated_label": "2026-12-30 11:05",
+ "generated_at": "2026-12-30T11:21:56+09:00",
+ "generated_label": "2026-12-30 11:21",
  "counts": {
-  "total": 128,
+  "total": 139,
   "benefit": 35,
   "hotdeal_baby": 6,
-  "hotdeal_living": 26,
-  "hotdeal": 32,
+  "hotdeal_living": 25,
+  "hotdeal": 31,
   "hotdeal_coupang": 6,
-  "hotdeal_image": 32,
+  "hotdeal_image": 31,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
    "쿠팡 골드박스": 5,
@@ -27,10 +27,9 @@
    "토스쇼핑": 2,
    "쿠팡": 2,
    "아이허브": 1,
-   "네이버 쇼핑": 1,
-   "CJ온스타일": 1
+   "네이버 쇼핑": 1
   },
-  "event": 61,
+  "event": 73,
   "benefit_groups": {
    "현금·수당": 8,
    "보육·돌봄": 2,
@@ -53,9 +52,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 27,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 27건 · 원문 링크 없어 제외 21건",
-   "ms": 36093
+   "items": 26,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 26건 · 원문 링크 없어 제외 22건",
+   "ms": 30924
   },
   {
    "key": "childcare",
@@ -63,7 +62,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2536
+   "ms": 2100
   },
   {
    "key": "childcare_news",
@@ -71,7 +70,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 3387
+   "ms": 2521
   },
   {
    "key": "childcare_event",
@@ -79,7 +78,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 23065
+   "ms": 18792
   },
   {
    "key": "childcare_edu",
@@ -87,7 +86,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 10429
+   "ms": 7193
   },
   {
    "key": "ddalkak",
@@ -95,7 +94,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 290
+   "ms": 64
   },
   {
    "key": "goldbox",
@@ -117,8 +116,8 @@
    "key": "events_manual",
    "label": "무료 체험·이벤트 등록(공개 이벤트·공모전)",
    "ok": true,
-   "items": 59,
-   "note": "59건 · 만료 50건 제외",
+   "items": 71,
+   "note": "71건 · 만료 50건 제외",
    "ms": 0
   },
   {
@@ -199,22 +198,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 32,
-  "hotdeals": 32,
-  "with_image": 32,
-  "new": 1,
+  "hotdeals_total": 31,
+  "hotdeals": 31,
+  "with_image": 31,
+  "new": 0,
   "reused": 31,
-  "removed": 17,
-  "files": 33,
+  "removed": 1,
+  "files": 32,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 43
+  "all_files": 42
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 48,
-  "new_hotdeal": 32,
+  "prev_hotdeal": 32,
+  "new_hotdeal": 31,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -1029,27 +1028,291 @@
    "image_url": ""
   },
   {
-   "id": "hot-feed-573536",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[CJ온스타일] 오브룸 탑미스트 10L 대용량 복합식 가습기 (122,550원/무료)",
-   "summary": "",
-   "price": "122,550원",
-   "source": "CJ온스타일",
-   "mall": "CJ온스타일",
-   "source_key": "deal_feed",
-   "url": "https://item.cjonstyle.com/nfront/mocode/M1244286",
-   "board": "가전",
-   "posted": "2026-12-23",
-   "comments": 0,
-   "matched": [
-    "가습기"
-   ],
+   "id": "event-20261230-maeil-milk-wooyuanbu",
+   "category": "event",
+   "title": "매일유업 우유안부 따뜻한 안부 댓글 이벤트 (~12.31)",
+   "summary": "매일유업 인스타그램 댓글로 진행하며, 매일유업 우유안부 따뜻한 안부 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.30 등록.",
+   "prize": "5만 원 상당의 고마워 선물세트 (10명)",
+   "host": "매일유업",
+   "source": "매일유업",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/reel/DhFdj-nybmX/",
+   "deadline": "2026-12-31",
+   "expires_at": "2026-12-31T23:59:59+09:00",
+   "posted": "2026-12-30",
    "tags": [
-    "계절가전"
+    "육아",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
    ],
-   "image": "img/hot-feed-573536.jpg",
+   "days_left": 1,
+   "dday": "D-1",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261230-froebel-oh-eunae-cheer",
+   "category": "event",
+   "title": "프뢰벨 오은애 선생님 응원 메시지 댓글 이벤트 (~1.3)",
+   "summary": "프뢰벨 인스타그램 댓글로 진행하며, 프뢰벨 오은애 선생님 응원 메시지 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.30 등록.",
+   "prize": "할리스 순수 우유 롤케이크 (10명)",
+   "host": "프뢰벨",
+   "source": "프뢰벨",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/Dhg2WeRoPnM/",
+   "deadline": "2027-01-03",
+   "expires_at": "2027-01-03T23:59:59+09:00",
+   "posted": "2026-12-30",
+   "tags": [
+    "육아",
+    "교육",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 4,
+   "dday": "D-4",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261230-orion-yegam-newyear-wish",
+   "category": "event",
+   "title": "오리온 예감 2027 새해 소원 댓글 이벤트 (~1.4)",
+   "summary": "오리온 인스타그램 팔로우·댓글로 진행하며, 오리온 예감 2027 새해 소원 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.30 등록.",
+   "prize": "예감 오리지널 1box (10명)",
+   "host": "오리온",
+   "source": "오리온",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhhUAkTO2Fz/",
+   "deadline": "2027-01-04",
+   "expires_at": "2027-01-04T23:59:59+09:00",
+   "posted": "2026-12-30",
+   "tags": [
+    "생활",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 5,
+   "dday": "D-5",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261230-seveneleven-year-end-letter",
+   "category": "event",
+   "title": "세븐일레븐 올해의 나에게 응원 편지 댓글 이벤트 (~1.4)",
+   "summary": "세븐일레븐 인스타그램 팔로우·댓글로 진행하며, 세븐일레븐 올해의 나에게 응원 편지 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.30 등록.",
+   "prize": "세븐일레븐 모바일 상품권 10,000원 권 (5명)",
+   "host": "세븐일레븐",
+   "source": "세븐일레븐",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhhRJ_8MZzE/",
+   "deadline": "2027-01-04",
+   "expires_at": "2027-01-04T23:59:59+09:00",
+   "posted": "2026-12-30",
+   "tags": [
+    "생활",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 5,
+   "dday": "D-5",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261230-baskinrobbins-january-flavor",
+   "category": "event",
+   "title": "배스킨라빈스 1월 이달의 맛 기대평 댓글 이벤트 (~12.31)",
+   "summary": "배스킨라빈스 인스타그램 팔로우·댓글로 진행하며, 배스킨라빈스 1월 이달의 맛 기대평 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.30 등록.",
+   "prize": "배스킨라빈스 싱글레귤러 교환권 (5명)",
+   "host": "배스킨라빈스",
+   "source": "배스킨라빈스",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhhmMNNBZJP/",
+   "deadline": "2026-12-31",
+   "expires_at": "2026-12-31T23:59:59+09:00",
+   "posted": "2026-12-30",
+   "tags": [
+    "생활",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 1,
+   "dday": "D-1",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261230-momstouch-year-achievement",
+   "category": "event",
+   "title": "맘스터치 올해의 성취 댓글 이벤트 (~12.30)",
+   "summary": "맘스터치 인스타그램 댓글로 진행하며, 맘스터치 올해의 성취 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.30 등록.",
+   "prize": "맘스터치 모바일 금액권 5천원권 (5명)",
+   "host": "맘스터치",
+   "source": "맘스터치",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhFXVlixVvM",
+   "deadline": "2026-12-30",
+   "expires_at": "2026-12-30T23:59:59+09:00",
+   "posted": "2026-12-30",
+   "tags": [
+    "생활",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 0,
+   "dday": "오늘 마감",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261230-vegemil-warmth-fill",
+   "category": "event",
+   "title": "[정식품] 베지밀 27,000°C 온기 채우기 이벤트 (~12.31)",
+   "summary": "정식품 공식 블로그 이벤트로 진행하며, [정식품] 베지밀 27,000°C 온기 채우기 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.30 등록.",
+   "prize": "온누리상품권 10만원권·베지밀 1BOX 등 (매주 20명, 총 80명)",
+   "host": "정식품",
+   "source": "정식품",
+   "source_key": "events_manual",
+   "url": "https://blog.naver.com/vegemilstory/224506830527",
+   "deadline": "2026-12-31",
+   "expires_at": "2026-12-31T23:59:59+09:00",
+   "posted": "2026-12-30",
+   "tags": [
+    "생활",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 1,
+   "dday": "D-1",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261230-orion-snack-king-quiz",
+   "category": "event",
+   "title": "오리온 네이버 브랜드 스토어 간식왕 퀴즈 이벤트 (~12.31)",
+   "summary": "오리온 인스타그램 퀴즈 정답로 진행하며, 오리온 네이버 브랜드 스토어 간식왕 퀴즈 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.30 등록.",
+   "prize": "오리온 선물 세트",
+   "host": "오리온",
+   "source": "오리온",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhM6iBAId66/",
+   "deadline": "2026-12-31",
+   "expires_at": "2026-12-31T23:59:59+09:00",
+   "posted": "2026-12-30",
+   "tags": [
+    "생활",
+    "먹거리",
+    "퀴즈",
+    "무료"
+   ],
+   "days_left": 1,
+   "dday": "D-1",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261230-aus-lamb-busan-travel-taste",
+   "category": "event",
+   "title": "호주청정램 부산 여행 취향 EVENT (~12.31)",
+   "summary": "호주청정램 인스타그램 팔로우·공유로 진행하며, 호주청정램 부산 여행 취향 EVENT 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.30 등록.",
+   "prize": "네이버페이 모바일쿠폰 1만원권 (8명)",
+   "host": "호주청정램",
+   "source": "호주청정램",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhO0tCGjZL4/",
+   "deadline": "2026-12-31",
+   "expires_at": "2026-12-31T23:59:59+09:00",
+   "posted": "2026-12-30",
+   "tags": [
+    "생활",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 1,
+   "dday": "D-1",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261230-ttanjit-3channel-open-coffee",
+   "category": "event",
+   "title": "3채널 오픈 기념 메가MGC커피 아이스 아메리카노 20명 추첨! (~1.10)",
+   "summary": "딴짓연구소 × 혜자스카우트(@perk_scout) 인스타그램 팔로우·구독·좋아요로 진행하며, 3채널 오픈 기념 메가MGC커피 아이스 아메리카노 20명 추첨! 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.30 등록.",
+   "prize": "메가MGC커피 (20명)",
+   "host": "딴짓연구소 × 혜자스카우트(@perk_scout)",
+   "source": "딴짓연구소 × 혜자스카우트(@perk_scout)",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhcwkgjBNzc/",
+   "deadline": "2027-01-10",
+   "expires_at": "2027-01-10T23:59:59+09:00",
+   "posted": "2026-12-30",
+   "tags": [
+    "생활",
+    "커피",
+    "팔로우이벤트",
+    "무료"
+   ],
+   "days_left": 11,
+   "dday": "D-11",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261230-hyundai-outlet-violet-moment",
+   "category": "event",
+   "title": "한 해의 마지막을 보랏빛으로 채울 고객님을 찾습니다 현대아울렛에서 보낸 일상이 여행이 되는 순간들을 인스타그램에 기록하고… (~12.30)",
+   "summary": "현대프리미엄아울렛 인스타그램 팔로우로 진행하며, 한 해의 마지막을 보랏빛으로 채울 고객님을 찾습니다 현대아울렛에서 보낸 일상이 여행이 되는 순간들을 인스타그램에 기록하고… 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.30 등록.",
+   "prize": "현대백화점 H.Point 모바일 상품권 1만P (3명)",
+   "host": "현대프리미엄아울렛",
+   "source": "현대프리미엄아울렛",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DgYv9CNjH8A/",
+   "deadline": "2026-12-30",
+   "expires_at": "2026-12-30T23:59:59+09:00",
+   "posted": "2026-12-30",
+   "tags": [
+    "생활",
+    "패션",
+    "팔로우이벤트",
+    "무료"
+   ],
+   "days_left": 0,
+   "dday": "오늘 마감",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261230-seriouspet-phoenix-petroom",
+   "category": "event",
+   "title": "시리어스펫 X 휘닉스 반려견 동반 객실 소문내기 이벤트 (~12.31)",
+   "summary": "시리어스펫·휘닉스호텔앤리조트 인스타그램 팔로우·좋아요·댓글로 진행하며, 시리어스펫 X 휘닉스 반려견 동반 객실 소문내기 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.30 등록.",
+   "prize": "파크 스카이 스탠다드 (5명) · 아일랜드 로얄 객실 (3명) · 아일랜드 로얄 스위트 객실 (2명)",
+   "host": "시리어스펫·휘닉스호텔앤리조트",
+   "source": "시리어스펫·휘닉스호텔앤리조트",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhRnMb9lwgR",
+   "deadline": "2026-12-31",
+   "expires_at": "2026-12-31T23:59:59+09:00",
+   "posted": "2026-12-30",
+   "tags": [
+    "생활",
+    "반려동물",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 1,
+   "dday": "D-1",
+   "image": "",
    "image_url": ""
   },
   {
