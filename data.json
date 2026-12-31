@@ -5,10 +5,10 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-31T14:58:07+09:00",
- "generated_label": "2026-12-31 14:58",
+ "generated_at": "2026-12-31T16:16:00+09:00",
+ "generated_label": "2026-12-31 16:16",
  "counts": {
-  "total": 145,
+  "total": 144,
   "benefit": 35,
   "hotdeal_baby": 8,
   "hotdeal_living": 20,
@@ -29,7 +29,7 @@
    "네이버 쇼핑": 1,
    "토스쇼핑": 1
   },
-  "event": 82,
+  "event": 81,
   "benefit_groups": {
    "현금·수당": 8,
    "보육·돌봄": 2,
@@ -54,7 +54,7 @@
    "ok": true,
    "items": 24,
    "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 24건 · 원문 링크 없어 제외 21건",
-   "ms": 38843
+   "ms": 42622
   },
   {
    "key": "childcare",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2612
+   "ms": 2554
   },
   {
    "key": "childcare_news",
@@ -70,15 +70,15 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 3107
+   "ms": 3095
   },
   {
    "key": "childcare_event",
    "label": "아이사랑 이벤트",
    "ok": true,
-   "items": 1,
+   "items": 0,
    "note": "이벤트 게시판",
-   "ms": 35478
+   "ms": 23431
   },
   {
    "key": "childcare_edu",
@@ -86,7 +86,7 @@
    "ok": true,
    "items": 1,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 10891
+   "ms": 9080
   },
   {
    "key": "ddalkak",
@@ -94,7 +94,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 270
+   "ms": 149
   },
   {
    "key": "goldbox",
@@ -203,7 +203,7 @@
   "with_image": 28,
   "new": 0,
   "reused": 28,
-  "removed": 17,
+  "removed": 0,
   "files": 29,
   "place_files": 11,
   "thumb_limit": 60,
@@ -212,7 +212,7 @@
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 45,
+  "prev_hotdeal": 28,
   "new_hotdeal": 28,
   "preserved": 0,
   "dropped_old": 0,
@@ -2854,26 +2854,6 @@
    ],
    "days_left": 0,
    "dday": "오늘 마감",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20261102131635635",
-   "category": "event",
-   "title": "'아이마중' 앱 만족도조사 이벤트 📱✨",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "상세 페이지 확인",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EB%A7%8C%EC%A1%B1%EB%8F%84%EC%A1%B0%EC%82%AC",
-   "deadline": "",
-   "expires_at": "",
-   "posted": "2026-11-02",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
    "image": "",
    "image_url": ""
   },
