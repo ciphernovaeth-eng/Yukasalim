@@ -984,6 +984,66 @@
    "status": "issued",
    "issued_via": "openapi",
    "issued_at": "2026-12-30T22:01:30+09:00"
+  },
+  {
+   "deal_id": "goldbox-20261231-1",
+   "title": "편강율 키즈 앤 베이비 티어프리 클렌징폼, 300ml, 1개",
+   "coupang_partner_url": "https://link.coupang.com/a/jUYtD4I5Fk",
+   "coupang_url": "https://www.coupang.com/vp/products/8117822318?itemId=23017342525&vendorItemId=90051148709",
+   "deal_price": "8,720원",
+   "source": "goldbox_2026-12-31_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "8117822318",
+   "checked_at": "2026-12-31"
+  },
+  {
+   "deal_id": "goldbox-20261231-2",
+   "title": "핑크퐁 아기상어 알파벳 버스",
+   "coupang_partner_url": "https://link.coupang.com/a/jUYtEaWDiC",
+   "coupang_url": "https://www.coupang.com/vp/products/175369470?itemId=501269494&vendorItemId=4278837390",
+   "deal_price": "34,110원",
+   "source": "goldbox_2026-12-31_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "175369470",
+   "checked_at": "2026-12-31"
+  },
+  {
+   "deal_id": "goldbox-20261231-3",
+   "title": "휠라키즈 로고 포인트 숏다운 FK2DJG4204X",
+   "coupang_partner_url": "https://link.coupang.com/a/jUYtEozJU4",
+   "coupang_url": "https://www.coupang.com/vp/products/9699039451?itemId=29012844267&vendorItemId=95940908701",
+   "deal_price": "60,900원",
+   "source": "goldbox_2026-12-31_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "9699039451",
+   "checked_at": "2026-12-31"
+  },
+  {
+   "deal_id": "goldbox-20261231-4",
+   "title": "페브리즈 에어 화장실용 탈취제 프레시 스카이 본품, 165g, 4개",
+   "coupang_partner_url": "https://link.coupang.com/a/jUYtEfuzK0",
+   "coupang_url": "https://www.coupang.com/vp/products/8192729378?itemId=23557049803&vendorItemId=90583099668",
+   "deal_price": "12,990원",
+   "source": "goldbox_2026-12-31_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "8192729378",
+   "checked_at": "2026-12-31"
+  },
+  {
+   "deal_id": "goldbox-20261231-5",
+   "title": "스카치브라이트 삼중양면 스펀지 수세미 혼합팩, 8개입, 2개",
+   "coupang_partner_url": "https://link.coupang.com/a/jUYtEiJhkq",
+   "coupang_url": "https://www.coupang.com/vp/products/6148250241?itemId=23707327470&vendorItemId=86951509119",
+   "deal_price": "9,980원",
+   "source": "goldbox_2026-12-31_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "6148250241",
+   "checked_at": "2026-12-31"
   }
  ],
  "excluded": [

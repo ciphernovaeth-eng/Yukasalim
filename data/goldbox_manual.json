@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30",
- "source": "토스쇼핑 2026-12-30 09:19 (소소락 오색 수라상 떡국떡 · 사용자 쉐어링크 반영) · 쿠팡 골드박스 2026-12-30 09:30 · outputs/2026-12-30-hotdeal-notice/notice-0930.md",
+ "updated_at": "2026-12-31",
+ "source": "쿠팡 골드박스 2026-12-31 09:30 · outputs/2026-12-31-hotdeal-notice/notice-0930.md",
  "note": "쿠팡 골드박스는 봇 차단·자바스크립트 렌더링이라 collect.py(표준 라이브러리)가 읽지 못합니다. 사람이 골드박스 카드에서 확인한 값만 여기 수기 등록하고, collect.py 가 핫딜 목록에 병합합니다. 가격은 골드박스 카드의 와우회원가 기준이며, posted 는 확인일·deadline 은 특가 마감일입니다. expires_at(ISO 8601 KST)을 넣으면 그 시각이 지난 항목은 collect.py 가 자동으로 목록에서 제외합니다. image_url 은 쿠팡 상품 썸네일 주소로, 로컬 img/{id}.jpg 가 없으면 collect.py 가 이 주소에서 내려받아 저장합니다. 구매 링크는 data/coupang_links.json 의 같은 id 항목에서 붙습니다(타인 제휴 링크 금지). 토스쇼핑 수기 등록 항목(source_key toss)은 구매 링크를 url 에 적습니다(사용자 토스 쉐어링크로 교체 가능).",
  "deals": [
   {
@@ -1169,6 +1169,131 @@
     "밀프렙"
    ],
    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2024/10/11/16/7/0ce27104-37ff-4ad5-a128-ca0721199226.jpg"
+  },
+  {
+   "id": "goldbox-20261231-1",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아스킨케어",
+   "title": "편강율 키즈 앤 베이비 티어프리 클렌징폼, 300ml, 1개",
+   "price": "8,720원",
+   "original_price": "19,000원",
+   "discount": "54%",
+   "price_note": "와우회원가",
+   "summary": "정가 19,000원 → 8,720원(54% 할인) · 일반회원 10,900원 · 상품평 4,803 · 평점 5.0 · 일반회원가 기준 역대 최저(5회 등장)",
+   "reviews": "4,803",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-31",
+   "deadline": "2026-12-31",
+   "expires_at": "2027-01-01T07:00:00+09:00",
+   "tags": [
+    "육아",
+    "클렌징폼",
+    "편강율"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/1208124116923083-01ba60b5-9ccb-4879-8dd1-0ae05bae6444.jpg"
+  },
+  {
+   "id": "goldbox-20261231-2",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아완구",
+   "title": "핑크퐁 아기상어 알파벳 버스",
+   "price": "34,110원",
+   "original_price": "60,000원",
+   "discount": "43%",
+   "price_note": "와우회원가",
+   "summary": "정가 60,000원 → 34,110원(43% 할인) · 일반회원 37,900원 · 상품평 1,211 · 평점 5.0 · 일반회원가 기준 역대 최저(9회 등장)",
+   "reviews": "1,211",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-31",
+   "deadline": "2026-12-31",
+   "expires_at": "2027-01-01T07:00:00+09:00",
+   "tags": [
+    "육아",
+    "완구",
+    "핑크퐁"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2054336198364-f7c13f66-2fe1-419a-8646-4c29c163c2ec.jpg"
+  },
+  {
+   "id": "goldbox-20261231-3",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아용품",
+   "title": "휠라키즈 로고 포인트 숏다운 FK2DJG4204X",
+   "price": "60,900원",
+   "original_price": "199,000원",
+   "discount": "69%",
+   "price_note": "와우회원가",
+   "summary": "정가 199,000원 → 60,900원(69% 할인) · 일반회원 74,900원 · 상품평 88 · 평점 4.5 · 47일 만 재등장",
+   "reviews": "88",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-31",
+   "deadline": "2026-12-31",
+   "expires_at": "2027-01-01T07:00:00+09:00",
+   "tags": [
+    "육아",
+    "아동패딩",
+    "겨울"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2026/08/19/11/6/a53414b4-83d7-45fe-a7b4-e07e2228b507.jpg"
+  },
+  {
+   "id": "goldbox-20261231-4",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "욕실",
+   "title": "페브리즈 에어 화장실용 탈취제 프레시 스카이 본품, 165g, 4개",
+   "price": "12,990원",
+   "original_price": "26,000원",
+   "discount": "50%",
+   "price_note": "와우회원가",
+   "summary": "정가 26,000원 → 12,990원(50% 할인) · 일반회원 16,620원 · 상품평 9,999+ · 평점 5.0 · 와우회원가 기준 역대 최저(4회 등장)",
+   "reviews": "9,999+",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-31",
+   "deadline": "2026-12-31",
+   "expires_at": "2027-01-01T07:00:00+09:00",
+   "tags": [
+    "생활",
+    "탈취제",
+    "페브리즈"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/414681698285455-9c5f2f1d-98ff-4647-ba46-d85e46c7e92e.png"
+  },
+  {
+   "id": "goldbox-20261231-5",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "주방",
+   "title": "스카치브라이트 삼중양면 스펀지 수세미 혼합팩, 8개입, 2개",
+   "price": "9,980원",
+   "original_price": "49,500원",
+   "discount": "80%",
+   "price_note": "와우회원가",
+   "summary": "정가 49,500원 → 9,980원(80% 할인) · 일반회원 16,580원 · 상품평 7,198 · 평점 5.0 · 일반회원가 기준 역대 최저(7회 등장)",
+   "reviews": "7,198",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2026-12-31",
+   "deadline": "2026-12-31",
+   "expires_at": "2027-01-01T07:00:00+09:00",
+   "tags": [
+    "주방",
+    "수세미",
+    "스카치브라이트"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/251354297130317-62115b5c-2ef0-4074-9673-ece13892b0c8.jpg"
   }
  ]
 }
