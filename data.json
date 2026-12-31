@@ -5,10 +5,10 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2026-12-31T11:03:40+09:00",
- "generated_label": "2026-12-31 11:03",
+ "generated_at": "2026-12-31T11:13:37+09:00",
+ "generated_label": "2026-12-31 11:13",
  "counts": {
-  "total": 136,
+  "total": 151,
   "benefit": 35,
   "hotdeal_baby": 8,
   "hotdeal_living": 27,
@@ -30,7 +30,7 @@
    "토스쇼핑": 1,
    "CJ온스타일": 1
   },
-  "event": 66,
+  "event": 81,
   "benefit_groups": {
    "현금·수당": 8,
    "보육·돌봄": 2,
@@ -55,7 +55,7 @@
    "ok": true,
    "items": 31,
    "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 31건 · 원문 링크 없어 제외 15건",
-   "ms": 33773
+   "ms": 36007
   },
   {
    "key": "childcare",
@@ -63,7 +63,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2214
+   "ms": 2168
   },
   {
    "key": "childcare_news",
@@ -71,23 +71,23 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 3096
+   "ms": 2909
   },
   {
    "key": "childcare_event",
    "label": "아이사랑 이벤트",
    "ok": true,
-   "items": 2,
+   "items": 0,
    "note": "이벤트 게시판",
-   "ms": 46495
+   "ms": 20054
   },
   {
    "key": "childcare_edu",
    "label": "아이사랑 행사·교육",
-   "ok": false,
-   "items": 0,
-   "note": "URLError: <urlopen error timed out>",
-   "ms": 12305
+   "ok": true,
+   "items": 1,
+   "note": "행사 및 교육(부모·가족)",
+   "ms": 8751
   },
   {
    "key": "ddalkak",
@@ -95,7 +95,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 200
+   "ms": 284
   },
   {
    "key": "goldbox",
@@ -117,8 +117,8 @@
    "key": "events_manual",
    "label": "무료 체험·이벤트 등록(공개 이벤트·공모전)",
    "ok": true,
-   "items": 63,
-   "note": "63건 · 만료 58건 제외",
+   "items": 79,
+   "note": "79건 · 만료 58건 제외",
    "ms": 0
   },
   {
@@ -130,7 +130,7 @@
    "ms": 0
   }
  ],
- "sources_ok": 9,
+ "sources_ok": 10,
  "sources_total": 10,
  "places_updated": "2026-12-23",
  "place_regions": [
@@ -202,8 +202,8 @@
   "hotdeals_total": 35,
   "hotdeals": 35,
   "with_image": 35,
-  "new": 8,
-  "reused": 27,
+  "new": 7,
+  "reused": 28,
   "removed": 0,
   "files": 36,
   "place_files": 11,
@@ -213,7 +213,7 @@
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 27,
+  "prev_hotdeal": 28,
   "new_hotdeal": 35,
   "preserved": 0,
   "dropped_old": 0,
@@ -1109,6 +1109,389 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573527.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261231-binggrae-newyear-vow",
+   "category": "event",
+   "title": "빙그레 새해 다짐 댓글 이벤트 (~1.6)",
+   "summary": "빙그레 인스타그램 팔로우·댓글로 진행하며, 빙그레 새해 다짐 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.31 등록.",
+   "prize": "편의점 모바일 상품권 1만 원권 (20명)",
+   "host": "빙그레",
+   "source": "빙그레",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhjeC7rvl7U/",
+   "deadline": "2027-01-06",
+   "expires_at": "2027-01-06T23:59:59+09:00",
+   "posted": "2026-12-31",
+   "tags": [
+    "생활",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 6,
+   "dday": "D-6",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261231-cheongnyeondabang-tteokbokki-quiz",
+   "category": "event",
+   "title": "청년다방 2026 어워즈 판매 1위 떡볶이 맞히기 댓글 이벤트 (~1.4)",
+   "summary": "청년다방 유튜브 댓글로 진행하며, 청년다방 2026 어워즈 판매 1위 떡볶이 맞히기 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.31 등록.",
+   "prize": "청년다방 1만 원 식사권 (20명)",
+   "host": "청년다방",
+   "source": "청년다방",
+   "source_key": "events_manual",
+   "url": "https://www.youtube.com/watch?v=PIQdnT_tspg",
+   "deadline": "2027-01-04",
+   "expires_at": "2027-01-04T23:59:59+09:00",
+   "posted": "2026-12-31",
+   "tags": [
+    "생활",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 4,
+   "dday": "D-4",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261231-happypoint-dessert-interview",
+   "category": "event",
+   "title": "해피포인트 다음 달 인터뷰 디저트 추천 댓글 이벤트 (~1.7)",
+   "summary": "해피포인트 인스타그램 댓글로 진행하며, 해피포인트 다음 달 인터뷰 디저트 추천 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.31 등록.",
+   "prize": "해피콘 1만 원권 (2명)",
+   "host": "해피포인트",
+   "source": "해피포인트",
+   "source_key": "events_manual",
+   "url": "https://blog.naver.com/happypoints/224536748632",
+   "deadline": "2027-01-07",
+   "expires_at": "2027-01-07T23:59:59+09:00",
+   "posted": "2026-12-31",
+   "tags": [
+    "생활",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 7,
+   "dday": "D-7",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261231-goobne-patteokchi-teaser",
+   "category": "event",
+   "title": "굽네 파떡치 티징 영상 주인공 맞히기 댓글 이벤트 (~1.7)",
+   "summary": "굽네 인스타그램 팔로우·댓글로 진행하며, 굽네 파떡치 티징 영상 주인공 맞히기 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.31 등록.",
+   "prize": "굽네 모바일 금액권 3만원 (2명)",
+   "host": "굽네",
+   "source": "굽네",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhjjoSplH5N/",
+   "deadline": "2027-01-07",
+   "expires_at": "2027-01-07T23:59:59+09:00",
+   "posted": "2026-12-31",
+   "tags": [
+    "생활",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 7,
+   "dday": "D-7",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261231-sudal-newproduct-quiz",
+   "category": "event",
+   "title": "수달 신제품 출시 기념 퀴즈 이벤트 (~1.8)",
+   "summary": "수달코리아 인스타그램 퀴즈 정답로 진행하며, 수달 신제품 출시 기념 퀴즈 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.31 등록.",
+   "prize": "스타벅스 5만원 상품권 (3명) · 스타벅스 3만원 상품권 (5명) · 수달 멀티 스프레이 (100명)",
+   "host": "수달코리아",
+   "source": "수달코리아",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhU318znzP6/",
+   "deadline": "2027-01-08",
+   "expires_at": "2027-01-08T23:59:59+09:00",
+   "posted": "2026-12-31",
+   "tags": [
+    "생활",
+    "퀴즈",
+    "무료"
+   ],
+   "days_left": 8,
+   "dday": "D-8",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261231-iris-rokucha-acrostic",
+   "category": "event",
+   "title": "아이리스코리아 료쿠 녹차 2행시 이벤트 (~1.5)",
+   "summary": "아이리스코리아 인스타그램 팔로우·댓글로 진행하며, 아이리스코리아 료쿠 녹차 2행시 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.31 등록.",
+   "prize": "료쿠 녹차 500ml 24병(1박스) (100명)",
+   "host": "아이리스코리아",
+   "source": "아이리스코리아",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhhGSbHvt42/",
+   "deadline": "2027-01-05",
+   "expires_at": "2027-01-05T23:59:59+09:00",
+   "posted": "2026-12-31",
+   "tags": [
+    "생활",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 5,
+   "dday": "D-5",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261231-jakomo-newyear-greeting",
+   "category": "event",
+   "title": "자코모 새해 인사 한 단어 댓글 이벤트 (~1.5)",
+   "summary": "자코모 인스타그램 팔로우·댓글로 진행하며, 자코모 새해 인사 한 단어 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.31 등록.",
+   "prize": "투썸플레이스 떠먹는 화이트 스초생 1개 (10명)",
+   "host": "자코모",
+   "source": "자코모",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/Dhjhsjeitb5/",
+   "deadline": "2027-01-05",
+   "expires_at": "2027-01-05T23:59:59+09:00",
+   "posted": "2026-12-31",
+   "tags": [
+    "생활",
+    "가구",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 5,
+   "dday": "D-5",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261231-kwangdong-vita500-energy",
+   "category": "event",
+   "title": "광동제약 비타500 에너지 추천 댓글 이벤트 (~1.10)",
+   "summary": "광동제약 인스타그램 댓글로 진행하며, 광동제약 비타500 에너지 추천 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.31 등록.",
+   "prize": "비타500 에너지 20개입 (10명)",
+   "host": "광동제약",
+   "source": "광동제약",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhkR74HpstI/",
+   "deadline": "2027-01-10",
+   "expires_at": "2027-01-10T23:59:59+09:00",
+   "posted": "2026-12-31",
+   "tags": [
+    "생활",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 10,
+   "dday": "D-10",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261231-elite-schooluniform-2027-pick",
+   "category": "event",
+   "title": "엘리트학생복 2027 신학기 필수템 PICK 댓글 이벤트 (~1.4)",
+   "summary": "엘리트학생복 인스타그램 팔로우·댓글로 진행하며, 엘리트학생복 2027 신학기 필수템 PICK 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.31 등록.",
+   "prize": "리센느 브로마이드 & L자 홀더 (10명) · 갖고 싶은 학생 용품 (5명)",
+   "host": "엘리트학생복",
+   "source": "엘리트학생복",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhkLHYGo5yc/",
+   "deadline": "2027-01-04",
+   "expires_at": "2027-01-04T23:59:59+09:00",
+   "posted": "2026-12-31",
+   "tags": [
+    "어린이",
+    "학생",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 4,
+   "dday": "D-4",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261231-cu-strawberry-milksand-fruit",
+   "category": "event",
+   "title": "CU 스뀨샤우유샌드 좋아하는 과일 댓글 이벤트 (~1.6)",
+   "summary": "CU 인스타그램 팔로우·댓글로 진행하며, CU 스뀨샤우유샌드 좋아하는 과일 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.31 등록.",
+   "prize": "CU 모바일상품권 5천원권 (10명)",
+   "host": "CU",
+   "source": "CU",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhkOgVVNeNp/",
+   "deadline": "2027-01-06",
+   "expires_at": "2027-01-06T23:59:59+09:00",
+   "posted": "2026-12-31",
+   "tags": [
+    "생활",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 6,
+   "dday": "D-6",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261231-seoulfood-2027-trend",
+   "category": "event",
+   "title": "서울푸드 2027 예상 푸드 트렌드 댓글 이벤트 (~1.3)",
+   "summary": "서울푸드 인스타그램 팔로우·좋아요·댓글로 진행하며, 서울푸드 2027 예상 푸드 트렌드 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.31 등록.",
+   "prize": "베이커리 모바일 상품권 5천원권 (30명)",
+   "host": "서울푸드",
+   "source": "서울푸드",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/Dhcfdx9Evdh/",
+   "deadline": "2027-01-03",
+   "expires_at": "2027-01-03T23:59:59+09:00",
+   "posted": "2026-12-31",
+   "tags": [
+    "생활",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 3,
+   "dday": "D-3",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261231-booktree-700-quiz",
+   "category": "event",
+   "title": "책나무 700호점 돌파 기념 인스타그램 퀴즈 댓글 이벤트 (~1.17)",
+   "summary": "책나무 독서논술 인스타그램 팔로우·댓글·퀴즈 정답로 진행하며, 책나무 700호점 돌파 기념 인스타그램 퀴즈 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.31 등록.",
+   "prize": "올리브영 모바일 상품권 5,000원권 (70명)",
+   "host": "책나무 독서논술",
+   "source": "책나무 독서논술",
+   "source_key": "events_manual",
+   "url": "https://blog.naver.com/booktreewirye/224536651504",
+   "deadline": "2027-01-17",
+   "expires_at": "2027-01-17T23:59:59+09:00",
+   "posted": "2026-12-31",
+   "tags": [
+    "육아",
+    "교육",
+    "퀴즈",
+    "무료"
+   ],
+   "days_left": 17,
+   "dday": "D-17",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261231-pascucci-strawberry-newmenu",
+   "category": "event",
+   "title": "파스쿠찌 딸기 신메뉴 댓글 이벤트 (~1.5)",
+   "summary": "파스쿠찌 인스타그램 팔로우·댓글로 진행하며, 파스쿠찌 딸기 신메뉴 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.31 등록.",
+   "prize": "파스쿠찌 모바일 상품권 1만원권 (3명)",
+   "host": "파스쿠찌",
+   "source": "파스쿠찌",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/Dhjh7AHDzMt/",
+   "deadline": "2027-01-05",
+   "expires_at": "2027-01-05T23:59:59+09:00",
+   "posted": "2026-12-31",
+   "tags": [
+    "생활",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 5,
+   "dday": "D-5",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261231-asobi-2027-wish-comment",
+   "category": "event",
+   "title": "2027년에는 다 이뤄질 거양! (~1.31)",
+   "summary": "아소비 공식 블로그 이웃추가·댓글로 진행하며, 2027년에는 다 이뤄질 거양! 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.31 등록.",
+   "prize": "[투썸플레이스] 5만원권 모바일쿠폰, 20명",
+   "host": "아소비",
+   "source": "아소비",
+   "source_key": "events_manual",
+   "url": "https://blog.naver.com/asobieducation/224536413427",
+   "deadline": "2027-01-31",
+   "expires_at": "2027-01-31T23:59:59+09:00",
+   "posted": "2026-12-31",
+   "tags": [
+    "육아",
+    "교육",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 31,
+   "dday": "D-31",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261231-daewon-newyear-concert-invite",
+   "category": "event",
+   "title": "2027 대원문화재단 신년음악회 초대 이벤트 (~1.6)",
+   "summary": "대원문화재단 공식 블로그 이웃추가·댓글로 진행하며, 2027 대원문화재단 신년음악회 초대 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.31 등록.",
+   "prize": "신년음악회 초대권 40매(20인×2매) (20명)",
+   "host": "대원문화재단",
+   "source": "대원문화재단",
+   "source_key": "events_manual",
+   "url": "https://blog.naver.com/daewon_culture/224536345498",
+   "deadline": "2027-01-06",
+   "expires_at": "2027-01-06T23:59:59+09:00",
+   "posted": "2026-12-31",
+   "tags": [
+    "가족",
+    "문화",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 6,
+   "dday": "D-6",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20261231-yeoncheon-paleolithic-expo-quiz",
+   "category": "event",
+   "title": "2029 연천 세계 구석기 엑스포 퀴즈 (~1.3)",
+   "summary": "2029 연천 세계 구석기 엑스포 인스타그램 퀴즈 정답로 진행하며, 2029 연천 세계 구석기 엑스포 퀴즈 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.31 등록.",
+   "prize": "네이버페이 10,000원 (70명)",
+   "host": "2029 연천 세계 구석기 엑스포",
+   "source": "2029 연천 세계 구석기 엑스포",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhjmEhKh9kg/",
+   "deadline": "2027-01-03",
+   "expires_at": "2027-01-03T23:59:59+09:00",
+   "posted": "2026-12-31",
+   "tags": [
+    "가족",
+    "나들이",
+    "퀴즈",
+    "무료"
+   ],
+   "days_left": 3,
+   "dday": "D-3",
+   "image": "",
    "image_url": ""
   },
   {
@@ -2598,6 +2981,29 @@
    "image_url": ""
   },
   {
+   "id": "event-childcare-edu-53384",
+   "category": "event",
+   "title": "[기관부모] 12~1월 초등준비 부모집단신청",
+   "summary": "경기북부 육아종합지원센터 행사 · 2026-12-01 ~ 2027-01-29",
+   "prize": "상세 페이지 확인",
+   "host": "경기북부 육아종합지원센터",
+   "region": "경기북부",
+   "source": "아이사랑 행사·교육",
+   "source_key": "childcare_edu",
+   "url": "https://www.childcare.go.kr/?menuno=328&flag=Sl&EDCEVENTSEQ=53384",
+   "deadline": "2027-01-29",
+   "expires_at": "2027-01-29T23:59:59+09:00",
+   "posted": "2026-12-01",
+   "tags": [
+    "행사",
+    "부모·가족"
+   ],
+   "days_left": 29,
+   "dday": "D-29",
+   "image": "",
+   "image_url": ""
+  },
+  {
    "id": "event-2026-micro-safe-drawing",
    "category": "event",
    "title": "제2회 어린이 킥보드&자전거 안전 그림그리기 대회 (~12.31)",
@@ -2617,46 +3023,6 @@
    ],
    "days_left": 0,
    "dday": "오늘 마감",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260922094330195",
-   "category": "event",
-   "title": "함께 만드는 육아, 아빠의 이야기를 들려주세요.",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "상세 페이지 확인",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EB%93%A4%EB%A0%A4%EC%A3%BC%EC%84%B8%EC%9A%94",
-   "deadline": "",
-   "expires_at": "",
-   "posted": "2026-09-22",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-childcare-20260917092207061",
-   "category": "event",
-   "title": "💬 궁금할 땐, 아이사랑에 톡!",
-   "summary": "아이사랑에서 진행하는 육아 참여 이벤트",
-   "prize": "상세 페이지 확인",
-   "host": "인구보건복지협회",
-   "source": "아이사랑 이벤트",
-   "source_key": "childcare_event",
-   "url": "https://www.childcare.go.kr/?menuno=299&q_searchKey=TITLE___1002&q_searchVal=%EC%95%84%EC%9D%B4%EC%82%AC%EB%9E%91%EC%97%90",
-   "deadline": "",
-   "expires_at": "",
-   "posted": "2026-09-17",
-   "tags": [
-    "이벤트",
-    "아이사랑"
-   ],
    "image": "",
    "image_url": ""
   },
