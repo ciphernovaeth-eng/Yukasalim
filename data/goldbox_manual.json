@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31",
- "source": "쿠팡 골드박스 2026-12-31 09:30 · outputs/2026-12-31-hotdeal-notice/notice-0930.md",
+ "updated_at": "2027-01-01",
+ "source": "쿠팡 골드박스 2027-01-01 09:30 · outputs/2027-01-01-hotdeal-notice/notice-0930.md",
  "note": "쿠팡 골드박스는 봇 차단·자바스크립트 렌더링이라 collect.py(표준 라이브러리)가 읽지 못합니다. 사람이 골드박스 카드에서 확인한 값만 여기 수기 등록하고, collect.py 가 핫딜 목록에 병합합니다. 가격은 골드박스 카드의 와우회원가 기준이며, posted 는 확인일·deadline 은 특가 마감일입니다. expires_at(ISO 8601 KST)을 넣으면 그 시각이 지난 항목은 collect.py 가 자동으로 목록에서 제외합니다. image_url 은 쿠팡 상품 썸네일 주소로, 로컬 img/{id}.jpg 가 없으면 collect.py 가 이 주소에서 내려받아 저장합니다. 구매 링크는 data/coupang_links.json 의 같은 id 항목에서 붙습니다(타인 제휴 링크 금지). 토스쇼핑 수기 등록 항목(source_key toss)은 구매 링크를 url 에 적습니다(사용자 토스 쉐어링크로 교체 가능).",
  "deals": [
   {
@@ -1294,6 +1294,131 @@
     "스카치브라이트"
    ],
    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/251354297130317-62115b5c-2ef0-4074-9673-ece13892b0c8.jpg"
+  },
+  {
+   "id": "goldbox-20270101-1",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아식품",
+   "title": "룰루맘 리얼빼빼구마 5개입 50g, 250g, 1개",
+   "price": "14,900원",
+   "original_price": "24,500원",
+   "discount": "39%",
+   "price_note": "와우회원가",
+   "summary": "정가 24,500원 → 14,900원(39% 할인) · 일반회원 16,900원 · 상품평 3,606 · 평점 5.0 · 와우회원가 기준 역대 최저(8회 등장, 3개월 만 재등장)",
+   "reviews": "3,606",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2027-01-01",
+   "deadline": "2027-01-01",
+   "expires_at": "2027-01-02T07:00:00+09:00",
+   "tags": [
+    "육아",
+    "유아간식",
+    "룰루맘"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/187532479523325-24c3e960-c8a5-4f98-8ff0-e22044f1da69.jpg"
+  },
+  {
+   "id": "goldbox-20270101-2",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아도서",
+   "title": "블루래빗 동동동 북치고 랄랄라 노래하고, 블루래빗",
+   "price": "15,190원",
+   "original_price": "28,500원",
+   "discount": "47%",
+   "price_note": "와우회원가",
+   "summary": "정가 28,500원 → 15,190원(47% 할인) · 일반회원 17,670원 · 상품평 1,481 · 평점 5.0 · 일반회원가 기준 역대 최저(9회 등장)",
+   "reviews": "1,481",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2027-01-01",
+   "deadline": "2027-01-01",
+   "expires_at": "2027-01-02T07:00:00+09:00",
+   "tags": [
+    "육아",
+    "사운드북",
+    "블루래빗"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/7eba/1073ceb3a47a6f5838850d60f1eab4adbaae1da4a81fd981338839b8be1c.jpg"
+  },
+  {
+   "id": "goldbox-20270101-3",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아용품",
+   "title": "리벤스 퓨어워터 아기물티슈 엠보싱 캡형, 50g, 100매, 10개",
+   "price": "8,980원",
+   "original_price": "18,900원",
+   "discount": "52%",
+   "price_note": "와우회원가",
+   "summary": "정가 18,900원 → 8,980원(52% 할인) · 일반회원 10,080원 · 상품평 9,999+ · 평점 4.5 · 와우회원가 기준 역대 최저 근접(17회 등장, 1매 약 9원)",
+   "reviews": "9,999+",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2027-01-01",
+   "deadline": "2027-01-01",
+   "expires_at": "2027-01-02T07:00:00+09:00",
+   "tags": [
+    "육아",
+    "아기물티슈",
+    "리벤스"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/4868156716353-8693828b-d4f6-4b46-a2e5-107859899c05.jpg"
+  },
+  {
+   "id": "goldbox-20270101-4",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "생활용품",
+   "title": "일리윤 세라마이드 아토 집중크림, 230ml, 1개",
+   "price": "10,590원",
+   "original_price": "22,900원",
+   "discount": "54%",
+   "price_note": "와우회원가",
+   "summary": "정가 22,900원 → 10,590원(54% 할인) · 일반회원 13,300원 · 상품평 9,999+ · 평점 5.0 · 일반회원가 기준 역대 최저 근접(5회 등장)",
+   "reviews": "9,999+",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2027-01-01",
+   "deadline": "2027-01-01",
+   "expires_at": "2027-01-02T07:00:00+09:00",
+   "tags": [
+    "생활",
+    "보습크림",
+    "일리윤"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2025/12/08/11/9/d2a50358-cb0a-41d6-ba0f-ed7b16970b07.jpg"
+  },
+  {
+   "id": "goldbox-20270101-5",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "생활용품",
+   "title": "스카치 쓰리엠 스카치 테이프 디스펜서 18mm x 15m 581D, 투명, 10개",
+   "price": "11,730원",
+   "original_price": "22,000원",
+   "discount": "47%",
+   "price_note": "와우회원가",
+   "summary": "정가 22,000원 → 11,730원(47% 할인) · 일반회원 13,800원 · 상품평 9,999+ · 평점 5.0 · 골드박스 첫 등장",
+   "reviews": "9,999+",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2027-01-01",
+   "deadline": "2027-01-01",
+   "expires_at": "2027-01-02T07:00:00+09:00",
+   "tags": [
+    "생활",
+    "테이프",
+    "스카치"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/191991312475781-e328e9fc-1db3-440c-a63c-c44050e71eed.jpg"
   }
  ]
 }

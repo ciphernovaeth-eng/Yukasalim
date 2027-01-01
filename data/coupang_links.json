@@ -1044,6 +1044,66 @@
    "issued_via": "openapi",
    "product_id": "6148250241",
    "checked_at": "2026-12-31"
+  },
+  {
+   "deal_id": "goldbox-20270101-1",
+   "title": "룰루맘 리얼빼빼구마 5개입 50g, 250g, 1개",
+   "coupang_partner_url": "https://link.coupang.com/a/jWDPSPzaCW",
+   "coupang_url": "https://www.coupang.com/vp/products/8715493235?itemId=20497064234&vendorItemId=87575478158",
+   "deal_price": "14,900원",
+   "source": "goldbox_2027-01-01_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "8715493235",
+   "checked_at": "2027-01-01"
+  },
+  {
+   "deal_id": "goldbox-20270101-2",
+   "title": "블루래빗 동동동 북치고 랄랄라 노래하고, 블루래빗",
+   "coupang_partner_url": "https://link.coupang.com/a/jWDPSSML0e",
+   "coupang_url": "https://www.coupang.com/vp/products/345580240?itemId=1097526494&vendorItemId=5619750200",
+   "deal_price": "15,190원",
+   "source": "goldbox_2027-01-01_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "345580240",
+   "checked_at": "2027-01-01"
+  },
+  {
+   "deal_id": "goldbox-20270101-3",
+   "title": "리벤스 퓨어워터 아기물티슈 엠보싱 캡형, 50g, 100매, 10개",
+   "coupang_partner_url": "https://link.coupang.com/a/jWDPSYRSrQ",
+   "coupang_url": "https://www.coupang.com/vp/products/8466035425?itemId=24495587313&vendorItemId=91508759661",
+   "deal_price": "8,980원",
+   "source": "goldbox_2027-01-01_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "8466035425",
+   "checked_at": "2027-01-01"
+  },
+  {
+   "deal_id": "goldbox-20270101-4",
+   "title": "일리윤 세라마이드 아토 집중크림, 230ml, 1개",
+   "coupang_partner_url": "https://link.coupang.com/a/jWDPS1LVdI",
+   "coupang_url": "https://www.coupang.com/vp/products/9262395587?itemId=25144944485&vendorItemId=94251615157",
+   "deal_price": "10,590원",
+   "source": "goldbox_2027-01-01_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "9262395587",
+   "checked_at": "2027-01-01"
+  },
+  {
+   "deal_id": "goldbox-20270101-5",
+   "title": "스카치 쓰리엠 스카치 테이프 디스펜서 18mm x 15m 581D, 투명, 10개",
+   "coupang_partner_url": "https://link.coupang.com/a/jWDPS4HVsW",
+   "coupang_url": "https://www.coupang.com/vp/products/9217360353?itemId=23851600637&vendorItemId=90874985861",
+   "deal_price": "11,730원",
+   "source": "goldbox_2027-01-01_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "9217360353",
+   "checked_at": "2027-01-01"
   }
  ],
  "excluded": [
