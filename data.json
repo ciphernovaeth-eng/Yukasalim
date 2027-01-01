@@ -5,28 +5,32 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2027-01-02T05:46:09+09:00",
- "generated_label": "2027-01-02 05:46",
+ "generated_at": "2027-01-02T06:42:16+09:00",
+ "generated_label": "2027-01-02 06:42",
  "counts": {
-  "total": 113,
+  "total": 149,
   "benefit": 35,
-  "hotdeal_baby": 4,
-  "hotdeal_living": 18,
-  "hotdeal": 22,
-  "hotdeal_coupang": 1,
-  "hotdeal_image": 22,
+  "hotdeal_baby": 7,
+  "hotdeal_living": 51,
+  "hotdeal": 58,
+  "hotdeal_coupang": 4,
+  "hotdeal_image": 58,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
+   "지마켓": 11,
+   "공식몰": 8,
+   "알리익스프레스": 8,
+   "네이버 스마트스토어": 6,
+   "쿠팡": 5,
+   "네이버 브랜드스토어": 5,
+   "옥션": 4,
    "카카오톡딜": 4,
-   "공식몰": 3,
-   "지마켓": 3,
-   "네이버 스마트스토어": 3,
-   "옥션": 2,
-   "네이버 브랜드스토어": 2,
    "토스쇼핑": 2,
-   "쿠팡": 1,
+   "11번가": 1,
    "아이허브": 1,
-   "네이버 쇼핑": 1
+   "네이버 쇼핑": 1,
+   "CJ온스타일": 1,
+   "롯데온": 1
   },
   "event": 56,
   "benefit_groups": {
@@ -51,9 +55,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 22,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 22건 · 원문 링크 없어 제외 44건",
-   "ms": 32798
+   "items": 60,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 60건 · 원문 링크 없어 제외 6건",
+   "ms": 57029
   },
   {
    "key": "childcare",
@@ -61,7 +65,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2311
+   "ms": 2653
   },
   {
    "key": "childcare_news",
@@ -69,7 +73,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 2578
+   "ms": 2639
   },
   {
    "key": "childcare_event",
@@ -77,7 +81,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 20112
+   "ms": 22572
   },
   {
    "key": "childcare_edu",
@@ -85,7 +89,7 @@
    "ok": true,
    "items": 5,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 13827
+   "ms": 15258
   },
   {
    "key": "ddalkak",
@@ -93,7 +97,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 295
+   "ms": 853
   },
   {
    "key": "goldbox",
@@ -183,7 +187,7 @@
    "AF6033415",
    "AF8716228"
   ],
-  "linked_items": 1,
+  "linked_items": 4,
   "dropped_links": 0,
   "note": "95건",
   "auto": {
@@ -197,22 +201,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 22,
-  "hotdeals": 22,
-  "with_image": 22,
-  "new": 0,
+  "hotdeals_total": 58,
+  "hotdeals": 58,
+  "with_image": 58,
+  "new": 36,
   "reused": 22,
   "removed": 0,
-  "files": 23,
+  "files": 59,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 33
+  "all_files": 69
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
   "prev_hotdeal": 22,
-  "new_hotdeal": 22,
+  "new_hotdeal": 58,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -306,6 +310,75 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573568.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573554",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "title": "[지마켓] 레노마키즈 겨울 점퍼 재킷 맨투맨 모음 (28,000원~/무배)",
+   "summary": "",
+   "price": "28,000원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4867809893",
+   "board": "의류/잡화",
+   "posted": "2027-12-24",
+   "comments": 0,
+   "matched": [
+    "키즈"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573554.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-308061",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "title": "[알리] 어린이 물놀이 자동 물총 대용량 여름 야외 장난감 선물 (17,313원/무료)",
+   "summary": "",
+   "price": "17,313원",
+   "source": "알리익스프레스",
+   "mall": "알리익스프레스",
+   "source_key": "deal_feed",
+   "url": "https://www.aliexpress.com/item/1005008677664183.html",
+   "board": "의류/잡화",
+   "posted": "2027-07-20",
+   "comments": 0,
+   "matched": [
+    "장난감",
+    "어린이"
+   ],
+   "tags": [
+    "장난감"
+   ],
+   "image": "img/hot-feed-308061.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-78645",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "title": "[11번가] 베베숲 시그니처 블루 20팩+카밍65 휴대 12팩 (28910/무료)",
+   "summary": "",
+   "price": "",
+   "source": "11번가",
+   "mall": "11번가",
+   "source_key": "deal_feed",
+   "url": "http://www.11st.co.kr/products/984355637/share",
+   "board": "육아",
+   "posted": "2027-06-18",
+   "comments": 0,
+   "matched": [
+    "베베"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-78645.jpg",
    "image_url": ""
   },
   {
@@ -689,6 +762,798 @@
     "목욕"
    ],
    "image": "img/hot-feed-573562.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573557",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓]스팸 라이트 120g 5개 + 클래식 120g 5개 (14,900원/무)",
+   "summary": "",
+   "price": "14,900원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4518128091",
+   "board": "식품/건강",
+   "posted": "2027-12-24",
+   "comments": 0,
+   "matched": [
+    "스팸"
+   ],
+   "tags": [
+    "통조림"
+   ],
+   "image": "img/hot-feed-573557.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573551",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[쿠팡] 포그온 일체형 귀마개 방한 마스크 2개 (6,900원/무료)",
+   "summary": "",
+   "price": "6,900원",
+   "source": "쿠팡",
+   "mall": "쿠팡",
+   "source_key": "deal_feed",
+   "url": "https://www.coupang.com/vp/products/9782016047?vendorItemId=96202038408",
+   "board": "",
+   "posted": "2027-12-23",
+   "comments": 0,
+   "matched": [
+    "마스크"
+   ],
+   "tags": [
+    "위생"
+   ],
+   "coupang_partner_url": "https://link.coupang.com/a/jIyEminPEa",
+   "image": "img/hot-feed-573551.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573544",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[쿠팡] 르젠 듀웰 팟 가열식 가습기 2L (57,800원/무료)",
+   "summary": "",
+   "price": "57,800원",
+   "source": "쿠팡",
+   "mall": "쿠팡",
+   "source_key": "deal_feed",
+   "url": "https://www.coupang.com/vp/products/9813400953",
+   "board": "가전",
+   "posted": "2027-12-23",
+   "comments": 0,
+   "matched": [
+    "가습기"
+   ],
+   "tags": [
+    "계절가전"
+   ],
+   "image": "img/hot-feed-573544.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573542",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버]여행용 귀편한 촉촉 가습마스크 2매입 5팩 총10매(8,500원/무료)",
+   "summary": "",
+   "price": "8,500원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
+   "source_key": "deal_feed",
+   "url": "https://brand.naver.com/idocommerce/products/13886464776",
+   "board": "",
+   "posted": "2027-12-23",
+   "comments": 0,
+   "matched": [
+    "마스크"
+   ],
+   "tags": [
+    "위생"
+   ],
+   "image": "img/hot-feed-573542.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573536",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[CJ온스타일] 오브룸 탑미스트 10L 대용량 복합식 가습기 (122,550원/무료)",
+   "summary": "",
+   "price": "122,550원",
+   "source": "CJ온스타일",
+   "mall": "CJ온스타일",
+   "source_key": "deal_feed",
+   "url": "https://item.cjonstyle.com/nfront/mocode/M1244286",
+   "board": "가전",
+   "posted": "2027-12-23",
+   "comments": 0,
+   "matched": [
+    "가습기"
+   ],
+   "tags": [
+    "계절가전"
+   ],
+   "image": "img/hot-feed-573536.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573533",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 맛있는 크라운 크리스마스 간식 과자 선물세트 11230원/무료",
+   "summary": "",
+   "price": "11230원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4600470704",
+   "board": "식품/건강",
+   "posted": "2027-12-23",
+   "comments": 0,
+   "matched": [
+    "과자",
+    "간식"
+   ],
+   "tags": [
+    "간식"
+   ],
+   "image": "img/hot-feed-573533.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573527",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[29CM] 마지언타이틀 소티백(레더 블랙) (168,770원/무료)",
+   "summary": "",
+   "price": "168,770원",
+   "source": "공식몰",
+   "mall": "공식몰",
+   "source_key": "deal_feed",
+   "url": "https://www.29cm.co.kr/products/4222855",
+   "board": "",
+   "posted": "2027-12-22",
+   "comments": 0,
+   "matched": [
+    "티백"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573527.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573521",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 코마사면 100% 호텔수건 200g 10장 (29,800원/무배)",
+   "summary": "",
+   "price": "29,800원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
+   "source_key": "deal_feed",
+   "url": "https://brand.naver.com/pradera/products/13467456242",
+   "board": "",
+   "posted": "2027-12-22",
+   "comments": 0,
+   "matched": [
+    "수건"
+   ],
+   "tags": [
+    "생활"
+   ],
+   "image": "img/hot-feed-573521.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573517",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 지오클린 레몬 주방세제 4L x 2개 (8,900원/무료)",
+   "summary": "",
+   "price": "8,900원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4810230461",
+   "board": "",
+   "posted": "2027-12-22",
+   "comments": 0,
+   "matched": [
+    "세제",
+    "주방세제"
+   ],
+   "tags": [
+    "생활",
+    "주방"
+   ],
+   "image": "img/hot-feed-573517.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573514",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 영천 미니사과 루비에스 1kg (2,500원/무료)",
+   "summary": "",
+   "price": "2,500원",
+   "source": "네이버 스마트스토어",
+   "mall": "네이버 스마트스토어",
+   "source_key": "deal_feed",
+   "url": "https://smartstore.naver.com/onefarm/products/3585470656",
+   "board": "식품/건강",
+   "posted": "2027-12-22",
+   "comments": 0,
+   "matched": [
+    "사과"
+   ],
+   "tags": [
+    "과일"
+   ],
+   "image": "img/hot-feed-573514.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573513",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[쿠팡] 구강유산균 M18 6박스 88,900원 / 1박스 120정 (17,900원/무료배송)",
+   "summary": "",
+   "price": "88,900원",
+   "source": "쿠팡",
+   "mall": "쿠팡",
+   "source_key": "deal_feed",
+   "url": "https://www.coupang.com/vp/products/9881030417?vendorItemId=96507524479",
+   "board": "식품/건강",
+   "posted": "2027-12-22",
+   "comments": 0,
+   "matched": [
+    "유산균"
+   ],
+   "tags": [
+    "영양제"
+   ],
+   "coupang_partner_url": "https://link.coupang.com/a/jGgMhIQ4J2",
+   "image": "img/hot-feed-573513.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573507",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[G마켓] 피부장벽+영양+수분 너리싱크림 50ml 2개 (8,820원/무배)",
+   "summary": "",
+   "price": "8,820원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4617490726",
+   "board": "화장품",
+   "posted": "2027-12-22",
+   "comments": 0,
+   "matched": [
+    "크림"
+   ],
+   "tags": [
+    "보습"
+   ],
+   "image": "img/hot-feed-573507.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573503",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[옥션] 동원참치 150g 8개 (18,600원/무)",
+   "summary": "",
+   "price": "18,600원",
+   "source": "옥션",
+   "mall": "옥션",
+   "source_key": "deal_feed",
+   "url": "https://itempage3.auction.co.kr/detailview.aspx?ItemNo=F501205181",
+   "board": "식품/건강",
+   "posted": "2027-12-22",
+   "comments": 0,
+   "matched": [
+    "참치"
+   ],
+   "tags": [
+    "통조림"
+   ],
+   "image": "img/hot-feed-573503.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573493",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[오늘의집] 일월 국내생산 프리미엄 리오셀 카본매트(19,900원/무배)",
+   "summary": "",
+   "price": "19,900원",
+   "source": "공식몰",
+   "mall": "공식몰",
+   "source_key": "deal_feed",
+   "url": "https://store.ohou.se/goods/3167709",
+   "board": "",
+   "posted": "2027-12-22",
+   "comments": 0,
+   "matched": [
+    "매트"
+   ],
+   "tags": [
+    "놀이"
+   ],
+   "image": "img/hot-feed-573493.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573482",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버]뉴트리션메이트 비타민c 3000 NONGMO 비타민씨 3000mg 60포(4,990원~/1만이상네멤무배)",
+   "summary": "",
+   "price": "4,990원",
+   "source": "네이버 스마트스토어",
+   "mall": "네이버 스마트스토어",
+   "source_key": "deal_feed",
+   "url": "https://smartstore.naver.com/nutritionmate/products/12633505525",
+   "board": "식품/건강",
+   "posted": "2027-12-21",
+   "comments": 0,
+   "matched": [
+    "비타민"
+   ],
+   "tags": [
+    "영양제"
+   ],
+   "image": "img/hot-feed-573482.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573479",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 올챌린지 3겹 뽑아쓰는 키친타올 100매 9개 (7,900원 / 무료)",
+   "summary": "",
+   "price": "7,900원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
+   "source_key": "deal_feed",
+   "url": "https://brand.naver.com/allchallenge/products/6631785129",
+   "board": "",
+   "posted": "2027-12-21",
+   "comments": 0,
+   "matched": [
+    "키친타올",
+    "타올"
+   ],
+   "tags": [
+    "주방",
+    "생활"
+   ],
+   "image": "img/hot-feed-573479.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-79326",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[쿠팡] 와우 파격가 ! 두부과자 6팩 9500원 ! 무료배송!",
+   "summary": "",
+   "price": "9500원",
+   "source": "쿠팡",
+   "mall": "쿠팡",
+   "source_key": "deal_feed",
+   "url": "https://www.coupang.com/vp/products/8847417860?itemId=25748746625&vendorItemId=92737059867",
+   "board": "식품/건강",
+   "posted": "2027-12-05",
+   "comments": 0,
+   "matched": [
+    "과자"
+   ],
+   "tags": [
+    "간식"
+   ],
+   "coupang_partner_url": "https://link.coupang.com/a/jutD2l0WUm",
+   "image": "img/hot-feed-79326.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-308165",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[알리] 8L 가정용 바닥 장착형 초음파 UV 공기 미스트 가습기(47,170원/무료)",
+   "summary": "",
+   "price": "47,170원",
+   "source": "알리익스프레스",
+   "mall": "알리익스프레스",
+   "source_key": "deal_feed",
+   "url": "https://www.aliexpress.com/item/1005008558364506.html",
+   "board": "가전",
+   "posted": "2027-12-02",
+   "comments": 0,
+   "matched": [
+    "가습기"
+   ],
+   "tags": [
+    "계절가전"
+   ],
+   "image": "img/hot-feed-308165.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-308161",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[알리] 미지아 가습기 2 300mL/h 가습 4L 대용량 정교한 미스트 메이커 (25,350원/무료)",
+   "summary": "",
+   "price": "25,350원",
+   "source": "알리익스프레스",
+   "mall": "알리익스프레스",
+   "source_key": "deal_feed",
+   "url": "https://www.aliexpress.com/item/1005007129209730.html",
+   "board": "가전",
+   "posted": "2027-11-27",
+   "comments": 0,
+   "matched": [
+    "가습기"
+   ],
+   "tags": [
+    "계절가전"
+   ],
+   "image": "img/hot-feed-308161.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-308155",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[알리] 미지아 가습기 2 4L (21,841원/무료)",
+   "summary": "",
+   "price": "21,841원",
+   "source": "알리익스프레스",
+   "mall": "알리익스프레스",
+   "source_key": "deal_feed",
+   "url": "https://ko.aliexpress.com/item/1005007828121826.html",
+   "board": "",
+   "posted": "2027-11-25",
+   "comments": 0,
+   "matched": [
+    "가습기"
+   ],
+   "tags": [
+    "계절가전"
+   ],
+   "image": "img/hot-feed-308155.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-79336",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 1+1+1 랩샴푸 탈 모샴푸 1L 3개 +헤어토닉 150ml (23,690원/무료배)",
+   "summary": "",
+   "price": "23,690원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=1661521979",
+   "board": "",
+   "posted": "2027-10-29",
+   "comments": 0,
+   "matched": [
+    "샴푸"
+   ],
+   "tags": [
+    "목욕"
+   ],
+   "image": "img/hot-feed-79336.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-308112",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[알리] MIJIA 스마트 항균 가습기 2 가정용 4.5L UVC 99.9% 살균 공기 가습기(46,000원/무료)",
+   "summary": "",
+   "price": "46,000원",
+   "source": "알리익스프레스",
+   "mall": "알리익스프레스",
+   "source_key": "deal_feed",
+   "url": "https://www.aliexpress.com/item/1005007886249074.html",
+   "board": "가전",
+   "posted": "2027-09-04",
+   "comments": 0,
+   "matched": [
+    "가습기"
+   ],
+   "tags": [
+    "계절가전"
+   ],
+   "image": "img/hot-feed-308112.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-308110",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[알리] 데스크탑 코너형 멀티탭 2미터 연장 코드, 작은 야간 조명과 시계(11,600원/무료)",
+   "summary": "",
+   "price": "11,600원",
+   "source": "알리익스프레스",
+   "mall": "알리익스프레스",
+   "source_key": "deal_feed",
+   "url": "https://www.aliexpress.com/item/1005012053418419.html",
+   "board": "가전",
+   "posted": "2027-08-26",
+   "comments": 0,
+   "matched": [
+    "멀티탭"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-308110.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-308086",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[알리] 8Psc 강황 레몬 코지산 비누 (13,050원/무료)",
+   "summary": "",
+   "price": "13,050원",
+   "source": "알리익스프레스",
+   "mall": "알리익스프레스",
+   "source_key": "deal_feed",
+   "url": "https://www.aliexpress.com/item/1005010370538173.html",
+   "board": "식품/건강",
+   "posted": "2027-08-11",
+   "comments": 0,
+   "matched": [
+    "비누"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-308086.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-79083",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[와이즐리] 해비추얼 고함량 멀티비타민 60일 (990원/2,500원)",
+   "summary": "",
+   "price": "990원",
+   "source": "공식몰",
+   "mall": "공식몰",
+   "source_key": "deal_feed",
+   "url": "https://landing.wiselycompany.com/promotion/vitaminchallenge",
+   "board": "식품/건강",
+   "posted": "2027-06-27",
+   "comments": 0,
+   "matched": [
+    "비타민"
+   ],
+   "tags": [
+    "영양제"
+   ],
+   "image": "img/hot-feed-79083.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-308025",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[알리] 2026년형 목베개, 수면 목 보호 경추 콩섬유 (9,630원/1만원 무료)",
+   "summary": "",
+   "price": "9,630원",
+   "source": "알리익스프레스",
+   "mall": "알리익스프레스",
+   "source_key": "deal_feed",
+   "url": "https://www.aliexpress.com/item/1005012065841743.html",
+   "board": "의류/잡화",
+   "posted": "2027-06-23",
+   "comments": 0,
+   "matched": [
+    "베개"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-308025.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-78629",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[사조회참치몰] 참다랑어 1번도로 700g(55200/0)",
+   "summary": "",
+   "price": "",
+   "source": "공식몰",
+   "mall": "공식몰",
+   "source_key": "deal_feed",
+   "url": "https://www.sajosfmall.co.kr/shop/item.php?it_id=1613893745",
+   "board": "식품/건강",
+   "posted": "2027-06-10",
+   "comments": 0,
+   "matched": [
+    "참치"
+   ],
+   "tags": [
+    "통조림"
+   ],
+   "image": "img/hot-feed-78629.jpg",
+   "image_url": "http://i.imgur.com/eE6dqWD.png"
+  },
+  {
+   "id": "hot-feed-79056",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 하이드로 더치커피 콜드브루 8종 25팩 (4,900원/무료)",
+   "summary": "",
+   "price": "4,900원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "http://item.gmarket.co.kr/Item?goodscode=1333899282",
+   "board": "식품/건강",
+   "posted": "2027-04-22",
+   "comments": 0,
+   "matched": [
+    "커피"
+   ],
+   "tags": [
+    "커피"
+   ],
+   "image": "img/hot-feed-79056.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-79278",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[위메프]호정가 찹쌀약과 1kg 외 흑임자,초코,치즈약과 오란다 모음전 (8,900원/무료배송,도서산간지역제외)",
+   "summary": "",
+   "price": "8,900원",
+   "source": "공식몰",
+   "mall": "공식몰",
+   "source_key": "deal_feed",
+   "url": "https://front.wemakeprice.com/deal/630435497",
+   "board": "식품/건강",
+   "posted": "2027-04-09",
+   "comments": 0,
+   "matched": [
+    "치즈",
+    "쌀"
+   ],
+   "tags": [
+    "유제품",
+    "쌀"
+   ],
+   "image": "img/hot-feed-79278.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-78412",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[옥션] 칫솔살균기 URT-120CHW-N (39,900원/무료) 스클 33,910원",
+   "summary": "",
+   "price": "39,900원",
+   "source": "옥션",
+   "mall": "옥션",
+   "source_key": "deal_feed",
+   "url": "http://itempage3.auction.co.kr/DetailView.aspx?itemno=B861650447",
+   "board": "가전",
+   "posted": "2027-04-06",
+   "comments": 0,
+   "matched": [
+    "칫솔"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-78412.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-78989",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[롯데슈퍼] 사조 마일드참치 200g (1,980/2,500)",
+   "summary": "",
+   "price": "",
+   "source": "롯데온",
+   "mall": "롯데온",
+   "source_key": "deal_feed",
+   "url": "https://www.lotteon.com/p/product/LF1471623?sitmNo=LF1471623_0",
+   "board": "식품/건강",
+   "posted": "2027-03-29",
+   "comments": 0,
+   "matched": [
+    "참치"
+   ],
+   "tags": [
+    "통조림"
+   ],
+   "image": "img/hot-feed-78989.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-79329",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓]농사꾼 양심쌀 백미 20kg (58,900원/무배)",
+   "summary": "",
+   "price": "58,900원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=1920124912",
+   "board": "식품/건강",
+   "posted": "2027-02-13",
+   "comments": 0,
+   "matched": [
+    "쌀"
+   ],
+   "tags": [
+    "쌀"
+   ],
+   "image": "img/hot-feed-79329.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-78941",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 정관장 홍삼원 50ml 30포 1박스 +임박상품 (15,010/무료)",
+   "summary": "",
+   "price": "",
+   "source": "네이버 스마트스토어",
+   "mall": "네이버 스마트스토어",
+   "source_key": "deal_feed",
+   "url": "https://smartstore.naver.com/logoncom/products/6133732822",
+   "board": "식품/건강",
+   "posted": "2027-01-18",
+   "comments": 0,
+   "matched": [
+    "홍삼"
+   ],
+   "tags": [
+    "영양제"
+   ],
+   "image": "img/hot-feed-78941.jpg",
    "image_url": ""
   },
   {
