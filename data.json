@@ -5,32 +5,31 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2027-01-01T23:54:53+09:00",
- "generated_label": "2027-01-01 23:54",
+ "generated_at": "2027-01-02T00:53:32+09:00",
+ "generated_label": "2027-01-02 00:53",
  "counts": {
-  "total": 126,
+  "total": 125,
   "benefit": 35,
-  "hotdeal_baby": 8,
-  "hotdeal_living": 25,
-  "hotdeal": 33,
-  "hotdeal_coupang": 7,
-  "hotdeal_image": 33,
+  "hotdeal_baby": 5,
+  "hotdeal_living": 29,
+  "hotdeal": 34,
+  "hotdeal_coupang": 3,
+  "hotdeal_image": 34,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
-   "지마켓": 6,
-   "쿠팡 골드박스": 5,
+   "지마켓": 7,
+   "공식몰": 4,
    "카카오톡딜": 4,
-   "공식몰": 3,
-   "쿠팡": 3,
-   "네이버 브랜드스토어": 3,
-   "네이버 스마트스토어": 3,
+   "쿠팡": 4,
+   "네이버 브랜드스토어": 4,
+   "네이버 스마트스토어": 4,
    "옥션": 2,
+   "토스쇼핑": 2,
    "아이허브": 1,
    "네이버 쇼핑": 1,
-   "토스쇼핑": 1,
    "CJ온스타일": 1
   },
-  "event": 58,
+  "event": 56,
   "benefit_groups": {
    "현금·수당": 8,
    "보육·돌봄": 2,
@@ -53,9 +52,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 29,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 29건 · 원문 링크 없어 제외 37건",
-   "ms": 39779
+   "items": 36,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 36건 · 원문 링크 없어 제외 30건",
+   "ms": 54175
   },
   {
    "key": "childcare",
@@ -63,7 +62,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 3386
+   "ms": 2522
   },
   {
    "key": "childcare_news",
@@ -71,7 +70,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 2953
+   "ms": 2935
   },
   {
    "key": "childcare_event",
@@ -79,7 +78,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 21138
+   "ms": 23443
   },
   {
    "key": "childcare_edu",
@@ -87,7 +86,7 @@
    "ok": true,
    "items": 5,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 14959
+   "ms": 15967
   },
   {
    "key": "ddalkak",
@@ -95,7 +94,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 500
+   "ms": 383
   },
   {
    "key": "goldbox",
@@ -117,8 +116,8 @@
    "key": "events_manual",
    "label": "무료 체험·이벤트 등록(공개 이벤트·공모전)",
    "ok": true,
-   "items": 52,
-   "note": "52건 · 만료 97건 제외",
+   "items": 50,
+   "note": "50건 · 만료 99건 제외",
    "ms": 0
   },
   {
@@ -185,7 +184,7 @@
    "AF6033415",
    "AF8716228"
   ],
-  "linked_items": 7,
+  "linked_items": 3,
   "dropped_links": 0,
   "note": "95건",
   "auto": {
@@ -199,22 +198,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 33,
-  "hotdeals": 33,
-  "with_image": 33,
-  "new": 3,
-  "reused": 30,
-  "removed": 0,
-  "files": 34,
+  "hotdeals_total": 34,
+  "hotdeals": 34,
+  "with_image": 34,
+  "new": 6,
+  "reused": 28,
+  "removed": 5,
+  "files": 35,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 44
+  "all_files": 45
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 30,
-  "new_hotdeal": 33,
+  "prev_hotdeal": 33,
+  "new_hotdeal": 34,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -331,114 +330,6 @@
    "tags": [],
    "image": "img/hot-feed-573554.jpg",
    "image_url": ""
-  },
-  {
-   "id": "goldbox-20270101-1",
-   "category": "hotdeal_baby",
-   "tier": "baby",
-   "sub": "육아",
-   "board": "유아식품",
-   "title": "룰루맘 리얼빼빼구마 5개입 50g, 250g, 1개",
-   "summary": "정가 24,500원 → 14,900원(39% 할인) · 일반회원 16,900원 · 상품평 3,606 · 평점 5.0 · 와우회원가 기준 역대 최저(8회 등장, 3개월 만 재등장)",
-   "price": "14,900원",
-   "original_price": "24,500원",
-   "discount": "39%",
-   "price_note": "와우회원가",
-   "deal_until": "2027-01-02T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "3,606",
-   "checked_at": "2027-01-01",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "product_url": "",
-   "posted": "2027-01-01",
-   "deadline": "2027-01-01",
-   "expires_at": "2027-01-02T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "육아",
-    "유아간식",
-    "룰루맘"
-   ],
-   "image": "img/goldbox-20270101-1.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/187532479523325-24c3e960-c8a5-4f98-8ff0-e22044f1da69.jpg",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jWDPSPzaCW"
-  },
-  {
-   "id": "goldbox-20270101-2",
-   "category": "hotdeal_baby",
-   "tier": "baby",
-   "sub": "육아",
-   "board": "유아도서",
-   "title": "블루래빗 동동동 북치고 랄랄라 노래하고, 블루래빗",
-   "summary": "정가 28,500원 → 15,190원(47% 할인) · 일반회원 17,670원 · 상품평 1,481 · 평점 5.0 · 일반회원가 기준 역대 최저(9회 등장)",
-   "price": "15,190원",
-   "original_price": "28,500원",
-   "discount": "47%",
-   "price_note": "와우회원가",
-   "deal_until": "2027-01-02T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "1,481",
-   "checked_at": "2027-01-01",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "product_url": "",
-   "posted": "2027-01-01",
-   "deadline": "2027-01-01",
-   "expires_at": "2027-01-02T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "육아",
-    "사운드북",
-    "블루래빗"
-   ],
-   "image": "img/goldbox-20270101-2.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/7eba/1073ceb3a47a6f5838850d60f1eab4adbaae1da4a81fd981338839b8be1c.jpg",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jWDPSSML0e"
-  },
-  {
-   "id": "goldbox-20270101-3",
-   "category": "hotdeal_baby",
-   "tier": "baby",
-   "sub": "육아",
-   "board": "유아용품",
-   "title": "리벤스 퓨어워터 아기물티슈 엠보싱 캡형, 50g, 100매, 10개",
-   "summary": "정가 18,900원 → 8,980원(52% 할인) · 일반회원 10,080원 · 상품평 9,999+ · 평점 4.5 · 와우회원가 기준 역대 최저 근접(17회 등장, 1매 약 9원)",
-   "price": "8,980원",
-   "original_price": "18,900원",
-   "discount": "52%",
-   "price_note": "와우회원가",
-   "deal_until": "2027-01-02T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "9,999+",
-   "checked_at": "2027-01-01",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "product_url": "",
-   "posted": "2027-01-01",
-   "deadline": "2027-01-01",
-   "expires_at": "2027-01-02T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "육아",
-    "아기물티슈",
-    "리벤스"
-   ],
-   "image": "img/goldbox-20270101-3.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/4868156716353-8693828b-d4f6-4b46-a2e5-107859899c05.jpg",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jWDPSYRSrQ"
   },
   {
    "id": "hot-feed-573645",
@@ -970,6 +861,149 @@
    "image_url": ""
   },
   {
+   "id": "hot-feed-573527",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[29CM] 마지언타이틀 소티백(레더 블랙) (168,770원/무료)",
+   "summary": "",
+   "price": "168,770원",
+   "source": "공식몰",
+   "mall": "공식몰",
+   "source_key": "deal_feed",
+   "url": "https://www.29cm.co.kr/products/4222855",
+   "board": "",
+   "posted": "2027-12-22",
+   "comments": 0,
+   "matched": [
+    "티백"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573527.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573521",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 코마사면 100% 호텔수건 200g 10장 (29,800원/무배)",
+   "summary": "",
+   "price": "29,800원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
+   "source_key": "deal_feed",
+   "url": "https://brand.naver.com/pradera/products/13467456242",
+   "board": "",
+   "posted": "2027-12-22",
+   "comments": 0,
+   "matched": [
+    "수건"
+   ],
+   "tags": [
+    "생활"
+   ],
+   "image": "img/hot-feed-573521.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573517",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓] 지오클린 레몬 주방세제 4L x 2개 (8,900원/무료)",
+   "summary": "",
+   "price": "8,900원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4810230461",
+   "board": "",
+   "posted": "2027-12-22",
+   "comments": 0,
+   "matched": [
+    "세제",
+    "주방세제"
+   ],
+   "tags": [
+    "생활",
+    "주방"
+   ],
+   "image": "img/hot-feed-573517.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573514",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버] 영천 미니사과 루비에스 1kg (2,500원/무료)",
+   "summary": "",
+   "price": "2,500원",
+   "source": "네이버 스마트스토어",
+   "mall": "네이버 스마트스토어",
+   "source_key": "deal_feed",
+   "url": "https://smartstore.naver.com/onefarm/products/3585470656",
+   "board": "식품/건강",
+   "posted": "2027-12-22",
+   "comments": 0,
+   "matched": [
+    "사과"
+   ],
+   "tags": [
+    "과일"
+   ],
+   "image": "img/hot-feed-573514.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573513",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[쿠팡] 구강유산균 M18 6박스 88,900원 / 1박스 120정 (17,900원/무료배송)",
+   "summary": "",
+   "price": "88,900원",
+   "source": "쿠팡",
+   "mall": "쿠팡",
+   "source_key": "deal_feed",
+   "url": "https://www.coupang.com/vp/products/9881030417?vendorItemId=96507524479",
+   "board": "식품/건강",
+   "posted": "2027-12-22",
+   "comments": 0,
+   "matched": [
+    "유산균"
+   ],
+   "tags": [
+    "영양제"
+   ],
+   "coupang_partner_url": "https://link.coupang.com/a/jGgMhIQ4J2",
+   "image": "img/hot-feed-573513.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573659",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[토스]국내산 100% 돼지고기 소소락시대 국내산 순살 돈까스 130g 10장 12,900원 무료배송",
+   "summary": "",
+   "price": "12,900원",
+   "source": "토스쇼핑",
+   "mall": "토스쇼핑",
+   "source_key": "deal_feed",
+   "url": "https://toss.shopping/t/2274662771",
+   "board": "식품/건강",
+   "posted": "2027-01-02",
+   "comments": 0,
+   "matched": [
+    "돈까스"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573659.jpg",
+   "image_url": ""
+  },
+  {
    "id": "hot-feed-573656",
    "category": "hotdeal_living",
    "tier": "living",
@@ -994,78 +1028,6 @@
    "image_url": ""
   },
   {
-   "id": "goldbox-20270101-4",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "board": "생활용품",
-   "title": "일리윤 세라마이드 아토 집중크림, 230ml, 1개",
-   "summary": "정가 22,900원 → 10,590원(54% 할인) · 일반회원 13,300원 · 상품평 9,999+ · 평점 5.0 · 일반회원가 기준 역대 최저 근접(5회 등장)",
-   "price": "10,590원",
-   "original_price": "22,900원",
-   "discount": "54%",
-   "price_note": "와우회원가",
-   "deal_until": "2027-01-02T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "9,999+",
-   "checked_at": "2027-01-01",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "product_url": "",
-   "posted": "2027-01-01",
-   "deadline": "2027-01-01",
-   "expires_at": "2027-01-02T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "생활",
-    "보습크림",
-    "일리윤"
-   ],
-   "image": "img/goldbox-20270101-4.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2025/12/08/11/9/d2a50358-cb0a-41d6-ba0f-ed7b16970b07.jpg",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jWDPS1LVdI"
-  },
-  {
-   "id": "goldbox-20270101-5",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "board": "생활용품",
-   "title": "스카치 쓰리엠 스카치 테이프 디스펜서 18mm x 15m 581D, 투명, 10개",
-   "summary": "정가 22,000원 → 11,730원(47% 할인) · 일반회원 13,800원 · 상품평 9,999+ · 평점 5.0 · 골드박스 첫 등장",
-   "price": "11,730원",
-   "original_price": "22,000원",
-   "discount": "47%",
-   "price_note": "와우회원가",
-   "deal_until": "2027-01-02T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "9,999+",
-   "checked_at": "2027-01-01",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "product_url": "",
-   "posted": "2027-01-01",
-   "deadline": "2027-01-01",
-   "expires_at": "2027-01-02T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "생활",
-    "테이프",
-    "스카치"
-   ],
-   "image": "img/goldbox-20270101-5.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/191991312475781-e328e9fc-1db3-440c-a63c-c44050e71eed.jpg",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jWDPS4HVsW"
-  },
-  {
    "id": "event-childcare-edu-53504",
    "category": "event",
    "title": "[공통 부모교육] 안전하고 건강한 우리 집",
@@ -1083,8 +1045,8 @@
     "행사",
     "부모·가족"
    ],
-   "days_left": 27,
-   "dday": "D-27",
+   "days_left": 26,
+   "dday": "D-26",
    "image": "",
    "image_url": ""
   },
@@ -1106,8 +1068,8 @@
     "행사",
     "부모·가족"
    ],
-   "days_left": 27,
-   "dday": "D-27",
+   "days_left": 26,
+   "dday": "D-26",
    "image": "",
    "image_url": ""
   },
@@ -1129,8 +1091,8 @@
     "행사",
     "부모·가족"
    ],
-   "days_left": 26,
-   "dday": "D-26",
+   "days_left": 25,
+   "dday": "D-25",
    "image": "",
    "image_url": ""
   },
@@ -1152,8 +1114,8 @@
     "행사",
     "부모·가족"
    ],
-   "days_left": 25,
-   "dday": "D-25",
+   "days_left": 24,
+   "dday": "D-24",
    "image": "",
    "image_url": ""
   },
@@ -1176,8 +1138,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -1200,8 +1162,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "image": "",
    "image_url": ""
   },
@@ -1224,8 +1186,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 19,
-   "dday": "D-19",
+   "days_left": 18,
+   "dday": "D-18",
    "image": "",
    "image_url": ""
   },
@@ -1248,8 +1210,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 30,
-   "dday": "D-30",
+   "days_left": 29,
+   "dday": "D-29",
    "image": "",
    "image_url": ""
   },
@@ -1272,8 +1234,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 6,
-   "dday": "D-6",
+   "days_left": 5,
+   "dday": "D-5",
    "image": "",
    "image_url": ""
   },
@@ -1296,8 +1258,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 6,
-   "dday": "D-6",
+   "days_left": 5,
+   "dday": "D-5",
    "image": "",
    "image_url": ""
   },
@@ -1320,8 +1282,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 9,
-   "dday": "D-9",
+   "days_left": 8,
+   "dday": "D-8",
    "image": "",
    "image_url": ""
   },
@@ -1344,8 +1306,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "image": "",
    "image_url": ""
   },
@@ -1368,8 +1330,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "image": "",
    "image_url": ""
   },
@@ -1392,8 +1354,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 7,
-   "dday": "D-7",
+   "days_left": 6,
+   "dday": "D-6",
    "image": "",
    "image_url": ""
   },
@@ -1416,8 +1378,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 7,
-   "dday": "D-7",
+   "days_left": 6,
+   "dday": "D-6",
    "image": "",
    "image_url": ""
   },
@@ -1440,8 +1402,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -1464,8 +1426,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "image": "",
    "image_url": ""
   },
@@ -1488,8 +1450,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1512,8 +1474,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 6,
-   "dday": "D-6",
+   "days_left": 5,
+   "dday": "D-5",
    "image": "",
    "image_url": ""
   },
@@ -1536,8 +1498,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 6,
-   "dday": "D-6",
+   "days_left": 5,
+   "dday": "D-5",
    "image": "",
    "image_url": ""
   },
@@ -1559,8 +1521,8 @@
     "퀴즈",
     "무료"
    ],
-   "days_left": 7,
-   "dday": "D-7",
+   "days_left": 6,
+   "dday": "D-6",
    "image": "",
    "image_url": ""
   },
@@ -1583,8 +1545,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -1607,8 +1569,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -1631,8 +1593,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 9,
-   "dday": "D-9",
+   "days_left": 8,
+   "dday": "D-8",
    "image": "",
    "image_url": ""
   },
@@ -1655,8 +1617,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1679,8 +1641,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "image": "",
    "image_url": ""
   },
@@ -1703,8 +1665,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -1727,8 +1689,8 @@
     "퀴즈",
     "무료"
    ],
-   "days_left": 16,
-   "dday": "D-16",
+   "days_left": 15,
+   "dday": "D-15",
    "image": "",
    "image_url": ""
   },
@@ -1751,8 +1713,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -1775,8 +1737,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 30,
-   "dday": "D-30",
+   "days_left": 29,
+   "dday": "D-29",
    "image": "",
    "image_url": ""
   },
@@ -1799,8 +1761,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "image": "",
    "image_url": ""
   },
@@ -1823,8 +1785,8 @@
     "퀴즈",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -1847,8 +1809,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -1871,8 +1833,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1895,8 +1857,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1919,8 +1881,8 @@
     "팔로우이벤트",
     "무료"
    ],
-   "days_left": 9,
-   "dday": "D-9",
+   "days_left": 8,
+   "dday": "D-8",
    "image": "",
    "image_url": ""
   },
@@ -1943,8 +1905,8 @@
     "팔로우이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -1967,8 +1929,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -1991,8 +1953,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -2015,8 +1977,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -2039,8 +2001,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -2063,8 +2025,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 10,
-   "dday": "D-10",
+   "days_left": 9,
+   "dday": "D-9",
    "image": "",
    "image_url": ""
   },
@@ -2087,8 +2049,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -2111,8 +2073,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "image": "",
    "image_url": ""
   },
@@ -2134,8 +2096,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 9,
-   "dday": "D-9",
+   "days_left": 8,
+   "dday": "D-8",
    "image": "",
    "image_url": ""
   },
@@ -2158,8 +2120,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -2182,8 +2144,8 @@
     "게임이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -2206,8 +2168,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 13,
-   "dday": "D-13",
+   "days_left": 12,
+   "dday": "D-12",
    "image": "",
    "image_url": ""
   },
@@ -2230,8 +2192,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -2254,8 +2216,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 12,
-   "dday": "D-12",
+   "days_left": 11,
+   "dday": "D-11",
    "image": "",
    "image_url": ""
   },
@@ -2278,56 +2240,8 @@
     "알림신청",
     "무료"
    ],
-   "days_left": 10,
-   "dday": "D-10",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261227-hallym-winter-ox",
-   "category": "event",
-   "title": "[🎁EVENT] 한림 겨울 건강주의보! OX 퀴즈 이벤트 (~1.1)",
-   "summary": "한림대학교의료원 유튜브 OX 퀴즈 참여로 진행하며, 겨울 건강주의보 OX 퀴즈 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.27 등록.",
-   "prize": "메가MGC커피 아이스 아메리카노 (50명)",
-   "host": "한림대학교의료원",
-   "source": "한림대학교의료원",
-   "source_key": "events_manual",
-   "url": "https://www.youtube.com/post/UgkxmRt5FFhO_TnM80kaXQVMPEs2nD89QLWd",
-   "deadline": "2027-01-01",
-   "expires_at": "2027-01-01T23:59:59+09:00",
-   "posted": "2026-12-27",
-   "tags": [
-    "생활",
-    "건강",
-    "퀴즈",
-    "무료"
-   ],
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "image": "",
-   "image_url": ""
-  },
-  {
-   "id": "event-20261227-hallym-health-bingo",
-   "category": "event",
-   "title": "2027 건강습관 빙고 댓글 이벤트 (~1.1)",
-   "summary": "한림대학교의료원 인스타그램 댓글 참여로 진행하며, 2027 건강습관 빙고 댓글 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 12.27 등록.",
-   "prize": "메가MGC커피 아이스 아메리카노 (50명)",
-   "host": "한림대학교의료원",
-   "source": "한림대학교의료원",
-   "source_key": "events_manual",
-   "url": "https://www.instagram.com/p/DhFKxzuifkK",
-   "deadline": "2027-01-01",
-   "expires_at": "2027-01-01T23:59:59+09:00",
-   "posted": "2026-12-27",
-   "tags": [
-    "생활",
-    "건강",
-    "댓글이벤트",
-    "무료"
-   ],
-   "days_left": 0,
-   "dday": "오늘 마감",
+   "days_left": 9,
+   "dday": "D-9",
    "image": "",
    "image_url": ""
   },
@@ -2349,8 +2263,8 @@
     "독후감",
     "무료"
    ],
-   "days_left": 19,
-   "dday": "D-19",
+   "days_left": 18,
+   "dday": "D-18",
    "image": "",
    "image_url": ""
   },
@@ -2372,8 +2286,8 @@
     "그림공모전",
     "무료"
    ],
-   "days_left": 9,
-   "dday": "D-9",
+   "days_left": 8,
+   "dday": "D-8",
    "image": "",
    "image_url": ""
   },
@@ -2395,8 +2309,8 @@
     "그림공모전",
     "무료"
    ],
-   "days_left": 12,
-   "dday": "D-12",
+   "days_left": 11,
+   "dday": "D-11",
    "image": "",
    "image_url": ""
   },
@@ -2418,8 +2332,8 @@
     "행사",
     "부모·가족"
    ],
-   "days_left": 28,
-   "dday": "D-28",
+   "days_left": 27,
+   "dday": "D-27",
    "image": "",
    "image_url": ""
   },
@@ -2440,8 +2354,8 @@
     "딸깍"
    ],
    "needs_login": false,
-   "days_left": 28,
-   "dday": "D-28",
+   "days_left": 27,
+   "dday": "D-27",
    "image": "",
    "image_url": ""
   },
@@ -5258,8 +5172,8 @@
    "period_start": "2026-12-11",
    "period_end": "2027-01-31",
    "period": "26.12.11~27.1.31",
-   "days_left": 30,
-   "dday": "D-30",
+   "days_left": 29,
+   "dday": "D-29",
    "note": "",
    "image": "img/places/festival-cheonggye.jpg",
    "image_credit": "사진: Striker9498 / Wikimedia Commons (CC0)",
@@ -5305,8 +5219,8 @@
    "period_start": "2026-12-11",
    "period_end": "2027-01-10",
    "period": "26.12.11~27.1.10",
-   "days_left": 9,
-   "dday": "D-9",
+   "days_left": 8,
+   "dday": "D-8",
    "note": "",
    "image": "img/places/festival-gwanghwamun.jpg",
    "image_credit": "사진: 서울관광재단 / Wikimedia Commons (KOGL 제1유형)",
@@ -5352,8 +5266,8 @@
    "period_start": "2026-12-04",
    "period_end": "2027-03-14",
    "period": "26.12.4~27.3.14",
-   "days_left": 72,
-   "dday": "D-72",
+   "days_left": 71,
+   "dday": "D-71",
    "note": "",
    "image": "",
    "image_credit": "",
@@ -5399,8 +5313,8 @@
    "period_start": "2026-11-28",
    "period_end": "2027-01-10",
    "period": "26.11.28~27.1.10",
-   "days_left": 9,
-   "dday": "D-9",
+   "days_left": 8,
+   "dday": "D-8",
    "note": "",
    "image": "img/places/festival-haeundae.jpg",
    "image_credit": "사진: 해운대구청 / Wikimedia Commons (CC BY 4.0)",
