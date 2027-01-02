@@ -5,22 +5,22 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2027-01-02T16:57:38+09:00",
- "generated_label": "2027-01-02 16:57",
+ "generated_at": "2027-01-02T17:49:46+09:00",
+ "generated_label": "2027-01-02 17:49",
  "counts": {
-  "total": 142,
+  "total": 143,
   "benefit": 35,
   "hotdeal_baby": 7,
-  "hotdeal_living": 28,
-  "hotdeal": 35,
+  "hotdeal_living": 29,
+  "hotdeal": 36,
   "hotdeal_coupang": 7,
-  "hotdeal_image": 35,
+  "hotdeal_image": 36,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
    "지마켓": 6,
+   "카카오톡딜": 5,
    "쿠팡 골드박스": 5,
    "공식몰": 4,
-   "카카오톡딜": 4,
    "쿠팡": 3,
    "네이버 브랜드스토어": 3,
    "네이버 스마트스토어": 3,
@@ -53,9 +53,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 31,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 31건 · 원문 링크 없어 제외 35건",
-   "ms": 34820
+   "items": 32,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 32건 · 원문 링크 없어 제외 35건",
+   "ms": 33631
   },
   {
    "key": "childcare",
@@ -63,7 +63,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 1988
+   "ms": 2039
   },
   {
    "key": "childcare_news",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 2417
+   "ms": 2402
   },
   {
    "key": "childcare_event",
@@ -79,7 +79,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 17501
+   "ms": 17521
   },
   {
    "key": "childcare_edu",
@@ -87,7 +87,7 @@
    "ok": true,
    "items": 5,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 12086
+   "ms": 12115
   },
   {
    "key": "ddalkak",
@@ -95,7 +95,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 133
+   "ms": 375
   },
   {
    "key": "goldbox",
@@ -199,22 +199,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 35,
-  "hotdeals": 35,
-  "with_image": 35,
-  "new": 8,
-  "reused": 27,
+  "hotdeals_total": 36,
+  "hotdeals": 36,
+  "with_image": 36,
+  "new": 1,
+  "reused": 35,
   "removed": 0,
-  "files": 36,
+  "files": 37,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 46
+  "all_files": 47
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 27,
-  "new_hotdeal": 35,
+  "prev_hotdeal": 35,
+  "new_hotdeal": 36,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -953,6 +953,30 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573527.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573665",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[카카오] 염색가인 샴푸형 천연 염색제 15회분 (19,900원/무료)",
+   "summary": "",
+   "price": "19,900원",
+   "source": "카카오톡딜",
+   "mall": "카카오톡딜",
+   "source_key": "deal_feed",
+   "url": "https://store.kakao.com/hoodist/products/812818374",
+   "board": "화장품",
+   "posted": "2027-01-02",
+   "comments": 0,
+   "matched": [
+    "샴푸"
+   ],
+   "tags": [
+    "목욕"
+   ],
+   "image": "img/hot-feed-573665.jpg",
    "image_url": ""
   },
   {
