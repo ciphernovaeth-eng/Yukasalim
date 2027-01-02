@@ -5,26 +5,26 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2027-01-03T03:50:08+09:00",
- "generated_label": "2027-01-03 03:50",
+ "generated_at": "2027-01-03T04:42:53+09:00",
+ "generated_label": "2027-01-03 04:42",
  "counts": {
-  "total": 131,
+  "total": 136,
   "benefit": 35,
-  "hotdeal_baby": 4,
-  "hotdeal_living": 20,
-  "hotdeal": 24,
-  "hotdeal_coupang": 1,
-  "hotdeal_image": 24,
+  "hotdeal_baby": 5,
+  "hotdeal_living": 24,
+  "hotdeal": 29,
+  "hotdeal_coupang": 2,
+  "hotdeal_image": 29,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
    "카카오톡딜": 5,
+   "지마켓": 5,
    "네이버 스마트스토어": 4,
    "공식몰": 3,
-   "지마켓": 3,
+   "쿠팡": 3,
+   "네이버 브랜드스토어": 3,
    "옥션": 2,
-   "네이버 브랜드스토어": 2,
    "토스쇼핑": 2,
-   "쿠팡": 1,
    "아이허브": 1,
    "네이버 쇼핑": 1
   },
@@ -51,9 +51,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 24,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 24건 · 원문 링크 없어 제외 44건",
-   "ms": 40979
+   "items": 30,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 30건 · 원문 링크 없어 제외 38건",
+   "ms": 34845
   },
   {
    "key": "childcare",
@@ -61,7 +61,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2336
+   "ms": 2061
   },
   {
    "key": "childcare_news",
@@ -69,7 +69,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 2797
+   "ms": 2494
   },
   {
    "key": "childcare_event",
@@ -77,7 +77,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 20649
+   "ms": 17777
   },
   {
    "key": "childcare_edu",
@@ -85,7 +85,7 @@
    "ok": true,
    "items": 5,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 13601
+   "ms": 12351
   },
   {
    "key": "ddalkak",
@@ -93,7 +93,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 308
+   "ms": 239
   },
   {
    "key": "goldbox",
@@ -183,7 +183,7 @@
    "AF6033415",
    "AF8716228"
   ],
-  "linked_items": 1,
+  "linked_items": 2,
   "dropped_links": 0,
   "note": "100건",
   "auto": {
@@ -197,22 +197,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 24,
-  "hotdeals": 24,
-  "with_image": 24,
-  "new": 0,
+  "hotdeals_total": 29,
+  "hotdeals": 29,
+  "with_image": 29,
+  "new": 5,
   "reused": 24,
-  "removed": 3,
-  "files": 25,
+  "removed": 0,
+  "files": 30,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 35
+  "all_files": 40
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 27,
-  "new_hotdeal": 24,
+  "prev_hotdeal": 24,
+  "new_hotdeal": 29,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -306,6 +306,28 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573568.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573554",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "title": "[지마켓] 레노마키즈 겨울 점퍼 재킷 맨투맨 모음 (28,000원~/무배)",
+   "summary": "",
+   "price": "28,000원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4867809893",
+   "board": "의류/잡화",
+   "posted": "2027-12-24",
+   "comments": 0,
+   "matched": [
+    "키즈"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573554.jpg",
    "image_url": ""
   },
   {
@@ -689,6 +711,103 @@
     "목욕"
    ],
    "image": "img/hot-feed-573562.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573557",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[지마켓]스팸 라이트 120g 5개 + 클래식 120g 5개 (14,900원/무)",
+   "summary": "",
+   "price": "14,900원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4518128091",
+   "board": "식품/건강",
+   "posted": "2027-12-24",
+   "comments": 0,
+   "matched": [
+    "스팸"
+   ],
+   "tags": [
+    "통조림"
+   ],
+   "image": "img/hot-feed-573557.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573551",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[쿠팡] 포그온 일체형 귀마개 방한 마스크 2개 (6,900원/무료)",
+   "summary": "",
+   "price": "6,900원",
+   "source": "쿠팡",
+   "mall": "쿠팡",
+   "source_key": "deal_feed",
+   "url": "https://www.coupang.com/vp/products/9782016047?vendorItemId=96202038408",
+   "board": "",
+   "posted": "2027-12-23",
+   "comments": 0,
+   "matched": [
+    "마스크"
+   ],
+   "tags": [
+    "위생"
+   ],
+   "coupang_partner_url": "https://link.coupang.com/a/jIyEminPEa",
+   "image": "img/hot-feed-573551.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573544",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[쿠팡] 르젠 듀웰 팟 가열식 가습기 2L (57,800원/무료)",
+   "summary": "",
+   "price": "57,800원",
+   "source": "쿠팡",
+   "mall": "쿠팡",
+   "source_key": "deal_feed",
+   "url": "https://www.coupang.com/vp/products/9813400953",
+   "board": "가전",
+   "posted": "2027-12-23",
+   "comments": 0,
+   "matched": [
+    "가습기"
+   ],
+   "tags": [
+    "계절가전"
+   ],
+   "image": "img/hot-feed-573544.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573542",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버]여행용 귀편한 촉촉 가습마스크 2매입 5팩 총10매(8,500원/무료)",
+   "summary": "",
+   "price": "8,500원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
+   "source_key": "deal_feed",
+   "url": "https://brand.naver.com/idocommerce/products/13886464776",
+   "board": "",
+   "posted": "2027-12-23",
+   "comments": 0,
+   "matched": [
+    "마스크"
+   ],
+   "tags": [
+    "위생"
+   ],
+   "image": "img/hot-feed-573542.jpg",
    "image_url": ""
   },
   {
