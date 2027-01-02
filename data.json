@@ -5,25 +5,24 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2027-01-02T23:42:17+09:00",
- "generated_label": "2027-01-02 23:42",
+ "generated_at": "2027-01-03T00:39:35+09:00",
+ "generated_label": "2027-01-03 00:39",
  "counts": {
-  "total": 119,
+  "total": 113,
   "benefit": 13,
-  "hotdeal_baby": 7,
-  "hotdeal_living": 32,
-  "hotdeal": 39,
-  "hotdeal_coupang": 8,
-  "hotdeal_image": 39,
+  "hotdeal_baby": 5,
+  "hotdeal_living": 28,
+  "hotdeal": 33,
+  "hotdeal_coupang": 2,
+  "hotdeal_image": 33,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
    "지마켓": 6,
-   "공식몰": 5,
    "카카오톡딜": 5,
-   "쿠팡 골드박스": 5,
-   "쿠팡": 4,
+   "공식몰": 4,
+   "네이버 브랜드스토어": 4,
    "네이버 스마트스토어": 4,
-   "네이버 브랜드스토어": 3,
+   "쿠팡": 3,
    "옥션": 2,
    "토스쇼핑": 2,
    "아이허브": 1,
@@ -55,7 +54,7 @@
    "ok": true,
    "items": 35,
    "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 35건 · 원문 링크 없어 제외 33건",
-   "ms": 63378
+   "ms": 49861
   },
   {
    "key": "childcare",
@@ -63,7 +62,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error timed out>",
-   "ms": 12392
+   "ms": 12336
   },
   {
    "key": "childcare_news",
@@ -71,7 +70,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error timed out>",
-   "ms": 12016
+   "ms": 12323
   },
   {
    "key": "childcare_event",
@@ -79,7 +78,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error timed out>",
-   "ms": 12016
+   "ms": 12473
   },
   {
    "key": "childcare_edu",
@@ -87,7 +86,7 @@
    "ok": false,
    "items": 0,
    "note": "URLError: <urlopen error timed out>",
-   "ms": 12016
+   "ms": 12328
   },
   {
    "key": "ddalkak",
@@ -95,7 +94,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 58
+   "ms": 446
   },
   {
    "key": "goldbox",
@@ -185,7 +184,7 @@
    "AF6033415",
    "AF8716228"
   ],
-  "linked_items": 8,
+  "linked_items": 2,
   "dropped_links": 0,
   "note": "100건",
   "auto": {
@@ -199,22 +198,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 39,
-  "hotdeals": 39,
-  "with_image": 39,
-  "new": 10,
-  "reused": 29,
-  "removed": 0,
-  "files": 40,
+  "hotdeals_total": 33,
+  "hotdeals": 33,
+  "with_image": 33,
+  "new": 2,
+  "reused": 31,
+  "removed": 8,
+  "files": 34,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 50
+  "all_files": 44
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 29,
-  "new_hotdeal": 39,
+  "prev_hotdeal": 39,
+  "new_hotdeal": 33,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -331,78 +330,6 @@
    "tags": [],
    "image": "img/hot-feed-573554.jpg",
    "image_url": ""
-  },
-  {
-   "id": "goldbox-20270102-1",
-   "category": "hotdeal_baby",
-   "tier": "baby",
-   "sub": "육아",
-   "board": "유아스킨케어",
-   "title": "궁중비책 베이비 모이스처 유아크림, 180ml, 1개",
-   "summary": "정가 37,620원 → 15,330원(59% 할인) · 일반회원 21,000원 · 상품평 2,600 · 평점 5.0 · 와우회원가 기준 역대 최저 근접(3회 등장, 2개월 만 재등장)",
-   "price": "15,330원",
-   "original_price": "37,620원",
-   "discount": "59%",
-   "price_note": "와우회원가",
-   "deal_until": "2027-01-03T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "2,600",
-   "checked_at": "2027-01-02",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "product_url": "",
-   "posted": "2027-01-02",
-   "deadline": "2027-01-02",
-   "expires_at": "2027-01-03T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "육아",
-    "유아크림",
-    "궁중비책"
-   ],
-   "image": "img/goldbox-20270102-1.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2026/01/09/14/6/ea3305cc-11eb-4ccc-81bd-bec88421af96.jpg",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jYihTslB0u"
-  },
-  {
-   "id": "goldbox-20270102-2",
-   "category": "hotdeal_baby",
-   "tier": "baby",
-   "sub": "육아",
-   "board": "유아완구",
-   "title": "요미몬 멀티보드 올인원 유아학습기, 상세내용 참조",
-   "summary": "정가 79,800원 → 44,820원(44% 할인) · 일반회원 49,800원 · 상품평 1,023 · 평점 4.5 · 일반회원가 기준 역대 최저(5회 등장, 7개월 만 재등장)",
-   "price": "44,820원",
-   "original_price": "79,800원",
-   "discount": "44%",
-   "price_note": "와우회원가",
-   "deal_until": "2027-01-03T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "1,023",
-   "checked_at": "2027-01-02",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "product_url": "",
-   "posted": "2027-01-02",
-   "deadline": "2027-01-02",
-   "expires_at": "2027-01-03T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "육아",
-    "유아학습기",
-    "요미몬"
-   ],
-   "image": "img/goldbox-20270102-2.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2011853498644829-4f0f1a6f-a029-49e1-a3d0-395f9fdf8ee0.jpg",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jYihTx30QS"
   },
   {
    "id": "hot-feed-573645",
@@ -956,54 +883,27 @@
    "image_url": ""
   },
   {
-   "id": "hot-feed-79326",
+   "id": "hot-feed-573521",
    "category": "hotdeal_living",
    "tier": "living",
    "sub": "생필품",
-   "title": "[쿠팡] 와우 파격가 ! 두부과자 6팩 9500원 ! 무료배송!",
+   "title": "[네이버] 코마사면 100% 호텔수건 200g 10장 (29,800원/무배)",
    "summary": "",
-   "price": "9500원",
-   "source": "쿠팡",
-   "mall": "쿠팡",
+   "price": "29,800원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
    "source_key": "deal_feed",
-   "url": "https://www.coupang.com/vp/products/8847417860?itemId=25748746625&vendorItemId=92737059867",
-   "board": "식품/건강",
-   "posted": "2027-12-05",
+   "url": "https://brand.naver.com/pradera/products/13467456242",
+   "board": "",
+   "posted": "2027-12-22",
    "comments": 0,
    "matched": [
-    "과자"
+    "수건"
    ],
    "tags": [
-    "간식"
+    "생활"
    ],
-   "coupang_partner_url": "https://link.coupang.com/a/jutD2l0WUm",
-   "image": "img/hot-feed-79326.jpg",
-   "image_url": ""
-  },
-  {
-   "id": "hot-feed-79278",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "title": "[위메프]호정가 찹쌀약과 1kg 외 흑임자,초코,치즈약과 오란다 모음전 (8,900원/무료배송,도서산간지역제외)",
-   "summary": "",
-   "price": "8,900원",
-   "source": "공식몰",
-   "mall": "공식몰",
-   "source_key": "deal_feed",
-   "url": "https://front.wemakeprice.com/deal/630435497",
-   "board": "식품/건강",
-   "posted": "2027-04-09",
-   "comments": 0,
-   "matched": [
-    "치즈",
-    "쌀"
-   ],
-   "tags": [
-    "유제품",
-    "쌀"
-   ],
-   "image": "img/hot-feed-79278.jpg",
+   "image": "img/hot-feed-573521.jpg",
    "image_url": ""
   },
   {
@@ -1055,147 +955,26 @@
    "image_url": ""
   },
   {
-   "id": "toss-20270102-1",
+   "id": "hot-feed-573659",
    "category": "hotdeal_living",
    "tier": "living",
    "sub": "생필품",
-   "board": "식품/건강",
-   "title": "소소락 시대 국내산 순살 돈까스, 130g, 10개",
-   "summary": "130g×10개(총 1.3kg) 12,900원 무료배송 · 1장당 1,290원꼴 · 국내산 돼지고기 100% · 평점 4.4(리뷰 2,437) · 돈까스 1위 · 주식회사 두드림(공식·베스트판매자) · 에어프라이어 조리 가능 · 내일 도착 예정 · 1/2(토) 하루 한정 토스 선착순 특가 · 1인 1세트 구매 제한 · 원가 미표기로 할인율 없음",
+   "title": "[토스]국내산 100% 돼지고기 소소락시대 국내산 순살 돈까스 130g 10장 12,900원 무료배송",
+   "summary": "",
    "price": "12,900원",
-   "original_price": "",
-   "discount": "",
-   "price_note": "토스 선착순 특가(1/2 하루 한정 · 원가 미표기)",
-   "deal_until": "2027-01-03T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "2,437",
-   "checked_at": "2027-01-02",
    "source": "토스쇼핑",
-   "source_key": "toss",
-   "url": "https://toss.shopping/_m/HNb1vbyh",
-   "product_url": "https://toss.shopping/t/2274662771",
+   "mall": "토스쇼핑",
+   "source_key": "deal_feed",
+   "url": "https://toss.shopping/t/2274662771",
+   "board": "식품/건강",
    "posted": "2027-01-02",
-   "deadline": "2027-01-02",
-   "expires_at": "2027-01-03T07:00:00+09:00",
    "comments": 0,
-   "matched": [],
-   "tags": [
-    "생활",
-    "돈까스",
-    "식품"
+   "matched": [
+    "돈까스"
    ],
-   "image": "img/toss-20270102-1.jpg",
-   "image_url": "https://shopping.toss.im/live/temp/2026-07-08/2d0f1d19-a39d-4ecb-bf56-3837d9f9f8d1.jpeg",
-   "days_left": 0,
-   "dday": "오늘 마감"
-  },
-  {
-   "id": "goldbox-20270102-3",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "board": "주방",
-   "title": "에델코첸 통3중 이지프리즘 스텐 웍팬 + 뚜껑, 24cm, 1세트",
-   "summary": "정가 94,200원 → 22,900원(76% 할인) · 일반회원 29,900원 · 상품평 875 · 평점 4.5 · 일반회원가 기준 역대 최저(2회 등장, 49일 만 재등장)",
-   "price": "22,900원",
-   "original_price": "94,200원",
-   "discount": "76%",
-   "price_note": "와우회원가",
-   "deal_until": "2027-01-03T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "875",
-   "checked_at": "2027-01-02",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "product_url": "",
-   "posted": "2027-01-02",
-   "deadline": "2027-01-02",
-   "expires_at": "2027-01-03T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "생활",
-    "웍팬",
-    "에델코첸"
-   ],
-   "image": "img/goldbox-20270102-3.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2019/06/19/23/8/b4ff9a34-6167-4110-a3e7-e3f02d39dbe2.jpg",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jYihTBzdme"
-  },
-  {
-   "id": "goldbox-20270102-4",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "board": "욕실",
-   "title": "무식이네 고압 수압상승 3단 조절 필터 샤워기 헤드 + 리필 필터 16p 세트, 다크그레이, 2세트",
-   "summary": "정가 17,800원 → 9,440원(47% 할인) · 일반회원 11,800원 · 상품평 1,679 · 평점 4.5 · 골드박스 첫 등장",
-   "price": "9,440원",
-   "original_price": "17,800원",
-   "discount": "47%",
-   "price_note": "와우회원가",
-   "deal_until": "2027-01-03T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "1,679",
-   "checked_at": "2027-01-02",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "product_url": "",
-   "posted": "2027-01-02",
-   "deadline": "2027-01-02",
-   "expires_at": "2027-01-03T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "생활",
-    "샤워기필터",
-    "무식이네"
-   ],
-   "image": "img/goldbox-20270102-4.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/79950310629305-577a2c5b-27e7-4946-be1c-a817ff9a6959.jpg",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jYihTGxyvI"
-  },
-  {
-   "id": "goldbox-20270102-5",
-   "category": "hotdeal_living",
-   "tier": "living",
-   "sub": "생필품",
-   "board": "생활용품",
-   "title": "스테들러 소프트 지우개 526 S30, 30개",
-   "summary": "정가 18,000원 → 9,690원(46% 할인) · 일반회원 11,400원 · 상품평 5,496 · 평점 5.0 · 와우회원가 기준 역대 최저(7회 등장, 32일 만 재등장)",
-   "price": "9,690원",
-   "original_price": "18,000원",
-   "discount": "46%",
-   "price_note": "와우회원가",
-   "deal_until": "2027-01-03T07:00:00+09:00",
-   "kind": "할인",
-   "reviews": "5,496",
-   "checked_at": "2027-01-02",
-   "source": "쿠팡 골드박스",
-   "source_key": "goldbox",
-   "url": "",
-   "product_url": "",
-   "posted": "2027-01-02",
-   "deadline": "2027-01-02",
-   "expires_at": "2027-01-03T07:00:00+09:00",
-   "comments": 0,
-   "matched": [],
-   "tags": [
-    "생활",
-    "지우개",
-    "스테들러"
-   ],
-   "image": "img/goldbox-20270102-5.jpg",
-   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/6e7d/fd2297ad207835ad8c94749999e6038e9d9fb1ea98d670ca61fe3d4413f3.jpg",
-   "days_left": 0,
-   "dday": "오늘 마감",
-   "coupang_partner_url": "https://link.coupang.com/a/jYijGqWgYm"
+   "tags": [],
+   "image": "img/hot-feed-573659.jpg",
+   "image_url": ""
   },
   {
    "id": "hot-feed-573656",
@@ -1240,8 +1019,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 20,
-   "dday": "D-20",
+   "days_left": 19,
+   "dday": "D-19",
    "image": "",
    "image_url": ""
   },
@@ -1264,8 +1043,8 @@
     "체험",
     "무료"
    ],
-   "days_left": 20,
-   "dday": "D-20",
+   "days_left": 19,
+   "dday": "D-19",
    "image": "",
    "image_url": ""
   },
@@ -1288,8 +1067,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1312,8 +1091,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 6,
-   "dday": "D-6",
+   "days_left": 5,
+   "dday": "D-5",
    "image": "",
    "image_url": ""
   },
@@ -1336,8 +1115,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "image": "",
    "image_url": ""
   },
@@ -1360,8 +1139,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1383,8 +1162,8 @@
     "퀴즈",
     "무료"
    ],
-   "days_left": 11,
-   "dday": "D-11",
+   "days_left": 10,
+   "dday": "D-10",
    "image": "",
    "image_url": ""
   },
@@ -1407,8 +1186,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 6,
-   "dday": "D-6",
+   "days_left": 5,
+   "dday": "D-5",
    "image": "",
    "image_url": ""
   },
@@ -1431,8 +1210,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 8,
-   "dday": "D-8",
+   "days_left": 7,
+   "dday": "D-7",
    "image": "",
    "image_url": ""
   },
@@ -1455,8 +1234,8 @@
     "퀴즈",
     "무료"
    ],
-   "days_left": 8,
-   "dday": "D-8",
+   "days_left": 7,
+   "dday": "D-7",
    "image": "",
    "image_url": ""
   },
@@ -1479,8 +1258,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 6,
-   "dday": "D-6",
+   "days_left": 5,
+   "dday": "D-5",
    "image": "",
    "image_url": ""
   },
@@ -1503,8 +1282,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 8,
-   "dday": "D-8",
+   "days_left": 7,
+   "dday": "D-7",
    "image": "",
    "image_url": ""
   },
@@ -1527,8 +1306,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -1551,8 +1330,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1575,8 +1354,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -1599,8 +1378,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "image": "",
    "image_url": ""
   },
@@ -1623,8 +1402,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -1647,8 +1426,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -1671,8 +1450,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 18,
-   "dday": "D-18",
+   "days_left": 17,
+   "dday": "D-17",
    "image": "",
    "image_url": ""
   },
@@ -1695,8 +1474,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 29,
-   "dday": "D-29",
+   "days_left": 28,
+   "dday": "D-28",
    "image": "",
    "image_url": ""
   },
@@ -1719,8 +1498,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "image": "",
    "image_url": ""
   },
@@ -1743,8 +1522,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "image": "",
    "image_url": ""
   },
@@ -1767,8 +1546,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 8,
-   "dday": "D-8",
+   "days_left": 7,
+   "dday": "D-7",
    "image": "",
    "image_url": ""
   },
@@ -1791,8 +1570,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -1815,8 +1594,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -1839,8 +1618,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 6,
-   "dday": "D-6",
+   "days_left": 5,
+   "dday": "D-5",
    "image": "",
    "image_url": ""
   },
@@ -1863,8 +1642,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 6,
-   "dday": "D-6",
+   "days_left": 5,
+   "dday": "D-5",
    "image": "",
    "image_url": ""
   },
@@ -1887,8 +1666,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -1911,8 +1690,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -1935,8 +1714,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -1959,8 +1738,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "image": "",
    "image_url": ""
   },
@@ -1983,8 +1762,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 5,
-   "dday": "D-5",
+   "days_left": 4,
+   "dday": "D-4",
    "image": "",
    "image_url": ""
   },
@@ -2006,8 +1785,8 @@
     "퀴즈",
     "무료"
    ],
-   "days_left": 6,
-   "dday": "D-6",
+   "days_left": 5,
+   "dday": "D-5",
    "image": "",
    "image_url": ""
   },
@@ -2030,8 +1809,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -2054,8 +1833,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -2078,8 +1857,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 8,
-   "dday": "D-8",
+   "days_left": 7,
+   "dday": "D-7",
    "image": "",
    "image_url": ""
   },
@@ -2102,8 +1881,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -2126,8 +1905,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -2150,8 +1929,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2174,8 +1953,8 @@
     "퀴즈",
     "무료"
    ],
-   "days_left": 15,
-   "dday": "D-15",
+   "days_left": 14,
+   "dday": "D-14",
    "image": "",
    "image_url": ""
   },
@@ -2198,8 +1977,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 3,
-   "dday": "D-3",
+   "days_left": 2,
+   "dday": "D-2",
    "image": "",
    "image_url": ""
   },
@@ -2222,8 +2001,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 29,
-   "dday": "D-29",
+   "days_left": 28,
+   "dday": "D-28",
    "image": "",
    "image_url": ""
   },
@@ -2246,8 +2025,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -2270,8 +2049,8 @@
     "퀴즈",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2294,8 +2073,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2318,8 +2097,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -2342,8 +2121,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -2366,8 +2145,8 @@
     "팔로우이벤트",
     "무료"
    ],
-   "days_left": 8,
-   "dday": "D-8",
+   "days_left": 7,
+   "dday": "D-7",
    "image": "",
    "image_url": ""
   },
@@ -2390,8 +2169,8 @@
     "팔로우이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2414,8 +2193,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2438,8 +2217,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -2462,8 +2241,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -2486,8 +2265,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2510,8 +2289,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 9,
-   "dday": "D-9",
+   "days_left": 8,
+   "dday": "D-8",
    "image": "",
    "image_url": ""
   },
@@ -2534,8 +2313,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 2,
-   "dday": "D-2",
+   "days_left": 1,
+   "dday": "D-1",
    "image": "",
    "image_url": ""
   },
@@ -2558,8 +2337,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 4,
-   "dday": "D-4",
+   "days_left": 3,
+   "dday": "D-3",
    "image": "",
    "image_url": ""
   },
@@ -2581,8 +2360,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 8,
-   "dday": "D-8",
+   "days_left": 7,
+   "dday": "D-7",
    "image": "",
    "image_url": ""
   },
@@ -2605,8 +2384,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2629,8 +2408,8 @@
     "게임이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2653,8 +2432,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 12,
-   "dday": "D-12",
+   "days_left": 11,
+   "dday": "D-11",
    "image": "",
    "image_url": ""
   },
@@ -2677,8 +2456,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 1,
-   "dday": "D-1",
+   "days_left": 0,
+   "dday": "오늘 마감",
    "image": "",
    "image_url": ""
   },
@@ -2701,8 +2480,8 @@
     "댓글이벤트",
     "무료"
    ],
-   "days_left": 11,
-   "dday": "D-11",
+   "days_left": 10,
+   "dday": "D-10",
    "image": "",
    "image_url": ""
   },
@@ -2725,8 +2504,8 @@
     "알림신청",
     "무료"
    ],
-   "days_left": 9,
-   "dday": "D-9",
+   "days_left": 8,
+   "dday": "D-8",
    "image": "",
    "image_url": ""
   },
@@ -2748,8 +2527,8 @@
     "독후감",
     "무료"
    ],
-   "days_left": 18,
-   "dday": "D-18",
+   "days_left": 17,
+   "dday": "D-17",
    "image": "",
    "image_url": ""
   },
@@ -2771,8 +2550,8 @@
     "그림공모전",
     "무료"
    ],
-   "days_left": 8,
-   "dday": "D-8",
+   "days_left": 7,
+   "dday": "D-7",
    "image": "",
    "image_url": ""
   },
@@ -2794,8 +2573,8 @@
     "그림공모전",
     "무료"
    ],
-   "days_left": 11,
-   "dday": "D-11",
+   "days_left": 10,
+   "dday": "D-10",
    "image": "",
    "image_url": ""
   },
@@ -2816,8 +2595,8 @@
     "딸깍"
    ],
    "needs_login": false,
-   "days_left": 27,
-   "dday": "D-27",
+   "days_left": 26,
+   "dday": "D-26",
    "image": "",
    "image_url": ""
   },
@@ -5184,8 +4963,8 @@
    "period_start": "2026-12-11",
    "period_end": "2027-01-31",
    "period": "26.12.11~27.1.31",
-   "days_left": 29,
-   "dday": "D-29",
+   "days_left": 28,
+   "dday": "D-28",
    "note": "",
    "image": "img/places/festival-cheonggye.jpg",
    "image_credit": "사진: Striker9498 / Wikimedia Commons (CC0)",
@@ -5231,8 +5010,8 @@
    "period_start": "2026-12-11",
    "period_end": "2027-01-10",
    "period": "26.12.11~27.1.10",
-   "days_left": 8,
-   "dday": "D-8",
+   "days_left": 7,
+   "dday": "D-7",
    "note": "",
    "image": "img/places/festival-gwanghwamun.jpg",
    "image_credit": "사진: 서울관광재단 / Wikimedia Commons (KOGL 제1유형)",
@@ -5278,8 +5057,8 @@
    "period_start": "2026-12-04",
    "period_end": "2027-03-14",
    "period": "26.12.4~27.3.14",
-   "days_left": 71,
-   "dday": "D-71",
+   "days_left": 70,
+   "dday": "D-70",
    "note": "",
    "image": "",
    "image_credit": "",
@@ -5325,8 +5104,8 @@
    "period_start": "2026-11-28",
    "period_end": "2027-01-10",
    "period": "26.11.28~27.1.10",
-   "days_left": 8,
-   "dday": "D-8",
+   "days_left": 7,
+   "dday": "D-7",
    "note": "",
    "image": "img/places/festival-haeundae.jpg",
    "image_credit": "사진: 해운대구청 / Wikimedia Commons (CC BY 4.0)",
