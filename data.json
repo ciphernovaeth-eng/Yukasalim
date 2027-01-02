@@ -5,31 +5,32 @@
   "disclaimer": "지원금 정보는 정부·공공기관 공개 자료를 정리한 것입니다. 금액과 조건은 바뀔 수 있으니 신청 전 공식 사이트에서 확인하세요.",
   "place_disclaimer": "장소의 운영시간·요금·축제 기간은 공식 안내를 확인해 등록했지만 바뀔 수 있습니다. 유료 시설의 예매가·할인은 예매처와 날짜에 따라 달라지니 결제 전에 예매 화면에서 확인하세요."
  },
- "generated_at": "2027-01-02T10:59:05+09:00",
- "generated_label": "2027-01-02 10:59",
+ "generated_at": "2027-01-02T11:07:36+09:00",
+ "generated_label": "2027-01-02 11:07",
  "counts": {
-  "total": 119,
+  "total": 140,
   "benefit": 35,
-  "hotdeal_baby": 6,
-  "hotdeal_living": 22,
-  "hotdeal": 28,
-  "hotdeal_coupang": 6,
-  "hotdeal_image": 28,
+  "hotdeal_baby": 7,
+  "hotdeal_living": 26,
+  "hotdeal": 33,
+  "hotdeal_coupang": 7,
+  "hotdeal_image": 33,
   "hotdeal_preserved": 0,
   "hotdeal_malls": {
+   "지마켓": 5,
    "쿠팡 골드박스": 5,
    "카카오톡딜": 4,
-   "지마켓": 4,
    "공식몰": 3,
+   "쿠팡": 3,
+   "네이버 브랜드스토어": 3,
    "네이버 스마트스토어": 3,
    "옥션": 2,
-   "네이버 브랜드스토어": 2,
    "토스쇼핑": 2,
-   "쿠팡": 1,
    "아이허브": 1,
-   "네이버 쇼핑": 1
+   "네이버 쇼핑": 1,
+   "CJ온스타일": 1
   },
-  "event": 56,
+  "event": 72,
   "benefit_groups": {
    "현금·수당": 8,
    "보육·돌봄": 2,
@@ -52,9 +53,9 @@
    "key": "deal_feed",
    "label": "핫딜 게시판(쇼핑몰 원문 링크)",
    "ok": true,
-   "items": 24,
-   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 24건 · 원문 링크 없어 제외 42건",
-   "ms": 34853
+   "items": 29,
+   "note": "국내·이건어때·해외핫딜 36페이지(최근 14일) · 쇼핑몰 원문 29건 · 원문 링크 없어 제외 37건",
+   "ms": 34373
   },
   {
    "key": "childcare",
@@ -62,7 +63,7 @@
    "ok": true,
    "items": 10,
    "note": "지자체 출산지원금 게시판",
-   "ms": 2090
+   "ms": 2209
   },
   {
    "key": "childcare_news",
@@ -70,7 +71,7 @@
    "ok": true,
    "items": 12,
    "note": "정책뉴스",
-   "ms": 2200
+   "ms": 2451
   },
   {
    "key": "childcare_event",
@@ -78,7 +79,7 @@
    "ok": true,
    "items": 0,
    "note": "이벤트 게시판",
-   "ms": 17628
+   "ms": 18261
   },
   {
    "key": "childcare_edu",
@@ -86,7 +87,7 @@
    "ok": true,
    "items": 5,
    "note": "행사 및 교육(부모·가족)",
-   "ms": 12629
+   "ms": 12357
   },
   {
    "key": "ddalkak",
@@ -94,7 +95,7 @@
    "ok": true,
    "items": 1,
    "note": "agent.md",
-   "ms": 145
+   "ms": 36
   },
   {
    "key": "goldbox",
@@ -116,8 +117,8 @@
    "key": "events_manual",
    "label": "무료 체험·이벤트 등록(공개 이벤트·공모전)",
    "ok": true,
-   "items": 50,
-   "note": "50건 · 만료 99건 제외",
+   "items": 66,
+   "note": "66건 · 만료 99건 제외",
    "ms": 0
   },
   {
@@ -184,7 +185,7 @@
    "AF6033415",
    "AF8716228"
   ],
-  "linked_items": 6,
+  "linked_items": 7,
   "dropped_links": 0,
   "note": "100건",
   "auto": {
@@ -198,22 +199,22 @@
   "disclosure": "※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  },
  "images": {
-  "hotdeals_total": 28,
-  "hotdeals": 28,
-  "with_image": 28,
+  "hotdeals_total": 33,
+  "hotdeals": 33,
+  "with_image": 33,
   "new": 0,
-  "reused": 28,
-  "removed": 27,
-  "files": 29,
+  "reused": 33,
+  "removed": 2,
+  "files": 34,
   "place_files": 11,
   "thumb_limit": 60,
-  "all_files": 39
+  "all_files": 44
  },
  "hotdeal_guard": {
   "triggered": false,
   "reason": "",
-  "prev_hotdeal": 55,
-  "new_hotdeal": 28,
+  "prev_hotdeal": 35,
+  "new_hotdeal": 33,
   "preserved": 0,
   "dropped_old": 0,
   "expired_skipped": 0
@@ -307,6 +308,28 @@
    ],
    "tags": [],
    "image": "img/hot-feed-573568.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573554",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "title": "[지마켓] 레노마키즈 겨울 점퍼 재킷 맨투맨 모음 (28,000원~/무배)",
+   "summary": "",
+   "price": "28,000원",
+   "source": "지마켓",
+   "mall": "지마켓",
+   "source_key": "deal_feed",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=4867809893",
+   "board": "의류/잡화",
+   "posted": "2027-12-24",
+   "comments": 0,
+   "matched": [
+    "키즈"
+   ],
+   "tags": [],
+   "image": "img/hot-feed-573554.jpg",
    "image_url": ""
   },
   {
@@ -789,6 +812,103 @@
    "image_url": ""
   },
   {
+   "id": "hot-feed-573551",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[쿠팡] 포그온 일체형 귀마개 방한 마스크 2개 (6,900원/무료)",
+   "summary": "",
+   "price": "6,900원",
+   "source": "쿠팡",
+   "mall": "쿠팡",
+   "source_key": "deal_feed",
+   "url": "https://www.coupang.com/vp/products/9782016047?vendorItemId=96202038408",
+   "board": "",
+   "posted": "2027-12-23",
+   "comments": 0,
+   "matched": [
+    "마스크"
+   ],
+   "tags": [
+    "위생"
+   ],
+   "coupang_partner_url": "https://link.coupang.com/a/jIyEminPEa",
+   "image": "img/hot-feed-573551.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573544",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[쿠팡] 르젠 듀웰 팟 가열식 가습기 2L (57,800원/무료)",
+   "summary": "",
+   "price": "57,800원",
+   "source": "쿠팡",
+   "mall": "쿠팡",
+   "source_key": "deal_feed",
+   "url": "https://www.coupang.com/vp/products/9813400953",
+   "board": "가전",
+   "posted": "2027-12-23",
+   "comments": 0,
+   "matched": [
+    "가습기"
+   ],
+   "tags": [
+    "계절가전"
+   ],
+   "image": "img/hot-feed-573544.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573542",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[네이버]여행용 귀편한 촉촉 가습마스크 2매입 5팩 총10매(8,500원/무료)",
+   "summary": "",
+   "price": "8,500원",
+   "source": "네이버 브랜드스토어",
+   "mall": "네이버 브랜드스토어",
+   "source_key": "deal_feed",
+   "url": "https://brand.naver.com/idocommerce/products/13886464776",
+   "board": "",
+   "posted": "2027-12-23",
+   "comments": 0,
+   "matched": [
+    "마스크"
+   ],
+   "tags": [
+    "위생"
+   ],
+   "image": "img/hot-feed-573542.jpg",
+   "image_url": ""
+  },
+  {
+   "id": "hot-feed-573536",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "title": "[CJ온스타일] 오브룸 탑미스트 10L 대용량 복합식 가습기 (122,550원/무료)",
+   "summary": "",
+   "price": "122,550원",
+   "source": "CJ온스타일",
+   "mall": "CJ온스타일",
+   "source_key": "deal_feed",
+   "url": "https://item.cjonstyle.com/nfront/mocode/M1244286",
+   "board": "가전",
+   "posted": "2027-12-23",
+   "comments": 0,
+   "matched": [
+    "가습기"
+   ],
+   "tags": [
+    "계절가전"
+   ],
+   "image": "img/hot-feed-573536.jpg",
+   "image_url": ""
+  },
+  {
    "id": "toss-20270102-1",
    "category": "hotdeal_living",
    "tier": "living",
@@ -1044,6 +1164,389 @@
    ],
    "days_left": 24,
    "dday": "D-24",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20270102-maeil-vegemil-jan-parenting",
+   "category": "event",
+   "title": "정식품 베지밀 1월 육아건강상담 댓글 이벤트 (with 생기한의원) (~1.22)",
+   "summary": "정식품 댓글로 진행하며, 정식품 베지밀 1월 육아건강상담 댓글 이벤트 (with 생기한의원) 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 1.2 등록.",
+   "prize": "베지밀 1박스 (3명) · 이마트 상품권 5,000원권 (2명)",
+   "host": "정식품",
+   "source": "정식품",
+   "source_key": "events_manual",
+   "url": "https://blog.naver.com/vegemilstory/224537768005",
+   "deadline": "2027-01-22",
+   "expires_at": "2027-01-22T23:59:59+09:00",
+   "posted": "2027-01-02",
+   "tags": [
+    "육아",
+    "건강",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 20,
+   "dday": "D-20",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20270102-malgeunnai-paper-squishy-frame",
+   "category": "event",
+   "title": "우리 아이 얼굴 쏙! 종이스퀴시 포토 프레임 무료 도안 나눔 (+본품 무료 나눔 이벤트) (~1.22)",
+   "summary": "맑은 날 댓글로 진행하며, 우리 아이 얼굴 쏙! 종이스퀴시 포토 프레임 무료 도안 나눔 (+본품 무료 나눔 이벤트) 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 1.2 등록.",
+   "prize": "구름곰 베이커리 20장 풀세트 PDF (컬러 10장 + 선도안 10장) (7명)",
+   "host": "맑은 날",
+   "source": "맑은 날",
+   "source_key": "events_manual",
+   "url": "https://blog.naver.com/abeautifulsunnyday/224538966636",
+   "deadline": "2027-01-22",
+   "expires_at": "2027-01-22T23:59:59+09:00",
+   "posted": "2027-01-02",
+   "tags": [
+    "육아",
+    "어린이",
+    "체험",
+    "무료"
+   ],
+   "days_left": 20,
+   "dday": "D-20",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20270102-touslesjours-newyear-sheep-emoji",
+   "category": "event",
+   "title": "뚜레쥬르 새해 양 이모지 댓글 이벤트 (~1.5)",
+   "summary": "뚜레쥬르 인스타그램 팔로우·좋아요·댓글로 진행하며, 뚜레쥬르 새해 양 이모지 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 1.2 등록.",
+   "prize": "[뚜레쥬르] 잔액 관리 교환권 1만 원권 (10명)",
+   "host": "뚜레쥬르",
+   "source": "뚜레쥬르",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/Dhokmk_BLmF/",
+   "deadline": "2027-01-05",
+   "expires_at": "2027-01-05T23:59:59+09:00",
+   "posted": "2027-01-02",
+   "tags": [
+    "생활",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 3,
+   "dday": "D-3",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20270102-yogiyo-newyear-delivery-combo",
+   "category": "event",
+   "title": "요기요 2027 신년 배달 메뉴 꿀조합 댓글 이벤트 (~1.8)",
+   "summary": "요기요 인스타그램 댓글로 진행하며, 요기요 2027 신년 배달 메뉴 꿀조합 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 1.2 등록.",
+   "prize": "요기요 포인트 5,000원 (20명)",
+   "host": "요기요",
+   "source": "요기요",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/Dhokp2CoK7T/",
+   "deadline": "2027-01-08",
+   "expires_at": "2027-01-08T23:59:59+09:00",
+   "posted": "2027-01-02",
+   "tags": [
+    "생활",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 6,
+   "dday": "D-6",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20270102-scrike-2027-fitness-vow",
+   "category": "event",
+   "title": "스크라이크 올해의 운동 다짐 댓글 이벤트 (~1.7)",
+   "summary": "스크라이크 인스타그램 팔로우·댓글로 진행하며, 스크라이크 올해의 운동 다짐 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 1.2 등록.",
+   "prize": "네이버페이 포인트 3만원 (5명)",
+   "host": "스크라이크",
+   "source": "스크라이크",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhokmbPnSDb/",
+   "deadline": "2027-01-07",
+   "expires_at": "2027-01-07T23:59:59+09:00",
+   "posted": "2027-01-02",
+   "tags": [
+    "생활",
+    "건강",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 5,
+   "dday": "D-5",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20270102-ulju-ganjeolgot-sunrise-2027",
+   "category": "event",
+   "title": "2027 울주군 간절곶 일출 보기 & 새해 다짐 댓글 이벤트 (~1.3)",
+   "summary": "울주군 공식 유튜브 채널 유튜브 댓글로 진행하며, 2027 울주군 간절곶 일출 보기 & 새해 다짐 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 1.2 등록.",
+   "prize": "커피 모바일 기프티콘(1만 원 상당) 100명",
+   "host": "울주군 공식 유튜브 채널",
+   "source": "울주군 공식 유튜브 채널",
+   "source_key": "events_manual",
+   "url": "https://www.youtube.com/watch?v=TPtTwC2wjWI",
+   "deadline": "2027-01-03",
+   "expires_at": "2027-01-03T23:59:59+09:00",
+   "posted": "2027-01-02",
+   "tags": [
+    "가족",
+    "나들이",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 1,
+   "dday": "D-1",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20270102-incheon-council-youtube-quiz",
+   "category": "event",
+   "title": "인천광역시의회 유튜브 퀴즈 댓글 이벤트 (~1.13)",
+   "summary": "인천광역시의회 유튜브 구독·좋아요·댓글로 진행하며, 인천광역시의회 유튜브 퀴즈 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 1.2 등록.",
+   "prize": "CGV 기프트카드 3만원 모바일쿠폰 (3명) · 메가커피 아이스 아메리카노 기프티콘 (30명)",
+   "host": "인천광역시의회",
+   "source": "인천광역시의회",
+   "source_key": "events_manual",
+   "url": "https://www.youtube.com/watch?v=L8p1AcM6wzg",
+   "deadline": "2027-01-13",
+   "expires_at": "2027-01-13T23:59:59+09:00",
+   "posted": "2027-01-02",
+   "tags": [
+    "생활",
+    "퀴즈",
+    "무료"
+   ],
+   "days_left": 11,
+   "dday": "D-11",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20270102-cu-jan-super-sale-snack",
+   "category": "event",
+   "title": "CU 1월 쓔퍼세일 먹고 싶은 간식 댓글 이벤트 (~1.8)",
+   "summary": "CU 인스타그램 팔로우·댓글로 진행하며, CU 1월 쓔퍼세일 먹고 싶은 간식 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 1.2 등록.",
+   "prize": "CU 모바일 상품권 5천원권 (10명)",
+   "host": "CU",
+   "source": "CU",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhoreWFPTz8/",
+   "deadline": "2027-01-08",
+   "expires_at": "2027-01-08T23:59:59+09:00",
+   "posted": "2027-01-02",
+   "tags": [
+    "생활",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 6,
+   "dday": "D-6",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20270102-gs25-2026-recap",
+   "category": "event",
+   "title": "GS25 2026 RECAP 올해의 최애는 너야 댓글 이벤트 (~1.10)",
+   "summary": "GS25 인스타그램 팔로우·댓글·공유로 진행하며, GS25 2026 RECAP 올해의 최애는 너야 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 1.2 등록.",
+   "prize": "GS25 모바일 상품권 5천원권 (50명)",
+   "host": "GS25",
+   "source": "GS25",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/Dhm9sTinxaZ/",
+   "deadline": "2027-01-10",
+   "expires_at": "2027-01-10T23:59:59+09:00",
+   "posted": "2027-01-02",
+   "tags": [
+    "생활",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 8,
+   "dday": "D-8",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20270102-suhyup-eoseo-oiso-ep16",
+   "category": "event",
+   "title": "[어서오이소] EP.16 굴수하식수협 시청자 퀴즈 (~1.10)",
+   "summary": "수협중앙회 어서오이소 @suhyupfbs 유튜브 구독·좋아요·댓글로 진행하며, [어서오이소] EP.16 굴수하식수협 시청자 퀴즈 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 1.2 등록.",
+   "prize": "네이버페이 3만원권 (15명)",
+   "host": "수협중앙회 어서오이소 @suhyupfbs",
+   "source": "수협중앙회 어서오이소 @suhyupfbs",
+   "source_key": "events_manual",
+   "url": "https://www.youtube.com/watch?v=d7Ho2u7_O9g",
+   "deadline": "2027-01-10",
+   "expires_at": "2027-01-10T23:59:59+09:00",
+   "posted": "2027-01-02",
+   "tags": [
+    "생활",
+    "먹거리",
+    "퀴즈",
+    "무료"
+   ],
+   "days_left": 8,
+   "dday": "D-8",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20270102-fireagency-winter-survival",
+   "category": "event",
+   "title": "소방청 쥬만지 오픈 월드 겨울철 생존 미션 댓글 이벤트 (~1.8)",
+   "summary": "소방청 인스타그램 댓글로 진행하며, 소방청 쥬만지 오픈 월드 겨울철 생존 미션 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 1.2 등록.",
+   "prize": "《쥬만지: 오픈 월드》 영화 예매권 (12명)",
+   "host": "소방청",
+   "source": "소방청",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/reel/DhgohHvh3l6/",
+   "deadline": "2027-01-08",
+   "expires_at": "2027-01-08T23:59:59+09:00",
+   "posted": "2027-01-02",
+   "tags": [
+    "가족",
+    "안전",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 6,
+   "dday": "D-6",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20270102-yangyangon-shanghai-route",
+   "category": "event",
+   "title": "양양국제공항 상하이 신규 취항 기념 댓글 이벤트 (~1.10)",
+   "summary": "양양온 인스타그램 팔로우·좋아요·댓글로 진행하며, 양양국제공항 상하이 신규 취항 기념 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 1.2 등록.",
+   "prize": "메가MGC커피 모바일금액권 2만원권 (25명)",
+   "host": "양양온",
+   "source": "양양온",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/Dhl6dAWnwru/",
+   "deadline": "2027-01-10",
+   "expires_at": "2027-01-10T23:59:59+09:00",
+   "posted": "2027-01-02",
+   "tags": [
+    "가족",
+    "여행",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 8,
+   "dday": "D-8",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20270102-cookis-newyear-follower",
+   "category": "event",
+   "title": "쿠키스 신년맞이 팔로워 댓글 이벤트 (~1.6)",
+   "summary": "쿠키스 인스타그램 팔로우·좋아요·댓글로 진행하며, 쿠키스 신년맞이 팔로워 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 1.2 등록.",
+   "prize": "쿠키스 르뱅쿠키 세트 (2명)",
+   "host": "쿠키스",
+   "source": "쿠키스",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/Dhms--Su2gm/",
+   "deadline": "2027-01-06",
+   "expires_at": "2027-01-06T23:59:59+09:00",
+   "posted": "2027-01-02",
+   "tags": [
+    "생활",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 4,
+   "dday": "D-4",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20270102-hiocoffee-luckybox-menu",
+   "category": "event",
+   "title": "하이오커피 HIO LUCKY BOX 메뉴 고르기 댓글 이벤트 (~1.5)",
+   "summary": "하이오커피 인스타그램 팔로우·댓글·퀴즈 정답로 진행하며, 하이오커피 HIO LUCKY BOX 메뉴 고르기 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 1.2 등록.",
+   "prize": "하이오커피 1만원 금액권 (10명)",
+   "host": "하이오커피",
+   "source": "하이오커피",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/Dhg9pWRsIXZ/",
+   "deadline": "2027-01-05",
+   "expires_at": "2027-01-05T23:59:59+09:00",
+   "posted": "2027-01-02",
+   "tags": [
+    "생활",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 3,
+   "dday": "D-3",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20270102-gramwon-lamb-skewer-quiz",
+   "category": "event",
+   "title": "그램원 새해 양꼬치 개수 맞히기 댓글 이벤트 (~1.6)",
+   "summary": "그램원 인스타그램 팔로우·좋아요·댓글로 진행하며, 그램원 새해 양꼬치 개수 맞히기 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 1.2 등록.",
+   "prize": "양꼬치 400g (20꼬치) (10명)",
+   "host": "그램원",
+   "source": "그램원",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhkD4F9mfB-/",
+   "deadline": "2027-01-06",
+   "expires_at": "2027-01-06T23:59:59+09:00",
+   "posted": "2027-01-02",
+   "tags": [
+    "생활",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 4,
+   "dday": "D-4",
+   "image": "",
+   "image_url": ""
+  },
+  {
+   "id": "event-20270102-gyeongju-mijeongdang-wish",
+   "category": "event",
+   "title": "경주 미정당 새해 소망 댓글 이벤트 (~1.7)",
+   "summary": "경주 미정당 인스타그램 팔로우·댓글로 진행하며, 경주 미정당 새해 소망 댓글 이벤트 이벤트예요. 자세한 참여 방법은 원문 안내를 따르면 됩니다. 회원가입 없이 무료 · 1.2 등록.",
+   "prize": "가래떡쌀떡볶이 2개입 (10명)",
+   "host": "경주 미정당",
+   "source": "경주 미정당",
+   "source_key": "events_manual",
+   "url": "https://www.instagram.com/p/DhpLXAvsdCe/",
+   "deadline": "2027-01-07",
+   "expires_at": "2027-01-07T23:59:59+09:00",
+   "posted": "2027-01-02",
+   "tags": [
+    "생활",
+    "먹거리",
+    "댓글이벤트",
+    "무료"
+   ],
+   "days_left": 5,
+   "dday": "D-5",
    "image": "",
    "image_url": ""
   },
