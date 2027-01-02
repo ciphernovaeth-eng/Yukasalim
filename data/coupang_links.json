@@ -1104,6 +1104,66 @@
    "issued_via": "openapi",
    "product_id": "9217360353",
    "checked_at": "2027-01-01"
+  },
+  {
+   "deal_id": "goldbox-20270102-1",
+   "title": "궁중비책 베이비 모이스처 유아크림, 180ml, 1개",
+   "coupang_partner_url": "https://link.coupang.com/a/jYihTslB0u",
+   "coupang_url": "https://www.coupang.com/vp/products/7320810461?itemId=18556761917&vendorItemId=94500990846",
+   "deal_price": "15,330원",
+   "source": "goldbox_2027-01-02_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "7320810461",
+   "checked_at": "2027-01-02"
+  },
+  {
+   "deal_id": "goldbox-20270102-2",
+   "title": "요미몬 멀티보드 올인원 유아학습기, 상세내용 참조",
+   "coupang_partner_url": "https://link.coupang.com/a/jYihTx30QS",
+   "coupang_url": "https://www.coupang.com/vp/products/7569378728?itemId=19959006788&vendorItemId=87084778133",
+   "deal_price": "44,820원",
+   "source": "goldbox_2027-01-02_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "7569378728",
+   "checked_at": "2027-01-02"
+  },
+  {
+   "deal_id": "goldbox-20270102-3",
+   "title": "에델코첸 통3중 이지프리즘 스텐 웍팬 + 뚜껑, 24cm, 1세트",
+   "coupang_partner_url": "https://link.coupang.com/a/jYihTBzdme",
+   "coupang_url": "https://www.coupang.com/vp/products/4854841262?itemId=6289716481&vendorItemId=4950104944",
+   "deal_price": "22,900원",
+   "source": "goldbox_2027-01-02_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "4854841262",
+   "checked_at": "2027-01-02"
+  },
+  {
+   "deal_id": "goldbox-20270102-4",
+   "title": "무식이네 고압 수압상승 3단 조절 필터 샤워기 헤드 + 리필 필터 16p 세트, 다크그레이, 2세트",
+   "coupang_partner_url": "https://link.coupang.com/a/jYihTGxyvI",
+   "coupang_url": "https://www.coupang.com/vp/products/9796867559?itemId=29058795905&vendorItemId=95985299224",
+   "deal_price": "9,440원",
+   "source": "goldbox_2027-01-02_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "9796867559",
+   "checked_at": "2027-01-02"
+  },
+  {
+   "deal_id": "goldbox-20270102-5",
+   "title": "스테들러 소프트 지우개 526 S30, 30개",
+   "coupang_partner_url": "https://link.coupang.com/a/jYijGqWgYm",
+   "coupang_url": "https://www.coupang.com/vp/products/7849455127?itemId=21391314242&vendorItemId=3707324101",
+   "deal_price": "9,690원",
+   "source": "goldbox_2027-01-02_0930",
+   "status": "issued",
+   "issued_via": "openapi",
+   "product_id": "7849455127",
+   "checked_at": "2027-01-02"
   }
  ],
  "excluded": [

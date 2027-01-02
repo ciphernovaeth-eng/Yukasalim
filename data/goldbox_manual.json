@@ -1,6 +1,6 @@
 {
  "updated_at": "2027-01-02",
- "source": "토스쇼핑 2027-01-02 09:20 (소소락 시대 순살 돈까스 · 사용자 쉐어링크 반영) · 쿠팡 골드박스 2027-01-01 09:30 · outputs/2027-01-01-hotdeal-notice/notice-0930.md",
+ "source": "토스쇼핑 2027-01-02 09:20 (소소락 시대 순살 돈까스 · 사용자 쉐어링크 반영) · 쿠팡 골드박스 2027-01-02 09:30 · outputs/2027-01-02-hotdeal-notice/notice-0930.md",
  "note": "쿠팡 골드박스는 봇 차단·자바스크립트 렌더링이라 collect.py(표준 라이브러리)가 읽지 못합니다. 사람이 골드박스 카드에서 확인한 값만 여기 수기 등록하고, collect.py 가 핫딜 목록에 병합합니다. 가격은 골드박스 카드의 와우회원가 기준이며, posted 는 확인일·deadline 은 특가 마감일입니다. expires_at(ISO 8601 KST)을 넣으면 그 시각이 지난 항목은 collect.py 가 자동으로 목록에서 제외합니다. image_url 은 쿠팡 상품 썸네일 주소로, 로컬 img/{id}.jpg 가 없으면 collect.py 가 이 주소에서 내려받아 저장합니다. 구매 링크는 data/coupang_links.json 의 같은 id 항목에서 붙습니다(타인 제휴 링크 금지). 토스쇼핑 수기 등록 항목(source_key toss)은 구매 링크를 url 에 적습니다(사용자 토스 쉐어링크로 교체 가능).",
  "deals": [
   {
@@ -1445,6 +1445,133 @@
     "식품"
    ],
    "image_url": "https://shopping.toss.im/live/temp/2026-07-08/2d0f1d19-a39d-4ecb-bf56-3837d9f9f8d1.jpeg"
+  },
+  {
+   "id": "goldbox-20270102-1",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아스킨케어",
+   "title": "궁중비책 베이비 모이스처 유아크림, 180ml, 1개",
+   "price": "15,330원",
+   "original_price": "37,620원",
+   "discount": "59%",
+   "price_note": "와우회원가",
+   "summary": "정가 37,620원 → 15,330원(59% 할인) · 일반회원 21,000원 · 상품평 2,600 · 평점 5.0 · 와우회원가 기준 역대 최저 근접(3회 등장, 2개월 만 재등장)",
+   "reviews": "2,600",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2027-01-02",
+   "deadline": "2027-01-02",
+   "expires_at": "2027-01-03T07:00:00+09:00",
+   "tags": [
+    "육아",
+    "유아크림",
+    "궁중비책"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2026/01/09/14/6/ea3305cc-11eb-4ccc-81bd-bec88421af96.jpg"
+  },
+  {
+   "id": "goldbox-20270102-2",
+   "category": "hotdeal_baby",
+   "tier": "baby",
+   "sub": "육아",
+   "board": "유아완구",
+   "title": "요미몬 멀티보드 올인원 유아학습기, 상세내용 참조",
+   "price": "44,820원",
+   "original_price": "79,800원",
+   "discount": "44%",
+   "price_note": "와우회원가",
+   "summary": "정가 79,800원 → 44,820원(44% 할인) · 일반회원 49,800원 · 상품평 1,023 · 평점 4.5 · 일반회원가 기준 역대 최저(5회 등장, 7개월 만 재등장)",
+   "reviews": "1,023",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2027-01-02",
+   "deadline": "2027-01-02",
+   "expires_at": "2027-01-03T07:00:00+09:00",
+   "tags": [
+    "육아",
+    "유아학습기",
+    "요미몬"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2011853498644829-4f0f1a6f-a029-49e1-a3d0-395f9fdf8ee0.jpg"
+  },
+  {
+   "id": "goldbox-20270102-3",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "주방",
+   "title": "에델코첸 통3중 이지프리즘 스텐 웍팬 + 뚜껑, 24cm, 1세트",
+   "price": "22,900원",
+   "original_price": "94,200원",
+   "discount": "76%",
+   "price_note": "와우회원가",
+   "summary": "정가 94,200원 → 22,900원(76% 할인) · 일반회원 29,900원 · 상품평 875 · 평점 4.5 · 일반회원가 기준 역대 최저(2회 등장, 49일 만 재등장)",
+   "reviews": "875",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2027-01-02",
+   "deadline": "2027-01-02",
+   "expires_at": "2027-01-03T07:00:00+09:00",
+   "tags": [
+    "생활",
+    "웍팬",
+    "에델코첸"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2019/06/19/23/8/b4ff9a34-6167-4110-a3e7-e3f02d39dbe2.jpg"
+  },
+  {
+   "id": "goldbox-20270102-4",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "욕실",
+   "title": "무식이네 고압 수압상승 3단 조절 필터 샤워기 헤드 + 리필 필터 16p 세트, 다크그레이, 2세트",
+   "price": "9,440원",
+   "original_price": "17,800원",
+   "discount": "47%",
+   "price_note": "와우회원가",
+   "summary": "정가 17,800원 → 9,440원(47% 할인) · 일반회원 11,800원 · 상품평 1,679 · 평점 4.5 · 골드박스 첫 등장",
+   "reviews": "1,679",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2027-01-02",
+   "deadline": "2027-01-02",
+   "expires_at": "2027-01-03T07:00:00+09:00",
+   "tags": [
+    "생활",
+    "샤워기필터",
+    "무식이네"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/79950310629305-577a2c5b-27e7-4946-be1c-a817ff9a6959.jpg",
+   "image": "img/goldbox-20270102-4.jpg"
+  },
+  {
+   "id": "goldbox-20270102-5",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "생활용품",
+   "title": "스테들러 소프트 지우개 526 S30, 30개",
+   "price": "9,690원",
+   "original_price": "18,000원",
+   "discount": "46%",
+   "price_note": "와우회원가",
+   "summary": "정가 18,000원 → 9,690원(46% 할인) · 일반회원 11,400원 · 상품평 5,496 · 평점 5.0 · 와우회원가 기준 역대 최저(7회 등장, 32일 만 재등장)",
+   "reviews": "5,496",
+   "source": "쿠팡 골드박스",
+   "source_key": "goldbox",
+   "posted": "2027-01-02",
+   "deadline": "2027-01-02",
+   "expires_at": "2027-01-03T07:00:00+09:00",
+   "tags": [
+    "생활",
+    "지우개",
+    "스테들러"
+   ],
+   "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/6e7d/fd2297ad207835ad8c94749999e6038e9d9fb1ea98d670ca61fe3d4413f3.jpg",
+   "image": "img/goldbox-20270102-5.jpg"
   }
  ]
 }
