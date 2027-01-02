@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01",
- "source": "쿠팡 골드박스 2027-01-01 09:30 · outputs/2027-01-01-hotdeal-notice/notice-0930.md",
+ "updated_at": "2027-01-02",
+ "source": "토스쇼핑 2027-01-02 09:20 (소소락 시대 순살 돈까스 · 사용자 쉐어링크 반영) · 쿠팡 골드박스 2027-01-01 09:30 · outputs/2027-01-01-hotdeal-notice/notice-0930.md",
  "note": "쿠팡 골드박스는 봇 차단·자바스크립트 렌더링이라 collect.py(표준 라이브러리)가 읽지 못합니다. 사람이 골드박스 카드에서 확인한 값만 여기 수기 등록하고, collect.py 가 핫딜 목록에 병합합니다. 가격은 골드박스 카드의 와우회원가 기준이며, posted 는 확인일·deadline 은 특가 마감일입니다. expires_at(ISO 8601 KST)을 넣으면 그 시각이 지난 항목은 collect.py 가 자동으로 목록에서 제외합니다. image_url 은 쿠팡 상품 썸네일 주소로, 로컬 img/{id}.jpg 가 없으면 collect.py 가 이 주소에서 내려받아 저장합니다. 구매 링크는 data/coupang_links.json 의 같은 id 항목에서 붙습니다(타인 제휴 링크 금지). 토스쇼핑 수기 등록 항목(source_key toss)은 구매 링크를 url 에 적습니다(사용자 토스 쉐어링크로 교체 가능).",
  "deals": [
   {
@@ -1419,6 +1419,32 @@
     "스카치"
    ],
    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/191991312475781-e328e9fc-1db3-440c-a63c-c44050e71eed.jpg"
+  },
+  {
+   "id": "toss-20270102-1",
+   "category": "hotdeal_living",
+   "tier": "living",
+   "sub": "생필품",
+   "board": "식품/건강",
+   "title": "소소락 시대 국내산 순살 돈까스, 130g, 10개",
+   "price": "12,900원",
+   "kind": "할인",
+   "price_note": "토스 선착순 특가(1/2 하루 한정 · 원가 미표기)",
+   "summary": "130g×10개(총 1.3kg) 12,900원 무료배송 · 1장당 1,290원꼴 · 국내산 돼지고기 100% · 평점 4.4(리뷰 2,437) · 돈까스 1위 · 주식회사 두드림(공식·베스트판매자) · 에어프라이어 조리 가능 · 내일 도착 예정 · 1/2(토) 하루 한정 토스 선착순 특가 · 1인 1세트 구매 제한 · 원가 미표기로 할인율 없음",
+   "reviews": "2,437",
+   "source": "토스쇼핑",
+   "source_key": "toss",
+   "url": "https://toss.shopping/_m/HNb1vbyh",
+   "product_url": "https://toss.shopping/t/2274662771",
+   "posted": "2027-01-02",
+   "deadline": "2027-01-02",
+   "expires_at": "2027-01-03T07:00:00+09:00",
+   "tags": [
+    "생활",
+    "돈까스",
+    "식품"
+   ],
+   "image_url": "https://shopping.toss.im/live/temp/2026-07-08/2d0f1d19-a39d-4ecb-bf56-3837d9f9f8d1.jpeg"
   }
  ]
 }
